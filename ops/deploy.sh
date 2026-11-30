@@ -34,7 +34,7 @@ cp -a "$BUILD/." "$STAGE/"
 mkdir -p "$STAGE/legal" && cp -a legal/. "$STAGE/legal/"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
-$AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --cache-control "no-cache" --only-show-errors
+$AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --exclude "review/*" --cache-control "no-cache" --only-show-errors
 for ext in wasm:application/wasm task:application/octet-stream glb:model/gltf-binary; do
   e="${ext%%:*}"; t="${ext#*:}"
   find "$STAGE" -name "*.$e" -printf '%P\n' | while read -r f; do
