@@ -14,3 +14,9 @@ else is revalidated. Everything is tagged `project=aerobeat`.
 
 The legal pages are a plain-language starting point written by an agent, not by a
 lawyer. Have them reviewed before charging money at scale.
+
+## License
+
+The code is [MIT](LICENSE), Copyright (c) 2026 Gambit Games LLC.
+
+AeroBeat, the AeroBeat logo and AeroBeat art are trademarks of Gambit Games LLC. The open-source license covers the code only and grants no right to use the AeroBeat name or branding; forks must use a different name.
