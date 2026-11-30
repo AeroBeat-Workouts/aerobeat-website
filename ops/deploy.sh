@@ -75,8 +75,9 @@ mk_headers() { # name csp
   if [ "$id" = None ]; then
     $AWS cloudfront create-response-headers-policy --response-headers-policy-config "$cfg" --query ResponseHeadersPolicy.Id --output text
   else
-    local etag; etag="$($AWS cloudfront get-response-headers-policy --id "$id" --query ETag --output text)"
-    $AWS cloudfront update-response-headers-policy --id "$id" --if-match "$etag" --response-headers-policy-config "$cfg" >/dev/null; echo "$id"
+    # CloudFront headers policies and functions cannot carry tags, so the agent policy
+    # cannot change them after creation. Existing ones are reused as-is.
+    echo "$id"
   fi
 }
 H_DOC="$(mk_headers aerobeat-site-document "$DOC_CSP")"
@@ -90,12 +91,9 @@ FN_CODE='function handler(e){var r=e.request;var h=r.headers.host&&r.headers.hos
 printf '%s' "$FN_CODE" > "$STAGE/fn.js"
 if ! $AWS cloudfront describe-function --name $FN >/dev/null 2>&1; then
   $AWS cloudfront create-function --name $FN --function-config Comment=aerobeat,Runtime=cloudfront-js-2.0 --function-code "fileb://$STAGE/fn.js" >/dev/null
-else
   E="$($AWS cloudfront describe-function --name $FN --query ETag --output text)"
-  $AWS cloudfront update-function --name $FN --if-match "$E" --function-config Comment=aerobeat,Runtime=cloudfront-js-2.0 --function-code "fileb://$STAGE/fn.js" >/dev/null
+  $AWS cloudfront publish-function --name $FN --if-match "$E" >/dev/null
 fi
-E="$($AWS cloudfront describe-function --name $FN --query ETag --output text)"
-$AWS cloudfront publish-function --name $FN --if-match "$E" >/dev/null
 FN_ARN="$($AWS cloudfront describe-function --name $FN --stage LIVE --query FunctionSummary.FunctionMetadata.FunctionARN --output text)"
 
 DIST="$($AWS cloudfront list-distributions --query "DistributionList.Items[?Comment=='aerobeat-site'].Id | [0]" --output text)"
