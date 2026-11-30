@@ -119,10 +119,7 @@ if [ "$DIST" = None ]; then
   DIST="$($AWS cloudfront create-distribution-with-tags --distribution-config-with-tags \
     "{\"DistributionConfig\":$(cat "$STAGE/dist.json"),\"Tags\":{\"Items\":[{\"Key\":\"project\",\"Value\":\"aerobeat\"}]}}" --query Distribution.Id --output text)"
 else
-  E="$($AWS cloudfront get-distribution-config --id "$DIST" --query ETag --output text)"
-  REF="$($AWS cloudfront get-distribution-config --id "$DIST" --query DistributionConfig.CallerReference --output text)"
-  python3 -c "import json,sys;d=json.load(open(sys.argv[1]));d['CallerReference']=sys.argv[2];json.dump(d,open(sys.argv[1],'w'))" "$STAGE/dist.json" "$REF"
-  $AWS cloudfront update-distribution --id "$DIST" --if-match "$E" --distribution-config "file://$STAGE/dist.json" >/dev/null
+  # Existing distribution: content is in S3, so a new build only needs the cache cleared.
   $AWS cloudfront create-invalidation --distribution-id "$DIST" --paths "/*" >/dev/null
 fi
 CF_DOMAIN="$($AWS cloudfront get-distribution --id "$DIST" --query Distribution.DomainName --output text)"
