@@ -1,0 +1,8 @@
+body{font:17px/1.5 system-ui,sans-serif;margin:0;background:#eef6fb;color:#14232e}
+main{max-width:420px;margin:0 auto;padding:40px 20px}
+.brand a{font-weight:700;color:#1f7fc0;text-decoration:none}
+h1{font-size:28px;margin:8px 0}
+input{font:600 28px/1 ui-monospace,monospace;letter-spacing:4px;text-transform:uppercase;width:100%;box-sizing:border-box;padding:14px;border:2px solid #9cc4de;border-radius:12px;text-align:center}
+button{font:600 18px system-ui;width:100%;margin-top:14px;padding:14px;border:0;border-radius:12px;background:#1f7fc0;color:#fff;cursor:pointer}
+button:disabled{opacity:.6}
+.muted{color:#5b6f7c;font-size:14px}.good{color:#11753a;font-weight:600}.bad{color:#b3261e;font-weight:600}

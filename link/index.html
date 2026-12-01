@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link your headset — AeroBeat</title>
+<link rel="stylesheet" href="link.css">
+</head><body>
+<main>
+<p class="brand"><a href="/">AeroBeat</a></p>
+<h1>Link your headset</h1>
+<p id="intro">Enter the code shown in AeroBeat on your headset.</p>
+<form id="form" hidden>
+  <input id="code" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="XXXX-XXXX" aria-label="Code">
+  <button id="approve" type="submit">Link headset</button>
+</form>
+<button id="signin" hidden>Sign in to continue</button>
+<p id="who" class="muted"></p>
+<p id="status" role="status"></p>
+</main>
+<script type="module" src="link.js"></script>
+</body></html>

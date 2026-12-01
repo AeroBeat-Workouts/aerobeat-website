@@ -31,7 +31,7 @@ $AWS s3api put-public-access-block --bucket "$BUCKET" --public-access-block-conf
 say "upload"
 STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 cp -a "$BUILD/." "$STAGE/"
-mkdir -p "$STAGE/legal" && cp -a legal/. "$STAGE/legal/"
+mkdir -p "$STAGE/legal" "$STAGE/link" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
 $AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --exclude "review/*" --exclude "releases/*" --cache-control "no-cache" --only-show-errors
