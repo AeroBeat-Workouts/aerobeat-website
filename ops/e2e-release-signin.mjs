@@ -34,7 +34,8 @@ try {
   if (await p.locator('input[type="password"]').count() === 0) await p.getByRole("button", { name: /^(next|sign in)$/i }).first().click();
   await p.locator('input[type="password"]').first().fill(pw);
   await p.getByRole("button", { name: /^(sign in|continue)$/i }).first().click();
-  await p.waitForURL((u) => u.href.startsWith(URL0), { timeout: 40000 });
+  const expected = new URL(URL0);
+  await p.waitForURL((u) => u.origin === expected.origin && u.pathname === expected.pathname && u.search === expected.search, { timeout: 40000 });
   ok(true, `back on the release page (${new URL(p.url()).pathname})`);
   await until(() => Boolean(window.__integration?.menu), null, 90000); await ev(() => window.__integration.authReady);
   const signedIn = await until(() => window.__integration.settingsPlace().items.some((it) => it.action === "sign-out"), null, 20000);
