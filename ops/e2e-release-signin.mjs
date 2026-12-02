@@ -9,7 +9,8 @@ const aws = (...a) => execFileSync(AWS, [...a, "--region", "us-east-1"], { encod
 const email = `pico-test+rel${Date.now()}@aerobeat-workouts.com`, pw = `T${Math.random().toString(36).slice(2)}${Math.random().toString(36).slice(2)}!9`;
 aws("cognito-idp", "admin-create-user", "--user-pool-id", POOL, "--username", email, "--user-attributes", `Name=email,Value=${email}`, "Name=email_verified,Value=true", "--message-action", "SUPPRESS");
 aws("cognito-idp", "admin-set-user-password", "--user-pool-id", POOL, "--username", email, "--password", pw, "--permanent");
-const b = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
+// PW_WS_ENDPOINT permits a Spark-hosted browser while AWS credentials stay on the runner.
+const b = process.env.PW_WS_ENDPOINT ? await chromium.connect(process.env.PW_WS_ENDPOINT) : await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
 let pass = 0, fail = 0; const ok = (c, m, d = "") => { c ? pass++ : fail++; console.log(`${c ? "ok  " : "FAIL"} ${m}${c ? "" : ` ${d}`}`); };
 const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
 const ev = (f, a) => p.evaluate(f, a);
