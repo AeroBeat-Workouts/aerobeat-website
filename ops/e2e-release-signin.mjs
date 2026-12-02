@@ -13,6 +13,7 @@ const b = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsaf
 let pass = 0, fail = 0; const ok = (c, m, d = "") => { c ? pass++ : fail++; console.log(`${c ? "ok  " : "FAIL"} ${m}${c ? "" : ` ${d}`}`); };
 const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
 const ev = (f, a) => p.evaluate(f, a);
+const logs = []; p.on("console", (m) => logs.push(`${m.type()}: ${m.text().slice(0, 160)}`)); p.on("pageerror", (e) => logs.push(`pageerror: ${e.message.slice(0, 160)}`)); p.on("popup", (w) => logs.push(`popup: ${w.url()}`)); p.on("framenavigated", (f) => { if (f === p.mainFrame()) logs.push(`nav: ${f.url().slice(0, 120)}`); });
 const until = async (f, a, ms = 20000) => { const t = Date.now(); for (;;) { if (await ev(f, a).catch(() => false)) return true; if (Date.now() - t > ms) return false; await p.waitForTimeout(200); } };
 const idle = () => until(() => { const m = window.__integration?.menu; if (!m || m.destroyed) return false; const on = m.hands.targetsOnScreen(); return !m.moving && m.targets.filter((o) => o.visible).every((o) => on[o.name]); }, null, 30000);
 const press = async (name) => { await idle(); await p.waitForTimeout(250); const r = (await ev(() => window.__integration.menu.hands.targetsOnScreen()))[name]; if (!r) throw new Error(`no target ${name}`); await p.mouse.click((r.left + r.right) / 2, (r.top + r.bottom) / 2); await p.mouse.move(1250, 360); };
@@ -20,11 +21,13 @@ const screen = (id) => until((i) => window.__integration?.menu?.screen.id === i 
 try {
   await p.goto(URL0, { waitUntil: "load", timeout: 90000 });
   await until(() => Boolean(window.__integration?.menu), null, 90000); await ev(() => window.__integration.authReady); await screen("home");
-  await press("more"); await screen("more"); await press("bubble-1"); await screen("settings");
+  const go = async (name, check, a) => { for (let k = 0; k < 4; k++) { await press(name).catch(() => {}); if (await until(check, a, 6000)) return true; } throw new Error(`pressing ${name} did nothing`); };
+  const on = (id) => window.__integration?.menu?.screen.id === id && !window.__integration.menu.moving;
+  await go("more", on, "more"); await go("bubble-1", on, "settings");
   const i = await ev(() => window.__integration.settingsPlace().items.findIndex((it) => it.action === "sign-in"));
   ok(i >= 0, "guest sees Settings → Sign in");
-  await press(`bubble-${i + 1}`).catch(() => {});
-  await p.waitForURL(/amazoncognito\.com/, { timeout: 20000 });
+  for (let k = 0; k < 4 && !p.url().includes("amazoncognito.com"); k++) { await press(`bubble-${i + 1}`).catch(() => {}); await p.waitForURL(/amazoncognito\.com/, { timeout: 8000 }).catch(() => {}); }
+  await p.waitForURL(/amazoncognito\.com/, { timeout: 5000 });
   const q = new URL(p.url()); ok(q.searchParams.get("redirect_uri") === "https://www.aerobeat-workouts.com/auth/callback", "hosted page uses the shared /auth/callback", q.searchParams.get("redirect_uri"));
   await p.locator('input[name="username"], input[type="email"]').first().fill(email);
   if (await p.locator('input[type="password"]').count() === 0) await p.getByRole("button", { name: /^(next|sign in)$/i }).first().click();
@@ -37,7 +40,7 @@ try {
   const tier = await ev(() => window.__integration.state.athleteTier ?? null);
   ok(signedIn && tier === "free", "menu shows Sign out; athlete tier loaded from /v1/me", JSON.stringify({ signedIn, tier }));
   await p.screenshot({ path: "/tmp/release-signin.png" });
-} catch (e) { ok(false, "flow", e.message); await p.screenshot({ path: "/tmp/release-signin.png" }).catch(() => {}); }
+} catch (e) { ok(false, "flow", e.message); console.log(logs.slice(-15).join("\n")); await p.screenshot({ path: "/tmp/release-signin.png" }).catch(() => {}); }
 finally {
   await b.close();
   const sub = aws("cognito-idp", "admin-get-user", "--user-pool-id", POOL, "--username", email, "--query", "UserAttributes[?Name=='sub'].Value|[0]", "--output", "text").trim();
