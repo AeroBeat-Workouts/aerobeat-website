@@ -1,7 +1,9 @@
 # aerobeat-website
 
 Hosts AeroBeat at https://www.aerobeat-workouts.com (the bare domain redirects to www),
-plus the privacy policy and terms of service at `/legal/privacy/` and `/legal/terms/`.
+plus the privacy policy and terms of service at `/legal/privacy/` and `/legal/terms/`,
+and copyright-removal help at `/help/copyright/` (heading: “Copyright notices and removals”).
+Designated-agent details remain explicitly pending registration until supplied by Derrick.
 
 The game itself is built in `aerobeat-web-assembly`; this repo publishes a chosen signed
 build together with the legal pages:
