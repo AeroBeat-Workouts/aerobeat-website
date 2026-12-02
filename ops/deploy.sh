@@ -31,10 +31,12 @@ $AWS s3api put-public-access-block --bucket "$BUCKET" --public-access-block-conf
 say "upload"
 STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 cp -a "$BUILD/." "$STAGE/"
-mkdir -p "$STAGE/legal" "$STAGE/link" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/"
+mkdir -p "$STAGE/legal" "$STAGE/link" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
 $AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --exclude "review/*" --exclude "releases/*" --cache-control "no-cache" --only-show-errors
+# /auth/callback has no extension (it is the Cognito redirect URL): serve it as HTML.
+$AWS s3 cp "$STAGE/auth/callback" "s3://$BUCKET/auth/callback" --content-type "text/html; charset=utf-8" --cache-control no-cache --only-show-errors
 for ext in wasm:application/wasm task:application/octet-stream glb:model/gltf-binary; do
   e="${ext%%:*}"; t="${ext#*:}"
   find "$STAGE" -name "*.$e" -printf '%P\n' | while read -r f; do
