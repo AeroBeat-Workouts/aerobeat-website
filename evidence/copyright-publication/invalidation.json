@@ -1,0 +1,8 @@
+{
+  "distributionId": "E3OZ36G08CUEF8",
+  "id": "I3S3A3Q1JCYC4V95V0I5D11API",
+  "status": "Completed",
+  "createTime": "2026-12-03T13:36:49.606000+00:00",
+  "paths": ["/help/copyright/*", "/auth/report-profile.js"],
+  "completionEvidence": "AWS CLI cloudfront wait invalidation-completed exited 0; subsequent cloudfront get-invalidation returned Completed."
+}

@@ -1,0 +1,95 @@
+{
+  "sourcePin": "0aec7ab6f6f9e990fcd40312923775185fd78325",
+  "checkedAt": "2026-12-03T13:37:50.699Z",
+  "assets": [
+    {
+      "sourcePath": "help/copyright/index.html",
+      "publicUrl": "https://www.aerobeat-workouts.com/help/copyright/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "sourceSha256": "3eafb307a2c1ab64aa43fd5736dba00c7abd37b732cd8eba6c915d5ee1e42d3b",
+      "publicSha256": "3eafb307a2c1ab64aa43fd5736dba00c7abd37b732cd8eba6c915d5ee1e42d3b",
+      "bytes": 9373,
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "help/copyright/form.css",
+      "publicUrl": "https://www.aerobeat-workouts.com/help/copyright/form.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sourceSha256": "5bd39e7b8dd90e3b690450b7bbaf4a3b009cdc8c4627c07cde349677bdeb227c",
+      "publicSha256": "5bd39e7b8dd90e3b690450b7bbaf4a3b009cdc8c4627c07cde349677bdeb227c",
+      "bytes": 1170,
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "help/copyright/form.mjs",
+      "publicUrl": "https://www.aerobeat-workouts.com/help/copyright/form.mjs",
+      "status": 200,
+      "contentType": "application/javascript",
+      "sourceSha256": "738f430bd6a1dc9246d67617b64fcef2bb61eb33d752f673570e292b540e85ad",
+      "publicSha256": "738f430bd6a1dc9246d67617b64fcef2bb61eb33d752f673570e292b540e85ad",
+      "bytes": 11520,
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "auth/report-profile.js",
+      "publicUrl": "https://www.aerobeat-workouts.com/auth/report-profile.js",
+      "status": 200,
+      "contentType": "application/javascript",
+      "sourceSha256": "c9a3c00a304cd945707870e4cb8aa5d8649d2a9c055d0a3a4c5242493b88ccb8",
+      "publicSha256": "c9a3c00a304cd945707870e4cb8aa5d8649d2a9c055d0a3a4c5242493b88ccb8",
+      "bytes": 1756,
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "auth/cognito.js",
+      "uploaded": false,
+      "status": 200,
+      "contentType": "text/javascript",
+      "publicSha256": "cb9e4dcdbd5962dacca89e9c1b9a776ce5c1c29bd518f6a8881efc55d9b499ed",
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "legal/legal.css",
+      "uploaded": false,
+      "status": 200,
+      "contentType": "text/css",
+      "publicSha256": "723194a1657ceeff9db405ce2d50717b396efa734e70db1c3c0e3cc27b6cb51a",
+      "byteMatch": true
+    }
+  ],
+  "browser": {
+    "status": "pass",
+    "checks": [
+      "Actual public form becomes visible through installed modules",
+      "Fresh anonymous email remains manual",
+      "Locator-only song hint renders",
+      "Keyboard Tab moves legal name to email",
+      "Empty submit is blocked by native required validation; no POST"
+    ],
+    "modules": [
+      {
+        "path": "/help/copyright/form.mjs",
+        "status": 200,
+        "mime": "application/javascript"
+      },
+      {
+        "path": "/auth/report-profile.js",
+        "status": 200,
+        "mime": "application/javascript"
+      },
+      {
+        "path": "/auth/cognito.js",
+        "status": 200,
+        "mime": "text/javascript"
+      }
+    ],
+    "errors": [],
+    "nonGetRequests": [],
+    "screenshot": "evidence/copyright-publication/public-form.png",
+    "boundary": "Non-submitting installed browser checks only; no locator API call or notice submission; not full functional acceptance or approved golden"
+  },
+  "noticeSubmission": "NOT performed; DMCA Lead owns synthetic submission and operator rejection",
+  "apiAcceptance": "NOT assessed"
+}
