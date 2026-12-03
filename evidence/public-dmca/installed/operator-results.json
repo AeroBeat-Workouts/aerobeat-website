@@ -1,0 +1,109 @@
+{
+  "evidenceLevel": "installed",
+  "build": "site-0aec7ab_api-39d501b",
+  "id": "n-20261203-417471",
+  "actor": "dmca-public-e2e",
+  "reason": "synthetic public-intake acceptance; no removal requested",
+  "calls": [
+    {
+      "method": "GET",
+      "suffix": "",
+      "status": 200
+    }
+  ],
+  "status": "pass",
+  "received": {
+    "claimant": {
+      "address": "123 Synthetic Test Street, Example City, ZZ 00000 (fictional test address)",
+      "contact": "copyright-qa@example.invalid",
+      "email": "copyright-qa@example.invalid",
+      "name": "Synthetic AeroBeat QA - not a real claimant",
+      "phone": "+1 202 555 0147"
+    },
+    "context": {},
+    "id": "n-20261203-417471",
+    "items": [],
+    "locations": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic test material at https://example.invalid/aerobeat-dmca-qa . No real song, playlist or person is accused; no takedown is requested.",
+    "log": [
+      {
+        "action": "received",
+        "at": "2026-12-03T13:43:54.772Z",
+        "by": "public-web"
+      }
+    ],
+    "receivedAt": "2026-12-03T13:43:54.772Z",
+    "signature": "Synthetic AeroBeat QA - authorized workflow validation only",
+    "source": "public-web",
+    "statements": {
+      "accuracyAuthority": "The information in this notice is accurate and, under penalty of perjury, I am the owner, or am authorized to act on behalf of the owner, of an exclusive right that is allegedly infringed.",
+      "goodFaith": "I have a good-faith belief that use of the material in the manner complained of is not authorized by the copyright owner, its agent, or the law."
+    },
+    "status": "received",
+    "urls": [],
+    "work": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic workflow validation only, NOT an actual copyright claim. No real work or rights dispute is alleged. Operator must close this test without removal or other action."
+  },
+  "priorRun": {
+    "status": "fail",
+    "calls": [
+      {
+        "method": "GET",
+        "suffix": "",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "suffix": "/reject",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "suffix": "",
+        "status": 200
+      }
+    ],
+    "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'closed'\n- 'rejected'\n"
+  },
+  "closed": {
+    "claimant": {
+      "address": "123 Synthetic Test Street, Example City, ZZ 00000 (fictional test address)",
+      "contact": "copyright-qa@example.invalid",
+      "email": "copyright-qa@example.invalid",
+      "name": "Synthetic AeroBeat QA - not a real claimant",
+      "phone": "+1 202 555 0147"
+    },
+    "context": {},
+    "id": "n-20261203-417471",
+    "items": [],
+    "locations": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic test material at https://example.invalid/aerobeat-dmca-qa . No real song, playlist or person is accused; no takedown is requested.",
+    "log": [
+      {
+        "action": "received",
+        "at": "2026-12-03T13:43:54.772Z",
+        "by": "public-web"
+      },
+      {
+        "action": "rejected",
+        "at": "2026-12-03T13:44:34.358Z",
+        "by": "dmca-public-e2e",
+        "reason": "synthetic public-intake acceptance; no removal requested"
+      }
+    ],
+    "receivedAt": "2026-12-03T13:43:54.772Z",
+    "rejectedReason": "synthetic public-intake acceptance; no removal requested",
+    "signature": "Synthetic AeroBeat QA - authorized workflow validation only",
+    "source": "public-web",
+    "statements": {
+      "accuracyAuthority": "The information in this notice is accurate and, under penalty of perjury, I am the owner, or am authorized to act on behalf of the owner, of an exclusive right that is allegedly infringed.",
+      "goodFaith": "I have a good-faith belief that use of the material in the manner complained of is not authorized by the copyright owner, its agent, or the law."
+    },
+    "status": "closed",
+    "urls": [],
+    "work": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic workflow validation only, NOT an actual copyright claim. No real work or rights dispute is alleged. Operator must close this test without removal or other action."
+  },
+  "checks": [
+    "Protected GET reviewed every legal field and both exact attestations in the received record.",
+    "No removal items/action audit; only this synthetic record was rejected with a labeled reason.",
+    "Protected final GET confirms closed status, rejected audit and retained receipt/legal fields."
+  ],
+  "finishedAt": "2026-12-03T13:47:47.105Z"
+}

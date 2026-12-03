@@ -57,6 +57,13 @@ These checks cover payload construction, limits, required statements, locator-on
 query input, song selection and native form labels. Browser submission, keyboard,
 server-error and receipt checks against the actual API are separate acceptance work.
 
+The December3 installed check passed on website `0aec7ab` and API `39d501b`:
+one unmocked anonymous synthetic submission, complete protected operator review,
+then rejection/closure with the notice audit retained. No removal or game redeploy
+was performed. Repeat instructions and actual screenshots/results are in
+[`evidence/public-dmca/README.md`](evidence/public-dmca/README.md). Public submission
+must not be repeated without current clearance and operator cleanup readiness.
+
 ## License
 
 The code is [MIT](LICENSE), Copyright (c) 2026 Gambit Games LLC.

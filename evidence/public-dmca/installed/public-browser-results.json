@@ -1,0 +1,95 @@
+{
+  "evidenceLevel": "installed",
+  "restFixtures": false,
+  "tag": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z",
+  "website": "https://www.aerobeat-workouts.com",
+  "build": "site-0aec7ab_api-39d501b",
+  "fields": {
+    "name": "Synthetic AeroBeat QA - not a real claimant",
+    "email": "copyright-qa@example.invalid",
+    "address": "123 Synthetic Test Street, Example City, ZZ 00000 (fictional test address)",
+    "phone": "+1 202 555 0147",
+    "work": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic workflow validation only, NOT an actual copyright claim. No real work or rights dispute is alleged. Operator must close this test without removal or other action.",
+    "locations": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic test material at https://example.invalid/aerobeat-dmca-qa . No real song, playlist or person is accused; no takedown is requested.",
+    "signature": "Synthetic AeroBeat QA - authorized workflow validation only"
+  },
+  "posts": 1,
+  "modules": [
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 200,
+      "mime": "application/javascript"
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 200,
+      "mime": "application/javascript"
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 304
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 304
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 304
+    },
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 304
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 304
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 304
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Actual public page and JavaScript modules load in a fresh anonymous context.",
+    "The deployed anonymous released-only locator returns metadata only and renders real song checkboxes.",
+    "One unmocked anonymous POST returned201 with only server ID/received status; UI shows pending review and disables repeat submission."
+  ],
+  "receipt": {
+    "id": "n-20261203-417471",
+    "status": "received"
+  },
+  "locator": {
+    "id": "daily-2026-12-03",
+    "status": 200,
+    "songs": 4,
+    "metadataOnly": true,
+    "authorizationPresent": false
+  },
+  "authorizationPresent": false,
+  "submitted": {
+    "claimant": {
+      "name": "Synthetic AeroBeat QA - not a real claimant",
+      "email": "copyright-qa@example.invalid",
+      "address": "123 Synthetic Test Street, Example City, ZZ 00000 (fictional test address)",
+      "phone": "+1 202 555 0147"
+    },
+    "work": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic workflow validation only, NOT an actual copyright claim. No real work or rights dispute is alleged. Operator must close this test without removal or other action.",
+    "locations": "SYNTHETIC-DMCA-QA-2026-12-03T13-43-48-486Z. Synthetic test material at https://example.invalid/aerobeat-dmca-qa . No real song, playlist or person is accused; no takedown is requested.",
+    "signature": "Synthetic AeroBeat QA - authorized workflow validation only",
+    "statements": {
+      "goodFaith": true,
+      "accuracyAuthority": true
+    }
+  },
+  "httpStatus": 201,
+  "receiptText": "Notice received. Reference: n-20261203-417471. Pending review: no automatic takedown or other action has occurred. Keep this reference for your records.",
+  "status": "pass",
+  "finishedAt": "2026-12-03T13:43:56.881Z"
+}
