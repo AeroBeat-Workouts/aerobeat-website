@@ -1,0 +1,60 @@
+{
+  "sourcePin": "9d88dc6f3c44e760734db23a077b73d40eddcc19",
+  "sourceFolder": "design/ghosts/",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/ghosts/",
+  "checkedAt": "2026-12-03T20:48:51.992Z",
+  "boundary": "Static DESIGN MOCKUPS only; not a browser/gameplay/visual acceptance claim",
+  "dependencies": {
+    "local": [
+      "ghost-board.svg"
+    ],
+    "externalRuntime": [],
+    "gap": null
+  },
+  "assets": [
+    {
+      "sourcePath": "design/ghosts/index.html",
+      "url": "https://www.aerobeat-workouts.com/review/ghosts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5170,
+      "sourceSha256": "2e4df592b04cbb90c1b4a0bcc747951765c9e8e99aaca5279dbda2d6b033f4f3",
+      "publicSha256": "2e4df592b04cbb90c1b4a0bcc747951765c9e8e99aaca5279dbda2d6b033f4f3",
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "design/ghosts/ghost-board.svg",
+      "url": "https://www.aerobeat-workouts.com/review/ghosts/ghost-board.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 12319,
+      "sourceSha256": "b2703fe71861094dc39ece77acbc64f883b728ef76864f976346d4255a730ca2",
+      "publicSha256": "b2703fe71861094dc39ece77acbc64f883b728ef76864f976346d4255a730ca2",
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "design/ghosts/README.md",
+      "url": "https://www.aerobeat-workouts.com/review/ghosts/README.md",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 7540,
+      "sourceSha256": "2d9487414b52c705a0862ee142b7bf7ea2e608f6668518d18b30f8b67c7b7657",
+      "publicSha256": "2d9487414b52c705a0862ee142b7bf7ea2e608f6668518d18b30f8b67c7b7657",
+      "byteMatch": true
+    },
+    {
+      "sourcePath": "design/ghosts/index.html",
+      "url": "https://www.aerobeat-workouts.com/review/ghosts/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5170,
+      "sourceSha256": "2e4df592b04cbb90c1b4a0bcc747951765c9e8e99aaca5279dbda2d6b033f4f3",
+      "publicSha256": "2e4df592b04cbb90c1b4a0bcc747951765c9e8e99aaca5279dbda2d6b033f4f3",
+      "byteMatch": true
+    }
+  ]
+}

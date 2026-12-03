@@ -1,0 +1,14 @@
+{
+    "Id": "I50DJRRKNGK3KB0Q0OA1CLQXET",
+    "Status": "Completed",
+    "CreateTime": "2026-12-03T20:48:09.936000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/ghosts/*"
+            ]
+        },
+        "CallerReference": "cli-1796330889-141956"
+    }
+}
