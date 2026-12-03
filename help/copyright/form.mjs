@@ -40,12 +40,14 @@ export function buildNotice(values, songs = []) {
   if (context.songKey) details.push(`AeroBeat song: ${context.songKey}`);
   const locations = [text("locations"), ...details].join("\n");
   if (locations.length > LIMITS.locations) throw new Error("Material locations, including selected songs, exceed the 12000-character limit. Shorten the description or select fewer songs.");
-  return {
+  const notice = {
     claimant: { name: text("name"), email: text("email"), address: text("address"), phone: text("phone") },
     work: text("work"), locations, signature: text("signature"),
     statements: { goodFaith: true, accuracyAuthority: true },
     ...(Object.keys(context).length ? { context } : {})
   };
+  if (new TextEncoder().encode(JSON.stringify(notice)).length > 65536) throw new Error("Your notice exceeds the 64 KiB total limit. Shorten the descriptions or select fewer songs, then retry.");
+  return notice;
 }
 
 async function fetchApi(path, options = {}) {
@@ -130,6 +132,7 @@ if (typeof document !== "undefined") {
       status.textContent = "Submitting your notice…";
       const response = await fetchApi("/v1/dmca/notices", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
       if (response.status !== 201) {
+        if (response.status === 400) throw new Error("The server could not accept this notice. Check the required fields and shorten long descriptions (64 KiB total limit), then retry. Your entries are still here.");
         throw new Error(response.status === 429 ? "Too many requests. Please wait before trying again, or use the email fallback." : "Your notice was not confirmed. Your entries are still here. Please retry or use the email fallback.");
       }
       const receipt = await response.json().catch(() => ({}));

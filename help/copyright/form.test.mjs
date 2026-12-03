@@ -42,6 +42,10 @@ test("public playlist identifiers are normalized and selected songs are understa
   assert.throws(() => buildNotice(notice(), Array(101).fill(songs[0])), /at most 100/);
 });
 
+test("total UTF-8 JSON bytes stay within the API 64 KiB limit", () => {
+  assert.throws(() => buildNotice({ ...notice(), work: "漢".repeat(8000), locations: "漢".repeat(12000), address: "漢".repeat(2000) }), /64 KiB total limit/);
+});
+
 test("form has native constraints, associated labels and separate response messages", async () => {
   const html = await readFile(new URL("./index.html", import.meta.url), "utf8");
   for (const name of ["name", "email", "address", "phone", "work", "locations", "signature"]) {

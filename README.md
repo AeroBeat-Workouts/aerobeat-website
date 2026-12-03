@@ -22,7 +22,8 @@ lawyer. Have them reviewed before charging money at scale.
 `help/copyright/` contains a plain, keyboard-accessible form with folder-local CSS
 and JavaScript. It requires no account and posts JSON only to the separate public
 `POST /v1/dmca/notices` API. A received reference means pending review, not an
-automatic takedown. Email fallback and counter-notice instructions remain on the page.
+automatic takedown. Fields and the total UTF-8 JSON request (64 KiB) are bounded.
+Email fallback and counter-notice instructions remain on the page.
 No claimant information is stored by this form in browser storage or URL parameters.
 
 Optional `category=copyright`, `playlistId` and `songKey` query parameters support
