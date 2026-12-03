@@ -5,8 +5,41 @@ export const LIMITS = { name: 200, email: 320, address: 2000, phone: 80, work: 8
 export function queryContext(search) {
   const query = new URLSearchParams(search);
   return {
+    playlistSource: query.get("playlistSource") === "beatsaver" ? "beatsaver" : "aerobeat",
     playlistId: (query.get("playlistId") || query.get("playlist") || "").slice(0, LIMITS.playlistId),
     songKey: (query.get("songKey") || query.get("song") || "").slice(0, LIMITS.songKey)
+  };
+}
+
+// Best effort only: reuse current same-origin sessions, without refreshing or starting sign-in.
+// Device identity takes precedence even when expired; never borrow another Cognito user's email.
+export function cachedToken(storage, now = Date.now()) {
+  try {
+    for (const key of ["aerobeat.auth.device", "aerobeat.auth.cognito"]) {
+      const session = JSON.parse(storage.getItem(key) || "null");
+      if (session && typeof session.idToken === "string" && typeof session.refreshToken === "string") {
+        return Number.isFinite(session.expiresAt) && session.expiresAt > now ? session.idToken : null;
+      }
+    }
+  } catch { /* unavailable storage or invalid session: manual entry remains available */ }
+  return null;
+}
+
+export async function verifiedSession(storage, fetchImpl = fetch) {
+  try {
+    const token = cachedToken(storage);
+    if (!token) return null;
+    const response = await fetchImpl(`${API}/v1/me`, { headers: { authorization: `Bearer ${token}` }, credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(8000) });
+    if (!response.ok) return null;
+    const me = await response.json();
+    return me && typeof me.athleteId === "string" ? { token, me } : null;
+  } catch { return null; }
+}
+
+export function beatsaverPlaylist(data) {
+  return {
+    title: data?.playlist?.name,
+    songs: (Array.isArray(data?.maps) ? data.maps : []).flatMap((entry) => typeof entry?.map?.id === "string" ? [{ provider: "beatsaver", mapId: entry.map.id, title: entry.map.metadata?.songName || entry.map.name || entry.map.id }] : [])
   };
 }
 
@@ -31,12 +64,15 @@ export function buildNotice(values, songs = []) {
   }
   if (values.goodFaith !== true || values.accuracyAuthority !== true) throw new Error("Confirm both required statements.");
   const context = {};
-  if (text("playlistId")) context.playlistId = text("playlistId");
+  if (text("playlistId")) {
+    context.playlistId = text("playlistId");
+    context.playlistSource = values.playlistSource === "beatsaver" ? "beatsaver" : "aerobeat";
+  }
   if (text("songKey")) context.songKey = text("songKey");
   if (songs.length > 100) throw new Error("Select at most 100 songs in one notice.");
   if (songs.length) context.songKeys = [...new Set(songs.map((song) => song.key))];
   const details = songs.map((song) => `Song: ${song.title} (${song.key})`);
-  if (context.playlistId) details.unshift(`AeroBeat playlist: ${context.playlistId}`);
+  if (context.playlistId) details.unshift(`${context.playlistSource === "beatsaver" ? "BeatSaver" : "AeroBeat"} playlist: ${context.playlistId}`);
   if (context.songKey) details.push(`AeroBeat song: ${context.songKey}`);
   const locations = [text("locations"), ...details].join("\n");
   if (locations.length > LIMITS.locations) throw new Error("Material locations, including selected songs, exceed the 12000-character limit. Shorten the description or select fewer songs.");
@@ -67,9 +103,20 @@ if (typeof document !== "undefined") {
   let loadedPlaylist = "";
   let loadVersion = 0;
   const context = queryContext(location.search);
+  field("playlistSource").value = context.playlistSource;
   field("playlistId").value = context.playlistId;
   field("songKey").value = context.songKey;
   form.hidden = false;
+  let emailEdited = false;
+  field("email").addEventListener("input", () => { emailEdited = true; });
+  let sessionReady;
+  try { sessionReady = verifiedSession(localStorage); } catch { sessionReady = Promise.resolve(null); }
+  void sessionReady.then((session) => {
+    if (!session) return;
+    if (!emailEdited && !field("email").value && !submit.disabled && typeof session.me.email === "string" && session.me.email.length <= LIMITS.email) field("email").value = session.me.email;
+    const handle = typeof session.me.friends?.handle === "string" ? session.me.friends.handle.slice(0, 100) : "";
+    document.querySelector("#profile-status").textContent = `Signed-in athlete${handle ? `: ${handle}` : ""}. This profile is context only, not your legal name. Review any prefilled email and enter your legal contact details below.`;
+  });
 
   function clearSongs() {
     loadVersion++;
@@ -80,6 +127,7 @@ if (typeof document !== "undefined") {
     loadButton.disabled = false;
   }
   field("playlistId").addEventListener("input", clearSongs);
+  field("playlistSource").addEventListener("change", clearSongs);
   async function loadPlaylist() {
     clearSongs();
     const id = field("playlistId").value.trim();
@@ -88,13 +136,23 @@ if (typeof document !== "undefined") {
     loadButton.disabled = true;
     playlistStatus.textContent = "Loading public playlist songs…";
     try {
-      // Deliberately anonymous: do not expose private/admin playlist contents on a legal form.
-      const response = await fetchApi(`/v1/playlists/${encodeURIComponent(id)}`);
+      const source = field("playlistSource").value;
+      let response;
+      if (source === "beatsaver") {
+        // Existing catalog pattern, public metadata only. Never send AeroBeat tokens here.
+        response = await fetch(`https://api.beatsaver.com/playlists/id/${encodeURIComponent(id)}/0`, { credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(20000) });
+      } else {
+        const session = await sessionReady;
+        response = await fetchApi(`/v1/playlists/${encodeURIComponent(id)}`, { headers: session ? { authorization: `Bearer ${session.token}` } : {} });
+      }
       if (!response.ok) throw new Error("unavailable");
-      const playlist = await response.json();
+      const data = await response.json();
+      const playlist = source === "beatsaver" ? beatsaverPlaylist(data) : data;
+      // Normal API route only; never use an admin listing or display an unreleased draft.
+      if (source === "aerobeat" && playlist.status && (playlist.status !== "scheduled" || typeof playlist.date !== "string" || playlist.date > new Date().toISOString().slice(0, 10))) throw new Error("unavailable");
       if (version !== loadVersion) return;
       songs = playlistSongs(playlist);
-      loadedPlaylist = id;
+      loadedPlaylist = `${source}:${id}`;
       for (const [index, song] of songs.entries()) {
         const label = document.createElement("label");
         label.className = "song-choice";
@@ -104,6 +162,9 @@ if (typeof document !== "undefined") {
         checkbox.name = "selectedSong";
         checkbox.id = `playlist-song-${index}`;
         checkbox.checked = song.key === field("songKey").value.trim();
+        checkbox.addEventListener("change", () => {
+          if (!checkbox.checked && field("songKey").value.trim() === song.key) field("songKey").value = "";
+        });
         const text = document.createElement("span");
         text.textContent = `${song.title} (${song.key})`;
         label.append(checkbox, text);
@@ -111,7 +172,7 @@ if (typeof document !== "undefined") {
       }
       playlistStatus.textContent = songs.length ? `Select the affected songs from ${String(playlist.title || id).slice(0, 300)}. Unselected songs are not included.` : "No public songs are available. Describe the material and locations above instead.";
     } catch {
-      if (version === loadVersion) playlistStatus.textContent = "This playlist is unavailable publicly or could not be loaded. Retry, or describe the songs and locations above; you can still submit without loading a playlist.";
+      if (version === loadVersion) playlistStatus.textContent = "This playlist is unavailable to this session or could not be loaded. Retry, or describe the songs and locations above; you can still submit without loading a playlist.";
     } finally { if (version === loadVersion) loadButton.disabled = false; }
   }
   loadButton.addEventListener("click", loadPlaylist);
@@ -127,7 +188,7 @@ if (typeof document !== "undefined") {
       values.goodFaith = field("goodFaith").checked;
       values.accuracyAuthority = field("accuracyAuthority").checked;
       const selected = new Set([...form.querySelectorAll('[name="selectedSong"]:checked')].map((input) => input.value));
-      const payload = buildNotice(values, loadedPlaylist === field("playlistId").value.trim() ? songs.filter((song) => selected.has(song.key)) : []);
+      const payload = buildNotice(values, loadedPlaylist === `${field("playlistSource").value}:${field("playlistId").value.trim()}` ? songs.filter((song) => selected.has(song.key)) : []);
       submit.disabled = true;
       status.textContent = "Submitting your notice…";
       const response = await fetchApi("/v1/dmca/notices", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });

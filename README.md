@@ -26,12 +26,26 @@ automatic takedown. Fields and the total UTF-8 JSON request (64 KiB) are bounded
 Email fallback and counter-notice instructions remain on the page.
 No claimant information is stored by this form in browser storage or URL parameters.
 
-Optional `category=copyright`, `playlistId` and `songKey` query parameters support
-links from the game (`playlist` and `song` aliases are also accepted). No personal
-information or token belongs in those links. The public playlist lookup lists songs
-with checkboxes; chosen song IDs and titles are included in the notice context and
-material description. Inaccessible playlists fall back to manual description; the
-form does not request private or admin playlist contents.
+Optional `category=copyright`, `playlistId`, `songKey` and
+`playlistSource=aerobeat|beatsaver` query parameters support links from the game
+(`playlist` and `song` aliases are also accepted). Old links default to AeroBeat.
+No personal information or token belongs in those links. BeatSaver numeric playlist
+IDs use its existing public catalog endpoint, never the AeroBeat API. Songs have
+checkboxes; selected IDs and titles enter the notice context and material description.
+AeroBeat playlist lookup uses only the normal playlist route and its existing access
+controls, with a verified same-session token when available for paid archives.
+Unavailable or private playlists fall back to manual description; no admin listing
+fallback is used and unreleased draft responses are not displayed.
+
+Email prefill is best effort from `GET /v1/me` with a current cached same-origin
+session. The actual game keys are `aerobeat.auth.device` and
+`aerobeat.auth.cognito`; device identity takes precedence. An expired or rejected
+device session never borrows another Cognito identity's email. This static page
+does not refresh tokens or start sign-in. Missing storage, expired sessions or
+missing email leave all manual fields usable. Only the verified response supplies
+email; tokens and profile data are never decoded from query input. The athlete
+handle is shown as context, not a legal name. Legal name, address, telephone and
+signature are always supplied by the claimant; prefilled email remains editable.
 
 Run focused source checks without a server or dependencies:
 

@@ -51,13 +51,16 @@ that lets us locate it. Internal song IDs are not required. Selected songs below
 </fieldset>
 <fieldset><legend>Optional playlist and song context</legend>
 <p>Context is a locator hint, not permission to remove anything. You can edit or clear it.
-Only publicly accessible playlist songs are listed here.</p>
+Public playlists and archive playlists accessible to your existing signed-in session
+can be listed here. Private or unavailable playlists can be described above.</p>
+<label for="playlist-source">Playlist source (optional)</label>
+<select id="playlist-source" name="playlistSource"><option value="aerobeat">AeroBeat</option><option value="beatsaver">BeatSaver</option></select>
 <label for="playlist-id">Playlist ID (optional)</label>
 <input id="playlist-id" name="playlistId" maxlength="256">
 <label for="song-key">Song ID (optional)</label>
 <input id="song-key" name="songKey" maxlength="256" aria-describedby="song-help">
 <p id="song-help">If supplied by AeroBeat, this has the form provider:ID. Otherwise leave it blank.</p>
-<button id="load-playlist" type="button">Load public playlist songs</button>
+<button id="load-playlist" type="button">Load playlist songs</button>
 <p id="playlist-status" role="status"></p>
 <div id="playlist-songs"></div>
 </fieldset>
