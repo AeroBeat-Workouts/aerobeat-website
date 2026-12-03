@@ -1,6 +1,6 @@
 # Publish the registered copyright agent
 
-Status: approved by Coordinator from Derrick's direction; directory verified; copy update in progress.
+Status: directory verified and copy/tests pushed in205a084; publisher queued HTML-only publication, waiting for Coordinator's11:30 DSH-restart deployment hold to clear. Do not publish based on clock time; require completion/GO.
 Owner: DMCA Task Lead session-8f8f563e-547b-49b1-ab48-49ff357f5109. Bead: aerobeat-web-assembly-dbqi.
 
 ## Current decision and next check
@@ -14,7 +14,7 @@ Reference: https://dmca.copyright.gov/osp/; provider ID10bcedc628698b007f7513b13
 ## Tasks and relevant checks
 1. Complete: verify active status, effective date, agent, alternate names and domain through the official directory. No account changes.
 2. Complete: updated agent, counter-notice and email fallback copy plus README. Added a focused existing-suite assertion for the exact approved agent/email/number/date/link and absence of address/phone in that section. Notice form and unrelated legal behavior unchanged.
-3. In progress: copyright source suite10/10 and diff check passed at11:24 Eastern; commit/push only the four owned files, then hand exact commit/index file to bsgen for folder-only publication.
+3. In progress: source suite10/10 and diff check passed11:24 Eastern; four owned files committed/pushed205a084. bsgen accepted the exact HTML-only handoff11:27 but will wait for Coordinator's11:30 restart hold to clear and explicit completion/GO. Installed content is not yet claimed updated. No further source change or test rerun is needed while waiting.
 4. Pending: verify actual public HTML contains the approved agent/email/number/link and no pending-registration wording; record publisher pins/result, close Bead, archive plan and report to Coordinator.
 
 This is a small copy-only slice, not a redesign. Existing layout/screenshots remain applicable; no new browser allocation, goldens or full submission rerun. Public HTML response is the affected deployed content boundary; publisher may use its existing browser if available. Native earlier5/5 legal-flow rows are historical to their installed build, not relabeled as registration proof.
