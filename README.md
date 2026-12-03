@@ -3,7 +3,11 @@
 Hosts AeroBeat at https://www.aerobeat-workouts.com (the bare domain redirects to www),
 plus the privacy policy and terms of service at `/legal/privacy/` and `/legal/terms/`,
 and copyright-removal help at `/help/copyright/` (heading: “Copyright notices and removals”).
-Designated-agent details remain explicitly pending registration until supplied by Derrick.
+The designated agent is Derrick Barra, Gambit Games LLC, at `gambitgamesllc@gmail.com`.
+US Copyright Office registration `DMCA-1088185` is active, effective December 2, 2026;
+listed alternate names are AeroBeat and aerobeat-workouts.com. Verify through the
+[public directory](https://dmca.copyright.gov/osp/). Street address and telephone
+are intentionally not published here pending Derrick's direction.
 
 The game itself is built in `aerobeat-web-assembly`; this repo publishes a chosen signed
 build together with the legal pages:

@@ -86,7 +86,18 @@ test("form has native constraints, associated labels and separate response messa
   }
   assert.match(html, /role="alert"/);
   assert.match(html, /id="form-status" role="status"/);
-  assert.match(html, /Pending registration/);
+  assert.doesNotMatch(html, /Pending registration|not a claim that a designated agent has been registered/);
   assert.match(html, /How to send a counter-notice/);
-  assert.match(html, /mailto:aerobeat.workouts@gmail.com/);
+  assert.match(html, /mailto:gambitgamesllc@gmail.com/);
+});
+
+test("registered agent copy uses the approved public details without street address or phone", async () => {
+  const html = await readFile(new URL("./index.html", import.meta.url), "utf8");
+  const agent = html.split("<h2>Designated agent contact</h2>")[1].split('<p><a href="/legal/terms/">')[0];
+  assert.match(agent, /Derrick Barra, Gambit Games LLC/);
+  assert.match(agent, /DMCA-1088185/);
+  assert.match(agent, /active, effective December 2, 2026/);
+  assert.match(agent, /href="mailto:gambitgamesllc@gmail.com"/);
+  assert.match(agent, /href="https:\/\/dmca\.copyright\.gov\/osp\/"/);
+  assert.doesNotMatch(agent, /<address|tel:|street|telephone|phone/i);
 });
