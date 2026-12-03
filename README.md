@@ -23,6 +23,14 @@ lawyer. Have them reviewed before charging money at scale.
 
 ## Copyright notice form
 
+The December3 compliance update changes the published policy from upload-only
+blocking to human-reviewed account termination after three confirmed infringements
+within365 days. It describes retained-content counter-notice put-back without
+reupload and the4/24/48-hour review/escalation targets. This policy candidate must
+not be published before the matching backend behavior is deployed and checked;
+see the service `.plans/2026-12-03-dmca-compliance-gaps.md` and Bead
+`aerobeat-web-assembly-fk1x`. Source tests are not installed acceptance.
+
 `help/copyright/` contains a plain, keyboard-accessible form with folder-local CSS
 and JavaScript. It requires no account and posts JSON only to the separate public
 `POST /v1/dmca/notices` API. A received reference means pending review, not an
