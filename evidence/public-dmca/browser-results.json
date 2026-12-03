@@ -1,0 +1,142 @@
+{
+  "evidenceLevel": "local-built",
+  "restFixtures": true,
+  "installedAcceptance": false,
+  "build": "ui-b73ef52_auth-76f135b_api-567d5ab",
+  "capturedAt": "2026-12-03T03:50:05.359Z",
+  "page": "http://127.0.0.1:5191/help/copyright/",
+  "viewports": [
+    "1280x900",
+    "1600x1000"
+  ],
+  "results": [
+    {
+      "name": "anonymous real page loads modules with JavaScript MIME and no relevant errors",
+      "status": "pass"
+    },
+    {
+      "name": "native required controls prevent POST and labels support keyboard focus",
+      "status": "pass"
+    },
+    {
+      "name": "canonical repeated query hints only and released locator checkboxes",
+      "status": "pass"
+    },
+    {
+      "name": "synthetic legal fields produce bounded IDs-only anonymous JSON",
+      "status": "pass"
+    },
+    {
+      "name": "HTTP 400 is visible, focuses error, retains entries and enables retry",
+      "status": "pass"
+    },
+    {
+      "name": "201 receipt is pending review without claimant echo or automatic action",
+      "status": "pass"
+    },
+    {
+      "name": "BeatSaver numeric namespace renders existing catalog response",
+      "status": "pass"
+    },
+    {
+      "name": "unavailable private locator keeps manual anonymous submission usable",
+      "status": "pass"
+    },
+    {
+      "name": "no script/CSP errors or unexpected authenticated/action requests",
+      "status": "pass"
+    }
+  ],
+  "passed": 9,
+  "failed": 0,
+  "moduleResponses": [
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/help/copyright/form.mjs",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/report-profile.js",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript"
+    }
+  ],
+  "relevantErrors": [],
+  "apiRequests": [
+    {
+      "path": "/v1/dmca/playlists/qa-released",
+      "method": "GET",
+      "authorization": false
+    },
+    {
+      "path": "/v1/dmca/notices",
+      "method": "POST",
+      "authorization": false
+    },
+    {
+      "path": "/v1/dmca/notices",
+      "method": "POST",
+      "authorization": false
+    },
+    {
+      "path": "/v1/dmca/playlists/qa-private",
+      "method": "GET",
+      "authorization": false
+    },
+    {
+      "path": "/v1/dmca/notices",
+      "method": "POST",
+      "authorization": false
+    }
+  ]
+}

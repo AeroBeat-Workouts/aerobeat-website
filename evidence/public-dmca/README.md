@@ -8,7 +8,10 @@ Approved scope: the served anonymous desktop copyright page, public playlist loc
 Use an existing parent-owned Playwright browser server and the actual website server. This runner does not launch Chromium or start a server. Supply the private endpoint through the environment, never in a committed file or retained log.
 
 ```sh
-# Source a private, untracked environment file that provides DMCA_BROWSER_WS.
+# Set DMCA_BROWSER_ENV_FILE to the owner's private launcher environment file.
+set -a
+. "$DMCA_BROWSER_ENV_FILE"
+set +a
 export DMCA_BASE_URL=http://127.0.0.1:5191
 export PLAYWRIGHT_CLIENT_PACKAGE=/home/derrick/.dsh/projects/aerobeat/.wt-dmca-reader/package.json
 export DMCA_BUILD="$(git rev-parse HEAD)"
@@ -38,7 +41,9 @@ No design mockup was supplied. Screenshots are actual viewport captures and rema
 - Source build tested: `76f135bf0dc2174481a5337af7c4d4af7131f613` (copyright code from `b73ef529014a884f7fc688493b12e06f76d5a193`, plus landed shared profile helper).
 - `node --test help/copyright/form.test.mjs auth/report-profile.test.mjs`: **16 passed, 0 failed, 0 skipped** (9 copyright and 7 shared-profile tests). Full TAP output: `source-tests.log`.
 - `node --check test/copyright-browser.mjs`: passed. This checks runner syntax only.
-- **Browser execution NOT RUN. No screenshots captured or inspected.** The private endpoint configuration became available to this session at the sampled time 22:45:16 Eastern, after the explicit 22:44 browser-use cutoff. No connection was opened, and the parent was immediately told it could stop/release the browser. The prepared runner's nine checks and all screenshot anchors remain unverified.
-- No concrete product failure was observed. Browser behavior is unknown, not a pass. No avoidable complexity finding is asserted without observing one.
-- Next real step: obtain a newly authorized existing-browser window and run the command above against the actual page; inspect all four generated screenshots. Parent still owns actual public POST, operator review and closure without mocks.
+- Parent ran the unchanged `c812d0f` runner on the actual served page at22:49:55–22:50:04 Eastern: **9 passed, 0 failed**. Output: `browser-test.log` and `browser-results.json`. Runtime build tag: `ui-b73ef52_auth-76f135b_api-567d5ab`. REST responses were fixtures, not a public submission.
+- Parent inspected all four actual PNGs: `01-initial-form.png`, `02-playlist-checkboxes.png`, `03-http400-retained.png`, `04-received-pending-review.png`. Labels, selected context, declaration/signature controls and both messages are readable without overlap. No supplied mockup or golden comparison is claimed.
+- No concrete product failure or avoidable complexity was observed. No product change was needed during QA. This is complete local-built desktop form proof, not authenticated copyright identity verification or installed API acceptance.
+- Cleanup: exact owned Spark-C launcher1916459 stopped at22:50 and was verified absent; SSH/tunnels completed0, local static server stopped, private revoked endpoint file removed, Center notified. No other lane's browser was touched.
+- Next real step: publisher-cleared deployment, then one unmocked public submission and authenticated operator review/closure. API scoped review branch `review/public-dmca-intake` at `370fb70` passes234/234 plus seams; main/production remain unchanged while0.1.2 promotion/Release clearance is held.
 

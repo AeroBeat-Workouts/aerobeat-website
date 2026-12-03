@@ -1,0 +1,9 @@
+PASS anonymous real page loads modules with JavaScript MIME and no relevant errors
+PASS native required controls prevent POST and labels support keyboard focus
+PASS canonical repeated query hints only and released locator checkboxes
+PASS synthetic legal fields produce bounded IDs-only anonymous JSON
+PASS HTTP 400 is visible, focuses error, retains entries and enables retry
+PASS 201 receipt is pending review without claimant echo or automatic action
+PASS BeatSaver numeric namespace renders existing catalog response
+PASS unavailable private locator keeps manual anonymous submission usable
+PASS no script/CSP errors or unexpected authenticated/action requests
