@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: optional Unicode contact comes from token claims and stays editable display data
+ok 1 - optional Unicode contact comes from token claims and stays editable display data
+  ---
+  duration_ms: 1.229942
+  type: 'test'
+  ...
+# Subtest: given/family name fallback, never subject or Cognito username as a contact name
+ok 2 - given/family name fallback, never subject or Cognito username as a contact name
+  ---
+  duration_ms: 0.789097
+  type: 'test'
+  ...
+# Subtest: missing, malformed and unexpected claims are harmless anonymous/missing suggestions
+ok 3 - missing, malformed and unexpected claims are harmless anonymous/missing suggestions
+  ---
+  duration_ms: 0.230281
+  type: 'test'
+  ...
+# Subtest: existing provider supplies/refreshed token; no new storage or navigation
+ok 4 - existing provider supplies/refreshed token; no new storage or navigation
+  ---
+  duration_ms: 0.244417
+  type: 'test'
+  ...
+# Subtest: device session takes precedence: never suggest or refresh another cached Cognito account
+ok 5 - device session takes precedence: never suggest or refresh another cached Cognito account
+  ---
+  duration_ms: 0.148107
+  type: 'test'
+  ...
+# Subtest: unavailable storage safely leaves optional contact manual
+ok 6 - unavailable storage safely leaves optional contact manual
+  ---
+  duration_ms: 0.099006
+  type: 'test'
+  ...
+# Subtest: signed-out/revoked/error sessions do not require sign-in for reporting
+ok 7 - signed-out/revoked/error sessions do not require sign-in for reporting
+  ---
+  duration_ms: 0.16568
+  type: 'test'
+  ...
+# Subtest: anonymous notice produces the separate public DMCA contract without an account
+ok 8 - anonymous notice produces the separate public DMCA contract without an account
+  ---
+  duration_ms: 2.093759
+  type: 'test'
+  ...
+# Subtest: all required legal fields and affirmative statements are enforced
+ok 9 - all required legal fields and affirmative statements are enforced
+  ---
+  duration_ms: 0.710209
+  type: 'test'
+  ...
+# Subtest: query prefill accepts locator hints only, not profile/email/token fields
+ok 10 - query prefill accepts locator hints only, not profile/email/token fields
+  ---
+  duration_ms: 0.283571
+  type: 'test'
+  ...
+# Subtest: public playlist identifiers are normalized and selected songs are understandable in locations
+ok 11 - public playlist identifiers are normalized and selected songs are understandable in locations
+  ---
+  duration_ms: 0.456905
+  type: 'test'
+  ...
+# Subtest: BeatSaver playlist namespace uses the existing public catalog response
+ok 12 - BeatSaver playlist namespace uses the existing public catalog response
+  ---
+  duration_ms: 0.200395
+  type: 'test'
+  ...
+# Subtest: canonical repeated song hints stay editable and merge with selected songs
+ok 13 - canonical repeated song hints stay editable and merge with selected songs
+  ---
+  duration_ms: 0.295994
+  type: 'test'
+  ...
+# Subtest: source delegates profile to shared helper and uses anonymous legal locator
+ok 14 - source delegates profile to shared helper and uses anonymous legal locator
+  ---
+  duration_ms: 4.235557
+  type: 'test'
+  ...
+# Subtest: total UTF-8 JSON bytes stay within the API 64 KiB limit
+ok 15 - total UTF-8 JSON bytes stay within the API 64 KiB limit
+  ---
+  duration_ms: 0.290194
+  type: 'test'
+  ...
+# Subtest: form has native constraints, associated labels and separate response messages
+ok 16 - form has native constraints, associated labels and separate response messages
+  ---
+  duration_ms: 1.157146
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 59.978615
