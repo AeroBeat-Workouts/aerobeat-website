@@ -1,0 +1,19 @@
+{
+  "status": "candidate",
+  "date": "2026-12-03",
+  "viewport": "1280x900",
+  "capture": "full-page; actual PNG height varies with validation and receipt text",
+  "website": "ecb39af752a5f16824a43829ce148bb8faf64e8e (report bytes identical to76f135bf)",
+  "service": "f088ab941e7b7bab53c8ac63f6d62bae71f035bd",
+  "vendor": "be2fc958117616db31f269008e4e7ff90648c74d",
+  "template": 58,
+  "url": "https://www.aerobeat-workouts.com/help/report/",
+  "test": "help/report/e2e.mjs:24/24 genuine installed checks, one anonymous browser POST, five direct API requests; exact owned cleanup verified",
+  "states": [
+    { "state": "anonymous-context", "file": "candidates/anonymous-context.png", "status": "candidate", "priorCaptureDifferencePercent": 0.0 },
+    { "state": "validation", "file": "candidates/validation.png", "status": "candidate", "priorCaptureDifferencePercent": 0.0 },
+    { "state": "owned-profile-prefill", "file": "candidates/owned-profile-prefill.png", "status": "candidate", "priorCaptureDifferencePercent": 0.0493 },
+    { "state": "submitted-receipt", "file": "candidates/submitted-receipt.png", "status": "candidate", "comparison": "First successful-receipt capture; no baseline or self-comparison claim" }
+  ],
+  "comparison": "diffs/metrics.json; full resolution, any RGB channel difference>40, masks none, default threshold5%. Prior references are actual December2 local captures, not approved mockups. Candidates become accepted only after Derrick approves them."
+}

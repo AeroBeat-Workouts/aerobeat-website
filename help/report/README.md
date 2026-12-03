@@ -88,24 +88,50 @@ tunnel and local server stopped; shared Spark-C slot returned early22:29.
 The repeatable real-page script is `help/report/e2e.mjs`. It requires an explicit
 owner-booked browser WS, an existing Playwright package path and AWS access on
 Pico; it has no local-browser fallback and never logs or writes credentials to files.
-It bootstraps only its genuine owned session in an isolated ephemeral browser context,
-creates its own suppressed-notification Cognito fixture and deletes it finally.
-Launch only in an authorized browser window, with an actual static server/reverse
-forward already owned by the caller:
+It bootstraps only its genuine owned session in an isolated ephemeral browser context.
+It creates a suppressed Cognito fixture, verifies its own canonical athlete before
+setting that owned record's admin tier, and deletes the exact report, final-decision
+claim, athlete/identity/email rows and Cognito fixture in `finally`, with absence reads.
+Launch only in an authorized browser window; the default target is now the public page:
 
 ```sh
 AEROBEAT_E2E_BROWSER_WS="$OWNED_WS" \
 AEROBEAT_PLAYWRIGHT_MODULE="$EXISTING_PLAYWRIGHT_PACKAGE" \
-AEROBEAT_REPORT_BASE=http://localhost:5173 \
-AEROBEAT_REPORT_OUT=.tmp/report-local \
+AEROBEAT_REPORT_BASE=https://www.aerobeat-workouts.com \
+AEROBEAT_REPORT_OUT=.tmp/report-public \
 node help/report/e2e.mjs
 ```
 
-The script currently expects the held server's real401. After the server extension,
-update that expectation and prove real success/admin review instead of calling a
-SKIP or401 delivery. Backend source/deployment and folder publication remain held
-until0.1.2 promotion and explicit lane-clear. No game publication, delivery-setting
-change or additional email/SMS send occurred.
+## Actual installed public result
+
+At10:22 Eastern December3, the public page passed **24/24 genuine browser/API checks**:
+one anonymous browser POST returned201/minimal receipt and a visible success message;
+five direct API requests proved the same stored report/context, authenticated admin
+close with its server-derived actor, and durable closed status. All three categories,
+native/whitespace validation without POST, empty contact, genuine owned Cognito email,
+editable/cleared late prefill and credential-free URLs passed. No page errors occurred.
+Exact report/final-decision, athlete/identity/email and suppressed Cognito fixture
+cleanup passed actual absence reads. There was no burst test or dispatch/flag change.
+
+Installed pins: website `ecb39af752a5f16824a43829ce148bb8faf64e8e` (the three report
+assets match76f135bf), service `f088ab941e7b7bab53c8ac63f6d62bae71f035bd`, vendor
+`be2fc958117616db31f269008e4e7ff90648c74d`, template58. The API owner published
+these; this Lead did not self-deploy. Initial public folder403 was resolved by the
+owner's scoped upload/cache invalidation before this successful run.
+
+Evidence: `.tmp/report-public-20261203-1022.log`, matching `result.json` and four
+parent-inspected screenshots. Durable candidates and manifest are under
+`help/report/goldens/`. Prior actual local captures compare at0.00%,0.00% and0.0493%
+for anonymous/validation/prefill, respectively: full resolution, channel>40, no masks,
+within5%. The successful receipt is a **first candidate**, not a self-comparison or
+approved design. Compare a future genuine run without changing references:
+
+```sh
+python3 help/report/compare-goldens.py .tmp/report-public help/report/goldens/candidates --out .tmp/report-public/diffs
+```
+
+This uses the existing Pillow tooling. Shared copyright pages/README, frozen game QA,
+privacy/birthday publication and email/SMS delivery settings remain separate.
 
 ## Scope and simplicity
 
