@@ -1,0 +1,36 @@
+{
+  "sourcePin": "205a08454313261fdb26539eb6f1f645245b0972",
+  "sourcePath": "help/copyright/index.html",
+  "checkedAt": "2026-12-03T16:34:59.739Z",
+  "boundary": "Installed public HTML only; no browser/API/submission",
+  "responses": [
+    {
+      "path": "/help/copyright/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 9472,
+      "sourceSha256": "d4a3f6baec6aabefe62a59774699cb9b742caabe95c931e39eede15fd948731f",
+      "publicSha256": "d4a3f6baec6aabefe62a59774699cb9b742caabe95c931e39eede15fd948731f",
+      "byteMatch": true,
+      "agentSectionMatch": true,
+      "approvedFieldsPresent": true,
+      "noAgentStreetOrPhone": true,
+      "noPendingRegistrationCopy": true
+    },
+    {
+      "path": "/help/copyright/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 9472,
+      "sourceSha256": "d4a3f6baec6aabefe62a59774699cb9b742caabe95c931e39eede15fd948731f",
+      "publicSha256": "d4a3f6baec6aabefe62a59774699cb9b742caabe95c931e39eede15fd948731f",
+      "byteMatch": true,
+      "agentSectionMatch": true,
+      "approvedFieldsPresent": true,
+      "noAgentStreetOrPhone": true,
+      "noPendingRegistrationCopy": true
+    }
+  ]
+}
