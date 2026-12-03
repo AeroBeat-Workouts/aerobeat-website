@@ -26,7 +26,7 @@ lawyer. Have them reviewed before charging money at scale.
 The December3 compliance update changes the published policy from upload-only
 blocking to human-reviewed account termination after three confirmed infringements
 within365 days. It describes retained-content counter-notice put-back without
-reupload and the4/24/48-hour review/escalation targets. This policy candidate must
+reupload and review by the designated agent within two business days. This policy candidate must
 not be published before the matching backend behavior is deployed and checked;
 see the service `.plans/2026-12-03-dmca-compliance-gaps.md` and Bead
 `aerobeat-web-assembly-fk1x`. Source tests are not installed acceptance.

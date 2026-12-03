@@ -11,6 +11,9 @@ three-confirmed-infringements/365-day threshold with human-reviewed account
 termination, restricted retained-content put-back without reupload, the UTC
 business calendar and separate human reinstatement review. Explain that suspicious
 notices remain pending human review and ages are flagged against operating targets.
+Derrick's December3 15:07 A+C choice sets human review by the designated agent
+within two business days, not the earlier elapsed-hour targets. The watchdog
+notifies the Coordinator, who relays phone alerts; no staffed24/7 claim is made.
 Keep the existing layout and anonymous form. Do not change pricing, Home, game
 artifacts, registered-agent details, or publish personal street address/phone.
 
