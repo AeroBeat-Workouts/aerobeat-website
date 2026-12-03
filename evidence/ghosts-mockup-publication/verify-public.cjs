@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
 const {createHash}=require('node:crypto');
 const source='/home/derrick/.dsh/projects/aerobeat/.ghosts-design-plan';
-const pin='9d88dc6f3c44e760734db23a077b73d40eddcc19';
+const pin='a0994ad96b710e291b1e4c26c684eb428d1328de';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 (async()=>{
  const result={sourcePin:pin,sourceFolder:'design/ghosts/',publicUrl:'https://www.aerobeat-workouts.com/review/ghosts/',checkedAt:new Date().toISOString(),boundary:'Static DESIGN MOCKUPS only; not a browser/gameplay/visual acceptance claim',dependencies:{local:['ghost-board.svg'],externalRuntime:[],gap:null},assets:[]};
