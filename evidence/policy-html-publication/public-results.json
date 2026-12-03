@@ -1,7 +1,7 @@
 {
-  "sourcePin": "1610348a32c224590f59eac60cc3eecbc541cf7b",
+  "sourcePin": "278159d7f3ba0498c770dffdb69d98a7c7f3844a",
   "sourcePath": "help/copyright/index.html",
-  "checkedAt": "2026-12-03T21:16:14.949Z",
+  "checkedAt": "2026-12-03T21:26:30.393Z",
   "boundary": "Installed HTML copy only; backend prerequisite proof supplied by Coordinator, not retested here",
   "responses": [
     {
@@ -9,16 +9,19 @@
       "status": 200,
       "mime": "text/html; charset=utf-8",
       "cacheControl": "no-cache",
-      "bytes": 10193,
-      "sourceSha256": "13536567fcac27a0c7ae0bc15faa278108d16f6adefed551dfb7206cbd748e6d",
-      "publicSha256": "13536567fcac27a0c7ae0bc15faa278108d16f6adefed551dfb7206cbd748e6d",
+      "bytes": 10299,
+      "sourceSha256": "ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e",
+      "publicSha256": "ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e",
       "byteMatch": true,
       "policyFields": {
         "twoBusinessDayAgentReview": true,
         "threeConfirmed365": true,
         "humanReviewedTermination": true,
         "retainedPutBack": true,
-        "separateReinstatement": true
+        "separateReinstatement": true,
+        "activeServiceRemoval": true,
+        "blockedWhileEffective": true,
+        "noOldDeletionSentence": true
       },
       "registeredAgentPresent": true,
       "noAgentStreetOrPhone": true
@@ -28,16 +31,19 @@
       "status": 200,
       "mime": "text/html; charset=utf-8",
       "cacheControl": "no-cache",
-      "bytes": 10193,
-      "sourceSha256": "13536567fcac27a0c7ae0bc15faa278108d16f6adefed551dfb7206cbd748e6d",
-      "publicSha256": "13536567fcac27a0c7ae0bc15faa278108d16f6adefed551dfb7206cbd748e6d",
+      "bytes": 10299,
+      "sourceSha256": "ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e",
+      "publicSha256": "ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e",
       "byteMatch": true,
       "policyFields": {
         "twoBusinessDayAgentReview": true,
         "threeConfirmed365": true,
         "humanReviewedTermination": true,
         "retainedPutBack": true,
-        "separateReinstatement": true
+        "separateReinstatement": true,
+        "activeServiceRemoval": true,
+        "blockedWhileEffective": true,
+        "noOldDeletionSentence": true
       },
       "registeredAgentPresent": true,
       "noAgentStreetOrPhone": true

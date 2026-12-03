@@ -1,6 +1,6 @@
 # Approved copyright policy HTML publication
 
-Status: installed HTML publication and GET checks complete under explicit Coordinator December3 16:14 legal-only GO after supplied backend actual proof green; review-only evidence prepared.
+Status: final copy clarification278159d7f3ba0498c770dffdb69d98a7c7f3844a published, ONLY help/copyright/index.html. Invalidation IE86OMPCPBYPE06B8Z6TQ7YD35 on E3OZ36G08CUEF8 ONLY both copyright HTML paths Completed. Public GET21:26:30 UTC both paths200, text/html; charset=utf-8,no-cache,10299bytes,SHA256ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e exact pin. All eight policy/clarification checks plus registered-agent/no-agent-streetphone pass; old deletion sentence absent. Early-ready sent for8f8 independentGET before evidence commit. Current public-results.json/invalidation.json supersede earlier161 evidence, retained historically in3b050e5. Earlier161 publication superseded; otherwise correct policy, but old deletion sentence contradicted retained storage. New source removes content from active service, keeps inaccessible restoration copies and blocks reupload while removal is effective. DMCA Lead supplied11/11 source tests; no API rerun/browser/POST required. Frozen HTML extracted with git archive; no mutable source or product edits.
 Owner: bounded publisher; DMCA Lead8f8 owns independent public GET and end-to-end acceptance. Bead aerobeat-web-assembly-fk1x remains owner-managed.
 
 ## Exact scope
