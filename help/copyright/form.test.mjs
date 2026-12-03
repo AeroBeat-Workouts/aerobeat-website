@@ -109,6 +109,9 @@ test("published policy describes reviewed confirmed strikes, retained put-back a
   assert.match(html, /10–14 business days/);
   assert.match(html, /retain the affected content\s+in restricted storage/);
   assert.match(html, /without requiring another upload/);
+  assert.match(html, /remove its audio and generated\s+charts from active service, keeping inaccessible copies/);
+  assert.match(html, /while the removal is in effect/);
+  assert.doesNotMatch(html, /We delete its stored audio and generated charts/);
   assert.match(html, /reviewed by our\s+designated agent within two business days/);
   assert.match(html, /excluding weekends and U\.S\. federal observed holidays/);
   assert.match(html, /reinstatement\s+also requires a separate human review/);
