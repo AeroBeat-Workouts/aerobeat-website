@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Report a problem — AeroBeat</title>
+<link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="./report.css">
+<script type="module" src="./report.js"></script>
+</head>
+<body>
+<main>
+<p class="brand"><a href="/">AeroBeat</a></p>
+<h1>Report a problem</h1>
+<p>Report offensive content, a broken map or song, or another problem. No account is required.
+Reports are reviewed; submitting does not automatically remove content.</p>
+<p>For copyright claims, use <a href="/help/copyright/">Copyright notices and removals</a> instead.</p>
+<noscript><p>This form requires JavaScript. You can email aerobeat.workouts@gmail.com for help.</p></noscript>
+<form id="report-form" hidden>
+<label for="category">Problem category</label>
+<select id="category" name="category">
+<option value="offensive">Offensive content or profanity</option>
+<option value="broken">Broken map or song</option>
+<option value="other" selected>Other problem</option>
+</select>
+<label for="details">Details (required)</label>
+<p id="details-help">Describe the problem and where it happened. Maximum 4,000 characters.
+Do not include passwords, payment information or unrelated sensitive details.</p>
+<textarea id="details" name="details" rows="6" maxlength="4000" required aria-describedby="details-help"></textarea>
+<fieldset>
+<legend>Playlist and song context (optional)</legend>
+<p>You can edit or clear any IDs supplied by AeroBeat.</p>
+<label for="playlist-source">Playlist source</label>
+<select id="playlist-source" name="playlistSource">
+<option value="">Not specified</option>
+<option value="aerobeat">AeroBeat</option>
+<option value="beatsaver">BeatSaver</option>
+</select>
+<label for="playlist-id">Playlist ID</label>
+<input id="playlist-id" name="playlistId" maxlength="256">
+<label for="song-keys">Song IDs</label>
+<p id="songs-help">One song ID per line, up to 20 songs. Maximum 256 characters per ID.</p>
+<textarea id="song-keys" name="songKeys" rows="3" aria-describedby="songs-help"></textarea>
+</fieldset>
+<fieldset>
+<legend>Contact for follow-up (optional)</legend>
+<p id="contact-help">If you are signed in, we may suggest your name and email. You can edit or clear them.
+Contact details are only for following up on this report, not marketing or SMS.</p>
+<label for="contact-name">Name</label>
+<input id="contact-name" name="name" autocomplete="name" maxlength="100" aria-describedby="contact-help">
+<label for="contact-email">Email address</label>
+<input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254">
+</fieldset>
+<p id="form-error" role="alert" tabindex="-1"></p>
+<button id="submit-button" type="submit">Submit report</button>
+<p id="form-status" role="status" tabindex="-1"></p>
+</form>
+</main>
+</body>
+</html>
