@@ -1,0 +1,15 @@
+{
+    "Id": "I2Q0S2MM3AFQQMXIN7OUQSW2BB",
+    "Status": "Completed",
+    "CreateTime": "2026-12-03T21:15:32.343000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 2,
+            "Items": [
+                "/help/copyright/",
+                "/help/copyright/index.html"
+            ]
+        },
+        "CallerReference": "cli-1796332532-403208"
+    }
+}
