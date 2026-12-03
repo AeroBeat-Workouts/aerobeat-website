@@ -1,0 +1,14 @@
+{
+    "Id": "I4K207PWREGOWCIVNNEAR19POH",
+    "Status": "Completed",
+    "CreateTime": "2026-12-03T15:15:37.972000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/help/report/*"
+            ]
+        },
+        "CallerReference": "cli-1796310937-46200"
+    }
+}

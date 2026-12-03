@@ -1,0 +1,87 @@
+{
+  "sourcePin": "ecb39af752a5f16824a43829ce148bb8faf64e8e",
+  "reportSourcePin": "76f135bf0dc2174481a5337af7c4d4af7131f613",
+  "checkedAt": "2026-12-03T15:16:05.361Z",
+  "method": "GET only",
+  "functionalSubmission": "Not tested; Friends Lead owns actual browser/public POST and protected review",
+  "assets": [
+    {
+      "path": "help/report/index.html",
+      "uploaded": true,
+      "url": "https://www.aerobeat-workouts.com/help/report/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "sourceSha256": "abffc8384661e2c309e57eaa68aecb19f8765453dd17234e9f04da22adbf4de2",
+      "publicSha256": "abffc8384661e2c309e57eaa68aecb19f8765453dd17234e9f04da22adbf4de2",
+      "bytes": 2935,
+      "byteMatch": true
+    },
+    {
+      "path": "help/report/report.css",
+      "uploaded": true,
+      "url": "https://www.aerobeat-workouts.com/help/report/report.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "sourceSha256": "e80879b62b5d019fe0c19615a7705dc7f76a82d25a2c279e0d377631b2df6898",
+      "publicSha256": "e80879b62b5d019fe0c19615a7705dc7f76a82d25a2c279e0d377631b2df6898",
+      "bytes": 842,
+      "byteMatch": true
+    },
+    {
+      "path": "help/report/report.js",
+      "uploaded": true,
+      "url": "https://www.aerobeat-workouts.com/help/report/report.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "sourceSha256": "b7270991cd33558cf9b306d70e98535ff1201a28a60bd3d71f1a114e8189e7da",
+      "publicSha256": "b7270991cd33558cf9b306d70e98535ff1201a28a60bd3d71f1a114e8189e7da",
+      "bytes": 5812,
+      "byteMatch": true
+    },
+    {
+      "path": "auth/report-profile.js",
+      "uploaded": false,
+      "url": "https://www.aerobeat-workouts.com/auth/report-profile.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "sourceSha256": "c9a3c00a304cd945707870e4cb8aa5d8649d2a9c055d0a3a4c5242493b88ccb8",
+      "publicSha256": "c9a3c00a304cd945707870e4cb8aa5d8649d2a9c055d0a3a4c5242493b88ccb8",
+      "bytes": 1756,
+      "byteMatch": true
+    },
+    {
+      "path": "auth/cognito.js",
+      "uploaded": false,
+      "url": "https://www.aerobeat-workouts.com/auth/cognito.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "sourceSha256": "cb9e4dcdbd5962dacca89e9c1b9a776ce5c1c29bd518f6a8881efc55d9b499ed",
+      "publicSha256": "cb9e4dcdbd5962dacca89e9c1b9a776ce5c1c29bd518f6a8881efc55d9b499ed",
+      "bytes": 5993,
+      "byteMatch": true
+    },
+    {
+      "path": "legal/legal.css",
+      "uploaded": false,
+      "url": "https://www.aerobeat-workouts.com/legal/legal.css",
+      "status": 200,
+      "mime": "text/css",
+      "cacheControl": "no-cache",
+      "sourceSha256": "723194a1657ceeff9db405ce2d50717b396efa734e70db1c3c0e3cc27b6cb51a",
+      "publicSha256": "723194a1657ceeff9db405ce2d50717b396efa734e70db1c3c0e3cc27b6cb51a",
+      "bytes": 621,
+      "byteMatch": true
+    }
+  ],
+  "directoryPage": {
+    "url": "https://www.aerobeat-workouts.com/help/report/",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "byteMatch": true
+  }
+}
