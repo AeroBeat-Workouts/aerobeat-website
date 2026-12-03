@@ -21,16 +21,26 @@ artifacts, registered-agent details, or publish personal street address/phone.
 Run `node --test help/copyright/form.test.mjs` and whitespace checks. Publish only
 the legal HTML after the matching backend is ready; do not use a full website/game
 deploy. bsgen owns credentialed publication coordination. Verify both public
-copyright routes, semantic copy, agent details and an actual page capture through
-the existing layout. No new design/mockup or dashboard is requested. Required
+copyright routes, semantic copy and agent details. Coordinator December3 15:53
+accepts actual HTTP GET/content assertions; no screenshot is strictly required
+for this copy-only change. No new design/mockup or dashboard is requested. Required
 installed acceptance is in the Lead's native tracker, key timely-human-review;
 source tests alone do not satisfy it.
 
-## Resume — December3
-Policy candidate is implemented, not published. Final source run11/11 and
-whitespace checks pass, including calendar, reinstatement and honest escalation
-wording. Integrated API normal check passes317/317; no installed pass is claimed. MainAPI is held14:50–15:20 ET for another approved test
-slot; honor early release or owner coordination. Coordinator was asked to name
-24-hour/weekend escalation coverage; do not promise unassigned staffing. Then
-commit/push the explicit candidate and publish legal HTML with matching backend
-readiness. Keep the native goal active until actual public/installed checks pass.
+## Complete — December3 16:33 ET
+Final278159d is published after matching backend proof. Source11/11 plus whitespace
+checks passed. It also fixes the earlier deletion sentence to explain active-service
+removal and inaccessible retained copies, with a regression assertion.
+
+Lead independently fetched both /help/copyright/ and /help/copyright/index.html:
+HTTP200,10299bytes, exact source SHA
+ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e.
+All8 semantic/privacy assertions passed on both paths: designated-agent two-business-
+day review,3confirmed/365-day threshold, retention/no reupload, separate reinstatement,
+no deletion contradiction or unsupported staffing, registered business contact only.
+Actual installed APIa157/vendor961 owned143/143 and guard248/248 passed. The parent
+read the durable vendor ops/evidence/dmca-installed-proof-a157c3d.json and raw log.
+
+Beadfk1x is closed. Native tracker in the owning Lead has the original four installed
+outcomes passed. Parent goal remains active only for the added inbound/watchdog C
+scope in service/vendor plans; this website copy assignment has no remaining work.
