@@ -6,34 +6,9 @@ export function queryContext(search) {
   const query = new URLSearchParams(search);
   return {
     playlistSource: query.get("playlistSource") === "beatsaver" ? "beatsaver" : "aerobeat",
-    playlistId: (query.get("playlistId") || query.get("playlist") || "").slice(0, LIMITS.playlistId),
-    songKey: (query.get("songKey") || query.get("song") || "").slice(0, LIMITS.songKey)
+    playlistId: (query.get("playlistId") || "").slice(0, LIMITS.playlistId),
+    songKeys: query.getAll("songKey").slice(0, 100).map((key) => key.slice(0, LIMITS.songKey))
   };
-}
-
-// Best effort only: reuse current same-origin sessions, without refreshing or starting sign-in.
-// Device identity takes precedence even when expired; never borrow another Cognito user's email.
-export function cachedToken(storage, now = Date.now()) {
-  try {
-    for (const key of ["aerobeat.auth.device", "aerobeat.auth.cognito"]) {
-      const session = JSON.parse(storage.getItem(key) || "null");
-      if (session && typeof session.idToken === "string" && typeof session.refreshToken === "string") {
-        return Number.isFinite(session.expiresAt) && session.expiresAt > now ? session.idToken : null;
-      }
-    }
-  } catch { /* unavailable storage or invalid session: manual entry remains available */ }
-  return null;
-}
-
-export async function verifiedSession(storage, fetchImpl = fetch) {
-  try {
-    const token = cachedToken(storage);
-    if (!token) return null;
-    const response = await fetchImpl(`${API}/v1/me`, { headers: { authorization: `Bearer ${token}` }, credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(8000) });
-    if (!response.ok) return null;
-    const me = await response.json();
-    return me && typeof me.athleteId === "string" ? { token, me } : null;
-  } catch { return null; }
 }
 
 export function beatsaverPlaylist(data) {
@@ -57,7 +32,7 @@ export function playlistSongs(playlist) {
 export function buildNotice(values, songs = []) {
   const text = (key) => String(values[key] || "").trim();
   for (const [key, limit] of Object.entries(LIMITS)) {
-    if (text(key).length > limit) throw new Error(`${key} is too long (maximum ${limit} characters).`);
+    if (key !== "songKey" && text(key).length > limit) throw new Error(`${key} is too long (maximum ${limit} characters).`);
   }
   for (const key of ["name", "email", "address", "phone", "work", "locations", "signature"]) {
     if (!text(key)) throw new Error("Complete all required fields; fields cannot contain only spaces.");
@@ -68,12 +43,14 @@ export function buildNotice(values, songs = []) {
     context.playlistId = text("playlistId");
     context.playlistSource = values.playlistSource === "beatsaver" ? "beatsaver" : "aerobeat";
   }
-  if (text("songKey")) context.songKey = text("songKey");
-  if (songs.length > 100) throw new Error("Select at most 100 songs in one notice.");
-  if (songs.length) context.songKeys = [...new Set(songs.map((song) => song.key))];
+  const manualKeys = text("songKey").split(/\r?\n/).map((key) => key.trim()).filter(Boolean);
+  const songKeys = [...new Set([...manualKeys, ...songs.map((song) => song.key)])];
+  if (songs.length > 100 || songKeys.length > 100) throw new Error("Select at most 100 songs in one notice.");
+  if (songKeys.some((key) => key.length > LIMITS.songKey)) throw new Error("Each song ID must be at most 256 characters.");
+  if (songKeys.length) context.songKeys = songKeys;
   const details = songs.map((song) => `Song: ${song.title} (${song.key})`);
   if (context.playlistId) details.unshift(`${context.playlistSource === "beatsaver" ? "BeatSaver" : "AeroBeat"} playlist: ${context.playlistId}`);
-  if (context.songKey) details.push(`AeroBeat song: ${context.songKey}`);
+  for (const key of manualKeys) if (!songs.some((song) => song.key === key)) details.push(`Song ID: ${key}`);
   const locations = [text("locations"), ...details].join("\n");
   if (locations.length > LIMITS.locations) throw new Error("Material locations, including selected songs, exceed the 12000-character limit. Shorten the description or select fewer songs.");
   const notice = {
@@ -105,18 +82,17 @@ if (typeof document !== "undefined") {
   const context = queryContext(location.search);
   field("playlistSource").value = context.playlistSource;
   field("playlistId").value = context.playlistId;
-  field("songKey").value = context.songKey;
+  field("songKey").value = context.songKeys.join("\n");
   form.hidden = false;
   let emailEdited = false;
   field("email").addEventListener("input", () => { emailEdited = true; });
-  let sessionReady;
-  try { sessionReady = verifiedSession(localStorage); } catch { sessionReady = Promise.resolve(null); }
-  void sessionReady.then((session) => {
-    if (!session) return;
-    if (!emailEdited && !field("email").value && !submit.disabled && typeof session.me.email === "string" && session.me.email.length <= LIMITS.email) field("email").value = session.me.email;
-    const handle = typeof session.me.friends?.handle === "string" ? session.me.friends.handle.slice(0, 100) : "";
-    document.querySelector("#profile-status").textContent = `Signed-in athlete${handle ? `: ${handle}` : ""}. This profile is context only, not your legal name. Review any prefilled email and enter your legal contact details below.`;
-  });
+  // Shared helper owns session selection and existing-provider refresh. Missing helper is manual entry.
+  void import("/auth/report-profile.js").then((auth) => auth.getSignedInProfile()).then((profile) => {
+    if (!profile) return;
+    if (!emailEdited && !field("email").value && !submit.disabled && typeof profile.email === "string" && profile.email.length <= LIMITS.email) field("email").value = profile.email;
+    const name = typeof profile.name === "string" ? profile.name.slice(0, 100) : "";
+    document.querySelector("#profile-status").textContent = `Signed-in athlete${name ? `: ${name}` : ""}. This profile is context only, not your legal name. Review any prefilled email and enter your legal contact details below.`;
+  }).catch(() => { /* anonymous and unavailable sessions always retain manual entry */ });
 
   function clearSongs() {
     loadVersion++;
@@ -142,14 +118,12 @@ if (typeof document !== "undefined") {
         // Existing catalog pattern, public metadata only. Never send AeroBeat tokens here.
         response = await fetch(`https://api.beatsaver.com/playlists/id/${encodeURIComponent(id)}/0`, { credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(20000) });
       } else {
-        const session = await sessionReady;
-        response = await fetchApi(`/v1/playlists/${encodeURIComponent(id)}`, { headers: session ? { authorization: `Bearer ${session.token}` } : {} });
+        // Narrow released-playlist legal locator; anonymous metadata only, never game/admin data.
+        response = await fetchApi(`/v1/dmca/playlists/${encodeURIComponent(id)}`);
       }
       if (!response.ok) throw new Error("unavailable");
       const data = await response.json();
       const playlist = source === "beatsaver" ? beatsaverPlaylist(data) : data;
-      // Normal API route only; never use an admin listing or display an unreleased draft.
-      if (source === "aerobeat" && playlist.status && (playlist.status !== "scheduled" || typeof playlist.date !== "string" || playlist.date > new Date().toISOString().slice(0, 10))) throw new Error("unavailable");
       if (version !== loadVersion) return;
       songs = playlistSongs(playlist);
       loadedPlaylist = `${source}:${id}`;
@@ -161,9 +135,9 @@ if (typeof document !== "undefined") {
         checkbox.value = song.key;
         checkbox.name = "selectedSong";
         checkbox.id = `playlist-song-${index}`;
-        checkbox.checked = song.key === field("songKey").value.trim();
+        checkbox.checked = field("songKey").value.split(/\r?\n/).some((key) => key.trim() === song.key);
         checkbox.addEventListener("change", () => {
-          if (!checkbox.checked && field("songKey").value.trim() === song.key) field("songKey").value = "";
+          if (!checkbox.checked) field("songKey").value = field("songKey").value.split(/\r?\n/).filter((key) => key.trim() !== song.key).join("\n");
         });
         const text = document.createElement("span");
         text.textContent = `${song.title} (${song.key})`;

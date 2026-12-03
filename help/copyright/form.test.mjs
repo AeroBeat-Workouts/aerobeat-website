@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { buildNotice, queryContext, playlistSongs, beatsaverPlaylist, cachedToken, verifiedSession, LIMITS } from "./form.mjs";
+import { buildNotice, queryContext, playlistSongs, beatsaverPlaylist, LIMITS } from "./form.mjs";
 
 const notice = () => ({ name: "Synthetic Claimant", email: "rights@example.invalid", address: "1 Test Street", phone: "+1 202 555 0100", work: "Synthetic work", locations: "AeroBeat daily playlist, synthetic song", signature: "Synthetic Claimant", goodFaith: true, accuracyAuthority: true });
 
@@ -26,8 +26,8 @@ test("all required legal fields and affirmative statements are enforced", () => 
 });
 
 test("query prefill accepts locator hints only, not profile/email/token fields", () => {
-  assert.deepEqual(queryContext("?category=copyright&playlistId=daily-test&songKey=beatsaver:abc&email=private&name=private&token=secret"), { playlistSource: "aerobeat", playlistId: "daily-test", songKey: "beatsaver:abc" });
-  assert.deepEqual(queryContext("?playlist=legacy&song=youtube:123"), { playlistSource: "aerobeat", playlistId: "legacy", songKey: "youtube:123" });
+  assert.deepEqual(queryContext("?category=copyright&playlistId=daily-test&songKey=beatsaver:abc&songKey=youtube:123&email=private&name=private&token=secret"), { playlistSource: "aerobeat", playlistId: "daily-test", songKeys: ["beatsaver:abc", "youtube:123"] });
+  assert.deepEqual(queryContext("?playlist=unused&song=unused"), { playlistSource: "aerobeat", playlistId: "", songKeys: [] });
   assert.equal(queryContext(`?playlistId=${"x".repeat(300)}`).playlistId.length, 256);
 });
 
@@ -51,31 +51,23 @@ test("BeatSaver playlist namespace uses the existing public catalog response", (
   assert.match(result.locations, /BeatSaver playlist: 1262082/);
 });
 
-const storageWith = (entries) => ({ getItem: (key) => entries[key] ? JSON.stringify(entries[key]) : null });
-const current = (idToken) => ({ idToken, refreshToken: "synthetic-refresh", expiresAt: Date.now() + 60000 });
-test("cached token uses actual session shape and never crosses device/Cognito identities", () => {
-  const entries = { "aerobeat.auth.device": current("device-user"), "aerobeat.auth.cognito": current("other-user") };
-  assert.equal(cachedToken(storageWith(entries)), "device-user");
-  entries["aerobeat.auth.device"].expiresAt = 1;
-  assert.equal(cachedToken(storageWith(entries)), null);
-  delete entries["aerobeat.auth.device"];
-  assert.equal(cachedToken(storageWith(entries)), "other-user");
-  assert.equal(cachedToken({ getItem() { throw new Error("blocked storage"); } }), null);
+test("canonical repeated song hints stay editable and merge with selected songs", () => {
+  const hints = queryContext("?playlistId=daily-test&songKey=beatsaver:abc&songKey=youtube:123");
+  const result = buildNotice({ ...notice(), ...hints, songKey: hints.songKeys.join("\n") }, [{ key: "beatsaver:abc", title: "Selected song" }]);
+  assert.deepEqual(result.context.songKeys, ["beatsaver:abc", "youtube:123"]);
+  assert.match(result.locations, /Selected song/);
+  assert.match(result.locations, /Song ID: youtube:123/);
+  assert.throws(() => buildNotice({ ...notice(), songKey: "x".repeat(257) }), /at most 256/);
+  assert.throws(() => buildNotice({ ...notice(), songKey: Array.from({ length: 101 }, (_, i) => `beatsaver:${i}`).join("\n") }), /at most 100/);
 });
 
-test("prefill verifies the selected session at /v1/me, with no token refresh or alternate identity", async () => {
-  const storage = storageWith({ "aerobeat.auth.device": current("device-user"), "aerobeat.auth.cognito": current("other-user") });
-  const calls = [];
-  const session = await verifiedSession(storage, async (url, options) => {
-    calls.push(url);
-    assert.equal(options.headers.authorization, "Bearer device-user");
-    assert.equal(options.credentials, "omit");
-    return { ok: true, json: async () => ({ athleteId: "device-user", email: "device@example.invalid", friends: { handle: "Athlete#1234" } }) };
-  });
-  assert.deepEqual(calls, ["https://api.aerobeat-workouts.com/v1/me"]);
-  assert.equal(session.me.email, "device@example.invalid");
-  assert.equal(await verifiedSession(storage, async () => ({ ok: false })), null);
-  assert.equal(await verifiedSession(storageWith({}), async () => { throw new Error("must not fetch for guest"); }), null);
+test("source delegates profile to shared helper and uses anonymous legal locator", async () => {
+  const source = await readFile(new URL("./form.mjs", import.meta.url), "utf8");
+  assert.match(source, /import\("\/auth\/report-profile\.js"\)/);
+  assert.match(source, /auth\.getSignedInProfile\(\)/);
+  assert.match(source, /!emailEdited && !field\("email"\)\.value/);
+  assert.doesNotMatch(source, /localStorage|refreshToken|authorization|\/v1\/me|\/v1\/playlists\//);
+  assert.match(source, /\/v1\/dmca\/playlists\//);
 });
 
 test("total UTF-8 JSON bytes stay within the API 64 KiB limit", () => {
