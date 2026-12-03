@@ -5,12 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copyright notices and removals — AeroBeat</title>
 <link rel="stylesheet" href="/legal/legal.css">
+<link rel="stylesheet" href="./form.css">
+<script type="module" src="./form.mjs"></script>
+<meta name="referrer" content="no-referrer">
 </head>
 <body>
 <main>
 <p class="brand"><a href="/">AeroBeat</a></p>
 <h1>Copyright notices and removals</h1>
 <p class="meta">Updated December 2, 2026. AeroBeat is operated by Gambit Games LLC.</p>
+
+<section aria-labelledby="submit-notice">
+<h2 id="submit-notice">Submit a copyright notice</h2>
+<p>Copyright owners and their authorized agents can submit a notice here without an
+AeroBeat account. This form is for copyright claims, not ordinary community reports.
+Submission means pending review, not automatic removal or a decision about infringement.</p>
+<p>This is general information, not legal advice or a guarantee of statutory safe-harbor
+protection. Notices have legal consequences; consider legal advice before submitting.</p>
+<p id="privacy-warning"><strong>Include only the information needed for your claim.</strong>
+Your notice and contact details may be shared with the person whose material is identified.
+Do not include passwords, payment details, identity documents or unrelated sensitive data.
+We do not use these contact details for marketing or SMS.</p>
+<noscript><p>The online form requires JavaScript. Please use the email instructions below instead.</p></noscript>
+<form id="copyright-form" aria-describedby="privacy-warning" hidden>
+<p>All fields are required except the optional playlist and song context.</p>
+<fieldset><legend>Your contact details</legend>
+<p id="profile-status" role="status"></p>
+<label for="claimant-name">Full legal name</label>
+<input id="claimant-name" name="name" autocomplete="name" maxlength="200" required>
+<label for="claimant-email">Email address</label>
+<input id="claimant-email" name="email" type="email" autocomplete="email" maxlength="320" required>
+<label for="claimant-address">Postal address</label>
+<textarea id="claimant-address" name="address" autocomplete="street-address" rows="3" maxlength="2000" required></textarea>
+<label for="claimant-phone">Telephone number (include country code)</label>
+<input id="claimant-phone" name="phone" type="tel" autocomplete="tel" maxlength="80" required>
+</fieldset>
+<fieldset><legend>Work and material to review</legend>
+<label for="work">Identify the copyrighted work you own or represent</label>
+<textarea id="work" name="work" rows="4" maxlength="8000" required></textarea>
+<label for="locations">Identify the alleged infringing material and where it appears</label>
+<p id="locations-help">Include specific links, song titles, playlist details or other information
+that lets us locate it. Internal song IDs are not required. Selected songs below are added to this description.</p>
+<textarea id="locations" name="locations" rows="5" maxlength="12000" aria-describedby="locations-help" required></textarea>
+</fieldset>
+<fieldset><legend>Optional playlist and song context</legend>
+<p>Context is a locator hint, not permission to remove anything. You can edit or clear it.
+Only publicly accessible playlist songs are listed here.</p>
+<label for="playlist-id">Playlist ID (optional)</label>
+<input id="playlist-id" name="playlistId" maxlength="256">
+<label for="song-key">Song ID (optional)</label>
+<input id="song-key" name="songKey" maxlength="256" aria-describedby="song-help">
+<p id="song-help">If supplied by AeroBeat, this has the form provider:ID. Otherwise leave it blank.</p>
+<button id="load-playlist" type="button">Load public playlist songs</button>
+<p id="playlist-status" role="status"></p>
+<div id="playlist-songs"></div>
+</fieldset>
+<fieldset><legend>Required statements and signature</legend>
+<label class="affirmation"><input name="goodFaith" type="checkbox" required>
+<span>I have a good-faith belief that use of the material in the manner complained of
+is not authorized by the copyright owner, its agent, or the law.</span></label>
+<label class="affirmation"><input name="accuracyAuthority" type="checkbox" required>
+<span>The information in this notice is accurate and, under penalty of perjury, I am
+the owner, or am authorized to act on behalf of the owner, of an exclusive right that is allegedly infringed.</span></label>
+<label for="signature">Electronic signature (type your full legal name)</label>
+<input id="signature" name="signature" autocomplete="off" maxlength="200" required>
+</fieldset>
+<p id="form-error" role="alert" tabindex="-1"></p>
+<button id="submit-button" type="submit">Submit copyright notice</button>
+<p id="form-status" role="status" tabindex="-1"></p>
+</form>
+</section>
 
 <h2>When a song is removed</h2>
 <p>If we act on a copyright notice, the song can no longer be played or uploaded again
@@ -60,10 +124,12 @@ record is wrong. Do not try to evade restrictions by creating another account or
 changing a file.</p>
 
 <h2>Reporting copyright infringement</h2>
-<p>If you own copyright or act for its owner, contact support with the copyrighted
-work, the specific material or links you want reviewed, your contact details and
-your authority to act. A formal notice must include the statements and signature
-required by applicable law. We review notices before taking action.</p>
+<p>If you cannot use the form, email
+<a href="mailto:aerobeat.workouts@gmail.com">aerobeat.workouts@gmail.com</a> with the
+subject “Copyright notice”. Include your name, email, postal address, telephone number,
+the copyrighted work, the specific material and locations to review, both statements
+shown in the form above, and your physical or electronic signature. We review notices
+before taking action. Keep a copy of your notice for your records.</p>
 
 <h2>Designated agent contact</h2>
 <p><strong>Pending registration.</strong> Designated-agent registration and contact

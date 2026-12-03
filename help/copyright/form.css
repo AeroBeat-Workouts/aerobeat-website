@@ -1,0 +1,15 @@
+form { margin-top: 24px; }
+fieldset { margin: 24px 0; padding: 18px; border: 1px solid #73838b; border-radius: 4px; min-width: 0; }
+legend { font-weight: 700; padding: 0 6px; }
+label { display: block; margin-top: 14px; font-weight: 600; }
+input:not([type="checkbox"]), textarea { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #73838b; border-radius: 3px; font: inherit; color: inherit; background: transparent; }
+textarea { resize: vertical; }
+button { margin-top: 14px; padding: 10px 16px; font: inherit; cursor: pointer; border: 1px solid #73838b; border-radius: 3px; }
+button:disabled { cursor: wait; opacity: .7; }
+:focus-visible { outline: 3px solid #0082ad; outline-offset: 3px; }
+.affirmation, .song-choice { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
+input[type="checkbox"] { flex-shrink: 0; width: 20px; height: 20px; margin-top: 5px; }
+#form-error:not(:empty) { padding: 12px; border: 2px solid #b74332; }
+#form-status:not(:empty) { padding: 12px; border: 2px solid #39805e; }
+#locations-help, #song-help, #profile-status, #playlist-status { font-size: 15px; }
+[hidden] { display: none !important; }
