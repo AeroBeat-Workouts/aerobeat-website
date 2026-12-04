@@ -1,0 +1,9 @@
+# Webcam capture folder and ninth review button
+
+Status: explicit C4/Derrick12:18 GO. Own centralpav7e created/claimed beforechanges/AWS. Frozen Integration44449e2e1924112057ab379009a16ff0d53ee89f ONLY design/webcam-capture/index.html+capture.js; source/readme/status inspected, foreign plan/:memory:.ses preserved. No source/UI edits/rebuild/browser/context/camera use. Source10/10 attributed only, no actual browser/camera/encodedWebM proof.
+
+Preflight ACTUALserved/review/,webcamgestures,ghostsingame all200: CSP script-src self, inline styles permitted, media-src self blob; no sandbox/navigation/download prohibition; Permissions-Policy absent so same-origin camera is not header-denied. No global CSP/CF/policy widening. Recheck actualnewpageheaders afterpublish and report any denial, not browser success. Download anchor uses in-memory blob; code requests camera video/audiofalse, no networkupload/storage. Publisher performs no camera/media actions.
+
+NamedGitarchive onlytwofiles→localtemp; append EXACT Webcam capture as9thcardafterWebcamgestures inCURRENTindex, old8/order/style/allotherbytes preserved. Sourcebinding/index/plan checkpoint BEFOREAWS. UploadONLY two capturefiles+review/index.html to existing aerobeatbucket/profile/us-east-1/CLI, correctHTML/JS MIME/no-cache. InvalidateONLY /review/webcam-capture/* +/review/ +/review/index.html, waitCompleted. Actualallfiles/aliases200/exactbytes/MIME/no-cache/ordered9buttons; EARLYURLtuple+headers+honestbrowserGAPbeforeproofcommit. Then close ownBead, safeplan/results/invalidation+indexcommitpushremote/jobs/ownextractioncleanupSTOP.
+
+No paidAwindow12:20–40browser/hardware used; no frozenintegration/SDK/gameassets/root/otherprefix/runtime/API/IAM/aqda6/recordingcostunit/cloud changes/deletes. Existingprivate.tmpcandidates preserved. Browserpermission/livecamera/recording/downloadWebM remain UNTESTED and owner work.
