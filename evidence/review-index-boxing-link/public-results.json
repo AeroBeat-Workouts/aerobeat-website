@@ -1,0 +1,34 @@
+{
+  "checkpointCommit": "4c096b4fd9e68a8c2957807aab366d74fffcbe73",
+  "publicationBead": "aerobeat-web-assembly-liwqw",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/",
+  "checkedAt": "2026-12-04T15:33:16.545090+00:00",
+  "originalLiveSha256": "5bc285719c20d1ef44154e58926d1f7796af2affcb69e11d44908a33a851fc9d",
+  "preservation": "Removing only new first card line restores exact previous live bytes including every entry/order/style/QR",
+  "assets": [
+    {
+      "path": "/review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 48860,
+      "sourceSha256": "c92b9ca1db87e4eb023350224892fe49383220a44c0aaa404334b520edec545f",
+      "publicSha256": "c92b9ca1db87e4eb023350224892fe49383220a44c0aaa404334b520edec545f",
+      "byteMatch": true,
+      "firstEntry": "/review/boxing-comparison/",
+      "oldContentExact": true
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 48860,
+      "sourceSha256": "c92b9ca1db87e4eb023350224892fe49383220a44c0aaa404334b520edec545f",
+      "publicSha256": "c92b9ca1db87e4eb023350224892fe49383220a44c0aaa404334b520edec545f",
+      "byteMatch": true,
+      "firstEntry": "/review/boxing-comparison/",
+      "oldContentExact": true
+    }
+  ]
+}
