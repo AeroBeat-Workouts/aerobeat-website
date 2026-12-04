@@ -1,0 +1,15 @@
+{
+    "Id": "I4GU390NDFLPLRGG5JP9JQQJ7E",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T23:47:39.806000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 2,
+            "Items": [
+                "/review/transition-engine/transition-review.aeropkg?*",
+                "/review/transition-engine/transition-review.aeropkg"
+            ]
+        },
+        "CallerReference": "cli-1796428059-813953"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "Id": "I16AFRFHK2Y2S11V70HFPGCHOI",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T23:47:12.542000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/transition-engine/*"
+            ]
+        },
+        "CallerReference": "cli-1796428032-747089"
+    }
+}
