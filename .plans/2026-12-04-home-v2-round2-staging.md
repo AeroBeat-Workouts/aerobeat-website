@@ -1,5 +1,9 @@
 # Home v2 round2 curated publication
 
+## Final README-only refresh — C4 11:40 GO
+
+Own publication Bead9hekg created/claimed beforeAWS. Refresh EXACT design/menu-layouts/README.md from801083d352d5f61adaae34eb70b30cd81e569a43 ONLY to /review/home-v2/README.md.44725bytes SHA22bb91716a8b49e4a9a589b37b4cdcd3eed877aca2f1333619c40a01df5a6efe. Named Git file extraction, no movingdocs/rebuild/doc edits/newQA gate. Checkpoint this source binding BEFOREAWS. Upload ONEobject text/markdown; charset=utf-8/no-cache; invalidate ONLY exact /review/home-v2/README.md on existing E3OZ36G08CUEF8 and waitCompleted. ActualGET200/exact bytes/MIME/no-cache then EARLYreceiptbeforeproofcommit. Existingbucket/profileaerobeat/us-east-1/CLI. No runtime/gallery/images/otherprefix/browser/server/model/IAM/recordingcostunit change. OwnerREADME records public1489/0/local1486/0/29states48images as owner evidence, not publisher rerun. Safeproof only and ownBeadclose/commitpushremote/jobsSTOP.
+
 Status: PUBLISHED after explicit813 gated PUBLIC GO09:49:32/C4 scope confirmation: owneractualLOCALnative4111486PASS/0FAILED collected and all48 reviewed, NOT old617. These owner-local results are attributed, not publisher publicnative acceptance. Own publication Bead aerobeat-web-assembly-ctvtq created/claimed BEFORE AWS after preparation ihsvf closed. Actual public directory/query+all64objects200/exact source bytes/MIME/no-cache. CF E3OZ36G08CUEF8 invalidation IDHYY129Y2G9QCFLYZFS28AKSD ONLY /review/home-v2/* Completed via waiter0/read-back. Early receipt sent before evidence commit for813/C4 publicwindow. No browser/server/rebuild/runner/manifest/model/IAM/costrun/source edits.
 
 Private candidate: /home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/.tmp/home-v2-round2-staging-c2c8ef39/
