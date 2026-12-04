@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="An original AeroBeat Ghosts candidate design: a featureless luminous mannequin, mode equipment and clear gameplay placement.">
+  <title>AeroBeat Ghosts — candidate design board</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #080f1b; color: #eaf6ff; font: 1rem/1.65 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    main { max-width: 1536px; margin: auto; padding: clamp(16px, 3vw, 48px); }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin-bottom: 20px; }
+    h1 { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -.03em; margin: 0; }
+    .status { color: #bde9ed; border: 1px solid #416171; border-radius: 99px; padding: 5px 14px; font-size: .8rem; letter-spacing: .06em; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; border: 1px solid #30465b; border-radius: 16px; }
+    figcaption { color: #b8cadb; font-size: .9rem; margin-top: 14px; max-width: 80ch; }
+    .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px; border-top: 1px solid #2a4158; margin-top: 28px; padding-top: 22px; }
+    h2 { font-size: 1rem; margin: 0 0 6px; color: #a7f0f1; }
+    p { margin: 0; color: #c4d3e1; }
+    footer { margin-top: 28px; color: #a9bdcf; font-size: .85rem; }
+    a { color: #b5f4f6; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #b5f4f6; outline-offset: 5px; border-radius: 2px; }
+    @media print { body { background: white; color: black; } main { padding: 0; } header, .notes, footer { color: black; } p, h2, figcaption { color: black; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="/review/ghosts-ingame/">Play in-game ghost review</a></p>
+    <header>
+      <h1>AeroBeat / Ghosts</h1>
+      <span class="status">Candidate design · not implemented</span>
+    </header>
+    <figure aria-labelledby="board-caption">
+      <img src="ghost-board.svg" width="1440" height="1200" alt="Two full, featureless cyan humanoid mannequins: Flow holds two sabers and Boxing holds gloves. Soft luminous edges and sparse horizontal bands; no face, hair, clothing or sex markers. A side-by-side placement diagram keeps the ghost outside the athlete’s incoming center lane.">
+      <figcaption id="board-caption">Recommended direction: a dim, neutral body with a soft cyan Fresnel-like rim and sparse horizontal light bands. This is an original static illustration, not a shader or a working game feature. <a href="ghost-board.svg">Open the full-size vector board</a> for closer inspection.</figcaption>
+    </figure>
+    <section class="notes" aria-label="Design constraints and proposed access">
+      <div>
+        <h2>Movement, not identity</h2>
+        <p>XR head pose is tracked. Webcam head pose is estimated from recorded landmarks, not measured XR orientation; it does not imply a true recorded head quaternion. Hands follow recorded movement anchors. Torso and legs are inferred cosmetic geometry, not measured motion. The same featureless full body holds two sabers in Flow and gloves in Boxing.</p>
+      </div>
+      <div>
+        <h2>A companion, not an obstruction</h2>
+        <p>Place the ghost laterally beside the athlete. Keep incoming beats and the center aim line clear. The diagram proposes placement, not final dimensions or collision behavior.</p>
+      </div>
+      <div>
+        <h2>Proposed access</h2>
+        <p><strong>Free:</strong> personal-best ghost. <strong>Pro:</strong> friend and leaderboard ghosts. These labels describe the proposal; playback, sharing and access checks are not implemented here.</p>
+      </div>
+    </section>
+    <section class="notes" aria-label="Body material comparison and Quest 2 tradeoffs">
+      <div>
+        <h2>A / Recommended: cyan rim + bands</h2>
+        <p>Use one simple material and avoid bloom. A dim core preserves the silhouette; restrained transparency limits fill cost. The luminous rim here is illustration, not a working Fresnel shader.</p>
+      </div>
+      <div>
+        <h2>B / Frosted glass soft fill</h2>
+        <p>The same featureless body with a pale, diffuse fill. Quest 2 tradeoff: translucent surfaces add overdraw and sorting cost. Prefer a frosted tint over expensive scene refraction.</p>
+      </div>
+      <div>
+        <h2>C / Sparse dotted outline</h2>
+        <p>The same body traced with sparse dots suggests a dithered contour. Quest 2 tradeoff: reduced fill, but tiny dots may shimmer in VR. Avoid particle clouds and test contour stability.</p>
+      </div>
+    </section>
+    <footer>All three are static candidate studies; Quest 2 costs are qualitative and unmeasured. No material selection UI or shader implementations are included. The no-human THEMES exception is gameplay-only: this mannequin is a gameplay actor, never theme scenery. Themes retain the no-humans / no-animals rule. Offline HTML and SVG only; no scripts, external fonts or network assets.</footer>
+  </main>
+</body>
+</html>
