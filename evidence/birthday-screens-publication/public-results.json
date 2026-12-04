@@ -1,0 +1,341 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/birthday-screens/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "sourcePin": "1bd6803fa71389f07b3b2cb5fa64d3e1f1bec4c3",
+  "publicationBead": "aerobeat-web-assembly-tjq0a",
+  "checkpointCommit": "7e79d9af63a7fcaca11da13b5ef48638f509e475",
+  "checkedAt": "2026-12-04T22:16:12.028103+00:00",
+  "first9ManifestEntries": [
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-setup-unknown.png",
+      "filename": "birthday-day-served35-setup-unknown.png",
+      "caption": "Native setup with optional day unknown; pending Derrick review, not an approved reference",
+      "status": "candidate",
+      "bytes": 669646,
+      "sha256": "38ad5c7fc9220f3630caa1b74d02a28d0de4800d9f298b29039b641a01be3c1b"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-editor-unknown.png",
+      "filename": "birthday-day-served35-editor-unknown.png",
+      "caption": "Native Account re-entry with unknown day and year privacy explanation; pending Derrick review",
+      "status": "candidate",
+      "bytes": 677246,
+      "sha256": "5102d08ecd0d29ebd5915f99f92862dee5e5155edf207e28dc6b3e42f95f0a73"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-confirmation-unknown.png",
+      "filename": "birthday-day-served35-confirmation-unknown.png",
+      "caption": "Unknown-day confirmation omits the day; pending Derrick review",
+      "status": "candidate",
+      "bytes": 626112,
+      "sha256": "f78ba5f9a196df6caf7102da7a7f9224c87b3855ea75a35be945f39c81d70611"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-editor-known-leap.png",
+      "filename": "birthday-day-served35-editor-known-leap.png",
+      "caption": "Known February29 re-entry in native month/year/day layout; pending Derrick review",
+      "status": "candidate",
+      "bytes": 674628,
+      "sha256": "c1ba44809e79e2124959dec2a6af309068e6e42c0b1804eef742cc71d4a3f375"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-editor-invalid-leap.png",
+      "filename": "birthday-day-served35-editor-invalid-leap.png",
+      "caption": "Invalid February29 draft shows warning and disabled Continue; pending Derrick review",
+      "status": "candidate",
+      "bytes": 669809,
+      "sha256": "271822e0d9c2f267165b914ef251aa859b05910062d1412043ffc851a558b4cb"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-confirmation-corrected.png",
+      "filename": "birthday-day-served35-confirmation-corrected.png",
+      "caption": "Corrected February28 exact-date confirmation; pending Derrick review",
+      "status": "candidate",
+      "bytes": 624873,
+      "sha256": "5b6685c7fb46d9b090b6604290c6c69bb2fb985db5987caac5e27541d6dbf6f8"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-confirmation-selected-day.png",
+      "filename": "birthday-day-served35-confirmation-selected-day.png",
+      "caption": "Explicit selected-day exact confirmation; pending Derrick review",
+      "status": "candidate",
+      "bytes": 625062,
+      "sha256": "1a01f684899e3f44fcfcfc5c50b939ad004fdf5315f45378d43f80e64446c4c8"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-home-no-greeting.png",
+      "filename": "birthday-day-served35-home-no-greeting.png",
+      "caption": "Actual Home on a nonmatching own local calendar date; pending Derrick review",
+      "status": "candidate",
+      "bytes": 753231,
+      "sha256": "54cd916a0c5c080a6e6e162536a9b27105209697afafeb2a996f2582327af176"
+    },
+    {
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served35-home-happy-birthday.png",
+      "filename": "birthday-day-served35-home-happy-birthday.png",
+      "caption": "Actual Home with own local-calendar Happy birthday greeting; pending Derrick review",
+      "status": "candidate",
+      "bytes": 753835,
+      "sha256": "0a281f09511442299fcd12e86d98e32be82639901340995cc5642e908b289a35"
+    }
+  ],
+  "galleryClosureFiles": 10,
+  "rootLabel": "Birthday screens",
+  "old13RootCardsPreserved": true,
+  "kneePlayAnchorAbsent": true,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1260,
+      "sha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "b33a07994c4215487abe385ed81c9e2ece1e93f5f4023b64bc75ed53dca0bbf7"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1260,
+      "sha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "b33a07994c4215487abe385ed81c9e2ece1e93f5f4023b64bc75ed53dca0bbf7"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "boundary": "Candidates pendingDerrickreview/no designacceptance/no goldenpromotion; candidateQAremainsce35/ownerall9inspected attributed, no publisherbrowser/newQA/app/API/flagschanges",
+  "assets": [
+    {
+      "path": "review/birthday-screens/birthday-day-served35-setup-unknown.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 669646,
+      "sourceSha256": "38ad5c7fc9220f3630caa1b74d02a28d0de4800d9f298b29039b641a01be3c1b",
+      "publicSha256": "38ad5c7fc9220f3630caa1b74d02a28d0de4800d9f298b29039b641a01be3c1b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-editor-unknown.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 677246,
+      "sourceSha256": "5102d08ecd0d29ebd5915f99f92862dee5e5155edf207e28dc6b3e42f95f0a73",
+      "publicSha256": "5102d08ecd0d29ebd5915f99f92862dee5e5155edf207e28dc6b3e42f95f0a73",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-confirmation-unknown.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 626112,
+      "sourceSha256": "f78ba5f9a196df6caf7102da7a7f9224c87b3855ea75a35be945f39c81d70611",
+      "publicSha256": "f78ba5f9a196df6caf7102da7a7f9224c87b3855ea75a35be945f39c81d70611",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-editor-known-leap.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 674628,
+      "sourceSha256": "c1ba44809e79e2124959dec2a6af309068e6e42c0b1804eef742cc71d4a3f375",
+      "publicSha256": "c1ba44809e79e2124959dec2a6af309068e6e42c0b1804eef742cc71d4a3f375",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-editor-invalid-leap.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 669809,
+      "sourceSha256": "271822e0d9c2f267165b914ef251aa859b05910062d1412043ffc851a558b4cb",
+      "publicSha256": "271822e0d9c2f267165b914ef251aa859b05910062d1412043ffc851a558b4cb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-confirmation-corrected.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 624873,
+      "sourceSha256": "5b6685c7fb46d9b090b6604290c6c69bb2fb985db5987caac5e27541d6dbf6f8",
+      "publicSha256": "5b6685c7fb46d9b090b6604290c6c69bb2fb985db5987caac5e27541d6dbf6f8",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-confirmation-selected-day.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 625062,
+      "sourceSha256": "1a01f684899e3f44fcfcfc5c50b939ad004fdf5315f45378d43f80e64446c4c8",
+      "publicSha256": "1a01f684899e3f44fcfcfc5c50b939ad004fdf5315f45378d43f80e64446c4c8",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-home-no-greeting.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 753231,
+      "sourceSha256": "54cd916a0c5c080a6e6e162536a9b27105209697afafeb2a996f2582327af176",
+      "publicSha256": "54cd916a0c5c080a6e6e162536a9b27105209697afafeb2a996f2582327af176",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/birthday-day-served35-home-happy-birthday.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 753835,
+      "sourceSha256": "0a281f09511442299fcd12e86d98e32be82639901340995cc5642e908b289a35",
+      "publicSha256": "0a281f09511442299fcd12e86d98e32be82639901340995cc5642e908b289a35",
+      "byteMatch": true
+    },
+    {
+      "path": "review/birthday-screens/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5114,
+      "sourceSha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "publicSha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "byteMatch": true,
+      "candidateImages": 9,
+      "fullSizeLinksPerImage": 2
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2154,
+      "sourceSha256": "a01ef78b32c4aa2531e6bad21bac85cb005ed6150ef97d0b60a415212b1c05b7",
+      "publicSha256": "a01ef78b32c4aa2531e6bad21bac85cb005ed6150ef97d0b60a415212b1c05b7",
+      "byteMatch": true,
+      "old13CardsPreserved": true,
+      "kneePlayAnchorAbsent": true,
+      "cardCount": 14
+    },
+    {
+      "path": "review/birthday-screens/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5114,
+      "sourceSha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "publicSha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "byteMatch": true,
+      "candidateImages": 9,
+      "fullSizeLinksPerImage": 2
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2154,
+      "sourceSha256": "a01ef78b32c4aa2531e6bad21bac85cb005ed6150ef97d0b60a415212b1c05b7",
+      "publicSha256": "a01ef78b32c4aa2531e6bad21bac85cb005ed6150ef97d0b60a415212b1c05b7",
+      "byteMatch": true,
+      "old13CardsPreserved": true,
+      "kneePlayAnchorAbsent": true,
+      "cardCount": 14
+    }
+  ]
+}
