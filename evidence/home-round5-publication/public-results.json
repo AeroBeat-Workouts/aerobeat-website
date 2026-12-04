@@ -1,0 +1,163 @@
+{
+  "sourcePin": "03db94462772669af088a386a283125350d51090",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-round5/",
+  "checkedAt": "2026-12-04T02:24:03.774368+00:00",
+  "boundary": "DESIGN REVIEW ONLY; source tests pending; no QA/golden/production0.1.3/browser acceptance claim",
+  "dependencies": "Entry bundle, sky, fonts, theme previews and relative mock forms verified; no screenshots/source/gallery uploaded",
+  "assets": [
+    {
+      "path": "index.html",
+      "source": "design/menu-layouts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2088,
+      "sourceSha256": "e7aede6384689c281dc84c311efd5ecbf838914fef90b95729cfcaa7b902c3e5",
+      "publicSha256": "e7aede6384689c281dc84c311efd5ecbf838914fef90b95729cfcaa7b902c3e5",
+      "byteMatch": true
+    },
+    {
+      "path": "assets/index-q1v3tTBe.js",
+      "source": "design/menu-layouts/assets/index-q1v3tTBe.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2640281,
+      "sourceSha256": "7dacf73e7a2e12a034004b00902a6c21762fbf4909dc1be5df183427390c8967",
+      "publicSha256": "7dacf73e7a2e12a034004b00902a6c21762fbf4909dc1be5df183427390c8967",
+      "byteMatch": true
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "source": "design/menu-layouts/assets/sky-kloofendal48-upper.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 234395,
+      "sourceSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "publicSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "byteMatch": true
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "source": "design/menu-layouts/fonts/aqua-sans-bold.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 135204,
+      "sourceSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "publicSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "byteMatch": true
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "source": "design/menu-layouts/fonts/aqua-sans-regular.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 133600,
+      "sourceSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "publicSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/frutiger-aero.jpg",
+      "source": "design/menu-layouts/previews/frutiger-aero.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 35668,
+      "sourceSha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "publicSha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/frutiger-aqua.jpg",
+      "source": "design/menu-layouts/previews/frutiger-aqua.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 27164,
+      "sourceSha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "publicSha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/new-years.jpg",
+      "source": "design/menu-layouts/previews/new-years.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 22372,
+      "sourceSha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3",
+      "publicSha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/winter-holidays.jpg",
+      "source": "design/menu-layouts/previews/winter-holidays.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 32344,
+      "sourceSha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609",
+      "publicSha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609",
+      "byteMatch": true
+    },
+    {
+      "path": "report.html",
+      "source": "design/menu-layouts/report.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2492,
+      "sourceSha256": "d40e50314a32afff2ac01c434890a75197ffab6d9a7aa7e7b4beb8c33e85dc21",
+      "publicSha256": "d40e50314a32afff2ac01c434890a75197ffab6d9a7aa7e7b4beb8c33e85dc21",
+      "byteMatch": true
+    },
+    {
+      "path": "copyright.html",
+      "source": "design/menu-layouts/copyright.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2757,
+      "sourceSha256": "73e487179232f4b0d6ac10935ac4ea9d11d599616392b06870d9c6be4fd67db5",
+      "publicSha256": "73e487179232f4b0d6ac10935ac4ea9d11d599616392b06870d9c6be4fd67db5",
+      "byteMatch": true
+    },
+    {
+      "path": "report-form.css",
+      "source": "design/menu-layouts/report-form.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2513,
+      "sourceSha256": "df8e9dfc5cf75e85b790e6be272b9f08ad24899f81fed456f4e4f372b7a7cab5",
+      "publicSha256": "df8e9dfc5cf75e85b790e6be272b9f08ad24899f81fed456f4e4f372b7a7cab5",
+      "byteMatch": true
+    },
+    {
+      "path": "report-form.js",
+      "source": "design/menu-layouts/report-form.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 6017,
+      "sourceSha256": "406141e200efc4bfd3ec7ce230b458d134c61f2fb763298edfd1543e18cf01ea",
+      "publicSha256": "406141e200efc4bfd3ec7ce230b458d134c61f2fb763298edfd1543e18cf01ea",
+      "byteMatch": true
+    },
+    {
+      "path": "",
+      "source": "design/menu-layouts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2088,
+      "sourceSha256": "e7aede6384689c281dc84c311efd5ecbf838914fef90b95729cfcaa7b902c3e5",
+      "publicSha256": "e7aede6384689c281dc84c311efd5ecbf838914fef90b95729cfcaa7b902c3e5",
+      "byteMatch": true
+    }
+  ]
+}
