@@ -1,7 +1,7 @@
 {
   "runtimeSourcePin": "c0adaa9fd42097bd5f941003ad440f8a4ddf7a39",
   "productPin": "35797ae9",
-  "readmeSourcePin": "4cd3a70c10546dc44ab568da9a5ead24d7b23696",
+  "readmeSourcePin": "3150c09962ca65e56b045bc4f6b0adacfbc1377d",
   "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
   "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
   "checkedAt": "2026-12-04T08:28:59.813616+00:00",
@@ -9,7 +9,18 @@
   "uploadedObjects": 57,
   "curatedShots": 40,
   "captureBuilds": "38DVFQ+2correctedBXU134; NOT40BXU",
-  "qaBoundary": "FullDefault1531passed/32FAILED; ownerStats27/0+DiscoveryIssueSave743/0 attributed only; publisherHTTPbytes not public native/golden acceptance",
+  "qaBoundary": "Owner813 final actual publicHome617/0 including25states/40decoded gallery images and nine inspected collector images after cleanup/C4release04:41:27; publisher did docs/HTTP only. HistoricalFullDefault1531/32FAILED, approvedStats27/0+Discovery743/0 and DVFQ1422/0 remain distinct. No headset/golden/tracking/backend claim.",
+  "finalReadmePublication": {
+    "checkedAt": "2026-12-04T09:57:34.579Z",
+    "sourcePin": "3150c09962ca65e56b045bc4f6b0adacfbc1377d",
+    "previousReadmeSourcePin": "4cd3a70c10546dc44ab568da9a5ead24d7b23696",
+    "previousReadmeSha256": "c05238b8ae38f41427da6632b7119baddab4157d8ca96ab9472a1a34fcd3c2e7",
+    "onlyUploadedObject": "review/home-v2/README.md",
+    "invalidation": "I5KZVTUU61JQX7QMUVOA2SNPA1",
+    "invalidationStatus": "Completed",
+    "unchanged": "57-object count; runtime/index/JS/gallery/40JPEGs/requiredPNG/oldpins/production/API/IAM",
+    "publisherBrowserRerun": false
+  },
   "requiredIconRepair": {
     "checkedAt": "2026-12-04T09:19:26.141Z",
     "beforePublicStatus": 403,
@@ -55,12 +66,13 @@
     },
     {
       "path": "README.md",
+      "checkedAt": "2026-12-04T09:57:34.579Z",
       "status": 200,
       "mime": "text/plain; charset=utf-8",
       "cacheControl": "no-cache",
-      "bytes": 40136,
-      "candidateSha256": "c05238b8ae38f41427da6632b7119baddab4157d8ca96ab9472a1a34fcd3c2e7",
-      "publicSha256": "c05238b8ae38f41427da6632b7119baddab4157d8ca96ab9472a1a34fcd3c2e7",
+      "bytes": 41071,
+      "candidateSha256": "820dbf49106d0a135ab00a98e19641b3bcccbf334c63225335c8113c884d79a4",
+      "publicSha256": "820dbf49106d0a135ab00a98e19641b3bcccbf334c63225335c8113c884d79a4",
       "byteMatch": true
     },
     {

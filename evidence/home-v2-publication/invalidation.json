@@ -17,5 +17,12 @@
         "Paths": ["/review/home-v2/assets/beatsaver-D52GFjGn.png"],
         "publicCheckedAt": "2026-12-04T09:19:26.141Z",
         "onlyUploadedObject": "review/home-v2/assets/beatsaver-D52GFjGn.png"
+    },
+    "finalReadmePublication": {
+        "Id": "I5KZVTUU61JQX7QMUVOA2SNPA1",
+        "Status": "Completed",
+        "Paths": ["/review/home-v2/README.md"],
+        "publicCheckedAt": "2026-12-04T09:57:34.579Z",
+        "onlyUploadedObject": "review/home-v2/README.md"
     }
 }

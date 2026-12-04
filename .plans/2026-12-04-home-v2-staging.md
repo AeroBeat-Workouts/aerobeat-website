@@ -1,5 +1,11 @@
 # Home v2 curated review publication
 
+## Final documentation-only publication — December4,04:57 ET
+
+Owner813 reports final actual public Home617/0, all25states/40gallery images decoded and nine fresh collector images individually inspected after cleanup/C4 release04:41:27. No new publisher browser/CPU/test/rebuild was performed. This remains design-only functional evidence, not headset/golden/tracking/backend acceptance. Historical full Default1531/32 remains FAILED; approved27/0 and743/0 reruns and DVFQ1422/0 remain separately attributed.
+
+Published ONLY README.md from frozen3150c09962ca65e56b045bc4f6b0adacfbc1377d. Actual HTTP200/text-plain UTF8/no-cache,41071bytes, SHA256820dbf49106d0a135ab00a98e19641b3bcccbf334c63225335c8113c884d79a4. Exact README-only invalidation I5KZVTUU61JQX7QMUVOA2SNPA1 completed. Existing inventory remains57 objects with only its README row replaced. Runtime/index/JS/gallery/40JPEGs/requiredPNG/oldpins/production/API/IAM were not changed. Existing evidence files record the final doc row and completed one-path invalidation. All public native/source QA claims are the owner's, not publisher reruns.
+
 ## Missing emitted icon repair — December4,04:17 ET
 
 Exact failure: the required assets/beatsaver-D52GFjGn.png returns public403/application-XML; authenticated S3 HeadObject confirms404. Expected: the frozen product's1721-byte PNG must return200/image-png/no-cache with SHA25672f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d.
