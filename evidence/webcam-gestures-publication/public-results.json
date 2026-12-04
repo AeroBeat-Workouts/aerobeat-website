@@ -1,0 +1,40 @@
+{
+  "sourcePin": "ebd071dbf6cd741d6505170c536ba7a2ca6e3a8b",
+  "checkpointCommit": "80a0c5339eb15fe9987d5b826325fa6424cb2f65",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/webcam-gestures/",
+  "checkedAt": "2026-12-04T10:51:24.395027+00:00",
+  "publicationBead": "aerobeat-web-assembly-oz5oa",
+  "boundary": "STATIC REVIEW ONLY: NOT IMPLEMENTED/newonehandPROPOSAL preserved; no gesture implementation/golden/browser rendering claim",
+  "assets": [
+    {
+      "path": "",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 443,
+      "sourceSha256": "663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418",
+      "publicSha256": "663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418",
+      "byteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 443,
+      "sourceSha256": "663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418",
+      "publicSha256": "663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418",
+      "byteMatch": true
+    },
+    {
+      "path": "webcam-menu-reach-merge.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 11577,
+      "sourceSha256": "1a3033fa8da18179adf2353a9178ab2744f50764385e01abdb5bcc73bb2460b8",
+      "publicSha256": "1a3033fa8da18179adf2353a9178ab2744f50764385e01abdb5bcc73bb2460b8",
+      "byteMatch": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+    "Id": "IER8TRN8BGMP9R39SMQ08WADWA",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T10:51:02.049000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/webcam-gestures/*"
+            ]
+        },
+        "CallerReference": "cli-1796381461-867957"
+    }
+}

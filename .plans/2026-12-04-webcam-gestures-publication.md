@@ -1,10 +1,10 @@
 # Webcam gestures static review publication
 
-Status: executing explicit C4/Derrick folder-only PUBLIC GO05:47 Eastern December4. Central assembly oz5oa claimed before work/AWS. Source and website README/status read; foreign work preserved.
+Status: published and actual public HTTP bytes checked05:51 Eastern under explicit C4/Derrick folder-only GO05:47. Central assembly oz5oa claimed before work/AWS, now closed with static HTTP-only boundary. Source and website README/status read; foreign work preserved. Early-ready URL/results sent before final evidence commit.
 
 Source SVG frozen exactly from Integration ebd071dbf6cd741d6505170c536ba7a2ca6e3a8b, .plans/mockups/webcam-menu-reach-merge.svg. Durable website files ONLY review/webcam-gestures/index.html (minimal UTF8/viewport/margin0/full-width-image wrapper, noJS) and exact webcam-menu-reach-merge.svg. SVG parsed well-formed with standard XML library; references self-contained/internal, no scripts/foreignObject. NOT IMPLEMENTED/new one-hand PROPOSAL labels unchanged. No rendering/browser acceptance claimed.
 
-Checkpoint commit wrapper+source+this plan BEFORE AWS. Then upload ONLY two files to existing aerobeat-site-843645575621/review/webcam-gestures/ with text/html; charset=utf-8 and image/svg+xml, both no-cache, existing CLI/profile aerobeat/us-east-1. Invalidate ONLY /review/webcam-gestures/* on E3OZ36G08CUEF8 and wait Completed. Verify directory/index/SVG200/exact bytes/MIME/no-cache; send early URL before final evidence commit.
+Checkpoint80a0c5339eb15fe9987d5b826325fa6424cb2f65 committed wrapper+source+this plan BEFORE AWS. Uploaded ONLY two files to existing aerobeat-site-843645575621/review/webcam-gestures/ with text/html; charset=utf-8 and image/svg+xml, both no-cache, existing CLI/profile aerobeat/us-east-1. Invalidation IER8TRN8BGMP9R39SMQ08WADWA ONLY /review/webcam-gestures/* on E3OZ36G08CUEF8 Completed via waiter0/read-back. Actual directory/index/SVG200/exact bytes/MIME/no-cache. Public URL https://www.aerobeat-workouts.com/review/webcam-gestures/ sent early before final evidence commit. Safe results in evidence/webcam-gestures-publication/public-results.json and invalidation.json. Publication job collected, no owned temp created for art; older intentionally retained Home candidate remains unchanged.
 
 Local SHA256: HTML443bytes 663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418; SVG11577bytes 1a3033fa8da18179adf2353a9178ab2744f50764385e01abdb5bcc73bb2460b8.
 
