@@ -1,0 +1,96 @@
+{
+  "sourcePin": "9487a7b5db221c173e9c56dbf33b913fd7c04f74",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/transition-cue/",
+  "checkedAt": "2026-12-04T00:06:42.913Z",
+  "boundary": "STATIC DESIGN MOCKUP only, not gameplay/browser acceptance or design approval",
+  "dependencies": {
+    "runtime": "Self-contained inline CSS/JS/SVG; no relative or external fetch dependencies",
+    "missing": []
+  },
+  "assets": [
+    {
+      "path": "index.html",
+      "source": ".plans/mockups/transition-cue-v1.html",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8142,
+      "sourceSha256": "fb98db299b5d88f2a3988a3bacdbc78ee563393040d0ec14311aba119ed85d93",
+      "publicSha256": "fb98db299b5d88f2a3988a3bacdbc78ee563393040d0ec14311aba119ed85d93",
+      "byteMatch": true
+    },
+    {
+      "path": "",
+      "source": ".plans/mockups/transition-cue-v1.html",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8142,
+      "sourceSha256": "fb98db299b5d88f2a3988a3bacdbc78ee563393040d0ec14311aba119ed85d93",
+      "publicSha256": "fb98db299b5d88f2a3988a3bacdbc78ee563393040d0ec14311aba119ed85d93",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v1-mode.png",
+      "source": ".plans/mockups/captures/transition-cue-v1-mode.png",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/captures/transition-cue-v1-mode.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 349418,
+      "sourceSha256": "5371df8fe0668095c02b5f34a4fb86d5499b681848126a9d769c29f35b9da48d",
+      "publicSha256": "5371df8fe0668095c02b5f34a4fb86d5499b681848126a9d769c29f35b9da48d",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v1-flow.png",
+      "source": ".plans/mockups/captures/transition-cue-v1-flow.png",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/captures/transition-cue-v1-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 349198,
+      "sourceSha256": "f291c2fae2c231d602384fd4032615315c7d2c2f37c88f146683dc2b5589ab5a",
+      "publicSha256": "f291c2fae2c231d602384fd4032615315c7d2c2f37c88f146683dc2b5589ab5a",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v1-stance.png",
+      "source": ".plans/mockups/captures/transition-cue-v1-stance.png",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/captures/transition-cue-v1-stance.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 350868,
+      "sourceSha256": "4b789f1258930349e9e78d8ae2182fde37df4bcc089470ccb02cef23ee201d2d",
+      "publicSha256": "4b789f1258930349e9e78d8ae2182fde37df4bcc089470ccb02cef23ee201d2d",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v1-left.png",
+      "source": ".plans/mockups/captures/transition-cue-v1-left.png",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/captures/transition-cue-v1-left.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 329916,
+      "sourceSha256": "7d3d34b4a8c96ebbf10622892acc23a00d29fb40b62aa9b51ab2abbfb50e9493",
+      "publicSha256": "7d3d34b4a8c96ebbf10622892acc23a00d29fb40b62aa9b51ab2abbfb50e9493",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v1-right.png",
+      "source": ".plans/mockups/captures/transition-cue-v1-right.png",
+      "url": "https://www.aerobeat-workouts.com/review/transition-cue/captures/transition-cue-v1-right.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 332870,
+      "sourceSha256": "aa44b77164bac1ad81f99ff219730674f8141cc7009c2e8fdffe81d47feb4c83",
+      "publicSha256": "aa44b77164bac1ad81f99ff219730674f8141cc7009c2e8fdffe81d47feb4c83",
+      "byteMatch": true
+    }
+  ]
+}
