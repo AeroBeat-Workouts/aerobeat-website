@@ -1,0 +1,16 @@
+{
+    "Id": "I5805GGCU85VWU8O3P5EYYUPH5",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T23:13:03.410000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/knee-strike-models/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796425983-821733"
+    }
+}
