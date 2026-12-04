@@ -1,0 +1,14 @@
+{
+    "Id": "IEJH1EX3WPV2DUF16NKUE4YKTG",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T02:44:32.514000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/home-round5/shots/*"
+            ]
+        },
+        "CallerReference": "cli-1796352272-494516"
+    }
+}
