@@ -1,0 +1,975 @@
+{
+  "productPin": "a1107ed548e56f6c217166227b1f8845f071f563",
+  "archiveSha256": "b4be6143f735ff0c20553f7e3fe19fc551dc75cc0bd198452191782cc71f68bb",
+  "checkpointCommit": "bcdc8180b6b1df84c6bfe582feef4de619b87a7e",
+  "publicationBead": "aerobeat-web-assembly-33pft",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/ghosts-ingame/",
+  "entryUrl": "https://www.aerobeat-workouts.com/review/ghosts/",
+  "entryLabel": "Play in-game ghost review",
+  "oldEntryContentPreserved": true,
+  "noHostedAudio": true,
+  "checkedAt": "2026-12-04T15:43:31.083646+00:00",
+  "boundary": "HTTP proof only; source-owner r214/14 localPASS attributed, no publisherbrowser/golden/runtime/physicalapproval",
+  "assets": [
+    {
+      "path": "review/ghosts-ingame/favicon.ico",
+      "status": 200,
+      "mime": "image/x-icon",
+      "cacheControl": "no-cache",
+      "bytes": 12114,
+      "sourceSha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "publicSha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2281,
+      "sourceSha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "publicSha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/selawksb.woff2",
+      "status": 200,
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "bytes": 14896,
+      "sourceSha256": "83767c05ef6b99e054a20e85ed538223c3d3147fd3bea8c372ca9c46764d8c5b",
+      "publicSha256": "83767c05ef6b99e054a20e85ed538223c3d3147fd3bea8c372ca9c46764d8c5b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/selawkb.woff2",
+      "status": 200,
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "bytes": 14424,
+      "sourceSha256": "e8e9896309b2b003e2eefca4c51f82d2d3fb693a440cb969dd0650f0d5070012",
+      "publicSha256": "e8e9896309b2b003e2eefca4c51f82d2d3fb693a440cb969dd0650f0d5070012",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/aqua-sans-regular.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 133600,
+      "sourceSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "publicSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/aqua-sans-bold.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 135204,
+      "sourceSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "publicSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/SELAWIK-OFL.txt",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 4509,
+      "sourceSha256": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c",
+      "publicSha256": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/GUST-FONT-LICENSE.txt",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1417,
+      "sourceSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "publicSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/fonts/selawk.woff2",
+      "status": 200,
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "bytes": 14632,
+      "sourceSha256": "0f11afe1e85c8fd5d35d33e0142bd140e460a48cf3b42317d0c34e40c2b7118b",
+      "publicSha256": "0f11afe1e85c8fd5d35d33e0142bd140e460a48cf3b42317d0c34e40c2b7118b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/theme-previews/frutiger-aero.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 158774,
+      "sourceSha256": "41106d28caa3b7e4c8f5c669ef217bafb7409416e737c5aced461f7bdc0db8fd",
+      "publicSha256": "41106d28caa3b7e4c8f5c669ef217bafb7409416e737c5aced461f7bdc0db8fd",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/theme-previews/frutiger-aqua.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 59330,
+      "sourceSha256": "47e1db3aea07d834be8bf25481dee059249dddb3a068abac35fbe293925a1c07",
+      "publicSha256": "47e1db3aea07d834be8bf25481dee059249dddb3a068abac35fbe293925a1c07",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/ffmpeg-core-CI9Irx9p.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 111804,
+      "sourceSha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3",
+      "publicSha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/src-YbUVaQxI.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1078,
+      "sourceSha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "publicSha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/src-BtgxfThV.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 808166,
+      "sourceSha256": "c813b8752f7f5be59fdfef4157d6eff23fbac1cb8e4bdc7461f83a777d1e3f87",
+      "publicSha256": "c813b8752f7f5be59fdfef4157d6eff23fbac1cb8e4bdc7461f83a777d1e3f87",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/validator-DKeLmAgO.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 69393,
+      "sourceSha256": "d65b4f44f5c3683d4dab2ebdabc1d94a1277209a160f305d043b72fb7aa8a72d",
+      "publicSha256": "d65b4f44f5c3683d4dab2ebdabc1d94a1277209a160f305d043b72fb7aa8a72d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/ghost-playback-DitKUVA9.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 53478,
+      "sourceSha256": "c2ee79bb32a2eecc1d7230811c1c2c5270dd1fc466eeb8b83f23f618b0cf74ff",
+      "publicSha256": "c2ee79bb32a2eecc1d7230811c1c2c5270dd1fc466eeb8b83f23f618b0cf74ff",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/app-0BsgQ3BE.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 361938,
+      "sourceSha256": "a69d5b390d2b70fdc72a76e941effcd94b8b39b0f1624b5484e5b2a70d9d8b18",
+      "publicSha256": "a69d5b390d2b70fdc72a76e941effcd94b8b39b0f1624b5484e5b2a70d9d8b18",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe-worker-YE-0n1i5.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 24303,
+      "sourceSha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+      "publicSha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/preload-helper-HclGiUj8.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1211,
+      "sourceSha256": "bba5840eec0028b00854bcd58fba80694d02d41e98417656424c05b26db7120c",
+      "publicSha256": "bba5840eec0028b00854bcd58fba80694d02d41e98417656424c05b26db7120c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/ffmpeg-core-XDDQuDJl.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 86,
+      "sourceSha256": "f608574d3f940694d5834afb5584b99bec5b93f6cc907c09b1087189970abd3d",
+      "publicSha256": "f608574d3f940694d5834afb5584b99bec5b93f6cc907c09b1087189970abd3d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/vorbis-encoder-Cs_lOC7l.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1234,
+      "sourceSha256": "cc0582252e372737f0705a07edf19f296347eca627b92772c536f155f92feafb",
+      "publicSha256": "cc0582252e372737f0705a07edf19f296347eca627b92772c536f155f92feafb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/production-cv-profile-DRgePr0h.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 21140,
+      "sourceSha256": "8be80f88607bac28bd92d7b14e8e0859d2922ae5ce80b85a5598ba0c4b9383a7",
+      "publicSha256": "8be80f88607bac28bd92d7b14e8e0859d2922ae5ce80b85a5598ba0c4b9383a7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/b2b-shadowboxr-DYTuMwJN.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 739363,
+      "sourceSha256": "fa7e4906089af43d6be9a4c6e52b74d6cb01cadc31afdfea6acc290494da369b",
+      "publicSha256": "fa7e4906089af43d6be9a4c6e52b74d6cb01cadc31afdfea6acc290494da369b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/index-BgFYzkdC.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 3653,
+      "sourceSha256": "a836128354704f67fc9c8ee80c9444ae7c20359002d0fd40a17fc7f5cb90f12b",
+      "publicSha256": "a836128354704f67fc9c8ee80c9444ae7c20359002d0fd40a17fc7f5cb90f12b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/research-tAOVD7UF.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2193,
+      "sourceSha256": "cfb17628496fbe776bd908edefefaf645a9169e2ce8b2eca5fca06f08ff17cce",
+      "publicSha256": "cfb17628496fbe776bd908edefefaf645a9169e2ce8b2eca5fca06f08ff17cce",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/preview.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 130,
+      "sourceSha256": "809b5f27f399b7b92b7811f77212b6d820036af5d1f20a3a2983819719291a81",
+      "publicSha256": "809b5f27f399b7b92b7811f77212b6d820036af5d1f20a3a2983819719291a81",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/ffmpeg-core-CgUfceKH.wasm",
+      "status": 200,
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "bytes": 32232419,
+      "sourceSha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7",
+      "publicSha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/src-D0WjKCna.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 11245,
+      "sourceSha256": "228e67090f80aec89bbb1d2b4f453755a34d0cd84623a30b98e09f7fa9b10062",
+      "publicSha256": "228e67090f80aec89bbb1d2b4f453755a34d0cd84623a30b98e09f7fa9b10062",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/conversion-worker-CyoO4N3L.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 90453,
+      "sourceSha256": "380169f99b15ecce67e444ef0805d52b727c0e0686442c84ffe6a489c721f3a6",
+      "publicSha256": "380169f99b15ecce67e444ef0805d52b727c0e0686442c84ffe6a489c721f3a6",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/package-import-worker-BTEOoSGC.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 78743,
+      "sourceSha256": "fc6d5f010e20d37fef14a16e22dbaaa8e133d525291d8702b177ab371618f994",
+      "publicSha256": "fc6d5f010e20d37fef14a16e22dbaaa8e133d525291d8702b177ab371618f994",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/sky-kloofendal48-upper.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 234395,
+      "sourceSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "publicSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/worker-BzdDEeh7.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2458,
+      "sourceSha256": "67984dc41467a79fffee725d5c2cb1e4b0358b5371db9f105bc6e654011d78fd",
+      "publicSha256": "67984dc41467a79fffee725d5c2cb1e4b0358b5371db9f105bc6e654011d78fd",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/ffmpeg-core-CrdG1xvX.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 88,
+      "sourceSha256": "461260533c69a7ad7f78bd1c299f944be1e45cec03e5ead7d2a226f820a70561",
+      "publicSha256": "461260533c69a7ad7f78bd1c299f944be1e45cec03e5ead7d2a226f820a70561",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/esm-Cf-iXCXK.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 3067,
+      "sourceSha256": "832e58291daff2e3e35c0a6fa0617fa9204268046c88749c6c420af2d94f2770",
+      "publicSha256": "832e58291daff2e3e35c0a6fa0617fa9204268046c88749c6c420af2d94f2770",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/api-content-DKMSEX36.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 26009,
+      "sourceSha256": "d24cd9c627521fc37ffa22ee22d208fdba3cf666618a810855180be9b80266db",
+      "publicSha256": "d24cd9c627521fc37ffa22ee22d208fdba3cf666618a810855180be9b80266db",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/game-setup-coordinator-B_WKH90U.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2732736,
+      "sourceSha256": "ed0af3d1903c32b6997a45daceecb5d7a7b3140451e3a3c90638ddae8c1cb71e",
+      "publicSha256": "ed0af3d1903c32b6997a45daceecb5d7a7b3140451e3a3c90638ddae8c1cb71e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/ghost-review/flow.abxc.gz",
+      "status": 200,
+      "mime": "application/gzip",
+      "cacheControl": "no-cache",
+      "bytes": 108012,
+      "sourceSha256": "9fffa9f6a2108f73c896dc348702b5bcaaa31ab5f381c5af8c16459f672cce80",
+      "publicSha256": "9fffa9f6a2108f73c896dc348702b5bcaaa31ab5f381c5af8c16459f672cce80",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/ghost-review/boxing.abxc.gz",
+      "status": 200,
+      "mime": "application/gzip",
+      "cacheControl": "no-cache",
+      "bytes": 169149,
+      "sourceSha256": "2fae1ead9adf3d973b2bdde06d07c6277a49c3e65dbcd55a0a9f79f5acdc75b2",
+      "publicSha256": "2fae1ead9adf3d973b2bdde06d07c6277a49c3e65dbcd55a0a9f79f5acdc75b2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/sky/frutiger-aero-360-V4d.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1624196,
+      "sourceSha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "publicSha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/train/train.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 125645,
+      "sourceSha256": "886a524d44a54b249f0ded6057185f5640700ed70253d5383e27c847e2d7a06f",
+      "publicSha256": "886a524d44a54b249f0ded6057185f5640700ed70253d5383e27c847e2d7a06f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/pose_landmarker_lite.task",
+      "status": 200,
+      "mime": "application/octet-stream",
+      "cacheControl": "no-cache",
+      "bytes": 5777746,
+      "sourceSha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "publicSha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/vision_bundle.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 155465,
+      "sourceSha256": "98db72469ffb176f5e9f2687be0f70783893aca681f7789c34b872b0a764371a",
+      "publicSha256": "98db72469ffb176f5e9f2687be0f70783893aca681f7789c34b872b0a764371a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/flow-saber/flow-saber-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 6492,
+      "sourceSha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+      "publicSha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/directional-arrow/rounded-outline-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 152916,
+      "sourceSha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+      "publicSha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/boxing-glove/boxing-glove-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 17568,
+      "sourceSha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+      "publicSha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/bomb/urchin-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 8364,
+      "sourceSha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+      "publicSha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/knee-target/hover-shell-strike-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 75152,
+      "sourceSha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+      "publicSha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/guard/outlined-shield-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 93944,
+      "sourceSha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+      "publicSha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/wall/red-glass-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 2316,
+      "sourceSha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+      "publicSha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/sets/default-v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 453,
+      "sourceSha256": "50a9c8cf1a59e23338a08bb6b08f4c879467294ef86e4f4d869a9ca3673b1363",
+      "publicSha256": "50a9c8cf1a59e23338a08bb6b08f4c879467294ef86e4f4d869a9ca3673b1363",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/knee-pad/segmented-lightwrap-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 113352,
+      "sourceSha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+      "publicSha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/athlete-marker/sphere-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 90520,
+      "sourceSha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+      "publicSha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/any-note/outlined-circle-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 142020,
+      "sourceSha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+      "publicSha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/track/blue-glass-v1.glb",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "bytes": 2652,
+      "sourceSha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+      "publicSha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/directional-arrow/rounded-outline-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 3117,
+      "sourceSha256": "c35b4b254600281225eac87a808347d319459568ecc50b16cda7688f4ce3255e",
+      "publicSha256": "c35b4b254600281225eac87a808347d319459568ecc50b16cda7688f4ce3255e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/bomb/urchin-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 1501,
+      "sourceSha256": "e9703e94c383320e6a2cb992f0201287a6943a65d3c1fb9ae0e41b5e83bd345f",
+      "publicSha256": "e9703e94c383320e6a2cb992f0201287a6943a65d3c1fb9ae0e41b5e83bd345f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/knee-target/hover-shell-strike-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 1316,
+      "sourceSha256": "3368943ce9385d7be3127f04f8cfdc98cc4bfa73aed7fbe9ac4d68db711ef1ff",
+      "publicSha256": "3368943ce9385d7be3127f04f8cfdc98cc4bfa73aed7fbe9ac4d68db711ef1ff",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/guard/outlined-shield-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 2669,
+      "sourceSha256": "799a0ff95de86d83805f027104d86f1bdbd234a270f9241e6a2a8e8bff1aa4c0",
+      "publicSha256": "799a0ff95de86d83805f027104d86f1bdbd234a270f9241e6a2a8e8bff1aa4c0",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/wall/red-glass-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 1981,
+      "sourceSha256": "6f439554c2d75c3eb2aa36f6854cb4cb42f6193c528d6984855ddc60b7e945ea",
+      "publicSha256": "6f439554c2d75c3eb2aa36f6854cb4cb42f6193c528d6984855ddc60b7e945ea",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/knee-pad/segmented-lightwrap-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 1366,
+      "sourceSha256": "0724bf7657e41b7c70490974e9d9f3d43c088979912e6a936fc3c83c24dc4549",
+      "publicSha256": "0724bf7657e41b7c70490974e9d9f3d43c088979912e6a936fc3c83c24dc4549",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/athlete-marker/sphere-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 2205,
+      "sourceSha256": "504596f14466f076e60b3db4cf61a1e1755defc03d1f4413c4180e3492ceb128",
+      "publicSha256": "504596f14466f076e60b3db4cf61a1e1755defc03d1f4413c4180e3492ceb128",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/any-note/outlined-circle-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 2344,
+      "sourceSha256": "b863d7d3c2e724c5aac4ae2e57352bf001c8dd0e61df233d603f05dc4f7f049b",
+      "publicSha256": "b863d7d3c2e724c5aac4ae2e57352bf001c8dd0e61df233d603f05dc4f7f049b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/gameplay/0.0.13/manifests/track/blue-glass-v1.v1.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 2010,
+      "sourceSha256": "362063a206df91e4c5b7bbdc0728b3365c4d09c79813a8fdaca95f3eaba4a9ca",
+      "publicSha256": "362063a206df91e4c5b7bbdc0728b3365c4d09c79813a8fdaca95f3eaba4a9ca",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1983883,
+      "sourceSha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+      "publicSha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/iceland-waterfall-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4131,
+      "sourceSha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+      "publicSha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 332,
+      "sourceSha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+      "publicSha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 336,
+      "sourceSha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+      "publicSha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/alpine-river-valley-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4147,
+      "sourceSha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+      "publicSha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 2664010,
+      "sourceSha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+      "publicSha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 333,
+      "sourceSha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+      "publicSha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/luminious-ice-cave-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4869,
+      "sourceSha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+      "publicSha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 2210289,
+      "sourceSha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+      "publicSha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1624217,
+      "sourceSha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+      "publicSha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 325,
+      "sourceSha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+      "publicSha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/igloo-toon-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4074,
+      "sourceSha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+      "publicSha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1974340,
+      "sourceSha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+      "publicSha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 326,
+      "sourceSha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+      "publicSha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-2-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4076,
+      "sourceSha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+      "publicSha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1821243,
+      "sourceSha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+      "publicSha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 338,
+      "sourceSha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+      "publicSha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4187,
+      "sourceSha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+      "publicSha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 2010461,
+      "sourceSha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+      "publicSha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4079,
+      "sourceSha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+      "publicSha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 324,
+      "sourceSha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+      "publicSha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1689089,
+      "sourceSha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+      "publicSha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.config.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 336,
+      "sourceSha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+      "publicSha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 4148,
+      "sourceSha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+      "publicSha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_nosimd_internal.wasm",
+      "status": 200,
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "bytes": 10960242,
+      "sourceSha256": "a28483cd42e74e855bf5ebdb6b40d9b66a5b49e35e95020bc97669e6822a3192",
+      "publicSha256": "a28483cd42e74e855bf5ebdb6b40d9b66a5b49e35e95020bc97669e6822a3192",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_nosimd_internal.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 323180,
+      "sourceSha256": "e81d715a3d42cc3373602eb2f7aff795d164934db680e32496b65dab537f9658",
+      "publicSha256": "e81d715a3d42cc3373602eb2f7aff795d164934db680e32496b65dab537f9658",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_internal.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 323377,
+      "sourceSha256": "e170ee67dd4e16c1a6fcd8840a206687e5a59b22c20e4a902bc445b095454d73",
+      "publicSha256": "e170ee67dd4e16c1a6fcd8840a206687e5a59b22c20e4a902bc445b095454d73",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_module_internal.wasm",
+      "status": 200,
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "bytes": 11756972,
+      "sourceSha256": "2dabd8e23c60984628beb7bb338764c81a08e6837145273f59578684b5d53c1b",
+      "publicSha256": "2dabd8e23c60984628beb7bb338764c81a08e6837145273f59578684b5d53c1b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_internal.wasm",
+      "status": 200,
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "bytes": 11756954,
+      "sourceSha256": "8da277a733926eacd0474b8704b36742d6ec3231c57a860c5b889dff8f1df886",
+      "publicSha256": "8da277a733926eacd0474b8704b36742d6ec3231c57a860c5b889dff8f1df886",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/assets/mediapipe/wasm/vision_wasm_module_internal.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 323415,
+      "sourceSha256": "da8934057f147b622e82cfb4c0dbd85461c598e268588b5a8ba9ca963a8ff82d",
+      "publicSha256": "da8934057f147b622e82cfb4c0dbd85461c598e268588b5a8ba9ca963a8ff82d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5244,
+      "sourceSha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b",
+      "publicSha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-ingame/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2281,
+      "sourceSha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "publicSha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5244,
+      "sourceSha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b",
+      "publicSha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b",
+      "byteMatch": true
+    }
+  ]
+}
