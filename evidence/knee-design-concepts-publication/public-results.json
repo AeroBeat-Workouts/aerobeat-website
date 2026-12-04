@@ -1,0 +1,231 @@
+{
+  "sourcePin": "46884bef552e08cd62737e3a136177692ba43fe7",
+  "publicationBead": "aerobeat-web-assembly-rcwr1",
+  "checkpointCommit": "686814797965031427f826d3aa5d177f272a70e9",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/knee-strike-design/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "checkedAt": "2026-12-04T19:55:13.271050+00:00",
+  "staticArtifactFiles": 14,
+  "old9BytesPreserved": true,
+  "playableAnchorAbsent": true,
+  "lookHoldNotLifted": true,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    }
+  ],
+  "boundary": "2Dconcept candidates only notengine/tracking/scoring/models/video/playable; ownerstaticQA33.112s/PNGs attributed, no publisherbrowser",
+  "assets": [
+    {
+      "path": "review/knee-strike-design/assets/grabber-1.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 2787,
+      "sourceSha256": "e365c53adf08c1cda3b9e9aa6296c25f0379c35f71ca4611ba9e022b136c8bdb",
+      "publicSha256": "e365c53adf08c1cda3b9e9aa6296c25f0379c35f71ca4611ba9e022b136c8bdb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/grabber-2.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 3039,
+      "sourceSha256": "e98917c744393533d5d7c9a950efef1e3241d6db06f19c6959c5d017d8d7ad41",
+      "publicSha256": "e98917c744393533d5d7c9a950efef1e3241d6db06f19c6959c5d017d8d7ad41",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/grabber-3.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 3121,
+      "sourceSha256": "f3d22dd2161ba313b2ffc058f1e29869d3b76079f2520c2e6bf43ce50baeb9ec",
+      "publicSha256": "f3d22dd2161ba313b2ffc058f1e29869d3b76079f2520c2e6bf43ce50baeb9ec",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/scene-vr.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 4012,
+      "sourceSha256": "f0cbea1ec514362648a3e57974c542f5015b18dca667a65cd662dc5b91987bba",
+      "publicSha256": "f0cbea1ec514362648a3e57974c542f5015b18dca667a65cd662dc5b91987bba",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/scene-webcam.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 4458,
+      "sourceSha256": "c3eeba6935cfecdcca33f3e73affcadd1b327fcc5c434373f8a9f70f283e3571",
+      "publicSha256": "c3eeba6935cfecdcca33f3e73affcadd1b327fcc5c434373f8a9f70f283e3571",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/target-1.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 2731,
+      "sourceSha256": "2cb1719021a2b6253d90f77fe75f4f278c8516a4a82f3b3cd8606781fd7cb0c2",
+      "publicSha256": "2cb1719021a2b6253d90f77fe75f4f278c8516a4a82f3b3cd8606781fd7cb0c2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/target-2.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 3551,
+      "sourceSha256": "a636efe1c71c4b846339df80cd0efca9407919ad5c9919cdf7fbf815768efe8b",
+      "publicSha256": "a636efe1c71c4b846339df80cd0efca9407919ad5c9919cdf7fbf815768efe8b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/target-3.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 3621,
+      "sourceSha256": "8e9b21a5352c6853af56c21615430905d4d0f908211361ce6028601d967e0fc7",
+      "publicSha256": "8e9b21a5352c6853af56c21615430905d4d0f908211361ce6028601d967e0fc7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/trail-1.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 1705,
+      "sourceSha256": "65f8c6033c08e64898924030e601f5d66d76697da7c3070e97507a2d572c3272",
+      "publicSha256": "65f8c6033c08e64898924030e601f5d66d76697da7c3070e97507a2d572c3272",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/trail-2.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 2143,
+      "sourceSha256": "9c07fe59c11db881b6e4b471f4568b47994136e80dab7e02d31b75022ae2e69a",
+      "publicSha256": "9c07fe59c11db881b6e4b471f4568b47994136e80dab7e02d31b75022ae2e69a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/assets/trail-3.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "bytes": 1379,
+      "sourceSha256": "8f59900942ca6c9dde027218e6d12a715a6fbae2078a30e36b88b9839b1d5662",
+      "publicSha256": "8f59900942ca6c9dde027218e6d12a715a6fbae2078a30e36b88b9839b1d5662",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 7588,
+      "sourceSha256": "e66021b883c216a0937e4cb76f491dc39f1738354df298086aca0f4545106aae",
+      "publicSha256": "e66021b883c216a0937e4cb76f491dc39f1738354df298086aca0f4545106aae",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/review.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1942,
+      "sourceSha256": "ed9b9d80059dfe87e195519d779c68569fdfb2f2d1522accc2496a904e9a680d",
+      "publicSha256": "ed9b9d80059dfe87e195519d779c68569fdfb2f2d1522accc2496a904e9a680d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/knee-strike-design/style.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5145,
+      "sourceSha256": "3e97d384de0b260b677f76dd813ab7530918342bee6074369ca7830a8b5b3683",
+      "publicSha256": "3e97d384de0b260b677f76dd813ab7530918342bee6074369ca7830a8b5b3683",
+      "byteMatch": true
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1714,
+      "sourceSha256": "cb0c28a2486804ae872a7d384ef4174df38429a58a9a75cc43cb19bf96637168",
+      "publicSha256": "cb0c28a2486804ae872a7d384ef4174df38429a58a9a75cc43cb19bf96637168",
+      "byteMatch": true,
+      "playableAnchorAbsent": true,
+      "old9BytesPreserved": true,
+      "cardCount": 10
+    },
+    {
+      "path": "review/knee-strike-design/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 7588,
+      "sourceSha256": "e66021b883c216a0937e4cb76f491dc39f1738354df298086aca0f4545106aae",
+      "publicSha256": "e66021b883c216a0937e4cb76f491dc39f1738354df298086aca0f4545106aae",
+      "byteMatch": true
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1714,
+      "sourceSha256": "cb0c28a2486804ae872a7d384ef4174df38429a58a9a75cc43cb19bf96637168",
+      "publicSha256": "cb0c28a2486804ae872a7d384ef4174df38429a58a9a75cc43cb19bf96637168",
+      "byteMatch": true,
+      "playableAnchorAbsent": true,
+      "old9BytesPreserved": true,
+      "cardCount": 10
+    }
+  ]
+}

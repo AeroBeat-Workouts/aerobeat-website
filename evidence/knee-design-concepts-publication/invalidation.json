@@ -1,0 +1,16 @@
+{
+    "Id": "I2M87F63NX7YYXB8NC83UYJ8MM",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T19:54:47.223000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/index.html",
+                "/review/knee-strike-design/*",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796414086-276000"
+    }
+}
