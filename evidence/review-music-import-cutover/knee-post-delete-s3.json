@@ -1,0 +1,459 @@
+{
+  "deletedKey": "review/knee-strike/knee-playable.aeropkg",
+  "targetAbsent": true,
+  "head": "404 Not Found",
+  "remainingObjects": [
+    {
+      "Key": "review/knee-strike/assets/conversion-worker-BaI5O3pL.js",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"e1e4745a4b370e225ae6eae7842ed4f6\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 90894,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"0e659fe9d28404344356cce333f8911c\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 336,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"296fe364f48f2b5d84bc229dae35483c\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 2664010,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/alpine-river-valley-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"f88dba81602ff069810139592b2e575d\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4147,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"d01490a61c4b3fda432a20686002c723\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 336,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"e97203bc8129c7ccddb11bfd45f7460e\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1689089,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"682dcec70f73dfbf93ff0cf78c304cb8\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4148,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:50+00:00",
+      "ETag": "\"87301dc48dcac52935bdd28ed398f58e\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 332,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"d2aff190e896167ddbae2612b6aad07f\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1983883,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/iceland-waterfall-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"9238976d331e7a7724a42222a67cb39d\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4131,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"b0fd26ec5208b5b988f1eee33bdb6316\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 325,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"8aafc29e2c2dde62cc104144413927a2\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1624217,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/igloo-toon-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"194a6d1a3a1cdef843715ff0c3e4e2df\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4074,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:51+00:00",
+      "ETag": "\"72a141dfcdf8d7282fb1a97348d87793\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 333,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:54+00:00",
+      "ETag": "\"e9e2d8e6bfc2a722a415e181c4077f92\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 2210289,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/luminious-ice-cave-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:54+00:00",
+      "ETag": "\"1506a4eb7791aadbb7c39abca0ebd839\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4869,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-2-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:55+00:00",
+      "ETag": "\"bdb96ad98f1556819064c6c97a7293ee\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4076,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:57+00:00",
+      "ETag": "\"f0c7998a321d2d1267e6f59216aa948b\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 326,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"dcaed9e6cc8554543c6abc66913bbbd4\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1974340,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:54+00:00",
+      "ETag": "\"5cf38b32ab878fd4cb75495c132a5e4c\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4079,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"05d26c3db413cd9ddb0395bc2cb74e12\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 324,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"b177b28f92cd168c56498998b9c79ac0\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 2010461,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/manifest.json",
+      "LastModified": "2026-12-04T17:53:56+00:00",
+      "ETag": "\"558f752dfa30975e2fade3e663dad3ac\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 4187,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.config.json",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"bd22079e780b1fd7406d39efe1e2b02d\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 338,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.jpg",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"9e6d4f26fe43eb522a8228fbe950854d\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1821243,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/any-note/outlined-circle-v1.glb",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"3e5ab218ee6e0e8d31249a8cde03e54c\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 142020,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/athlete-marker/sphere-v1.glb",
+      "LastModified": "2026-12-04T17:53:57+00:00",
+      "ETag": "\"f15a0f5ff68bb672d1da8350d5b59b02\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 90520,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/bomb/urchin-v1.glb",
+      "LastModified": "2026-12-04T17:53:58+00:00",
+      "ETag": "\"155436a2f495cf2c5f5b98f94379ac41\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 8364,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/boxing-glove/boxing-glove-v1.glb",
+      "LastModified": "2026-12-04T17:53:58+00:00",
+      "ETag": "\"78543c861f0d49e385ff95bec197b5d4\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 17568,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/directional-arrow/rounded-outline-v1.glb",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"a6ae7e5970a40ab43ff2e3e6379a8473\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 152916,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/flow-saber/flow-saber-v1.glb",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"b0089c9783cdc75ecdb2ec0882ce9279\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 6492,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/guard/outlined-shield-v1.glb",
+      "LastModified": "2026-12-04T17:53:59+00:00",
+      "ETag": "\"e7c6ecd7f424916df0a8f56de9f7513d\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 93944,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/knee-pad/segmented-lightwrap-v1.glb",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"952f67cef8c017dc85b34ef08670a525\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 113352,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/knee-target/hover-shell-strike-v1.glb",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"c27b6858e1b7f1598e352de00abc97a0\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 75152,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/track/blue-glass-v1.glb",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"e4416104b15fa2b9588da321943edb5b\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 2652,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/gameplay/0.0.13/wall/red-glass-v1.glb",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"29534cef47efe72e3890a5ec0e6e21e9\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 2316,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/index-D3G9xnbn.js",
+      "LastModified": "2026-12-04T17:54:00+00:00",
+      "ETag": "\"b9555c05f59058d618f39cd3e523cea8\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 3703928,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/index-YbUVaQxI.css",
+      "LastModified": "2026-12-04T17:54:01+00:00",
+      "ETag": "\"daeee8c7d9704e9bd5a3e14b7f96de68\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 1078,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/assets/mediapipe-worker-YE-0n1i5.js",
+      "LastModified": "2026-12-04T17:54:01+00:00",
+      "ETag": "\"869ac051ad6ca3957145a57044b60855\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 24303,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/favicon.ico",
+      "LastModified": "2026-12-04T17:54:01+00:00",
+      "ETag": "\"7ae4ee35e67cd1bd9756baef8f092ce4\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 12114,
+      "StorageClass": "STANDARD"
+    },
+    {
+      "Key": "review/knee-strike/index.html",
+      "LastModified": "2026-12-04T17:54:01+00:00",
+      "ETag": "\"226bb6c5886d115b2639dcffad6f0676\"",
+      "ChecksumAlgorithm": [
+        "CRC64NVME"
+      ],
+      "ChecksumType": "FULL_OBJECT",
+      "Size": 472,
+      "StorageClass": "STANDARD"
+    }
+  ],
+  "note": "Initial single delete-object succeeded with empty stdout; JSON decoder failed afterwards. No second deletion performed."
+}

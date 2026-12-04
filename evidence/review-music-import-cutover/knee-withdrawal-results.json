@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-04T23:08:08.297038+00:00",
+  "publicationBead": "aerobeat-web-assembly-g8kd2",
+  "deletedKey": "review/knee-strike/knee-playable.aeropkg",
+  "onlyOneCurrentObjectDeleteIssued": true,
+  "noVersionDeletionOrBackup": true,
+  "noPrivateOrSourceDeletion": true,
+  "s3Absent": true,
+  "s3Head": "404 Not Found",
+  "remainingKneeFiles": 41,
+  "remainingKneeSHAProof": "knee-preserved-files.json",
+  "s3Proof": "knee-post-delete-s3.json",
+  "http": [
+    {
+      "url": "https://www.aerobeat-workouts.com/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "mime": "application/xml",
+      "bytes": 111,
+      "bodySha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "oldBinaryNotServed": true,
+      "aeroPackageMagicPresent": false
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/knee-strike/knee-playable.aeropkg?withdrawal-check=20261204",
+      "status": 403,
+      "mime": "application/xml",
+      "bytes": 111,
+      "bodySha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "oldBinaryNotServed": true,
+      "aeroPackageMagicPresent": false
+    }
+  ],
+  "invalidationId": "ICAE9U07B6NH7S4B6FHPXMIG2M",
+  "invalidationStatus": "Completed",
+  "invalidationPaths": [
+    "/review/knee-strike/knee-playable.aeropkg?*",
+    "/review/knee-strike/knee-playable.aeropkg"
+  ],
+  "rootIndex14Unchanged": true,
+  "transitionBinaryAndLinksUnchanged": true,
+  "task2": {
+    "status": "PENDING / NOT EXECUTED",
+    "bead": "aerobeat-web-assembly-fearc",
+    "owner": "71buildQA / parentdeadlineandnextdispatch",
+    "deadline": "2026-12-04T22:00:00-05:00",
+    "fallback": "If importonly not LIVE, parentdispatch withdraw old transition binary and exactPlaylinks; no action here before Ready/fallbackdispatch"
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "Id": "ICAE9U07B6NH7S4B6FHPXMIG2M",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T23:07:10.357000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 2,
+            "Items": [
+                "/review/knee-strike/knee-playable.aeropkg?*",
+                "/review/knee-strike/knee-playable.aeropkg"
+            ]
+        },
+        "CallerReference": "cli-1796425630-215294"
+    }
+}

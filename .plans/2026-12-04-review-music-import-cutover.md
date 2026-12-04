@@ -1,6 +1,8 @@
 # Review music: single knee-binary withdrawal and pending import cutover
 
-Status: ACTIVE. Task1 executing; Task2 PENDING owner71/parent dispatch. Explicit C4 18:00 GO December4. Website README/status read; existing review/legal-policy-publication-1610348 reused, foreign/private work preserved.
+Status: ACTIVE. Task1 COMPLETED18:08; Task2 still PENDING owner71/parent dispatch, NOT EXECUTED. Explicit C4 18:00 GO December4.
+
+Task1 actual result: only one current public S3 object deleted, exact key below. PreAWScheckpoint5c24a5a. S3prefixlist now41remainingkeys/target absent and head404. OldURL + queryvariant HTTP403/applicationXML/111B, noAEROPKG. All41remainingkneeobjects HTTP200/SHA match original committed publication evidence; entry/JS/CSS/assets retained. Root/index14/currenttransitionentry/binary/Cue/rootlinks unchanged against pinned published source. CF ICAE9U07B6NH7S4B6FHPXMIG2M on E3OZ36G08CUEF8 Completed ONLY exactbinarypath + samepath?* queryvariant. EARLYactualwithdrawal receipt sent BEFOREproofcommit. Own g8kd2 now CLOSED; fearc remains OPEN/unclaimed. Safeproof in evidence/review-music-import-cutover/: knee-withdrawal-results.json, knee-invalidation.json, knee-post-delete-s3.json, knee-preserved-files.json. Single delete-object succeeded with empty stdout; response JSON decoder then failed before in-memory prechecks were saved. Recovery confirmed absence and retained-key/SHA baselines, without repeating deletion or inventing lost before-metadata rows. No private/source/version deletion, backups or otherpublic writes. All owned jobs collected; no newextraction. Parent next: await71ready or dispatch22:00ET fallback; no agent timer/selfsleep/execution now. Website README/status read; existing review/legal-policy-publication-1610348 reused, foreign/private work preserved.
 
 ## Task1 — remove one public knee object now
 
