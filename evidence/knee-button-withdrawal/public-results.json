@@ -1,0 +1,79 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/",
+  "publicationBead": "aerobeat-web-assembly-yxzcj",
+  "checkpointCommit": "0c93e8e4b9e4781df042b3ad185300db593fc45f",
+  "checkedAt": "2026-12-04T19:16:41.170863+00:00",
+  "reason": "Derrick expects design rendersFIRST; playableNOTready; no newplayable until designlookapproval",
+  "uploadedObjects": 1,
+  "removedExactLine": "<a class=\"card\" href=\"/review/knee-strike/\"><span>Play knee-strike review</span></a>\n",
+  "assets": [
+    {
+      "path": "/review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1613,
+      "sourceSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "publicSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "byteMatch": true,
+      "cardCount": 9,
+      "kneeAnchorAbsent": true,
+      "other9BytesExact": true
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1613,
+      "sourceSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "publicSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "byteMatch": true,
+      "cardCount": 9,
+      "kneeAnchorAbsent": true,
+      "other9BytesExact": true
+    }
+  ],
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    }
+  ],
+  "kneeFilesOrPrefixWritten": false,
+  "rootWritten": false
+}
