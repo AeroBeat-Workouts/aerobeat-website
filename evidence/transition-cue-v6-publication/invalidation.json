@@ -1,0 +1,15 @@
+{
+    "Id": "IAN9Q4YQ34L98SKCS3ELUKDUV2",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T16:48:11.219000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 2,
+            "Items": [
+                "/review/transition-cue/",
+                "/review/transition-cue/index.html"
+            ]
+        },
+        "CallerReference": "cli-1796402888-813698"
+    }
+}
