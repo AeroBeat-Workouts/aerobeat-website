@@ -1,0 +1,419 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/ghosts-model/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "landingUrl": "https://www.aerobeat-workouts.com/review/ghosts/",
+  "archiveSha256": "691c99350267329aefe4010338d4e3f12febbbd719c63a5f20a844933a269693",
+  "sourceCheckpoint": "673e66dcfcdd5696e79b7a147046a7f51acd7492",
+  "publicationBead": "aerobeat-web-assembly-lkhag",
+  "checkpointCommit": "e61fa6f5de5464f56f704fda8a79c6341b2b1e02",
+  "checkedAt": "2026-12-04T21:45:50.204828+00:00",
+  "archiveFiles": 25,
+  "uniquePNGFiles": 18,
+  "imageElements": 20,
+  "canvasOnlyWebMFiles": 5,
+  "safeSummaryJSONFiles": 1,
+  "old11IndexCardsPreserved": true,
+  "themeAdditionPreserved": true,
+  "oldLandingBytesPreserved": true,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1260,
+      "sha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 200,
+      "bytes": 8587471,
+      "sha256": "2c4836659407d1c7e0a90a3117476662d4f631cfe0641dafecefd0ba1b4b7d1a"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1260,
+      "sha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a"
+    }
+  ],
+  "boundary": "Modelreview only; owneractual20imageelements/5videodecodes/browserdesktopmobile attributed, publisherHTTPbytesonly; no humanlookapproval/gameplay/physicalQuest/public-installed acceptance",
+  "assets": [
+    {
+      "path": "review/ghosts-model/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8121,
+      "sourceSha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "publicSha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/before-camera-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 923462,
+      "sourceSha256": "3cd03df4e952576ce213b37479bec4431f55462d234a89c068a6fb986d1aa81b",
+      "publicSha256": "3cd03df4e952576ce213b37479bec4431f55462d234a89c068a6fb986d1aa81b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/before-xr-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 933103,
+      "sourceSha256": "7ee9a3a9440d6c792ebdb909e9168e666d46577877ebb3d7408181e49446ae9a",
+      "publicSha256": "7ee9a3a9440d6c792ebdb909e9168e666d46577877ebb3d7408181e49446ae9a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-boxing-back.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 131723,
+      "sourceSha256": "20e6769d24b702293f6c0897eb531ae850a0619dabfc3834d7751ae529439cbb",
+      "publicSha256": "20e6769d24b702293f6c0897eb531ae850a0619dabfc3834d7751ae529439cbb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-boxing-front.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 133468,
+      "sourceSha256": "4363f5fb407a23083c82e87ce030b43f0c8cbe5727ad2ec6d5562c438d176d00",
+      "publicSha256": "4363f5fb407a23083c82e87ce030b43f0c8cbe5727ad2ec6d5562c438d176d00",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-boxing-orbit.webm",
+      "status": 200,
+      "mime": "video/webm",
+      "cacheControl": "no-cache",
+      "bytes": 1866852,
+      "sourceSha256": "a34e28b732f552b4d7721d83fcb3df61b6eab9800e4bcd7d21c8f7f61c3ab436",
+      "publicSha256": "a34e28b732f552b4d7721d83fcb3df61b6eab9800e4bcd7d21c8f7f61c3ab436",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-boxing-side.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 124528,
+      "sourceSha256": "76e3b9af60a3ebe939f619dd7132eae98c758fef9a42ad9f1a9548ebb8bfc264",
+      "publicSha256": "76e3b9af60a3ebe939f619dd7132eae98c758fef9a42ad9f1a9548ebb8bfc264",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-boxing.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 992953,
+      "sourceSha256": "38f87268f798f08c26d1179c7905828497d618443a212e40c3ace6229275c44e",
+      "publicSha256": "38f87268f798f08c26d1179c7905828497d618443a212e40c3ace6229275c44e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow-back.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 134522,
+      "sourceSha256": "1c75ee6dbc6a47f8e1030a770ad6101a8ad95cda0d785be06152115473941d04",
+      "publicSha256": "1c75ee6dbc6a47f8e1030a770ad6101a8ad95cda0d785be06152115473941d04",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow-front.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 134916,
+      "sourceSha256": "637b172d0d6395eb5ad426e8af16217261f259dfea27ac10321c7424d7b22afa",
+      "publicSha256": "637b172d0d6395eb5ad426e8af16217261f259dfea27ac10321c7424d7b22afa",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow-motion.webm",
+      "status": 200,
+      "mime": "video/webm",
+      "cacheControl": "no-cache",
+      "bytes": 215300,
+      "sourceSha256": "350981ed59e37e66581a7e9e711279de5a081c857731ed0a62eabba962fade86",
+      "publicSha256": "350981ed59e37e66581a7e9e711279de5a081c857731ed0a62eabba962fade86",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow-orbit.webm",
+      "status": 200,
+      "mime": "video/webm",
+      "cacheControl": "no-cache",
+      "bytes": 2404836,
+      "sourceSha256": "d6e2bb7d8c3f2a5775cca717fcdde9ecd647b15202a8c925cb346f582b3ce3e1",
+      "publicSha256": "d6e2bb7d8c3f2a5775cca717fcdde9ecd647b15202a8c925cb346f582b3ce3e1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow-side.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 124813,
+      "sourceSha256": "cfd07a0179544b9153321c97f26369b273702b7e4e68c537b8aab6d7ff726856",
+      "publicSha256": "cfd07a0179544b9153321c97f26369b273702b7e4e68c537b8aab6d7ff726856",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/camera-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 929947,
+      "sourceSha256": "ca9a498c6f5c88dbf6796e0e4e358738f9c5d0ba8dc9d3fe8b1caebe9d65953f",
+      "publicSha256": "ca9a498c6f5c88dbf6796e0e4e358738f9c5d0ba8dc9d3fe8b1caebe9d65953f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/native-four-case.json",
+      "status": 200,
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "bytes": 28480,
+      "sourceSha256": "cbc96fc958c24364067741c20a14d95c44898d339a18dc9514160c270a6dbc70",
+      "publicSha256": "cbc96fc958c24364067741c20a14d95c44898d339a18dc9514160c270a6dbc70",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-boxing-back.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 134324,
+      "sourceSha256": "718ac75fca792dc00b32b330d492d2943830493ba589fb190e70c87875817831",
+      "publicSha256": "718ac75fca792dc00b32b330d492d2943830493ba589fb190e70c87875817831",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-boxing-front.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 134118,
+      "sourceSha256": "23e1a3e6daeacace6b3c7f9d296515e517a0bc0437bf816c205063e357f3b123",
+      "publicSha256": "23e1a3e6daeacace6b3c7f9d296515e517a0bc0437bf816c205063e357f3b123",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-boxing-orbit.webm",
+      "status": 200,
+      "mime": "video/webm",
+      "cacheControl": "no-cache",
+      "bytes": 2358122,
+      "sourceSha256": "f0331fea08d29d47bf5808c552c98b4831475cb6c59a76a790d0e1140eb814e7",
+      "publicSha256": "f0331fea08d29d47bf5808c552c98b4831475cb6c59a76a790d0e1140eb814e7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-boxing-side.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 127510,
+      "sourceSha256": "3d7c7ae1b8c9a11e23a85858d4f4a75e8860299ee71361fcb0ee5de5e3d12482",
+      "publicSha256": "3d7c7ae1b8c9a11e23a85858d4f4a75e8860299ee71361fcb0ee5de5e3d12482",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-boxing.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 849936,
+      "sourceSha256": "45323817bea27900f7902199e3d8851dce3e4b797713713e1761285a3fc70530",
+      "publicSha256": "45323817bea27900f7902199e3d8851dce3e4b797713713e1761285a3fc70530",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-flow-back.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 139146,
+      "sourceSha256": "799e66a93be0dc72a3fbbb7a0b3d97eeea6902a595e96db5521a0033e352592a",
+      "publicSha256": "799e66a93be0dc72a3fbbb7a0b3d97eeea6902a595e96db5521a0033e352592a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-flow-front.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 135157,
+      "sourceSha256": "f4f6a2f72850f5dc7de10dc8306f5470b7394ea05f14b8c7a5ccf0680cd94c3e",
+      "publicSha256": "f4f6a2f72850f5dc7de10dc8306f5470b7394ea05f14b8c7a5ccf0680cd94c3e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-flow-orbit.webm",
+      "status": 200,
+      "mime": "video/webm",
+      "cacheControl": "no-cache",
+      "bytes": 2400048,
+      "sourceSha256": "f31900e5a65b688da1723300e369a72080df925efa29ffe47a9f0db326a63cec",
+      "publicSha256": "f31900e5a65b688da1723300e369a72080df925efa29ffe47a9f0db326a63cec",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-flow-side.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 135542,
+      "sourceSha256": "2396d3c4c78412d9c331aca9d6871f25f663e38d54cdf0c5da5a4293884b2c80",
+      "publicSha256": "2396d3c4c78412d9c331aca9d6871f25f663e38d54cdf0c5da5a4293884b2c80",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-model/proof/xr-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 916311,
+      "sourceSha256": "9492f8581322d4c6977d59729fa1c5f0974eb729b617149c1778795283fd5cc1",
+      "publicSha256": "9492f8581322d4c6977d59729fa1c5f0974eb729b617149c1778795283fd5cc1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5304,
+      "sourceSha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea",
+      "publicSha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea",
+      "byteMatch": true,
+      "oldLandingBytesPreserved": true
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1870,
+      "sourceSha256": "2fd280e9d47d8ad4daacfafae7a79dac9ad13f9b78c24d1f8702aa30a47ee7f5",
+      "publicSha256": "2fd280e9d47d8ad4daacfafae7a79dac9ad13f9b78c24d1f8702aa30a47ee7f5",
+      "byteMatch": true,
+      "old11IndexCardsPreserved": true,
+      "themeAdditionPreserved": true,
+      "kneePlayableAnchorAbsent": true,
+      "cardCount": 12
+    },
+    {
+      "path": "review/ghosts-model/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8121,
+      "sourceSha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "publicSha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5304,
+      "sourceSha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea",
+      "publicSha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea",
+      "byteMatch": true,
+      "oldLandingBytesPreserved": true
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1870,
+      "sourceSha256": "2fd280e9d47d8ad4daacfafae7a79dac9ad13f9b78c24d1f8702aa30a47ee7f5",
+      "publicSha256": "2fd280e9d47d8ad4daacfafae7a79dac9ad13f9b78c24d1f8702aa30a47ee7f5",
+      "byteMatch": true,
+      "old11IndexCardsPreserved": true,
+      "themeAdditionPreserved": true,
+      "kneePlayableAnchorAbsent": true,
+      "cardCount": 12
+    }
+  ]
+}
