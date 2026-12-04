@@ -1,0 +1,237 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/",
+  "publicationBead": "aerobeat-web-assembly-k5o0p",
+  "checkpointCommit": "da479e76c3b4f65731eee9494915ab3549e134f6",
+  "checkedAt": "2026-12-04T17:04:54.715012+00:00",
+  "beforeSha256": "c92b9ca1db87e4eb023350224892fe49383220a44c0aaa404334b520edec545f",
+  "beforeButtons": [
+    {
+      "href": "/review/boxing-comparison/",
+      "label": "Boxing comparison"
+    },
+    {
+      "href": "boxing-height-test/",
+      "label": "Boxing height test \u2014 Infinite \u00b7 Expert \u00b7 VRPinned review chart: BeatSaver 304ea \u00b7 Standard Expert \u00b7 VR Boxing \u00b7 no knees/200ms \u00b7 adaptive off for this test. Prepare \u2192 Play \u2192 relaxed T-pose; no camera needed."
+    },
+    {
+      "href": "theme-demo/aqua-360/index.html",
+      "label": "Frutiger Aqua 360"
+    },
+    {
+      "href": "theme-demo/aero-360/index.html",
+      "label": "Aero 360"
+    },
+    {
+      "href": "theme-demo/index.html",
+      "label": "Theme picker"
+    },
+    {
+      "href": "theme-concepts/aqua-surroundings/index.html",
+      "label": "Aqua surroundings (concepts A\u2013D)Ideas only: what floats around you in the aqua sea. Pick one."
+    },
+    {
+      "href": "theme-concepts/frutiger-aero-panels/index.html",
+      "label": "Frutiger aero panels (concept)Frosted-glass panel menu instead of bubbles. Click a bubble to pop it."
+    },
+    {
+      "href": "components/index.html",
+      "label": "Component galleryEach part alone, flat and VR, by state. Approve one by one."
+    },
+    {
+      "href": "theme-concepts/frutiger-aero-360-v4/index.html",
+      "label": "Frutiger aero 360\u00b0 v4V3r3s5 + smooth cliff; moving monorail prototype (train/)."
+    },
+    {
+      "href": "theme-concepts/frutiger-aero-360-v3/index.html",
+      "label": "Frutiger aero 360\u00b0 v3K6c fixes: bridge, city, cliff, clean sky. Ranked picks."
+    },
+    {
+      "href": "theme-concepts/frutiger-aero-360-v2/index.html",
+      "label": "Frutiger aero 360\u00b0 v2Whole scene in one pass. Ranked picks first. Pick one."
+    },
+    {
+      "href": "vr-visual-test/index.html",
+      "label": "VR Visual TestMusic \u2192 BeatSaver song \u2192 Test \u2192 Enter VR. Controllers are your sabers/gloves."
+    },
+    {
+      "href": "vr-menu-handoff/index.html",
+      "label": "VR menu \u2192 PlayEnter VR in the Frutiger Aqua menu, open a playlist, hold the trigger on Play: the song loads and plays in the same scene and VR session."
+    }
+  ],
+  "afterButtons": [
+    {
+      "label": "Boxing comparison",
+      "href": "/review/boxing-comparison/"
+    },
+    {
+      "label": "Home v2 round 2",
+      "href": "/review/home-v2/?review=home-v2"
+    },
+    {
+      "label": "Home v2 round 2 gallery",
+      "href": "/review/home-v2/gallery.html"
+    },
+    {
+      "label": "Next-release screens",
+      "href": "/review/home-round5/shots/"
+    },
+    {
+      "label": "Transition cue v6",
+      "href": "/review/transition-cue/"
+    },
+    {
+      "label": "Ghosts design",
+      "href": "/review/ghosts/"
+    },
+    {
+      "label": "Play in-game ghost review",
+      "href": "/review/ghosts-ingame/"
+    },
+    {
+      "label": "Webcam gestures",
+      "href": "/review/webcam-gestures/"
+    }
+  ],
+  "outsideGridBytesPreserved": true,
+  "existingNonbuttonFooterPreserved": true,
+  "targetsReadOnly": [
+    {
+      "label": "Boxing comparison",
+      "href": "/review/boxing-comparison/",
+      "status": 200,
+      "sha256": "311ffcf39b06fdf95a8a8d99203774f246ff92e4170d148ce534838c14b7656f"
+    },
+    {
+      "label": "Home v2 round 2",
+      "href": "/review/home-v2/?review=home-v2",
+      "status": 200,
+      "sha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4"
+    },
+    {
+      "label": "Home v2 round 2 gallery",
+      "href": "/review/home-v2/gallery.html",
+      "status": 200,
+      "sha256": "59ff0ada0df00fd247fbd2c3a56e6409432a96aedfa52a65e549e47f1f4a8a00"
+    },
+    {
+      "label": "Next-release screens",
+      "href": "/review/home-round5/shots/",
+      "status": 200,
+      "sha256": "302ae513a582f557043c24d7f3fbf4e219b518dcafe96aef3c095bdccd6b4611"
+    },
+    {
+      "label": "Transition cue v6",
+      "href": "/review/transition-cue/",
+      "status": 200,
+      "sha256": "0f0033ba863c6a5f4ec19998f16fcf04fc1094b8d0abb3d8ef1397ec7bb703c0"
+    },
+    {
+      "label": "Ghosts design",
+      "href": "/review/ghosts/",
+      "status": 200,
+      "sha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b"
+    },
+    {
+      "label": "Play in-game ghost review",
+      "href": "/review/ghosts-ingame/",
+      "status": 200,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "label": "Webcam gestures",
+      "href": "/review/webcam-gestures/",
+      "status": 200,
+      "sha256": "663e1af54a61093c7918580d83aca8475dd70c16abb008c9a005aa7ea55cc418"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1534,
+      "sourceSha256": "c0a0c3b884dd2aa41c5260ca54cd1e3b2dfbc33f5a55f01d90444cc310189580",
+      "publicSha256": "c0a0c3b884dd2aa41c5260ca54cd1e3b2dfbc33f5a55f01d90444cc310189580",
+      "byteMatch": true,
+      "orderedButtons": [
+        {
+          "href": "/review/boxing-comparison/",
+          "label": "Boxing comparison"
+        },
+        {
+          "href": "/review/home-v2/?review=home-v2",
+          "label": "Home v2 round 2"
+        },
+        {
+          "href": "/review/home-v2/gallery.html",
+          "label": "Home v2 round 2 gallery"
+        },
+        {
+          "href": "/review/home-round5/shots/",
+          "label": "Next-release screens"
+        },
+        {
+          "href": "/review/transition-cue/",
+          "label": "Transition cue v6"
+        },
+        {
+          "href": "/review/ghosts/",
+          "label": "Ghosts design"
+        },
+        {
+          "href": "/review/ghosts-ingame/",
+          "label": "Play in-game ghost review"
+        },
+        {
+          "href": "/review/webcam-gestures/",
+          "label": "Webcam gestures"
+        }
+      ]
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1534,
+      "sourceSha256": "c0a0c3b884dd2aa41c5260ca54cd1e3b2dfbc33f5a55f01d90444cc310189580",
+      "publicSha256": "c0a0c3b884dd2aa41c5260ca54cd1e3b2dfbc33f5a55f01d90444cc310189580",
+      "byteMatch": true,
+      "orderedButtons": [
+        {
+          "href": "/review/boxing-comparison/",
+          "label": "Boxing comparison"
+        },
+        {
+          "href": "/review/home-v2/?review=home-v2",
+          "label": "Home v2 round 2"
+        },
+        {
+          "href": "/review/home-v2/gallery.html",
+          "label": "Home v2 round 2 gallery"
+        },
+        {
+          "href": "/review/home-round5/shots/",
+          "label": "Next-release screens"
+        },
+        {
+          "href": "/review/transition-cue/",
+          "label": "Transition cue v6"
+        },
+        {
+          "href": "/review/ghosts/",
+          "label": "Ghosts design"
+        },
+        {
+          "href": "/review/ghosts-ingame/",
+          "label": "Play in-game ghost review"
+        },
+        {
+          "href": "/review/webcam-gestures/",
+          "label": "Webcam gestures"
+        }
+      ]
+    }
+  ]
+}
