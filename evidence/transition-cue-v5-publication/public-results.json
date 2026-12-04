@@ -1,0 +1,29 @@
+{
+  "sourcePin": "d4917a25e265c6712140196c7e1798cdb2b09886",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/transition-cue/",
+  "publicationBead": "aerobeat-web-assembly-2hfct",
+  "checkedAt": "2026-12-04T15:54:01.811610+00:00",
+  "boundary": "HTML-only staticreview; source-ownerjob474 attributed/not474checks; no publicbrowser/golden/runtimeapproval",
+  "assets": [
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 29292,
+      "sourceSha256": "832c9f528017d8bd514d5d00f93a8c08a67305cc7f70f1b5c7a7470f2f1f5044",
+      "publicSha256": "832c9f528017d8bd514d5d00f93a8c08a67305cc7f70f1b5c7a7470f2f1f5044",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/transition-cue/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 29292,
+      "sourceSha256": "832c9f528017d8bd514d5d00f93a8c08a67305cc7f70f1b5c7a7470f2f1f5044",
+      "publicSha256": "832c9f528017d8bd514d5d00f93a8c08a67305cc7f70f1b5c7a7470f2f1f5044",
+      "byteMatch": true
+    }
+  ]
+}
