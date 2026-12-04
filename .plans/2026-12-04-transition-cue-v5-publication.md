@@ -1,0 +1,7 @@
+# Transition cue v5 HTML-only publication
+
+Status: explicit71/C4/Derrick boundedGO, own central2hfct created/claimed beforeAWS. FreezeONLY d4917a25e265c6712140196c7e1798cdb2b09886 .plans/mockups/transition-cue-v5.html from .mixed-direction-plan.29292bytes SHA832c9f528017d8bd514d5d00f93a8c08a67305cc7f70f1b5c7a7470f2f1f5044. Selfcontained/no externalDOMrefs. Source dirtydocs/uncommittedcaptures/validator remain untouched and EXCLUDED.
+
+ONLY existing review/transition-cue/index.html replaced from namedGitarchive, correcttext/html;charset=utf-8/no-cache. No runtimeassets/captures/rawart/v4asset upload/deletes. Checkpointthis exactpin/plan on existing website review/legal-policy-publication-1610348 BEFOREAWS. Existing aerobeat/us-east-1/CLI/sitebucket. InvalidateONLY /review/transition-cue/ and /review/transition-cue/index.html, waitCompleted; actualbothaliases200/exactbytes/MIME/no-cache; EARLYURL/pin/SHA/CF beforeproofcommit. Then safeplan/results/invalidation only committed/pushed/remoteverified; close ownBead/removeownextraction/collectjobs/STOP.
+
+Sourceowner actualjob474Chromium PASS8fixedframes/15theme-statecombos/nativecurve-label/contrast/longlabels/depthjabs-cross/activation/4clocks6008004001000/pause/mobile10cards/errors0 +PNGreview attributed, NOT474checks/publicbrowser/golden/runtime approval. Finalsource labels FLOW/BOXING/TURNLEFT/TURNRIGHT/SWITCHSTANCE are upstream-authorised; publisher makes no UI/art edits. No browser/server/rebuild/IAM/paidgeneration/recordingrole/costrun/otherprefix touches.
