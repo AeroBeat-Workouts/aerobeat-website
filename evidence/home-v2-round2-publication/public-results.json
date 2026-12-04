@@ -1,0 +1,674 @@
+{
+  "sourcePin": "c2c8ef3912c3c3645b790125a1095c8f2f3db662",
+  "publicationBead": "aerobeat-web-assembly-ctvtq",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
+  "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
+  "checkedAt": "2026-12-04T14:55:46.718157+00:00",
+  "uploadedObjects": 64,
+  "sections": 29,
+  "curatedJpegs": 48,
+  "qaBoundary": "Ownerlocalnative4111486/0+48review attributed; NOTpublisher publicnative/golden acceptance",
+  "readme": "Not uploaded: frozen c2c8 README still describes nativepending; no newly pinned coherent README supplied. No doc edits invented.",
+  "assets": [
+    {
+      "path": "",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "publicSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "byteMatch": true
+    },
+    {
+      "path": "?review=home-v2",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "publicSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "byteMatch": true
+    },
+    {
+      "path": "assets/beatsaver-D52GFjGn.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1721,
+      "sourceSha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d",
+      "publicSha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d",
+      "byteMatch": true
+    },
+    {
+      "path": "assets/index-BXFxrb9v.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2663116,
+      "sourceSha256": "802c49560bc561cbdc706aa0ad714dd0fabbd395218b9b60e977c4333b0c6dc3",
+      "publicSha256": "802c49560bc561cbdc706aa0ad714dd0fabbd395218b9b60e977c4333b0c6dc3",
+      "byteMatch": true
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 234395,
+      "sourceSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "publicSha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "byteMatch": true
+    },
+    {
+      "path": "copyright.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2294,
+      "sourceSha256": "415a5e46ffed603936f425b3833bea23d08321cf93ae619418aafbfcf78a8946",
+      "publicSha256": "415a5e46ffed603936f425b3833bea23d08321cf93ae619418aafbfcf78a8946",
+      "byteMatch": true
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1417,
+      "sourceSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "publicSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "byteMatch": true
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 135204,
+      "sourceSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "publicSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "byteMatch": true
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 133600,
+      "sourceSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "publicSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "byteMatch": true
+    },
+    {
+      "path": "gallery.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 3825,
+      "sourceSha256": "59ff0ada0df00fd247fbd2c3a56e6409432a96aedfa52a65e549e47f1f4a8a00",
+      "publicSha256": "59ff0ada0df00fd247fbd2c3a56e6409432a96aedfa52a65e549e47f1f4a8a00",
+      "byteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "publicSha256": "b9e64bd9aaa0ed116e8ae80b391c0132061c0f0249e26896fc5198035edd7de4",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/frutiger-aero.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 35668,
+      "sourceSha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "publicSha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/frutiger-aqua.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 27164,
+      "sourceSha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "publicSha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/new-years.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 22372,
+      "sourceSha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3",
+      "publicSha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3",
+      "byteMatch": true
+    },
+    {
+      "path": "previews/winter-holidays.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 32344,
+      "sourceSha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609",
+      "publicSha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609",
+      "byteMatch": true
+    },
+    {
+      "path": "report-form.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2513,
+      "sourceSha256": "df8e9dfc5cf75e85b790e6be272b9f08ad24899f81fed456f4e4f372b7a7cab5",
+      "publicSha256": "df8e9dfc5cf75e85b790e6be272b9f08ad24899f81fed456f4e4f372b7a7cab5",
+      "byteMatch": true
+    },
+    {
+      "path": "report-form.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 7535,
+      "sourceSha256": "5f2fb0ced1680e43a2a2d95dc206de3c005b0aab910f605b3ceed8e3c0d94a88",
+      "publicSha256": "5f2fb0ced1680e43a2a2d95dc206de3c005b0aab910f605b3ceed8e3c0d94a88",
+      "byteMatch": true
+    },
+    {
+      "path": "report.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2158,
+      "sourceSha256": "e9f8f601174f3944d331d6f10f4f79f6ab47af7c368dc8bc0478e37d0b0b93ae",
+      "publicSha256": "e9f8f601174f3944d331d6f10f4f79f6ab47af7c368dc8bc0478e37d0b0b93ae",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/126-home-v2-guest-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 220411,
+      "sourceSha256": "f70baa6b82188652fc102f3abaac259b71e334bfe2130f8b6aa003475fa60cae",
+      "publicSha256": "f70baa6b82188652fc102f3abaac259b71e334bfe2130f8b6aa003475fa60cae",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/126-home-v2-guest-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140077,
+      "sourceSha256": "93ef593a50d6760087a1177d40a7bc50821230b65af30a66e1c2bb5e50a77628",
+      "publicSha256": "93ef593a50d6760087a1177d40a7bc50821230b65af30a66e1c2bb5e50a77628",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/127-home-v2-free-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 229306,
+      "sourceSha256": "d753ee5893b5a9264d9bd0517da4d8db6b7874b79a458ecbcebd6b233984e151",
+      "publicSha256": "d753ee5893b5a9264d9bd0517da4d8db6b7874b79a458ecbcebd6b233984e151",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/127-home-v2-free-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 141126,
+      "sourceSha256": "46edc69ff9825f2be6be2f7264be4b2fd8d86c9a08080eabba3ec82c44251cc4",
+      "publicSha256": "46edc69ff9825f2be6be2f7264be4b2fd8d86c9a08080eabba3ec82c44251cc4",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/128-home-v2-pro-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 229215,
+      "sourceSha256": "c77a91f9a56502a3c7ed824ffb1848525d254dc02bd7f694d483be1e576e2260",
+      "publicSha256": "c77a91f9a56502a3c7ed824ffb1848525d254dc02bd7f694d483be1e576e2260",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/128-home-v2-pro-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 143162,
+      "sourceSha256": "8870df5e73d9f9c7ff8a94b14e0c932e8e21c01ea1f213404fc2288463a1f923",
+      "publicSha256": "8870df5e73d9f9c7ff8a94b14e0c932e8e21c01ea1f213404fc2288463a1f923",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/129-home-v2-loading-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 182095,
+      "sourceSha256": "e1994f7693e4f5561e3e60da4a1ea0f6c38df289324543496e44065c04aee8bf",
+      "publicSha256": "e1994f7693e4f5561e3e60da4a1ea0f6c38df289324543496e44065c04aee8bf",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/129-home-v2-loading-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 134918,
+      "sourceSha256": "45504699c97ec2f372a3e1b3479d879c9a51e309ec1b025da7011f0a11806ac9",
+      "publicSha256": "45504699c97ec2f372a3e1b3479d879c9a51e309ec1b025da7011f0a11806ac9",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/130-home-v2-empty-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 183871,
+      "sourceSha256": "2d0b7e26fe087fbaad6c28656eb6649b2df4dab7b1bf6bc946917a58d1ed5ff9",
+      "publicSha256": "2d0b7e26fe087fbaad6c28656eb6649b2df4dab7b1bf6bc946917a58d1ed5ff9",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/130-home-v2-empty-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 134458,
+      "sourceSha256": "76cb909e3291d35dbf4028b1968751ea981b96f60804cf1a8d1f3babbfe26a09",
+      "publicSha256": "76cb909e3291d35dbf4028b1968751ea981b96f60804cf1a8d1f3babbfe26a09",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/131-home-v2-error-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 181131,
+      "sourceSha256": "a58ece614196690325a99893d2f785cb268018c288fbf0fc4451a87f02d305ec",
+      "publicSha256": "a58ece614196690325a99893d2f785cb268018c288fbf0fc4451a87f02d305ec",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/131-home-v2-error-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 135667,
+      "sourceSha256": "8d08ee697e27df1114a91e94e51908a88564958481469adecb270e6a3d7259fd",
+      "publicSha256": "8d08ee697e27df1114a91e94e51908a88564958481469adecb270e6a3d7259fd",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/132-home-v2-activity-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 239475,
+      "sourceSha256": "0d1cae70b2c2fed9bb1a947a0c2eab27f5fd5907e49731ad7b6c4715d71c65b4",
+      "publicSha256": "0d1cae70b2c2fed9bb1a947a0c2eab27f5fd5907e49731ad7b6c4715d71c65b4",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/132-home-v2-activity-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 144645,
+      "sourceSha256": "3f12a2645e24c97e1939a30a141a2d3a6f55b6117909b9dd9a41849f16713399",
+      "publicSha256": "3f12a2645e24c97e1939a30a141a2d3a6f55b6117909b9dd9a41849f16713399",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/133-home-v2-friends-offline-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 227226,
+      "sourceSha256": "54bdec2304732ea30d16db4bcd7b5ddee58e5a412aea43b6243c6edfe8452646",
+      "publicSha256": "54bdec2304732ea30d16db4bcd7b5ddee58e5a412aea43b6243c6edfe8452646",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/133-home-v2-friends-offline-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140354,
+      "sourceSha256": "8bf1ec28dbfa70592fcf649aff17d7c96f3c4ac9a72b8daa417aecd78c061817",
+      "publicSha256": "8bf1ec28dbfa70592fcf649aff17d7c96f3c4ac9a72b8daa417aecd78c061817",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/134-home-v2-friends-empty-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 225755,
+      "sourceSha256": "6249c9cf8d6115b1412dc906e58d4f37789fd7c66297e4a17e50aaf16e3436d7",
+      "publicSha256": "6249c9cf8d6115b1412dc906e58d4f37789fd7c66297e4a17e50aaf16e3436d7",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/134-home-v2-friends-empty-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 143341,
+      "sourceSha256": "1e470d595afa8522251a6bf80d55e0b61591aa9c2f6bd5f83c2de82557b0e02a",
+      "publicSha256": "1e470d595afa8522251a6bf80d55e0b61591aa9c2f6bd5f83c2de82557b0e02a",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/135-home-v2-two-rows-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 217583,
+      "sourceSha256": "8c810e6a56517bee5718838063abd73310dc9d82ba3fd818c4f875ca80245bfa",
+      "publicSha256": "8c810e6a56517bee5718838063abd73310dc9d82ba3fd818c4f875ca80245bfa",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/135-home-v2-two-rows-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 143472,
+      "sourceSha256": "1f953e094fc2d99adeaefbee75aa0d9ad75b4f0a9f17e273eb24af6825705f32",
+      "publicSha256": "1f953e094fc2d99adeaefbee75aa0d9ad75b4f0a9f17e273eb24af6825705f32",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/136-home-v2-two-rows-lower-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 217701,
+      "sourceSha256": "c581df41d2436e472ce124016b445be5943305e44a85648f5ecda27c2e7e6ba8",
+      "publicSha256": "c581df41d2436e472ce124016b445be5943305e44a85648f5ecda27c2e7e6ba8",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/136-home-v2-two-rows-lower-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140643,
+      "sourceSha256": "8c4b46a81ea6a96b1c2c9ced8f0eebacd12f1096f2512a9b63fc6171e8cc8c9b",
+      "publicSha256": "8c4b46a81ea6a96b1c2c9ced8f0eebacd12f1096f2512a9b63fc6171e8cc8c9b",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/137-home-v2-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 181808,
+      "sourceSha256": "433d5c2ad4fd2dfe52704cc16beff314f04c5a92c20b9b0a292a288006677f72",
+      "publicSha256": "433d5c2ad4fd2dfe52704cc16beff314f04c5a92c20b9b0a292a288006677f72",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/137-home-v2-settings-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 132282,
+      "sourceSha256": "be406ecd14a51ae65a6e0bf91b82106e7374bc5481468f9971bb753320126bb7",
+      "publicSha256": "be406ecd14a51ae65a6e0bf91b82106e7374bc5481468f9971bb753320126bb7",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/138-home-v2-narrow-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 45815,
+      "sourceSha256": "ab8573d2cd8ffe4788e577b662f8acd13f0c805663f32285290e3bd7b8f524ad",
+      "publicSha256": "ab8573d2cd8ffe4788e577b662f8acd13f0c805663f32285290e3bd7b8f524ad",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/139-home-v2-lobby-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 184904,
+      "sourceSha256": "f95a364743e82ec253637a269b7d6c837e7a8909a34026ba22930d82b994fe6a",
+      "publicSha256": "f95a364743e82ec253637a269b7d6c837e7a8909a34026ba22930d82b994fe6a",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/139-home-v2-lobby-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 132778,
+      "sourceSha256": "6ec3027348322397dc0013a2dbedd15d89152cd613fa4763582de0ec2aeb0975",
+      "publicSha256": "6ec3027348322397dc0013a2dbedd15d89152cd613fa4763582de0ec2aeb0975",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/140-home-v2-weekly-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 247763,
+      "sourceSha256": "3ecc275ab32c26705d5214190d4726a41fc301af652272c9f5ad3ddc4d057c7f",
+      "publicSha256": "3ecc275ab32c26705d5214190d4726a41fc301af652272c9f5ad3ddc4d057c7f",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/140-home-v2-weekly-settings-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 144256,
+      "sourceSha256": "da07e717d6b7ba663ab128e6175f25c91a21948e5fadcb9a2d17d2abb202e66e",
+      "publicSha256": "da07e717d6b7ba663ab128e6175f25c91a21948e5fadcb9a2d17d2abb202e66e",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/141-home-v2-weekly-signup-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 248626,
+      "sourceSha256": "04315ee6d9a8d216f48aa54c2b24541eec09a8cf43e55c540081237454d46511",
+      "publicSha256": "04315ee6d9a8d216f48aa54c2b24541eec09a8cf43e55c540081237454d46511",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/141-home-v2-weekly-signup-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139848,
+      "sourceSha256": "edfc6361095ba3f2be6b4380d34ea0f3ea7d62d49ea6af27bf3559bf802d191d",
+      "publicSha256": "edfc6361095ba3f2be6b4380d34ea0f3ea7d62d49ea6af27bf3559bf802d191d",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/142-home-v2-narrow-pan-0-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 50443,
+      "sourceSha256": "7b38e528a2a6e39fa83ea30919cabb508a59252bfc1beebb46599d1b0c82580d",
+      "publicSha256": "7b38e528a2a6e39fa83ea30919cabb508a59252bfc1beebb46599d1b0c82580d",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/143-home-v2-narrow-pan-1-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 61078,
+      "sourceSha256": "cbbaf9cf83fe377583d3c94a3761f0dd63c1129b348bea038bdd35827061bc0c",
+      "publicSha256": "cbbaf9cf83fe377583d3c94a3761f0dd63c1129b348bea038bdd35827061bc0c",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/144-home-v2-narrow-pan-2-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 43304,
+      "sourceSha256": "2e3ce3add23d4289ecb42d428c083a1f67850c5336be3b2aa9e25f34bee56e84",
+      "publicSha256": "2e3ce3add23d4289ecb42d428c083a1f67850c5336be3b2aa9e25f34bee56e84",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/145-home-v2-narrow-rotate-0-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 45835,
+      "sourceSha256": "0fdebd4bccc8cf627754649e838e2baea1ed3c9a421c553858738b38064479cb",
+      "publicSha256": "0fdebd4bccc8cf627754649e838e2baea1ed3c9a421c553858738b38064479cb",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/146-home-v2-narrow-rotate-1-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 61180,
+      "sourceSha256": "97aef80cf0804ae3f1544b040efca578568a69b86f21c12f414d5c14ecf25d92",
+      "publicSha256": "97aef80cf0804ae3f1544b040efca578568a69b86f21c12f414d5c14ecf25d92",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/147-home-v2-narrow-rotate-2-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 41752,
+      "sourceSha256": "a50d8577deb6e5d13c39eae6be2463e7b2b7a46a4c2f2a6d487eec4245fef247",
+      "publicSha256": "a50d8577deb6e5d13c39eae6be2463e7b2b7a46a4c2f2a6d487eec4245fef247",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/148-home-v2-narrow-tabs-stats-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 59144,
+      "sourceSha256": "d8eeb887324d24c05caab40f241e8327a44047d2dd57128590977476a310d773",
+      "publicSha256": "d8eeb887324d24c05caab40f241e8327a44047d2dd57128590977476a310d773",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/149-home-v2-narrow-tabs-workouts-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 60985,
+      "sourceSha256": "519f9e8bf0ee9f54a231383c558ca6d2941dbb91e6ed2a398c64b960eb750817",
+      "publicSha256": "519f9e8bf0ee9f54a231383c558ca6d2941dbb91e6ed2a398c64b960eb750817",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/150-home-v2-narrow-tabs-community-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 52802,
+      "sourceSha256": "cb88932ea50f0959843ab15965407250a92ef2c2dc82fc1972186043999cabab",
+      "publicSha256": "cb88932ea50f0959843ab15965407250a92ef2c2dc82fc1972186043999cabab",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/151-home-v2-friends-scrolled-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 228311,
+      "sourceSha256": "c6507d6fc2389e0b4ecc481a50cefdb0d27368057eb340bf723be0428eb82d34",
+      "publicSha256": "c6507d6fc2389e0b4ecc481a50cefdb0d27368057eb340bf723be0428eb82d34",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/151-home-v2-friends-scrolled-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139542,
+      "sourceSha256": "39ac874d16087ca3203f5a6622e6ae00d5585267df2bd86dc09271b65549a147",
+      "publicSha256": "39ac874d16087ca3203f5a6622e6ae00d5585267df2bd86dc09271b65549a147",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/152-home-v2-activity-scrolled-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 240735,
+      "sourceSha256": "f6e71061dcb712c21a44c0b0b947376b7647043277b43e472b7382ae83d5e8ad",
+      "publicSha256": "f6e71061dcb712c21a44c0b0b947376b7647043277b43e472b7382ae83d5e8ad",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/152-home-v2-activity-scrolled-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 141427,
+      "sourceSha256": "89d867caa6403d5c24a40a29b8cc94676fd9b2350b52f0efb10ef4f4773e977b",
+      "publicSha256": "89d867caa6403d5c24a40a29b8cc94676fd9b2350b52f0efb10ef4f4773e977b",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/153-home-v2-preview-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 248614,
+      "sourceSha256": "653ab034278234714a1017760fed9631b8da02034b64ce5fc63ee1e1070c29c7",
+      "publicSha256": "653ab034278234714a1017760fed9631b8da02034b64ce5fc63ee1e1070c29c7",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/153-home-v2-preview-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139248,
+      "sourceSha256": "a1870f05fef463daba67ed5e38a7d07f811f6efd69ddbbf7219fe17571bcadd9",
+      "publicSha256": "a1870f05fef463daba67ed5e38a7d07f811f6efd69ddbbf7219fe17571bcadd9",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/154-home-v2-playlist-preview-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 265834,
+      "sourceSha256": "5cc2f960f0da9eccf1e77098183bf8471221f985f9a80625a3956a3ecd031e94",
+      "publicSha256": "5cc2f960f0da9eccf1e77098183bf8471221f985f9a80625a3956a3ecd031e94",
+      "byteMatch": true
+    },
+    {
+      "path": "shots/154-home-v2-playlist-preview-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 142883,
+      "sourceSha256": "01045dc2da5ae9f57c4538b007ca1911fe6856ff32fb75b8e3550ec87687dfd0",
+      "publicSha256": "01045dc2da5ae9f57c4538b007ca1911fe6856ff32fb75b8e3550ec87687dfd0",
+      "byteMatch": true
+    }
+  ]
+}
