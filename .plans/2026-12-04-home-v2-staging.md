@@ -1,6 +1,6 @@
-# Home v2 local staging — PUBLICATION HOLD
+# Home v2 curated review publication
 
-Status: LOCAL STAGING READY ONLY. Bead aerobeat-web-assembly-e5fex owns preparation. Explicit Default-pass GO is REQUIRED LATER before any publication. Default native guarded phase6 is still running; no current Default pass claimed. Source-owner Next1422/0 is attributed DVFQ evidence, not publisher acceptance. Recording AWS/IAM hold independently unchanged.
+Status: executing Home owner813 explicit PUBLIC GO, reconfirmed by C4 at03:19 Eastern December4. Preparation e5fex closed; publication Bead aerobeat-web-assembly-tdx9t claimed BEFORE AWS. Explicit GO accepts focused case proof despite FullDefault1531passed/32FAILED: NOT full green. Source owner reports corrected Stats27/0 and entire existing Discovery/Issue/Save743/0 without errors; publisher does not rerun or certify those public-native checks. All resource claims reported released03:18:53. Recording AWS/IAM/paidcloud hold independently unchanged. Only existing curated candidate+README from frozen4cd3a70c will be uploaded; no rebuild/rearchive of current runtime or source shots.
 
 ## Frozen candidate and future binding
 
@@ -8,7 +8,7 @@ Source menu-layouts c0adaa9fd42097bd5f941003ad440f8a4ddf7a39; product35797ae9 / 
 
 Private local candidate: /home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/.tmp/home-v2-staging-c0adaa9f/
 
-FUTURE ONLY, NOT LIVE/NOT VERIFIED PUBLIC: https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 and https://www.aerobeat-workouts.com/review/home-v2/gallery.html . Frozen gallery links ./?review=home-v2 and sibling ./shots/. Compiled font/sky base is import.meta-relative ../, so binds to this new prefix without rewrite. Explicit /home-v2/ and review=home-v2 route is present, distinct from older /home-round5/ route. No base/source edits.
+PUBLISHED03:29 Eastern December4 after explicit GO: https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 and https://www.aerobeat-workouts.com/review/home-v2/gallery.html . Actual directory/query and all56objects200/exact candidate bytes/correct MIME/no-cache. CF E3OZ36G08CUEF8 invalidation I4NWTJ8ZI7GUY281HIPKXA5M4L ONLY /review/home-v2/* Completed via waiter0/read-back. Early-ready sent to parent before evidence commit. Public native/visual QA remains separately C4/owner-owned, not passed by this publisher. Frozen gallery links ./?review=home-v2 and sibling ./shots/. Compiled font/sky base is import.meta-relative ../, so binds to this new prefix without rewrite. Explicit /home-v2/ and review=home-v2 route is present, distinct from older /home-round5/ route. No base/source edits.
 
 ## Completed preparation
 
@@ -23,4 +23,4 @@ SHA256 summary:
 - shots/134-home-v2-friends-empty-flat.jpg (257288bytes): b381308a9eb2d66d02b79fcc3541ecf178712161f2d7c5b93c2fda8d30eb399b
 - shots/134-home-v2-friends-empty-vr.jpg (147394bytes): 5d6847dcc09d3b232e62448d8bdde7fedde8f1d65e06b9ba012942d53e1d9f7c
 
-NO AWS/S3/CloudFront calls, uploads, public HTTP checks, browser/server/runner/manifest/proof layer, source/media edits or generation/model work performed. Only this short plan is committed;55 staged runtime/capture files remain private/untracked. Older reviews and production0.1.3 untouched. STOP after preparation; publication needs a new explicit GO.
+Historical preparation made no AWS/S3/CF/public HTTP calls. Subsequent explicit03:19 PUBLIC GO authorized only this prepared candidate. Published56objects using existing AWS aerobeat/us-east-1/CLI/bucket aerobeat-site-843645575621 with explicit MIME/no-cache. Rechecked every staged runtime file against c0adaa9f and every curated shot against its original/corrected source before upload; no rebuild/rearchive/current source shots or functional QA form PNGs. ONLY added README.md from frozen4cd3a70c10546dc44ab568da9a5ead24d7b23696, SHA c05238b8ae38f41427da6632b7119baddab4157d8ca96ab9472a1a34fcd3c2e7. Prior55files/hashes unchanged. Safe public HTTP results/invalidation in evidence/home-v2-publication/, not a new runner/manifest. No browser/server/source/media edits/generation/model work, deletes, global cache/API/prod/olderreview changes. Only this updated plan and safe results/invalidation committed; local56-file candidate intentionally retained untracked. Recording IAM/paidcloud hold unchanged. STOP after this bounded publication.
