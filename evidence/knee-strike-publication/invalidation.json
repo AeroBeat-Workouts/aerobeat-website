@@ -1,0 +1,16 @@
+{
+    "Id": "IEM82WCXTISTDSPDN5PE6YMR7F",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T17:54:03.881000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/knee-strike/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796406843-83573"
+    }
+}
