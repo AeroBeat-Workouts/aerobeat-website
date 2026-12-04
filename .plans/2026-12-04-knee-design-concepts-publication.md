@@ -1,0 +1,7 @@
+# Publish knee design concepts, not a playable
+
+Approved C4/Derrick14:20/C19 static slice. Own rcwr1 claimed beforeAWS. Read full owning knee-design-first plan, README/status and exact frozen HTML/JS. Source46884bef552e08cd62737e3a136177692ba43fe7 namedGitarchive ONLY14files:HTML/CSS/moduleJS+11SVG. No model/SDK/GLB/audio/fixture/playable/build. Publish these exactbytes ONLY /review/knee-strike-design/; append EXACT View knee-strike design concepts10thbutton afterCURRENT9. OldPlaykneeanchor staysABSENT; old9style/order/allbytes preserved.
+
+Checkpointindex+shortplan BEFOREAWS. Existing aerobeat/us-east-1/CLI/sitebucket normalHTML/CSS/JS/SVG MIME/no-cache. NarrowCFONLY /review/knee-strike-design/*+/review/+/review/index.html waitCompleted. Actualall14files+directory/indexbutton HTTP200/exactSHA/MIME/no-cache; root/directoldkneeindex+binarybeforeafterSHA preserved, NOoldkneefolderwrites/invalidation/deletes. EARLYactualURL/HTTP/hashes/protectedpreservation/CF beforeproofcommit. Safeplan/results/invalidation+indexonly commitpushremote, ownBeadclose/ownextractioncleanup/jobsSTOP.
+
+OwnerstaticQA33.112s/all9choicesboth2Dcompositions/desktop1280+phone390/nooverflow/0errors+PNGs attributed ONLY; no publisherbrowser/hardwareclaim/QA. Concepts notapproved, 2Dnotengine/tracking/scoring. Octoberhover-shell referenceonly. LookholdNOTlifted. Future3Dmodels/ACTUALspinvideo/real-scaleVR-webcamproof+approval required BEFOREnewplayable. No root/capture/integration/otherreview/API/IAM/recordingcostunit/aqda6/source changes.
