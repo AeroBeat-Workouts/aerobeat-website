@@ -1,0 +1,18 @@
+{
+    "Id": "IAFMSXVCUHVWO7Q80F8A4Z48HN",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T21:52:11+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 5,
+            "Items": [
+                "/review/transition-cue/",
+                "/review/index.html",
+                "/review/transition-engine/*",
+                "/review/transition-cue/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796421130-609522"
+    }
+}
