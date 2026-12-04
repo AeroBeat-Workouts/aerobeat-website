@@ -6,11 +6,33 @@
   "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
   "checkedAt": "2026-12-04T08:28:59.813616+00:00",
   "publicationBead": "aerobeat-web-assembly-tdx9t",
-  "uploadedObjects": 56,
+  "uploadedObjects": 57,
   "curatedShots": 40,
   "captureBuilds": "38DVFQ+2correctedBXU134; NOT40BXU",
   "qaBoundary": "FullDefault1531passed/32FAILED; ownerStats27/0+DiscoveryIssueSave743/0 attributed only; publisherHTTPbytes not public native/golden acceptance",
+  "requiredIconRepair": {
+    "checkedAt": "2026-12-04T09:19:26.141Z",
+    "beforePublicStatus": 403,
+    "beforeS3HeadStatus": 404,
+    "cause": "Original chosen-file inventory omitted a required local PNG emitted by new URL/import.meta.url; the prior complete-closure assumption was incorrect.",
+    "onlyUploadedPath": "assets/beatsaver-D52GFjGn.png",
+    "invalidation": "I39Q19WD2GKKD1GK47UHODSJ1X",
+    "invalidationStatus": "Completed",
+    "unchanged": "Runtime HTML/JS/gallery/40 curated JPEGs/older pins/production/API/IAM",
+    "browserBoundary": "Fresh owner/C4 browser check pending; not proven exclusive global403 cause. Earlier56 rows retain their original check time and bytes."
+  },
   "assets": [
+    {
+      "path": "assets/beatsaver-D52GFjGn.png",
+      "checkedAt": "2026-12-04T09:19:26.141Z",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1721,
+      "candidateSha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d",
+      "publicSha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d",
+      "byteMatch": true
+    },
     {
       "path": "",
       "status": 200,

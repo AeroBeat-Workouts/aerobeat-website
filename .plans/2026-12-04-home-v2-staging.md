@@ -1,5 +1,23 @@
 # Home v2 curated review publication
 
+## Missing emitted icon repair — December4,04:17 ET
+
+Exact failure: the required assets/beatsaver-D52GFjGn.png returns public403/application-XML; authenticated S3 HeadObject confirms404. Expected: the frozen product's1721-byte PNG must return200/image-png/no-cache with SHA25672f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d.
+
+Execution path/root cause: Home loads its BeatSaver image using new URL relative to import.meta.url; the build emits a local PNG. The original publication's chosen-file inventory omitted it. The prior external-only badge/complete-closure assumption was incorrect. Its56 selected-file byte checks passed but did not prove a complete runtime dependency set. Source bytes independently match exact frozen c0adaa9f; no rebuild is needed.
+
+Alternatives: a cache-only or general IAM cause is contradicted by the missing S3 object and working adjacent assets. Unknown: whether this is the exclusive cause of the owner's global403 failure; the fresh owner/C4 browser run must determine that. Owner reports617 UI/gallery checks passed with one global403, not a clean complete public pass.
+
+Previous fixes: none for this PNG. Minimal reproduction is GET of the exact public icon plus authenticated S3 HeadObject. Proposed verification: upload ONLY the matching PNG with image/png/no-cache, invalidate ONLY its exact path, then prove public200/exact bytes/MIME/cache and retain existing runtime/gallery/40-shot hashes. Update the existing inventory to57 objects; do not create a runner or manifest.
+
+Recommended correction is the one-object publication under the existing folder-only GO, with no JS/rebuild/gallery/shot/older-pin/prod/API/IAM changes. Bead tdx9t reopened for this observed packaging defect.
+
+Debugging record: Problem=missing required emitted art; symptom=public403/S3404; cause=omitted local PNG in chosen-file inventory; evidence=frozen PNG match and direct provider/public reads; failed approaches=initial external-only assumption; corrective action=one PNG plus exact invalidation; verification=actual200/bytes/MIME/no-cache; components=Home emitted assets/publication inventory; uncertainty=other browser403 causes remain owner-owned.
+
+Actual correction at04:19:26 ET: ONLY this PNG was uploaded. Public200/image/png/no-cache,1721bytes/exact frozen SHA verified after exact-path invalidation I39Q19WD2GKKD1GK47UHODSJ1X completed. Candidate and existing publication inventory now contain57 objects. Original runtime/gallery/curated40 captures are unchanged. Owner was sent actual asset readiness BEFORE a fresh browser request/evidence commit. No claim that the complete browser/global403 result is clean follows from this one-object fix.
+
+## Original publication record
+
 Status: executing Home owner813 explicit PUBLIC GO, reconfirmed by C4 at03:19 Eastern December4. Preparation e5fex closed; publication Bead aerobeat-web-assembly-tdx9t claimed BEFORE AWS. Explicit GO accepts focused case proof despite FullDefault1531passed/32FAILED: NOT full green. Source owner reports corrected Stats27/0 and entire existing Discovery/Issue/Save743/0 without errors; publisher does not rerun or certify those public-native checks. All resource claims reported released03:18:53. Recording AWS/IAM/paidcloud hold independently unchanged. Only existing curated candidate+README from frozen4cd3a70c will be uploaded; no rebuild/rearchive of current runtime or source shots.
 
 ## Frozen candidate and future binding
