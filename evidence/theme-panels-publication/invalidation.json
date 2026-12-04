@@ -1,0 +1,16 @@
+{
+    "Id": "I7J35NCEMKXMLN1AS6QIKP1UKX",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T21:41:42.628000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/theme-panels/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796420502-659653"
+    }
+}

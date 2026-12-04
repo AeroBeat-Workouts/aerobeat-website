@@ -1,0 +1,201 @@
+{
+  "sourcePin": "2e5e7d1592a06cb708e4581694507938f5cb5534",
+  "publicationBead": "aerobeat-web-assembly-u9k3w",
+  "checkpointCommit": "d9cdd60b53f3edba3b2884a597b8cdfcf17be0b4",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/theme-panels/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "checkedAt": "2026-12-04T21:42:05.065140+00:00",
+  "beforeCards": 10,
+  "afterCards": 11,
+  "oldIndexBytesPreservedByRemovingOnlyNewLine": true,
+  "playKneeAnchorAbsent": true,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5244,
+      "sha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5244,
+      "sha256": "abe4c9a7e312f9ab777fbb2f0bc9087b50c71a4cd55d5a5f119ad0ade6a66c6b"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "boundary": "OwnerstaticQA/sixcaptures/independentGO attributed, no publisherbrowser; 25d86124geometrynotwholeHomev2approval/materialsnotWebGLshaderparity",
+  "assets": [
+    {
+      "path": "review/theme-panels/app.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1283,
+      "sourceSha256": "02ba76f033618b96493aac438dbdad2230bc9d0cc04f573f939072c06749b9de",
+      "publicSha256": "02ba76f033618b96493aac438dbdad2230bc9d0cc04f573f939072c06749b9de",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/GUST-FONT-LICENSE.txt",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1417,
+      "sourceSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "publicSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/aqua-sans-bold.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 135204,
+      "sourceSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "publicSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/aqua-sans-regular.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 133600,
+      "sourceSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "publicSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1260,
+      "sourceSha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a",
+      "publicSha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/panel.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 9844,
+      "sourceSha256": "4df24116f32624cbf1fa4137a37b093fa8c6f063693bcddbe6a802ed689aff23",
+      "publicSha256": "4df24116f32624cbf1fa4137a37b093fa8c6f063693bcddbe6a802ed689aff23",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/style.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2386,
+      "sourceSha256": "d140743688cb611c2594e69e4c25ad197c03fc52a13bf1eca67b02fc27199d57",
+      "publicSha256": "d140743688cb611c2594e69e4c25ad197c03fc52a13bf1eca67b02fc27199d57",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/styles.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1027,
+      "sourceSha256": "26ec82b7c88b1dbb211871aaf871553ffd299380e828089fa3e1f9c86129ef74",
+      "publicSha256": "26ec82b7c88b1dbb211871aaf871553ffd299380e828089fa3e1f9c86129ef74",
+      "byteMatch": true
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1795,
+      "sourceSha256": "f586e91f31ae82d8c1ccee93217cd3c811cebcbb7d263348ac1eccff60ad9065",
+      "publicSha256": "f586e91f31ae82d8c1ccee93217cd3c811cebcbb7d263348ac1eccff60ad9065",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1260,
+      "sourceSha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a",
+      "publicSha256": "869869ba77656e1d0615d94d5ae57bbce0b4f65e654adcc8bf8526bf67f74e3a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1795,
+      "sourceSha256": "f586e91f31ae82d8c1ccee93217cd3c811cebcbb7d263348ac1eccff60ad9065",
+      "publicSha256": "f586e91f31ae82d8c1ccee93217cd3c811cebcbb7d263348ac1eccff60ad9065",
+      "byteMatch": true
+    }
+  ]
+}
