@@ -1,6 +1,8 @@
 # Transition cue static mockup publication
 
-Status: published and actual public GETs byte-verified under explicit Coordinator434/Derrick folder-only GO19:02 December3. Early-ready URL/pin/200/CF completion sent to parent before evidence commit.
+Status: V2 frozen source3132d40952d697d289372807baf403a17f88d980 published to same URL/prefix. Directory/index and ALL TEN v2 captures actual200/exact pinned bytes/correct MIME/no-cache at00:24:46 UTC December4 (19:24 Eastern December3). HTML10280bytes,SHA25647088872c3d8241e21a818450c174e7c51a9a21ebc2ef91c5316c102d0430113. CF E3OZ36G08CUEF8 invalidation IDMNGYP1MHI6BD6MVE6HQWDXZT ONLY /review/transition-cue/* Completed via waiter0/read-back. Immediate early-ready to parent before evidence commit. Owned temporary extraction removed; no external/missing assets. V2 supersedes V1 as design-review candidate, NOT approved design or gameplay/VR acceptance. ONLY transition-cue-v2.html renamed index.html plus ten tracked transition-cue-v2-*.png captures; pinned Git archive, no source edits. Self-contained WebGL/inline CSS/JS, no external assets. V1 captures remain unlinked; no broad deletion. Current safe JSON evidence will record V2; V1 evidence retained historically in6be349e.
+
+## Original V1 publication (superseded)
 Owner: bounded publisher; source owner71ffe928; parent owns design review/handoff.
 
 Frozen source9487a7b5db221c173e9c56dbf33b913fd7c04f74 from /home/derrick/.dsh/projects/aerobeat/.mixed-direction-plan. Read README, clean source status, mockup README and frozen Git HTML. Publish ONLY .plans/mockups/transition-cue-v1.html renamed index.html and the five transition-cue-v1-{mode,flow,stance,left,right}.png captures under review/transition-cue/. HTML self-contained with inline CSS/JS/SVG, no relative/external runtime dependencies. No unrelated mockup README or other assets upload.

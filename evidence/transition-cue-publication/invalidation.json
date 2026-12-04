@@ -1,7 +1,7 @@
 {
-    "Id": "IGQA2D9EPH837L65CGXQJ9VBK",
+    "Id": "IDMNGYP1MHI6BD6MVE6HQWDXZT",
     "Status": "Completed",
-    "CreateTime": "2026-12-04T00:06:20.940000+00:00",
+    "CreateTime": "2026-12-04T00:24:23.333000+00:00",
     "InvalidationBatch": {
         "Paths": {
             "Quantity": 1,
@@ -9,6 +9,6 @@
                 "/review/transition-cue/*"
             ]
         },
-        "CallerReference": "cli-1796342780-141273"
+        "CallerReference": "cli-1796343863-557364"
     }
 }
