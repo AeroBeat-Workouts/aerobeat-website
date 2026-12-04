@@ -1,0 +1,14 @@
+{
+    "Id": "IKM7Z10RIDF8HO2E2366IFZ2Y",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T04:58:20.475000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/transition-cue/*"
+            ]
+        },
+        "CallerReference": "cli-1796360300-797337"
+    }
+}

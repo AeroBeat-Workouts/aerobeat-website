@@ -1,0 +1,177 @@
+{
+  "sourcePin": "c0ec575cc3eb502ce7c939683718ecd6d02ceab1",
+  "publicationBead": "aerobeat-web-assembly-ocypj",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/transition-cue/",
+  "checkedAt": "2026-12-04T04:58:43.015061+00:00",
+  "uploadedObjects": 14,
+  "captureCount": 13,
+  "boundary": "STATIC DESIGN REVIEW ONLY; source-owner12checks attributed, not rerun; not runtime/XR/gameplay/design or golden approval",
+  "dependencies": "Self-contained inline WebGL/CSS/JS/SVG; no external asset dependency",
+  "assets": [
+    {
+      "path": "",
+      "source": ".plans/mockups/transition-cue-v3.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 20674,
+      "sourceSha256": "15233a7131b2d91c884378158f58f5ba1da44ec3a6806ea5e17bc54db6e9a743",
+      "publicSha256": "15233a7131b2d91c884378158f58f5ba1da44ec3a6806ea5e17bc54db6e9a743",
+      "byteMatch": true
+    },
+    {
+      "path": "index.html",
+      "source": ".plans/mockups/transition-cue-v3.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 20674,
+      "sourceSha256": "15233a7131b2d91c884378158f58f5ba1da44ec3a6806ea5e17bc54db6e9a743",
+      "publicSha256": "15233a7131b2d91c884378158f58f5ba1da44ec3a6806ea5e17bc54db6e9a743",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-glove.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-glove.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 166102,
+      "sourceSha256": "b5c66461f0d9f0e8c7ea04619e144d09590f185c424e7dda1c45d0245b7deeef",
+      "publicSha256": "b5c66461f0d9f0e8c7ea04619e144d09590f185c424e7dda1c45d0245b7deeef",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-icon-sheet.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-icon-sheet.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 87635,
+      "sourceSha256": "32e8102d58bbb3107632d7ceae9e9de890707cf686503ad5336d556e7b141175",
+      "publicSha256": "32e8102d58bbb3107632d7ceae9e9de890707cf686503ad5336d556e7b141175",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-left-home.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-left-home.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 165810,
+      "sourceSha256": "d10d0b419d054e012b7a2aeb832817b8e6576ef6c5954c3698cad4c258c4b9cc",
+      "publicSha256": "d10d0b419d054e012b7a2aeb832817b8e6576ef6c5954c3698cad4c258c4b9cc",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-left-out.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-left-out.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 165899,
+      "sourceSha256": "def75de8172e05b526dda645cbb36fdef83188560f64e12b97873b5a75604b39",
+      "publicSha256": "def75de8172e05b526dda645cbb36fdef83188560f64e12b97873b5a75604b39",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-mid.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-mid.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 168211,
+      "sourceSha256": "17730de3050a4efe6157dc6eb4b528eb1f565479b5c130d28585321c7d5c68c0",
+      "publicSha256": "17730de3050a4efe6157dc6eb4b528eb1f565479b5c130d28585321c7d5c68c0",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-newyear.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-newyear.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 161112,
+      "sourceSha256": "4ccfcf871e4fc29cde2f1524e8621a0a110449eec56fa9366ccb4c994b781e0c",
+      "publicSha256": "4ccfcf871e4fc29cde2f1524e8621a0a110449eec56fa9366ccb4c994b781e0c",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-right-home.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-right-home.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 166184,
+      "sourceSha256": "f1f5dc3868e3eab27e664d06dad2d0e1287b7d204646610b8c84902c8ded91ab",
+      "publicSha256": "f1f5dc3868e3eab27e664d06dad2d0e1287b7d204646610b8c84902c8ded91ab",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-right-out.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-right-out.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 166214,
+      "sourceSha256": "c05bc132330efc8d48f26d96fa0b42954025148cdb77fafca7db0055f6dea0f0",
+      "publicSha256": "c05bc132330efc8d48f26d96fa0b42954025148cdb77fafca7db0055f6dea0f0",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-saber.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-saber.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 171207,
+      "sourceSha256": "3c50de8e6ada05c3b2bee560303819413a89e3ee3ecd9c516d97b256ee231f9a",
+      "publicSha256": "3c50de8e6ada05c3b2bee560303819413a89e3ee3ecd9c516d97b256ee231f9a",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-stance-mid.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-stance-mid.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 162665,
+      "sourceSha256": "f84ca09902be5bb0c665d54b49cd5e6a6e16811cad5a6325f100c1260218a1cd",
+      "publicSha256": "f84ca09902be5bb0c665d54b49cd5e6a6e16811cad5a6325f100c1260218a1cd",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-stance-southpaw.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-stance-southpaw.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 162833,
+      "sourceSha256": "182226114819726f581f2dfb7d405b872250b8931cb78650afd8dd65afd05dfc",
+      "publicSha256": "182226114819726f581f2dfb7d405b872250b8931cb78650afd8dd65afd05dfc",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-stance.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-stance.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 162869,
+      "sourceSha256": "041f4a6bb491e76ec33f3a034d597e8298763f9afc4be8cdf55320d51f4a1a8d",
+      "publicSha256": "041f4a6bb491e76ec33f3a034d597e8298763f9afc4be8cdf55320d51f4a1a8d",
+      "byteMatch": true
+    },
+    {
+      "path": "captures/transition-cue-v3-winter.png",
+      "source": ".plans/mockups/captures/transition-cue-v3-winter.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 170295,
+      "sourceSha256": "36a5edb3186285159c68d34ea06b014ec512e813013ef9cdfc4382960170dd61",
+      "publicSha256": "36a5edb3186285159c68d34ea06b014ec512e813013ef9cdfc4382960170dd61",
+      "byteMatch": true
+    }
+  ]
+}
