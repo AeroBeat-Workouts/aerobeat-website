@@ -1,0 +1,18 @@
+{
+  "sourcePin": "801083d352d5f61adaae34eb70b30cd81e569a43",
+  "sourcePath": "design/menu-layouts/README.md",
+  "publicationBead": "aerobeat-web-assembly-9hekg",
+  "uploadedObjects": 1,
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/README.md",
+  "checkedAt": "2026-12-04T16:42:11.287755+00:00",
+  "result": {
+    "status": 200,
+    "mime": "text/markdown; charset=utf-8",
+    "cacheControl": "no-cache",
+    "bytes": 44725,
+    "sourceSha256": "22bb91716a8b49e4a9a589b37b4cdcd3eed877aca2f1333619c40a01df5a6efe",
+    "publicSha256": "22bb91716a8b49e4a9a589b37b4cdcd3eed877aca2f1333619c40a01df5a6efe",
+    "byteMatch": true
+  },
+  "boundary": "README exactbytes only; all runtime/gallery/images untouched; ownerQA assertions not publisher rerun"
+}
