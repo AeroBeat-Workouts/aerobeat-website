@@ -1,0 +1,164 @@
+{
+  "sourcePin": "44449e2e1924112057ab379009a16ff0d53ee89f",
+  "publicationBead": "aerobeat-web-assembly-pav7e",
+  "checkpointCommit": "c78d26715edeb1916de9ffde48fa148f37d8b67d",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/webcam-capture/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "checkedAt": "2026-12-04T17:23:25.958660+00:00",
+  "uploadedObjects": 3,
+  "browserGap": "NO actual browser/camera/MediaRecorder/encodedWebM/download proof; HTTPheaders only; source10/10 attributed",
+  "headerAssessment": "ActualCSP permits selfscript/inlineCSS/blobmedia; PermissionsPolicy absent no camera deny; no sandbox/download navigation restriction. Browser/user permission still required.",
+  "assets": [
+    {
+      "path": "review/webcam-capture/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 3477,
+      "sourceSha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "publicSha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "byteMatch": true,
+      "headers": {
+        "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'",
+        "permissionsPolicy": null,
+        "contentDisposition": null
+      }
+    },
+    {
+      "path": "review/webcam-capture/capture.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 6833,
+      "sourceSha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "publicSha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "byteMatch": true,
+      "headers": {
+        "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'",
+        "permissionsPolicy": null,
+        "contentDisposition": null
+      }
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1613,
+      "sourceSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "publicSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "byteMatch": true,
+      "headers": {
+        "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'",
+        "permissionsPolicy": null,
+        "contentDisposition": null
+      },
+      "orderedButtons": [
+        {
+          "href": "/review/boxing-comparison/",
+          "label": "Boxing comparison"
+        },
+        {
+          "href": "/review/home-v2/?review=home-v2",
+          "label": "Home v2 round 2"
+        },
+        {
+          "href": "/review/home-v2/gallery.html",
+          "label": "Home v2 round 2 gallery"
+        },
+        {
+          "href": "/review/home-round5/shots/",
+          "label": "Next-release screens"
+        },
+        {
+          "href": "/review/transition-cue/",
+          "label": "Transition cue v6"
+        },
+        {
+          "href": "/review/ghosts/",
+          "label": "Ghosts design"
+        },
+        {
+          "href": "/review/ghosts-ingame/",
+          "label": "Play in-game ghost review"
+        },
+        {
+          "href": "/review/webcam-gestures/",
+          "label": "Webcam gestures"
+        },
+        {
+          "href": "/review/webcam-capture/",
+          "label": "Webcam capture"
+        }
+      ]
+    },
+    {
+      "path": "review/webcam-capture/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 3477,
+      "sourceSha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "publicSha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "byteMatch": true,
+      "headers": {
+        "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'",
+        "permissionsPolicy": null,
+        "contentDisposition": null
+      }
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1613,
+      "sourceSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "publicSha256": "5e48ed6cc347fbbbfab6caf56d34b5bb136dec4e0b334aaed780305f5852a677",
+      "byteMatch": true,
+      "headers": {
+        "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'",
+        "permissionsPolicy": null,
+        "contentDisposition": null
+      },
+      "orderedButtons": [
+        {
+          "href": "/review/boxing-comparison/",
+          "label": "Boxing comparison"
+        },
+        {
+          "href": "/review/home-v2/?review=home-v2",
+          "label": "Home v2 round 2"
+        },
+        {
+          "href": "/review/home-v2/gallery.html",
+          "label": "Home v2 round 2 gallery"
+        },
+        {
+          "href": "/review/home-round5/shots/",
+          "label": "Next-release screens"
+        },
+        {
+          "href": "/review/transition-cue/",
+          "label": "Transition cue v6"
+        },
+        {
+          "href": "/review/ghosts/",
+          "label": "Ghosts design"
+        },
+        {
+          "href": "/review/ghosts-ingame/",
+          "label": "Play in-game ghost review"
+        },
+        {
+          "href": "/review/webcam-gestures/",
+          "label": "Webcam gestures"
+        },
+        {
+          "href": "/review/webcam-capture/",
+          "label": "Webcam capture"
+        }
+      ]
+    }
+  ]
+}

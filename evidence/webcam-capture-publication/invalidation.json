@@ -1,0 +1,16 @@
+{
+    "Id": "I9NYCMETZ4118UOMPK7OQJV3I2",
+    "Status": "Completed",
+    "CreateTime": "2026-12-04T17:23:03.385000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/webcam-capture/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796404983-216247"
+    }
+}
