@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1490" viewBox="0 0 1200 1490" role="img" aria-labelledby="title desc">
+  <title id="title">NOT IMPLEMENTED — approved two-hand Option A and NEW one-hand PROPOSAL</title>
+  <desc id="desc">Six static schematic panels, not runtime screenshots. Two-hand Option A with Merge default and520ms Settings Dwell fallback is approved but not implemented. Preserve each hand's own shoulder-to-wrist reach and full-grid mapping. New one-handed panels propose one pointer ring, hover latch and a short downward 2D flick; no other wrist or ghost hand is required. Push depth and hand openness remain unknown producer signals. One-hand visuals and gesture need Derrick's review; this SVG remains unrendered here, not an acceptance verdict.</desc>
+  <defs>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#1e3446;font-size:15px}
+      .title{font-size:25px;font-weight:750}.heading{font-size:20px;font-weight:700}
+      .small{font-size:13px}.note{fill:#566d7f}.left{fill:#2478bb}.right{fill:#c86722}
+      .panel{fill:#fff;stroke:#c5d4df;stroke-width:2}.grid{fill:none;stroke:#9ab0c0;stroke-width:1.5}
+      .body{fill:none;stroke:#5c7180;stroke-width:3;stroke-linecap:round}
+      .arrow{fill:none;stroke:#526c80;stroke-width:2;marker-end:url(#arrow)}
+      .target{fill:#f1f6fa;stroke:#91a9ba;stroke-width:2}.active{fill:#e5f6ef;stroke:#238762;stroke-width:3}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#526c80"/></marker>
+  </defs>
+  <rect width="1200" height="1490" fill="#edf3f7"/>
+  <rect x="0" y="0" width="1200" height="91" fill="#fff0c7"/>
+  <text x="30" y="35" class="title">NOT IMPLEMENTED — NEW ONE-HAND PROPOSAL</text>
+  <text x="30" y="62">Two-hand Option A APPROVED • Merge default / 520ms Settings Dwell fallback • menus ONLY</text>
+  <text x="30" y="83" class="small note">Review before production visuals. Gameplay, XR, mouse, touch, current 0.1.3 release and scene remain unchanged.</text>
+
+  <g transform="translate(25 110)">
+    <rect class="panel" width="560" height="389" rx="16"/>
+    <text x="20" y="34" class="heading">1. Either hand → ALL four corners</text>
+    <text x="20" y="59" class="small note">Each own-shoulder box maps to the whole grid, not half.</text>
+    <rect x="90" y="118" width="100" height="130" fill="#2478bb" fill-opacity=".12" stroke="#2478bb" stroke-dasharray="5 4"/>
+    <rect x="240" y="118" width="100" height="130" fill="#c86722" fill-opacity=".12" stroke="#c86722" stroke-dasharray="5 4"/>
+    <path class="body" d="M175 178 H255 M215 178 V276 M215 276 L190 306 M215 276 L240 306"/>
+    <circle cx="215" cy="147" r="18" fill="none" stroke="#5c7180" stroke-width="3"/>
+    <circle cx="175" cy="178" r="6" fill="#2478bb"/><circle cx="255" cy="178" r="6" fill="#c86722"/>
+    <text x="120" y="105" class="small left">LEFT</text><text x="260" y="105" class="small right">RIGHT</text>
+    <text x="92" y="271" class="small left">←0.85R / 0.15R→</text>
+    <text x="244" y="271" class="small right">←0.15R / 0.85R→</text>
+    <text x="20" y="164" class="small">0.6R ↑</text><text x="20" y="228" class="small">0.7R ↓</text>
+    <g transform="translate(408 132)">
+      <rect class="grid" width="125" height="100"/>
+      <path class="grid" d="M31 0 V100 M62 0 V100 M94 0 V100 M0 33 H125 M0 67 H125"/>
+      <circle cx="0" cy="0" r="5" fill="#238762"/><circle cx="125" cy="0" r="5" fill="#238762"/>
+      <circle cx="0" cy="100" r="5" fill="#238762"/><circle cx="125" cy="100" r="5" fill="#238762"/>
+    </g>
+    <path class="arrow" d="M190 125 Q300 72 405 132"/>
+    <path class="arrow" d="M340 230 Q370 260 405 232"/>
+    <text x="407" y="259" class="small">FULL menu grid</text>
+    <text x="20" y="330">R: calibrated arm reach; fallback = 1.6 × shoulder width.</text>
+    <text x="20" y="354" class="small note">Mirror once • aspect-correct units • light One-Euro • edge clamp.</text>
+    <text x="20" y="375" class="small note">R: EACH hand’s own calibrated shoulder → wrist span; otherwise fallback.</text>
+  </g>
+
+  <g transform="translate(615 110)">
+    <rect class="panel" width="560" height="389" rx="16"/>
+    <text x="20" y="34" class="heading">2. Hover first — no action yet</text>
+    <text x="20" y="59" class="small note">Either hand can establish the eligible target.</text>
+    <rect x="45" y="99" width="470" height="174" class="grid" rx="8"/>
+    <path class="grid" d="M201 99 V273 M358 99 V273 M45 186 H515"/>
+    <rect x="365" y="106" width="143" height="73" class="active" rx="10"/>
+    <text x="392" y="149">Hover target</text>
+    <circle cx="445" cy="144" r="23" fill="none" stroke="#2478bb" stroke-width="4"/>
+    <circle cx="125" cy="234" r="19" fill="none" stroke="#c86722" stroke-width="4"/>
+    <text x="57" y="304" class="left">Left or right wrist: full-grid hover</text>
+    <text x="20" y="333">Then bring the physical wrists together to confirm.</text>
+    <path class="arrow" d="M90 360 H250"/>
+    <text x="268" y="365" class="small">Next: one new merge entry → panel 3</text>
+  </g>
+
+  <g transform="translate(25 519)">
+    <rect class="panel" width="560" height="389" rx="16"/>
+    <text x="20" y="34" class="heading">3. Merge → ONE cursor, ONE confirmation</text>
+    <text x="20" y="59" class="small note">Enter when physical wrist distance ≤ 0.25 × shoulder width.</text>
+    <circle cx="82" cy="122" r="19" fill="none" stroke="#2478bb" stroke-width="3"/>
+    <circle cx="132" cy="122" r="19" fill="none" stroke="#c86722" stroke-width="3"/>
+    <path class="arrow" d="M164 122 H257"/>
+    <rect x="282" y="86" width="228" height="100" class="active" rx="12"/>
+    <circle cx="338" cy="136" r="27" fill="#fff" stroke="#238762" stroke-width="5"/>
+    <circle cx="338" cy="136" r="4" fill="#238762"/>
+    <text x="380" y="129">Confirm once</text><text x="380" y="152" class="small">existing target</text>
+    <text x="20" y="215">Use raw wrist midpoint; freeze the initiating box transform.</text>
+    <text x="20" y="240">Ignore left/right IDs while merged — swaps do not split it.</text>
+    <text x="20" y="269" class="small note">Not the average of two differently mapped menu cursors.</text>
+    <text x="20" y="295" class="small note">No prior hover / conflicting targets / blocked target → no selection.</text>
+    <text x="20" y="321" class="small note">Merged on arrival does not activate; separate, hover, then merge.</text>
+    <text x="20" y="352">After selecting: stay consumed while merged.</text>
+    <text x="20" y="375" class="small note">Existing movement, resting-wrist and availability guards remain.</text>
+  </g>
+
+  <g transform="translate(615 519)">
+    <rect class="panel" width="560" height="389" rx="16"/>
+    <text x="20" y="34" class="heading">4. Separate to rearm / alternative dwell</text>
+    <text x="20" y="59" class="small note">Two thresholds prevent chatter near wrist overlap.</text>
+    <line x1="48" y1="113" x2="507" y2="113" stroke="#91a9ba" stroke-width="5"/>
+    <circle cx="194" cy="113" r="8" fill="#238762"/><circle cx="397" cy="113" r="8" fill="#c86722"/>
+    <text x="136" y="96" class="small">ENTER ≤0.25S</text><text x="342" y="96" class="small">EXIT ≥0.35S</text>
+    <text x="196" y="146" class="small">Between thresholds: keep current state.</text>
+    <text x="20" y="181">Separate + leave/rehover → eligible for the next action.</text>
+    <rect x="20" y="204" width="520" height="95" fill="#f5f8fb" stroke="#c5d4df" rx="9"/>
+    <text x="36" y="231">APPROVED: Merge default / Settings Dwell fallback</text>
+    <text x="36" y="255" class="small">Dwell alternative: one reliable wrist, existing 520ms hold.</text>
+    <text x="36" y="278" class="small">Never both modes at once. Two-hand Option A is not implemented.</text>
+    <text x="20" y="330">Tracking loss or moving/disabled target → cancel.</text>
+    <text x="20" y="355" class="small note">Retain existing release rules; do not manufacture a tracked hand.</text>
+    <text x="20" y="377" class="small note">Recordings must prove real CV behavior, not pose-unit fixtures.</text>
+  </g>
+
+  <g transform="translate(25 932)" id="one-hand-latch-proposal">
+    <rect class="panel" width="560" height="337" rx="16"/>
+    <text x="20" y="34" class="heading">5. ONE-HAND PROPOSAL: hover → latch</text>
+    <text x="20" y="59" class="small note">A: recommended 2D hold + small downward flick.</text>
+    <rect x="66" y="91" width="206" height="105" class="active" rx="12"/>
+    <circle cx="151" cy="143" r="27" fill="#fff" stroke="#2478bb" stroke-width="4"/>
+    <path d="M151 116 A27 27 0 0 1 178 143" fill="none" stroke="#238762" stroke-width="5"/>
+    <text x="302" y="121">ONE pointer ring</text>
+    <text x="302" y="146" class="small">Brief hold fills the ring.</text>
+    <text x="302" y="171" class="small">Latch this target before flick.</text>
+    <text x="20" y="226">Keep ring on the target while the wrist makes its short flick.</text>
+    <text x="20" y="253" class="small note">No second wrist. No ghost hand. No two-wrist merge detector.</text>
+    <text x="20" y="279" class="small note">Same own-shoulder FULL-grid mapping; each hand has its own R.</text>
+    <text x="20" y="307" class="small note">Hold/flick timing and travel are NOT tuned or approved.</text>
+  </g>
+
+  <g transform="translate(615 932)" id="one-hand-confirm-proposal">
+    <rect class="panel" width="560" height="337" rx="16"/>
+    <text x="20" y="34" class="heading">6. ONE-HAND PROPOSAL: confirm once</text>
+    <text x="20" y="59" class="small note">Adapt the merge ring's confirmation pulse, not its detector.</text>
+    <rect x="66" y="91" width="206" height="105" class="active" rx="12"/>
+    <circle cx="151" cy="143" r="27" fill="#fff" stroke="#238762" stroke-width="5"/>
+    <text x="302" y="122">Latched target</text><text x="302" y="150">ONE confirmation pulse</text>
+    <path class="arrow" d="M151 207 V249"/>
+    <text x="185" y="230" class="small">Physical wrist flick ↓ (not a second pointer)</text>
+    <text x="20" y="276" class="small note">Then settle + leave/re-enter with that SAME wrist to rearm.</text>
+    <text x="20" y="301" class="small note">Loss, active-hand switch or invalid target cancels. No repeat.</text>
+    <text x="20" y="324" class="small note">Settings Dwell remains available; never fires alongside flick.</text>
+  </g>
+
+  <text x="30" y="1304" class="heading">Review tomorrow: A / downward flick and single-ring latch — or use Dwell alone?</text>
+  <text x="30" y="1334">B: forward push — depth / wrist size UNKNOWN. C: closed→open — hand openness UNKNOWN.</text>
+  <text x="30" y="1362" class="small note">Current public worker:13 body landmarks with x/y/confidence, not finger joints, wrist boxes or depth. B/C need producer proof.</text>
+  <text x="30" y="1390" class="small note">Missing recorded proof: one-wrist hold/flick, false positives, corner visibility, rearm, loss/ID changes; two-hand gaps remain.</text>
+  <text x="30" y="1418" class="small note">UNRENDERED here • static diagrams, NOT runtime captures • no product/SDK changes, video gesture test or acceptance claim.</text>
+  <text x="30" y="1446" class="small note">Beads aerobeat-web-assembly-zffk.9 / .10 • two-hand approval does NOT approve this new one-hand gesture or visual.</text>
+  <text x="30" y="1474" class="small note">Diagram labels explain the proposal, not production copy. No changes to 0.1.3, gameplay, XR, mouse, touch or calibration.</text>
+</svg>
