@@ -1,0 +1,16 @@
+{
+  "PASS": true,
+  "exactGitObjectsArchiveOnly": true,
+  "noCanonicalWorkingTreeOverlayOrWrites": true,
+  "approved100MockJPEGsAndNormalRuntimeREADMEOnly": true,
+  "READMEFullyReadNormalPublicFakeDataDocs": true,
+  "noSourceToolingNodeModulesPrivateFixturesNativeCameraVideoMusicChartPkgSidecarCredentials": true,
+  "encodingClassifications": [
+    {
+      "path": "assets/index-CwEaNQ0K.js",
+      "classification": "Knownnormalrenderer4096byteRNGnoisetable/notprivatepackage",
+      "decodedSHA256": "40d3b20423371b36e143d1ae39f40e9c827943b1ea789880b2fb13aedff50c31"
+    }
+  ],
+  "noPayloadBadgeLabelOrLayoutRewrite": true
+}
