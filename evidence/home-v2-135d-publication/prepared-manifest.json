@@ -1,0 +1,1047 @@
+{
+  "phase": "PREPARATION_ONLY/NO_PUBLIC_GO_CONFIRMED",
+  "sourcePin": "135d880174c77d501b19804c7f4de7926c35d02c",
+  "sourceAccess": "Gitobject/archiveONLY/no canonicalworktreewrites",
+  "publicationBead": "aerobeat-web-assembly-j1spi",
+  "ledgerOwnership": "PARENT6364actorassignee/childREADONLY",
+  "snapshotRoot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/.tmp/home-v2-135d-publish/design/menu-layouts",
+  "dependencySnapshotRoot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/.tmp/home-v2-135d-publish/runtime-dependencies/design/menu-layouts",
+  "coreFileCount": 97,
+  "coreBytes": 18652633,
+  "galleryStates": 49,
+  "approvedMockJPEGCount": 94,
+  "newStateIds": [
+    "175-home-v2-mixed-preview",
+    "176-home-v2-mixed-options-turns",
+    "177-home-v2-mixed-turns-under-mixed",
+    "178-home-v2-mixed-turns-webcam",
+    "179-home-v2-signup-country",
+    "180-home-v2-signup-ready"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "role": "core-runtime-or-gallery",
+      "bytes": 1852,
+      "sha256": "b923d1835b64d4bc317929714f237f50ce0cd2e2b2f6bd8f26dbafb757220b3d",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/index.html"
+    },
+    {
+      "path": "assets/index-B5cVXBkT.js",
+      "role": "core-runtime-or-gallery",
+      "bytes": 2729305,
+      "sha256": "c72e16c43671d0f39a0ae5b9763bb11d717ac1582ea7a3840ae1590ea6c91988",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/assets/index-B5cVXBkT.js"
+    },
+    {
+      "path": "gallery.html",
+      "role": "core-runtime-or-gallery",
+      "bytes": 4971,
+      "sha256": "9ea69aa2a70bb91bb93614b5da9183202ee92999d614a35db6721332a28007bb",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/gallery.html"
+    },
+    {
+      "path": "shots/126-home-v2-guest-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 206737,
+      "sha256": "dfd3103c89461799f439a00f52692264edfb6c18bdb0feb2101c5a7577dab150",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/126-home-v2-guest-flat.jpg"
+    },
+    {
+      "path": "shots/126-home-v2-guest-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137369,
+      "sha256": "cd264eabb8d823645c9a5b13906966c4e73c62f59850e19522432acec87a3e06",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/126-home-v2-guest-vr.jpg"
+    },
+    {
+      "path": "shots/127-home-v2-free-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 217449,
+      "sha256": "743a4a85afa4ada270ee62045204bc4d2109e453983164f0d4c433d96ad16eaf",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/127-home-v2-free-flat.jpg"
+    },
+    {
+      "path": "shots/127-home-v2-free-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 140430,
+      "sha256": "f6be138c0e13b5012fff1fb029a0f720e1b98ae405055fe3d4a3f5a15da02a6a",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/127-home-v2-free-vr.jpg"
+    },
+    {
+      "path": "shots/128-home-v2-pro-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 217330,
+      "sha256": "5e2a981af3b5b9c63915de84a23162b1273babad5a075bbb1b09f8697b51f3bb",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/128-home-v2-pro-flat.jpg"
+    },
+    {
+      "path": "shots/128-home-v2-pro-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 138743,
+      "sha256": "6c3f5af1ef0a2d65354bfb4a3b42c84c4953fa5d2c7bb31f7ba5a91dedae6b17",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/128-home-v2-pro-vr.jpg"
+    },
+    {
+      "path": "shots/129-home-v2-loading-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 172677,
+      "sha256": "77a11f232f0315e4eda2635745d020754cf0bbb245341a5c19566797e459ea3c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/129-home-v2-loading-flat.jpg"
+    },
+    {
+      "path": "shots/129-home-v2-loading-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 132709,
+      "sha256": "89f000946e10257444537f163cdcc4dee7d50cebf94fd68ec9dda29cc090fe8f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/129-home-v2-loading-vr.jpg"
+    },
+    {
+      "path": "shots/130-home-v2-empty-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 174882,
+      "sha256": "c2d5db580fab3f12f39dccba3b3f91ca0999403b7531f188afc8bad09402a30c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/130-home-v2-empty-flat.jpg"
+    },
+    {
+      "path": "shots/130-home-v2-empty-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 134496,
+      "sha256": "3aa574df8a512a3de396a5841917c01b2fbd8c5660218e60a27dfe70fe07e25e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/130-home-v2-empty-vr.jpg"
+    },
+    {
+      "path": "shots/131-home-v2-error-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 172801,
+      "sha256": "968568070bfd9b3f8890233a9ca8c3ca1d86163ee8b58719b4a7c8cc81177658",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/131-home-v2-error-flat.jpg"
+    },
+    {
+      "path": "shots/131-home-v2-error-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 133465,
+      "sha256": "98a484013099abda6bcb9a75aa304a40e60ae6176a47a7c3742c30c156c3737a",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/131-home-v2-error-vr.jpg"
+    },
+    {
+      "path": "shots/132-home-v2-activity-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 225756,
+      "sha256": "692a62e761de5baf9690590e4cf2259bcb931870a927df4630ab10d668b0fae0",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/132-home-v2-activity-flat.jpg"
+    },
+    {
+      "path": "shots/132-home-v2-activity-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 138807,
+      "sha256": "1040cc6922e7e2f89e6cfe49cb6c2d565810b876bfb2d082c2d9196b68139ff1",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/132-home-v2-activity-vr.jpg"
+    },
+    {
+      "path": "shots/133-home-v2-friends-offline-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 212220,
+      "sha256": "59beae71c88cb3bc758665185387e8ae0f050ccecdaca89bd2704f20d2feef03",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/133-home-v2-friends-offline-flat.jpg"
+    },
+    {
+      "path": "shots/133-home-v2-friends-offline-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 138394,
+      "sha256": "dcfb0d59b414d85eca03edf927064ef12bca146255e3a1aa85544958238b4df5",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/133-home-v2-friends-offline-vr.jpg"
+    },
+    {
+      "path": "shots/134-home-v2-friends-empty-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 207335,
+      "sha256": "0c057827a39656c8367dd21ae5a5e9a07cf5fe7ad3848044b81318ef636ff3c7",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/134-home-v2-friends-empty-flat.jpg"
+    },
+    {
+      "path": "shots/134-home-v2-friends-empty-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 138664,
+      "sha256": "b2506340e550a63c88e9ba0814aa4cdf701d10e23a19ea39aebc228247df9973",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/134-home-v2-friends-empty-vr.jpg"
+    },
+    {
+      "path": "shots/135-home-v2-two-rows-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 205101,
+      "sha256": "bdb1e642db6733ca57ca485c1e4ab7eef3371bce1dd5fd54f70a699adf96495f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/135-home-v2-two-rows-flat.jpg"
+    },
+    {
+      "path": "shots/135-home-v2-two-rows-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 139129,
+      "sha256": "1dbfd80f15f918653f51ecd91e2872682dfcf233229c6f1036280891c332d386",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/135-home-v2-two-rows-vr.jpg"
+    },
+    {
+      "path": "shots/136-home-v2-two-rows-lower-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 203655,
+      "sha256": "b69717294bb5a3de02f14b4809cbbece1506972d0720a432beea9d6e85ce1fc7",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/136-home-v2-two-rows-lower-flat.jpg"
+    },
+    {
+      "path": "shots/136-home-v2-two-rows-lower-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 135847,
+      "sha256": "03b01102d7ac2483266d4dde0cf02b0cbc979793f9c5e736dac13d6011d02e7c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/136-home-v2-two-rows-lower-vr.jpg"
+    },
+    {
+      "path": "shots/137-home-v2-settings-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 187666,
+      "sha256": "4f7617c899d3b5063572112ce4b2c9564c9d1809f9663eedbf540cffddc55e79",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/137-home-v2-settings-flat.jpg"
+    },
+    {
+      "path": "shots/137-home-v2-settings-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 130534,
+      "sha256": "4b3f022a5d6f5a139d0669fa09511879f778ae225fcafdd0a069a0a1d1218793",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/137-home-v2-settings-vr.jpg"
+    },
+    {
+      "path": "shots/138-home-v2-narrow-settings-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 49642,
+      "sha256": "aa0aadd043eb868e41efb2852e7bbbd1159f78677100761100b378621e670d77",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/138-home-v2-narrow-settings-flat.jpg"
+    },
+    {
+      "path": "shots/139-home-v2-lobby-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 181514,
+      "sha256": "c885700bf95345cd6980d36fe145b54587fd6e24063dc166f95ff03bc34882e9",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/139-home-v2-lobby-flat.jpg"
+    },
+    {
+      "path": "shots/139-home-v2-lobby-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 131328,
+      "sha256": "e51bc21cf59ca585cfd5a7e012a5bd05915fe2e1ba916cdf66b06e54a3622394",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/139-home-v2-lobby-vr.jpg"
+    },
+    {
+      "path": "shots/140-home-v2-weekly-settings-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 243040,
+      "sha256": "090d5f7cd629d2240f4511f5846ba71cfb24d69cb75c633f1738d43273defa5e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/140-home-v2-weekly-settings-flat.jpg"
+    },
+    {
+      "path": "shots/140-home-v2-weekly-settings-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 142005,
+      "sha256": "b3448d4be053f94af7ba4bbccdf6f32dc272eab4d17a34dceb5bef68d00cc8dd",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/140-home-v2-weekly-settings-vr.jpg"
+    },
+    {
+      "path": "shots/141-home-v2-weekly-signup-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 245727,
+      "sha256": "6e179193b4f26ca173a9c08125583d03a15507794f19009f8de75dd168d624af",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/141-home-v2-weekly-signup-flat.jpg"
+    },
+    {
+      "path": "shots/141-home-v2-weekly-signup-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 142862,
+      "sha256": "af61cba4de06f8f962544cb882458f3df1141a1a661c8042e2393420250e8c3b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/141-home-v2-weekly-signup-vr.jpg"
+    },
+    {
+      "path": "shots/148-home-v2-narrow-tabs-stats-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 59516,
+      "sha256": "93b7e542c8a707f35c71e303d274efe98945ac9486c16b2744c44736b440dec9",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/148-home-v2-narrow-tabs-stats-flat.jpg"
+    },
+    {
+      "path": "shots/149-home-v2-narrow-tabs-workouts-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 57960,
+      "sha256": "ddaca47056c1044efc62fa555464a9e754423855056f28c4c9e2ff79cf5f5b9e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/149-home-v2-narrow-tabs-workouts-flat.jpg"
+    },
+    {
+      "path": "shots/150-home-v2-narrow-tabs-community-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 55716,
+      "sha256": "1fab11055322fabaee5d5ef308d8943d7172430b321bca47fafd9dd399f9f4f1",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/150-home-v2-narrow-tabs-community-flat.jpg"
+    },
+    {
+      "path": "shots/151-home-v2-friends-scrolled-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 214353,
+      "sha256": "58773de57808737b448fc15e2d0eb11f71995358145df715e6a3e81c3c4f2cf5",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/151-home-v2-friends-scrolled-flat.jpg"
+    },
+    {
+      "path": "shots/151-home-v2-friends-scrolled-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 134520,
+      "sha256": "4d701a5982db7a6047177d0c2a0beb97e726b5e18700ec2694e7ec576aa3c542",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/151-home-v2-friends-scrolled-vr.jpg"
+    },
+    {
+      "path": "shots/152-home-v2-activity-scrolled-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 225656,
+      "sha256": "96b893b3f05cf2946a79abbd843fe0d9a3111268ecff1970c28964184c6c55ce",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/152-home-v2-activity-scrolled-flat.jpg"
+    },
+    {
+      "path": "shots/152-home-v2-activity-scrolled-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137825,
+      "sha256": "81d78926bb511c2fbc366f48fe4146114292571478fa53226676398beb9e9dfc",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/152-home-v2-activity-scrolled-vr.jpg"
+    },
+    {
+      "path": "shots/153-home-v2-preview-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 245927,
+      "sha256": "aca10e60bcf76f870d9261b87d3cdd507c215bc9203827e336aae3fe58f788a4",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/153-home-v2-preview-flat.jpg"
+    },
+    {
+      "path": "shots/153-home-v2-preview-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 141858,
+      "sha256": "bf15183fdd23f6e4ac115fbdf4d0c10ba763954a5de0c896ca65b4e7e63c872a",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/153-home-v2-preview-vr.jpg"
+    },
+    {
+      "path": "shots/154-home-v2-playlist-preview-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 265610,
+      "sha256": "f7e4eb57edbf00636918bf4c5c31af282f3e8a1c31202fa23abdd91c833cc169",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/154-home-v2-playlist-preview-flat.jpg"
+    },
+    {
+      "path": "shots/154-home-v2-playlist-preview-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 142298,
+      "sha256": "07ab45d42eb1e91bf9405641bbb263fbb50e344d7ba2cf9f821030991c52f33b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/154-home-v2-playlist-preview-vr.jpg"
+    },
+    {
+      "path": "shots/155-home-v2-calibrate-webcam-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 197225,
+      "sha256": "3d4a66441f810dbda2e113911ea3f91672c6894d979489c0a1fadfa7f3f08121",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/155-home-v2-calibrate-webcam-flat.jpg"
+    },
+    {
+      "path": "shots/155-home-v2-calibrate-webcam-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 131787,
+      "sha256": "2ec6b138e355f2e955e2f163d58afbd86c97cb19bb17c489f13e5f22a9402713",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/155-home-v2-calibrate-webcam-vr.jpg"
+    },
+    {
+      "path": "shots/156-home-v2-calibrate-vr-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 173137,
+      "sha256": "c719ffdb9363ebc8d4cc913d0baa14ea664032ab40310385d6b33fe424a11b26",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/156-home-v2-calibrate-vr-flat.jpg"
+    },
+    {
+      "path": "shots/156-home-v2-calibrate-vr-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 133736,
+      "sha256": "05978ec4473c24dab39e2dc7f710ad1538993849dd29947cd904bffdca3eb05f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/156-home-v2-calibrate-vr-vr.jpg"
+    },
+    {
+      "path": "shots/157-home-v2-achievements-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 184884,
+      "sha256": "22c9c4b70d3b455c604de34641bc00145237d22fcd27a9075c5788d53df21298",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/157-home-v2-achievements-flat.jpg"
+    },
+    {
+      "path": "shots/157-home-v2-achievements-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 132504,
+      "sha256": "ee17d8e3e8ae6a2b96323f827f9f7fce85b0bbddf0002ee927084c0709811cc3",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/157-home-v2-achievements-vr.jpg"
+    },
+    {
+      "path": "shots/158-home-v2-audio-limits-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 163387,
+      "sha256": "4168bae29a852715db8480955d43c0988397b2b628395900f60f64399b50ea14",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/158-home-v2-audio-limits-flat.jpg"
+    },
+    {
+      "path": "shots/158-home-v2-audio-limits-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 127607,
+      "sha256": "fd968e4aca8e0c3574f737fa8b669ba89f36cbf2e54652643284625fba01803b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/158-home-v2-audio-limits-vr.jpg"
+    },
+    {
+      "path": "shots/159-home-v2-signup-multiplayer-adult-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 234436,
+      "sha256": "e87430d091c8b3352358291501459a2919436f82165963f60bb5e5887bc09ad0",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/159-home-v2-signup-multiplayer-adult-flat.jpg"
+    },
+    {
+      "path": "shots/159-home-v2-signup-multiplayer-adult-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 131779,
+      "sha256": "d341653fbb5bf75988fc0226a53ce25f18add460747d8e848c2b4c19959edbd4",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/159-home-v2-signup-multiplayer-adult-vr.jpg"
+    },
+    {
+      "path": "shots/160-home-v2-signup-multiplayer-teen-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 231363,
+      "sha256": "f51229c373a989680f9fedc2dcea6a1638ec97a7dbd6cca83e3cce22c3e4d6b4",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/160-home-v2-signup-multiplayer-teen-flat.jpg"
+    },
+    {
+      "path": "shots/160-home-v2-signup-multiplayer-teen-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 134905,
+      "sha256": "fd8cfcd08b3aaef3f8f844c2999cc2cf8dbc6939e4c6e65d2afa4c40044eb15b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/160-home-v2-signup-multiplayer-teen-vr.jpg"
+    },
+    {
+      "path": "shots/161-home-v2-settings-multiplayer-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 248259,
+      "sha256": "dc52d9febab74eb066cdd70471468ff98bf59b5fdc03096121930059ea017f9c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/161-home-v2-settings-multiplayer-flat.jpg"
+    },
+    {
+      "path": "shots/161-home-v2-settings-multiplayer-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 136913,
+      "sha256": "1a50e0f010b1c329a69c0977f0c4bd06071f52240c291732d14130a2b68580e2",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/161-home-v2-settings-multiplayer-vr.jpg"
+    },
+    {
+      "path": "shots/162-home-v2-settings-safety-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 212715,
+      "sha256": "fffd798e25122bae4793498acaf1d6e0affa48b9acb7c93f4c5983f048b64d88",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/162-home-v2-settings-safety-flat.jpg"
+    },
+    {
+      "path": "shots/162-home-v2-settings-safety-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 133452,
+      "sha256": "19e3366f7372d2e9b461b59ce8a7f4b0238541d5be71f3ccf8e214b60355d2d5",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/162-home-v2-settings-safety-vr.jpg"
+    },
+    {
+      "path": "shots/163-home-v2-settings-data-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 221746,
+      "sha256": "027a527e4b37c17e3d18af2a60605a8470741856f50253768dd9386d6071913f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/163-home-v2-settings-data-flat.jpg"
+    },
+    {
+      "path": "shots/163-home-v2-settings-data-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 136966,
+      "sha256": "5e16dbe59b26e4a91929ffaa64ffa6b1ba12f1566493f70c5ec933b9a43b62b2",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/163-home-v2-settings-data-vr.jpg"
+    },
+    {
+      "path": "shots/164-home-v2-safety-block-confirm-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 172354,
+      "sha256": "268abbcb4d3e8c3548f597bc6cb0a56b874e379ffc31a638a97dcda6d518623f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/164-home-v2-safety-block-confirm-flat.jpg"
+    },
+    {
+      "path": "shots/164-home-v2-safety-block-confirm-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 129569,
+      "sha256": "d244791795b8597582289c07541682147556912fdd33ac1763426a41ffbd206c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/164-home-v2-safety-block-confirm-vr.jpg"
+    },
+    {
+      "path": "shots/165-home-v2-data-delete-confirm-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 187220,
+      "sha256": "a1d02d08869f87bc5372747686a11b96ef9481fc1e85bc1bfff7d9c3d7a68f11",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/165-home-v2-data-delete-confirm-flat.jpg"
+    },
+    {
+      "path": "shots/165-home-v2-data-delete-confirm-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 132191,
+      "sha256": "e543ee8b0073d7b5b9309edc4b464649686f22049ad601b358e7e4702ed0c91a",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/165-home-v2-data-delete-confirm-vr.jpg"
+    },
+    {
+      "path": "shots/166-home-v2-search-genre-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 244916,
+      "sha256": "f74cacc6c19f3b4313c3e368cfb4a3001cf0f01a0d3898d351726446776b4add",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/166-home-v2-search-genre-flat.jpg"
+    },
+    {
+      "path": "shots/166-home-v2-search-genre-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137538,
+      "sha256": "2e42a9c0755ac07e6ca5c2be500a160bcbe60d27ee9c742595b372578c006fa9",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/166-home-v2-search-genre-vr.jpg"
+    },
+    {
+      "path": "shots/167-home-v2-search-time-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 246481,
+      "sha256": "806a93643f6003c2ca9fcf30a8b4e3bed9fb1d67af7741d7e1aa877b84bf40ab",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/167-home-v2-search-time-flat.jpg"
+    },
+    {
+      "path": "shots/167-home-v2-search-time-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137654,
+      "sha256": "1ab0cbd363b277128e83576bc7c4d2e40717c43071a13d14699b2418a101a0e9",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/167-home-v2-search-time-vr.jpg"
+    },
+    {
+      "path": "shots/168-home-v2-search-creator-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 209822,
+      "sha256": "1d522bd3884a401f281815ed86c09fb2fac34fa9723a194197a9a2e5dc393a09",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/168-home-v2-search-creator-flat.jpg"
+    },
+    {
+      "path": "shots/168-home-v2-search-creator-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 134121,
+      "sha256": "b10a0a7cd021a22bedbefac6f5370c6f77b7de93eac1be91eabddebf82e879ed",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/168-home-v2-search-creator-vr.jpg"
+    },
+    {
+      "path": "shots/169-home-v2-search-description-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 248247,
+      "sha256": "ddd85291c587453d2e1e6a77d0fcddf076aa0471c69e8cb22a48bcfbaed10438",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/169-home-v2-search-description-flat.jpg"
+    },
+    {
+      "path": "shots/169-home-v2-search-description-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137563,
+      "sha256": "ca1c68f04a6867be59fefe3548bbd36690018118f5d1ffe0a2cc00ba5a856c05",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/169-home-v2-search-description-vr.jpg"
+    },
+    {
+      "path": "shots/170-home-v2-light-home-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 230112,
+      "sha256": "cd11eb25811388a37d27684555dc7ce10bbd2635095e219497babe5529a8d01e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/170-home-v2-light-home-flat.jpg"
+    },
+    {
+      "path": "shots/170-home-v2-light-home-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 140837,
+      "sha256": "43cd971cf539a3298fed4e207a63a6020682785627d95312c7cd9b0db951d335",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/170-home-v2-light-home-vr.jpg"
+    },
+    {
+      "path": "shots/171-home-v2-light-search-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 247365,
+      "sha256": "40079f617a2dabb3f3a1b1bdc106c71d39169d2a24aa7a45c6945b77e782b943",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/171-home-v2-light-search-flat.jpg"
+    },
+    {
+      "path": "shots/171-home-v2-light-search-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 140539,
+      "sha256": "ce31cae040b9aa33942f1c48805bae2b1e2a7424554ba1e4b8b4ad4ba9760379",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/171-home-v2-light-search-vr.jpg"
+    },
+    {
+      "path": "shots/172-home-v2-light-settings-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 192756,
+      "sha256": "3dd2c7bfeefe1dbff447edcf68665866eb8bd347eeaa42f5338bfe3c6cb46297",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/172-home-v2-light-settings-flat.jpg"
+    },
+    {
+      "path": "shots/172-home-v2-light-settings-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 132952,
+      "sha256": "b7b848418cdff71714ce650e27ef8580cf370b69314ec0926c61f63fa0880f13",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/172-home-v2-light-settings-vr.jpg"
+    },
+    {
+      "path": "shots/173-home-v2-light-audio-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 168289,
+      "sha256": "34b53cef3c836b5ef9d0ca346c72e2e086fae46ee49c1b70a2e0cf4180132e31",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/173-home-v2-light-audio-flat.jpg"
+    },
+    {
+      "path": "shots/173-home-v2-light-audio-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 129709,
+      "sha256": "d070336d692ab2da5f26541c28988e13d762530146755e0d67a34bcd8a66d21c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/173-home-v2-light-audio-vr.jpg"
+    },
+    {
+      "path": "shots/174-home-v2-birthday-under13-guest-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 159933,
+      "sha256": "2c7a8d68cd6139da4665c5b0a89df8d4fa01a5034787ebace5eeb996ce7adc27",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/174-home-v2-birthday-under13-guest-flat.jpg"
+    },
+    {
+      "path": "shots/174-home-v2-birthday-under13-guest-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 130504,
+      "sha256": "8af4c487db467e1e9916e143c1cfe2004e03b9d9d211b22695d820ee6c100f51",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/174-home-v2-birthday-under13-guest-vr.jpg"
+    },
+    {
+      "path": "shots/175-home-v2-mixed-preview-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 264575,
+      "sha256": "286b3de6933b452d7799e669fa3bbdb1dc8d81f6434344fc3fafecff392f2556",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/175-home-v2-mixed-preview-flat.jpg"
+    },
+    {
+      "path": "shots/175-home-v2-mixed-preview-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 142766,
+      "sha256": "da0e100c8634ebb529b98532b22db7c0277b80e59d79e5ec2c67854750be1aa3",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/175-home-v2-mixed-preview-vr.jpg"
+    },
+    {
+      "path": "shots/176-home-v2-mixed-options-turns-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 230484,
+      "sha256": "664881550f9a1e2539a081622580678aa4ab37ff99b8d5005903015215b8e776",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/176-home-v2-mixed-options-turns-flat.jpg"
+    },
+    {
+      "path": "shots/176-home-v2-mixed-options-turns-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 137115,
+      "sha256": "93cfb659c7940f74d09d85bfe368636bc060c4b1393324dd800e746d56c1e2ba",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/176-home-v2-mixed-options-turns-vr.jpg"
+    },
+    {
+      "path": "shots/177-home-v2-mixed-turns-under-mixed-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 267247,
+      "sha256": "50c0409ea14dee374ff69a48a5e792f5775a2f909db92f46dd860b5d5796b59a",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/177-home-v2-mixed-turns-under-mixed-flat.jpg"
+    },
+    {
+      "path": "shots/177-home-v2-mixed-turns-under-mixed-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 141955,
+      "sha256": "4a34dfd702c87527dd81d1a69ea21aeeb15bc740d7454a0e9c79df1d106d08fc",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/177-home-v2-mixed-turns-under-mixed-vr.jpg"
+    },
+    {
+      "path": "shots/178-home-v2-mixed-turns-webcam-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 228496,
+      "sha256": "7db255659a2a91a0886bc4ab8db7c26cf49fe258035ab4ba361897bb790d9927",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/178-home-v2-mixed-turns-webcam-flat.jpg"
+    },
+    {
+      "path": "shots/178-home-v2-mixed-turns-webcam-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 135898,
+      "sha256": "bcbef4aac4fe3398c7dc1ca73be09789ffaa6810302f77b3a9965f6da243239f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/178-home-v2-mixed-turns-webcam-vr.jpg"
+    },
+    {
+      "path": "shots/179-home-v2-signup-country-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 209119,
+      "sha256": "e5ad332355d8b28448ae659c3079976f927249b7ba84aa8bea014a4b47dc191c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/179-home-v2-signup-country-flat.jpg"
+    },
+    {
+      "path": "shots/179-home-v2-signup-country-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 134098,
+      "sha256": "d9d1fbebadc78f202386d972d465ca0a2df8423bab8d1b831c9577cc926886fd",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/179-home-v2-signup-country-vr.jpg"
+    },
+    {
+      "path": "shots/180-home-v2-signup-ready-flat.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 176639,
+      "sha256": "7d58b9091ac4d9a105b6a3707e2fcb608407f7d5d60569e5c709e8831e782519",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/180-home-v2-signup-ready-flat.jpg"
+    },
+    {
+      "path": "shots/180-home-v2-signup-ready-vr.jpg",
+      "role": "approved-mock-shot",
+      "bytes": 131087,
+      "sha256": "8fa04c53698d66e11237ac8dac6031ae2308b78b438a61740ff647b2a49a3c50",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/shots/180-home-v2-signup-ready-vr.jpg"
+    }
+  ],
+  "referencedSupportFileCount": 13,
+  "referencedSupportBytes": 638385,
+  "referencedSupportFiles": [
+    {
+      "path": "assets/beatsaver-D52GFjGn.png",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 1721,
+      "sha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/assets/beatsaver-D52GFjGn.png"
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/assets/sky-kloofendal48-upper.jpg"
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 135204,
+      "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/fonts/aqua-sans-bold.otf"
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 133600,
+      "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/fonts/aqua-sans-regular.otf"
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 1417,
+      "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/fonts/GUST-FONT-LICENSE.txt"
+    },
+    {
+      "path": "previews/frutiger-aero.jpg",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 35668,
+      "sha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/previews/frutiger-aero.jpg"
+    },
+    {
+      "path": "previews/frutiger-aqua.jpg",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 27164,
+      "sha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/previews/frutiger-aqua.jpg"
+    },
+    {
+      "path": "previews/new-years.jpg",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 22372,
+      "sha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/previews/new-years.jpg"
+    },
+    {
+      "path": "previews/winter-holidays.jpg",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 32344,
+      "sha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/previews/winter-holidays.jpg"
+    },
+    {
+      "path": "report.html",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 2158,
+      "sha256": "e9f8f601174f3944d331d6f10f4f79f6ab47af7c368dc8bc0478e37d0b0b93ae",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/report.html"
+    },
+    {
+      "path": "copyright.html",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 2294,
+      "sha256": "415a5e46ffed603936f425b3833bea23d08321cf93ae619418aafbfcf78a8946",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/copyright.html"
+    },
+    {
+      "path": "report-form.css",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 2513,
+      "sha256": "df8e9dfc5cf75e85b790e6be272b9f08ad24899f81fed456f4e4f372b7a7cab5",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/report-form.css"
+    },
+    {
+      "path": "report-form.js",
+      "role": "separate-referenced-runtime-support/not-silently-added-to-upload",
+      "bytes": 7535,
+      "sha256": "5f2fb0ced1680e43a2a2d95dc206de3c005b0aab910f605b3ceed8e3c0d94a88",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "gitSourcePath": "design/menu-layouts/report-form.js"
+    }
+  ],
+  "combinedFrozenFiles": 110,
+  "combinedFrozenBytes": 19291018,
+  "scopeNote": "Core97ONLY proposedrefresh index/main/gallery+94shots; 13 runtime/support dependencies frozen separately for parentGO scope/current-public readback decision. No README/tooling/src/node_modules copied into payload.",
+  "candidateLabels": {
+    "indexDesignMockupComment": true,
+    "visibleCandidatePendingLabelInIndexOrGallery": false,
+    "sourceREADMEClassification": "mockup/designnotgamecode/fakedata; finishedlookingscreensintentionallylackdeveloperlabels",
+    "noFrozenPayloadRewrite": true,
+    "noProductionLiveAppGoldenAcceptance": true
+  },
+  "sourceREADME_SHA256": "c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51",
+  "privacy": {
+    "noSymlinks": true,
+    "noVideoCameraChartSongPackageAEROPKGPrivateCaptureCredentials": true,
+    "approvedMockJPGsAllowed": true,
+    "noSourceToolingOrRawNativeCopied": true,
+    "knownEncodingClassifications": [
+      {
+        "path": "assets/index-B5cVXBkT.js",
+        "classification": "sharedrendererRNG/noisefilebytesnotprivatepackage",
+        "decodedSHA256": "40d3b20423371b36e143d1ae39f40e9c827943b1ea789880b2fb13aedff50c31"
+      }
+    ]
+  },
+  "publicActions": {
+    "S3PUT": 0,
+    "CloudFrontInvalidations": 0,
+    "publicHTTPReads": 0
+  },
+  "nextAction": "STOPafterprepcheckpoint; await nextturnexplicitparentC4GO. Then derive actualdelta/protection/CSPbeforeafter using acceptedpublicmanifest, neverv4worktrees."
+}
