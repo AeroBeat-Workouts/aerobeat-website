@@ -1,0 +1,14 @@
+{
+    "Id": "ID2VPRBFITFH38CN15BZ1SWUJD",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T19:18:50.288000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/lane-change-prototype/*"
+            ]
+        },
+        "CallerReference": "cli-1796498330-468480"
+    }
+}

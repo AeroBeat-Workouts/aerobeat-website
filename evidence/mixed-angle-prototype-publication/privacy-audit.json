@@ -1,0 +1,25 @@
+{
+  "PASS": true,
+  "onlyPublicDistCopied": true,
+  "noSymlinks": true,
+  "noPrivatePackageSongAudioChartMusicalSidecarOrPrivateMetadata": true,
+  "noNativeFixturesRawQATracesOrCaptureMedia": true,
+  "normalJSON": "16environmentmetadata/configONLY",
+  "normalJPEG": "8environmentpanoramas",
+  "normalGLB": 11,
+  "encodingClassifications": [
+    {
+      "path": "assets/index-_fY6q7LA.js",
+      "classification": "Knownrenderer4096byteRNGnoisetable/previouslyapproved/staticnotprivatepackage",
+      "decodedSHA256": "40d3b20423371b36e143d1ae39f40e9c827943b1ea789880b2fb13aedff50c31"
+    }
+  ],
+  "noAudioDataURIOrCredentialLiterals": true,
+  "genericBootstrap": {
+    "path": "private-lane-change-review-bootstrap.js",
+    "bytes": 4283,
+    "sha256": "2d9330f5fa6d0d1c8e1f5778afd8ad20c83b6eaaaa186e9c43a3378a1f78b4da",
+    "classification": "Localuserfilechooser/schema4lane-turns/fallbackfull-circle/noembedded840bpackage"
+  },
+  "noSiblingOrProducerCacheCopied": true
+}
