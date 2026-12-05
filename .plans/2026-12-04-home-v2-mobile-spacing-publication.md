@@ -1,0 +1,11 @@
+# Home mobile section spacing — frozen review publication
+
+Approved C4 through813 at23:20, Derrick22:26. Parent-owned Bead b8yva read from canonical registry:in_progress, assignee session6364. Child DOES NOT create/claim/reassign/close/update ledger or use defaultDerrick identity for writes; parent retains all ledger updates.
+
+Websitec7cb84e/currentbranch, README/status read. Exact source1579b039f107ecbe26c0eae41fa852d802ea07f9 Git snapshot, not working overlays. Prepared86files/16,577,189B: index1852B/1e1e21e1…, main index-CFxX6Qva.js2706480B/SHAdf62520c757017c2ee44e29b848ed4dfd74e131f393e09daa29f513e21f43164, gallery4581B/SHA73f7f13184b4feae391d22dc89f50b39847154c2d04fdf64bb386878b7c19a1e, exactREADMEc5fb/48867B and same82JPEGpaths/43states as63be. All82 currentimages taken from frozen new source. Scope only approved mobiletab themedsection/equal48pxgaps; no publisher layout/default/material change or rebuild/rewrite/repack.
+
+Checkpoint this plan BEFOREAWS. Measure actual published bytes/MIME/cache against each frozen sourcefile; upload only necessary changedobjects, not an assumedtwo. Same review/home-v2/ ONLY. No removal/addition of logicalgalleryfiles; historicalJS retained; six142–147 retiredimages remain403, never reuploaded. Root17/twoHomebuttons/title/URLs/order/style/ALLotherbytes unchanged, no indexwrites/deletes/broadcleanup.
+
+CFONLYHomeprefix waitCompleted. All86+entryaliases actualHTTP200/exactsourceSHA/bytes/MIME/no-cache; criticalJS/gallery and rendered43state/82reference source binding. Protect GhostB comparison/twolabels+FULL94playable, integration38/default8cea/FULL44449capture/knee/import/Theme/concepts/old403. Observe CSPwindow honestly; no human-policy rollback/retry/clone/profile/role/API/auth/SDK/driver/browser/hardware/paid/model/49/cloudvendor action.
+
+OwnerSparkD22actual3341PASS/0/43states82images/0errors/exactcleanup attributedONLY, not new publisher/publicQA. EARLY liveURL/fullmanifest/source/ACTUALdelta/JSgallerybytesSHA/CF/protection BEFOREproofcommit to parent→813+C4 PUBLICcheck. Then explicitownplan/safeJSON only commitpushremote/collect/removeownsnapshotSTOP. Parent closes b8yva after813publicreceipt; no child ledger write or extra gate. GhostB PUBLIC666/closure/archive is separate completed history, no more Ghost work.
