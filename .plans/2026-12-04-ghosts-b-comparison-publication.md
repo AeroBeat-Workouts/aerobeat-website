@@ -1,0 +1,13 @@
+# Ghost B — urgent static particle/shader comparison
+
+Approved C4 direct22:54 GO; ownerac7 R7 public browser available until23:10ET. Own new l62i1 claimed before snapshot/nav work. Websitebde9a08/currentbranch reused; README/status read. Exact finished .ghosts-runtime-candidate/.tmp/ghosts-b-public pack copied unchanged:30files/17,070,813B, index+readablemeasurements+28assets. Source e47b01d018e85aa6f5ddb97943e6b04345332440 pushed; owner pin6349/build596 shorthand retained as supplied, not invented fullidentities. No rebuild/reformat/newmodel/payload edits or decoderURL gate.
+
+Critical index20287B/SHAa0b7b1ab4cba2ddaaae8dcd62599bf4da00e4057f597cebac6549439b72af420; measurements42957B/SHAdb2eea81b600f56c37fdf364039b675ab61c2f416207a292946066c8ecb8ad20. ParticleGLB123428B/7db555a879fdfb694d1aa3bae56930cf3a1c013eb623ead24ee014e6656e581d; shaderGLB155808B/ecaa92883b0672f14cf125d742917fc0cf615c22b5233fce07a426d249f87385.
+
+BeforeAWS checkpoint plan+ONLYtwo existing labels: Rootreview and review/ghosts/ landing model-review buttons, actualhref /review/ghosts-model/, oldtext Model review → EXACT Ghost style comparison (particles vs shader). Samehref/cardcount17/order/style, no addedcard/page/concept/playablebutton changes. Publish finished30files ONLY review/ghosts-model/ plus those twoHTMLlabeldeltas; no cleanup/delete/versions. NormalHTMLUTF8/JSON/PNG/GLB/WebM MIME/no-cache. CF ONLYmodelprefix+Ghostlandingaliases+rootaliases, waitCompleted; all30+entryaliases actualHTTP200/exactbytes/SHA/MIME/cache, eachlabelonce.
+
+STRICT protect ALL existing ghosts-ingame PLAYABLE closure from priorproof, before/after bytes/MIME/cache; no publish/invalidation of playable. Also concepts/Home63/integration38/default/full44449capture/knee/import/Theme/old403/currentRoot17 otherbytes preserved. Record actual CSPwindow separately; no policywrite/retry/clone/profile/boundary or IAMpacket action.
+
+Prepared angularshoulders/sparsedistantdots/softwareNOTQuest/humanchoicepending disclosures remain exact. Owner8normalcases162PASS/8x240benchmarkframes/body1maps0/2turntables8nativeclips, localdesktop+mobile20naturalplays/allstills27links/0errors/overflow and14FREEFORM artifacts attributed ONLY. No publisherbrowser/GPU/model/paid/game/treatment/finalhumanapproval claim.
+
+EARLYactualURL/full30inventory/countbytes/source/criticalhashes/CF/protectedPLAYABLE+two-labelreceipt BEFOREproofcommit to parent→pico/ac7+C4, so R7PUBLICQA starts before23:10. Then ownplan/requestedlabels/safeJSON ONLY commitpushremote/collect/removeownsnapshotSTOP. l62i1 remains OPEN for ownerpublicresult. No38/Home-plan/status work; separatecloudvendor files untouched.
