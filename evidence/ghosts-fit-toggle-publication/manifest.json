@@ -1,0 +1,61 @@
+{
+  "sourcePacketCommit": "cf97480703ea8dbdcbc110175aedbaeff431656a",
+  "sourceREADME_SHA256": "4d5a943ecc16edb4af976f00ae9bfea43fa4144cb756964c7e76c1f6ca8348ef",
+  "fileCount": 5,
+  "totalBytes": 1535532,
+  "PNGCount": 4,
+  "PNGBytes": 1532572,
+  "exactCaption": "Ghost only shows the white, untextured runtime fitting silhouette. With reference overlays concept B; this is not the final shader or particle output.",
+  "defaultViewBothPoses": "With reference/originalcompositebytes",
+  "sourceStructure": "2independentnativebuttonpairs/2pressedtrue2false/fixedsquareframe/syntaxcheckONLY/notfunctionalQA",
+  "validatorCorrection": "DOMbuttonattributescounted; CSSselectorliteralexcluded/noHTMLorimagechange",
+  "files": [
+    {
+      "path": "flow-ghost-only.png",
+      "sourceGitPath": "design/ghosts/review-fit-best049/flow-ghost-only.png",
+      "bytes": 10220,
+      "sha256": "cda9955b4419e150ad74da5b44b7ea59417081297deb5e41aceb966ff42b993c",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "flow-with-reference.png",
+      "sourceGitPath": "design/ghosts/review-fit-best049/flow-with-reference.png",
+      "bytes": 823660,
+      "sha256": "6c72958b101cafc78a82434bab3b7211e056af4d0e6b1f838db042af1dd3b234",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "boxing-ghost-only.png",
+      "sourceGitPath": "design/ghosts/review-fit-best049/boxing-ghost-only.png",
+      "bytes": 9544,
+      "sha256": "bc54098c01eb42abc089ee48dd41cc70e8a52e6a53a0056edd364171a74f9592",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "boxing-with-reference.png",
+      "sourceGitPath": "design/ghosts/review-fit-best049/boxing-with-reference.png",
+      "bytes": 689148,
+      "sha256": "e8e98bb77433e1174a7a4143e3f02f72233bfd5dd7c2b006cebf6971d4576ce6",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "index.html",
+      "bytes": 2960,
+      "sha256": "4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ]
+}

@@ -4,12 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ghost body fit</title>
-<style>body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#edf5fb;color:#12364d}main{max-width:1024px;margin:auto;padding:16px}h1{font-size:28px}h2{font-size:22px;margin:28px 0 12px}img{display:block;max-width:100%;height:auto}</style>
+<style>
+body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#edf5fb;color:#12364d}
+main{max-width:1024px;margin:auto;padding:16px}h1{font-size:28px}h2{font-size:22px;margin:28px 0 12px}
+.views{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+button{font:inherit;min-height:44px;padding:8px 14px;border:2px solid #145a89;border-radius:8px;background:#fff;color:#12364d;cursor:pointer}
+button[aria-pressed="true"]{background:#145a89;color:#fff}button:focus-visible{outline:3px solid #9b6900;outline-offset:3px}
+.image-frame{width:100%;aspect-ratio:1;background:#000}.image-frame img{display:block;width:100%;height:100%;object-fit:contain}
+</style>
 </head>
 <body><main>
 <h1>Ghost body fit</h1>
-<p>The translucent white runtime ghost-body silhouette is overlaid on the cyan reference artwork to compare body fit.</p>
-<section><h2>Flow</h2><img src="flow-comparison.png" alt="Flow: translucent white runtime ghost-body silhouette over cyan reference artwork" width="1024" height="1024"></section>
-<section><h2>Boxing</h2><img src="boxing-comparison.png" alt="Boxing: translucent white runtime ghost-body silhouette over cyan reference artwork" width="1024" height="1024"></section>
+<p>Ghost only shows the white, untextured runtime fitting silhouette. With reference overlays concept B; this is not the final shader or particle output.</p>
+<section data-pose="flow">
+<h2>Flow</h2>
+<div class="views" role="group" aria-label="Flow view">
+<button type="button" data-view="ghost-only" data-src="flow-ghost-only.png" aria-controls="flow-image" aria-pressed="false">Ghost only</button>
+<button type="button" data-view="with-reference" data-src="flow-with-reference.png" aria-controls="flow-image" aria-pressed="true">With reference</button>
+</div>
+<div class="image-frame"><img id="flow-image" src="flow-with-reference.png" alt="Flow: white runtime fitting silhouette overlaid with concept B reference" width="1024" height="1024"></div>
+</section>
+<section data-pose="boxing">
+<h2>Boxing</h2>
+<div class="views" role="group" aria-label="Boxing view">
+<button type="button" data-view="ghost-only" data-src="boxing-ghost-only.png" aria-controls="boxing-image" aria-pressed="false">Ghost only</button>
+<button type="button" data-view="with-reference" data-src="boxing-with-reference.png" aria-controls="boxing-image" aria-pressed="true">With reference</button>
+</div>
+<div class="image-frame"><img id="boxing-image" src="boxing-with-reference.png" alt="Boxing: white runtime fitting silhouette overlaid with concept B reference" width="1024" height="1024"></div>
+</section>
+<script>
+for (const section of document.querySelectorAll('[data-pose]')) {
+  const image = section.querySelector('img');
+  const buttons = section.querySelectorAll('button');
+  const pose = section.querySelector('h2').textContent;
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      image.src = button.dataset.src;
+      image.alt = button.dataset.view === 'ghost-only'
+        ? `${pose}: white, untextured runtime fitting silhouette on black`
+        : `${pose}: white runtime fitting silhouette overlaid with concept B reference`;
+      for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+    });
+  }
+}
+</script>
 </main></body>
 </html>
