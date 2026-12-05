@@ -1,0 +1,20 @@
+# Home v2 dc04 — standing-approved same-folder refresh
+
+Approved NOW under C4 standing12:54 future Home-v2/same-prefix authority; no new GO question or preparation hold. Parent6364 owns claimed8h1ol and ledger writes; child READONLY/no default-Derrick mutations. Parent closes only after813 actual PUBLIC receipt. Website9073950/currentbranch/README/status read; old.tmp preserved. Checkpoint this plan BEFORE AWS.
+
+## Frozen bytes and intended changes
+
+Canonical assembly is read ONLY through Git objects/archive at dc04fd36399914b0189c7f9f773a1c72e1485a46/design/menu-layouts. No canonical filesystem overlay/checkout/reset/pull/stage/commit/build/repin. Owned immutable snapshot is .tmp/home-v2-dc04-publish/design/menu-layouts. Full required111files/19,263,952B: core98/18,625,567B (index+main+gallery+EXPLICITLYauthorizedREADME+94mockJPG),13referenced normal runtime/support files/638,385B. Fresh HTTP comparison decides actual uploads/retention; no blind whole-folder copy.
+
+Main index-BklwwEps.js2735802B/SHAec7acbe7285026f03d38202b14b31ee6f504a104c5e6fb92dbb5d21ed84af5fb. Gallery4954B/SHAd3e541705d5800dae473e784697ff31cec9f2c0142c0e38b471969e4ba1c91bb. Index1852B/SHA5d27ece42224d79b5dfe3efaf8c630e72f2f25337c64a2e067b1a9d5315a29eb. README49141B/SHA92221b1f57559bb9cc7e2fda54f034816995715360032bb26545d12666ef5cb4; d890a067 is the welcome-update COMMIT shorthand, not a SHA256. Frozen README read entirely: normal public fake-data mock documentation; welcome/common-kit update included. Its replacement is AUTHORIZED, not an immutable oldREADME protection.
+
+Gallery retains49numericstateIDs/49flat+45VR=94JPGs.175–178 now PlaylistPreview; their8JPEG filenames legitimately change from older MixedMode names, and old8 public files are retained/no deletion.179Country/180You'reready remain. Scope is Derrick13:38three-panel PlaylistPreview/13:42SearchCTASelect and retired Turns-placement mock. No unsolicited label/badge/layout rewrite. OwnerD29native3713/0/collector49/94/noerrors/exactcleanup is MOCK/sourceQA attributedONLY, not live implementation/goldenPASS.
+
+## Delivery and checks
+
+1. Verify every snapshot hash against exact Git blob; inspect normal runtime references/privacy/MIME. Only94approvedmockJPGs+normalJS/HTML/README/fonts/sky/logo/previews/reporthelpers allowed. No src/tooling/node_modules/privatefixtures/native/camera/video/song/chart/package/AEROPKG/sidecar/credentials; known renderer4096-byte RNG/noise table is allowed only if identical approved classification.
+2. Publish only needed missing/different files inside SAME review/home-v2/+gallery, no newcard/index/default/app changes.13normaldependencies are retained if exact; no outside-prefix dependency writes or broad copy. CF ONLYHomeprefix waitCompleted. All111+entryaliases actualHTTP200/frozenSHA/bytes/MIME/no-cache, actual49/94gallery references and README exact.
+3. Derive fresh before/after protection from accepted9073950 mixed-angle proof and current scopes, EXCLUDING only Home-authorized target changes. Current prototype42/20,595,051B+alias/main_fY6e04/bootstrap2d933/FPfbee must remain exact while owner PUBLICFlow+Boxing runs; NOToldR2d114. Preserve all348prior paths except approved Home targets, all18indexlabelsURLsstyles/indexSHAd90bc4, Integration40/Knee3be/Birthday39/GhostB30+94playable/Theme/import/concepts/C301/default8cea/FULL44449aliases/old403/CSP. Keep old Home hashes/8retired-display images and all403 absences; no delete/restore. Record CSP honestly, no policy/profile/clone/APIauth/model/paid/hardware/browser/newQA/source action.
+4. EARLYactualHome/gallery/JS/README identities/delta/CF/protection BEFOREproofcommit to parent→813+C4 PUBLICcheck. Then ownplan/safeJSON ONLY commitpushremoteverify/removeownsnapshot/collectSTOP. No previous-publication replay, physical/golden claim, oldplan edit or child ledger write.
+
+Documentation is this plan and safe frozen manifest/privacy/HTTP/protection results. Concrete artifact mismatch is reported as observed and ends the turn; no invented gate, audit loop or extra delegate.
