@@ -1,0 +1,353 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/theme-panels/",
+  "sourcePin": "8ce65baf30288d2c7fbf7fdd659901bf861f95aa",
+  "publicationBead": "aerobeat-web-assembly-hiu38",
+  "beadStatus": "OPEN/inprogress pendingparent92publicQA; implementationclaimretained",
+  "checkpointCommit": "b3003ea310f9cce1398952a0624db287bea66187",
+  "checkedAt": "2026-12-05T00:26:02.815024+00:00",
+  "artifactFileCount": 13,
+  "excludedReadmes": 2,
+  "rootIndexWrites": false,
+  "homeExecution": false,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2252,
+      "sha256": "316f65fdee198cdea13f1cfe6e12eda479852fbdb02e683fdb81b4f51cae30a6",
+      "cardCount": 15,
+      "existingThemeEntryUnchanged": true
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2252,
+      "sha256": "316f65fdee198cdea13f1cfe6e12eda479852fbdb02e683fdb81b4f51cae30a6",
+      "cardCount": 15,
+      "existingThemeEntryUnchanged": true
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5304,
+      "sha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2252,
+      "sha256": "316f65fdee198cdea13f1cfe6e12eda479852fbdb02e683fdb81b4f51cae30a6",
+      "cardCount": 15,
+      "existingThemeEntryUnchanged": true
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2252,
+      "sha256": "316f65fdee198cdea13f1cfe6e12eda479852fbdb02e683fdb81b4f51cae30a6",
+      "cardCount": 15,
+      "existingThemeEntryUnchanged": true
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5304,
+      "sha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "withdrawnBinaries": [
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "mime": "application/xml",
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "mime": "application/xml",
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    }
+  ],
+  "ownerEvidence": "92actual9sets19parts12desktopphonecaptures/twinklepause/contrast4.779/errors0+QAac1GO attributed only",
+  "publicBrowserQA": "PENDINGparent92; publisherHTTPbyteproofonly",
+  "boundary": "No newvisual/shader/Home/product/whole-theme/physical/performanceapproval; no browser/hardware/render/repack/sourceSDKAPIpaidIAM/modelactions; no22fallbackcutoveralreadyDONEperparent",
+  "assets": [
+    {
+      "path": "review/theme-panels/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1898,
+      "sourceSha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "publicSha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/style.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 3188,
+      "sourceSha256": "5ed72936c83043b01435699aa2901335ee7672bab05cdbcc1bebe078d936ee49",
+      "publicSha256": "5ed72936c83043b01435699aa2901335ee7672bab05cdbcc1bebe078d936ee49",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/app.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 4833,
+      "sourceSha256": "3d2da09d69cf3ff14b10576da4f959b0bec0d477c23d220890a50761a9bf8963",
+      "publicSha256": "3d2da09d69cf3ff14b10576da4f959b0bec0d477c23d220890a50761a9bf8963",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/styles.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1707,
+      "sourceSha256": "e243d73aeb35d9a17f968128ba7d7308aa5b2623ed83c9945127bd937fb28d75",
+      "publicSha256": "e243d73aeb35d9a17f968128ba7d7308aa5b2623ed83c9945127bd937fb28d75",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/panel.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 14587,
+      "sourceSha256": "d80dfebc6237e053fe5c35bf1306b88488ae2b8087b4f497887f82457ac8b1c0",
+      "publicSha256": "d80dfebc6237e053fe5c35bf1306b88488ae2b8087b4f497887f82457ac8b1c0",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/environments.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 1834,
+      "sourceSha256": "f8a2f92676a3ea5c50d8936e65ee06d17dcf44295ed019d69e1c1c11b77db465",
+      "publicSha256": "f8a2f92676a3ea5c50d8936e65ee06d17dcf44295ed019d69e1c1c11b77db465",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/aqua-sans-regular.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 133600,
+      "sourceSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "publicSha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/aqua-sans-bold.otf",
+      "status": 200,
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "bytes": 135204,
+      "sourceSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "publicSha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/fonts/GUST-FONT-LICENSE.txt",
+      "status": 200,
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1417,
+      "sourceSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "publicSha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/environments/aqua-sea.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 775470,
+      "sourceSha256": "49aec8356b6b3a55ef59adc45947fb3c127d3839914b0a0d8f371d451d38dc9f",
+      "publicSha256": "49aec8356b6b3a55ef59adc45947fb3c127d3839914b0a0d8f371d451d38dc9f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/environments/winter-panorama.webp",
+      "status": 200,
+      "mime": "image/webp",
+      "cacheControl": "no-cache",
+      "bytes": 258424,
+      "sourceSha256": "b445b72c3aeaa435069d3a884af4a13c7bbfedbd1b76989cc0e7bb8ead9cf7ef",
+      "publicSha256": "b445b72c3aeaa435069d3a884af4a13c7bbfedbd1b76989cc0e7bb8ead9cf7ef",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/environments/newyear-harbour.webp",
+      "status": 200,
+      "mime": "image/webp",
+      "cacheControl": "no-cache",
+      "bytes": 45886,
+      "sourceSha256": "208cbe0d9d4771ab703d10371ae8aa3bbfb97f1e16ed6ae86cbb75b50d992a2f",
+      "publicSha256": "208cbe0d9d4771ab703d10371ae8aa3bbfb97f1e16ed6ae86cbb75b50d992a2f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/environments/aero-panorama.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 1624196,
+      "sourceSha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "publicSha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "byteMatch": true
+    },
+    {
+      "path": "review/theme-panels/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1898,
+      "sourceSha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "publicSha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "byteMatch": true
+    }
+  ]
+}
