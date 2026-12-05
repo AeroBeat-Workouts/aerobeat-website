@@ -1,0 +1,167 @@
+{
+  "build": "4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd",
+  "reference": "source-packet-cf974807",
+  "evidenceLevel": "installed",
+  "target": "https://www.aerobeat-workouts.com/review/ghosts-fit/",
+  "machine": "dgx-spark-c",
+  "claim": "f54952b6c61c43f79c91ed2b1958f83a",
+  "window": "C4-assigned-static-qa-81e798bc",
+  "started": "2026-12-05T21:58:45.259Z",
+  "status": "pass",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1280,
+      "height": 900,
+      "status": "pass",
+      "failures": [],
+      "checks": [
+        "Exact existing index card -> actual public page; LIVE HTML SHA and honest fitting caption",
+        {
+          "pose": "Flow",
+          "state": "ghost-only",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/flow-ghost-only.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 128,
+            "y": 277,
+            "width": 1024,
+            "height": 1024
+          },
+          "sha256": "cda9955b4419e150ad74da5b44b7ea59417081297deb5e41aceb966ff42b993c",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Flow",
+          "state": "with-reference",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/flow-with-reference.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 128,
+            "y": 277,
+            "width": 1024,
+            "height": 1024
+          },
+          "sha256": "6c72958b101cafc78a82434bab3b7211e056af4d0e6b1f838db042af1dd3b234",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Boxing",
+          "state": "ghost-only",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/boxing-ghost-only.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 128,
+            "y": 1431.5,
+            "width": 1024,
+            "height": 1024
+          },
+          "sha256": "bc54098c01eb42abc089ee48dd41cc70e8a52e6a53a0056edd364171a74f9592",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Boxing",
+          "state": "with-reference",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/boxing-with-reference.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 128,
+            "y": 1431.5,
+            "width": 1024,
+            "height": 1024
+          },
+          "sha256": "e8e98bb77433e1174a7a4143e3f02f72233bfd5dd7c2b006cebf6971d4576ce6",
+          "otherPoseUnchanged": true
+        }
+      ],
+      "screenshots": [
+        "desktop-flow-ghost-only.png",
+        "desktop-boxing-with-reference.png"
+      ],
+      "htmlSha": "4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd",
+      "caption": "Ghost body fit\n\nGhost only shows the white, untextured runtime fitting silhouette. With reference overlays concept B; this is not the final shader or particle output.\n\nFlow\nGhost only\nWith reference\nBoxing\nGhost only\nWith reference"
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "status": "pass",
+      "failures": [],
+      "checks": [
+        "Exact existing index card -> actual public page; LIVE HTML SHA and honest fitting caption",
+        {
+          "pose": "Flow",
+          "state": "ghost-only",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/flow-ghost-only.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 16,
+            "y": 328,
+            "width": 358,
+            "height": 358
+          },
+          "sha256": "cda9955b4419e150ad74da5b44b7ea59417081297deb5e41aceb966ff42b993c",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Flow",
+          "state": "with-reference",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/flow-with-reference.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 16,
+            "y": 328,
+            "width": 358,
+            "height": 358
+          },
+          "sha256": "6c72958b101cafc78a82434bab3b7211e056af4d0e6b1f838db042af1dd3b234",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Boxing",
+          "state": "ghost-only",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/boxing-ghost-only.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 16,
+            "y": 816.5,
+            "width": 358,
+            "height": 358
+          },
+          "sha256": "bc54098c01eb42abc089ee48dd41cc70e8a52e6a53a0056edd364171a74f9592",
+          "otherPoseUnchanged": true
+        },
+        {
+          "pose": "Boxing",
+          "state": "with-reference",
+          "currentSrc": "https://www.aerobeat-workouts.com/review/ghosts-fit/boxing-with-reference.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1024,
+          "box": {
+            "x": 16,
+            "y": 816.5,
+            "width": 358,
+            "height": 358
+          },
+          "sha256": "e8e98bb77433e1174a7a4143e3f02f72233bfd5dd7c2b006cebf6971d4576ce6",
+          "otherPoseUnchanged": true
+        }
+      ],
+      "screenshots": [
+        "mobile-flow-ghost-only.png",
+        "mobile-boxing-with-reference.png"
+      ],
+      "htmlSha": "4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd",
+      "caption": "Ghost body fit\n\nGhost only shows the white, untextured runtime fitting silhouette. With reference overlays concept B; this is not the final shader or particle output.\n\nFlow\nGhost only\nWith reference\nBoxing\nGhost only\nWith reference"
+    }
+  ],
+  "note": "Functional/screenshot candidates only; no golden, new rendering, fit metric or 83% verification.",
+  "finished": "2026-12-05T21:58:52.334Z"
+}

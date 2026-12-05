@@ -1,0 +1,12 @@
+{
+  "machine": "dgx-spark-c",
+  "claimRetained": "f54952b6c61c43f79c91ed2b1958f83a",
+  "unit": "ghost-fit-toggle-81e798bc.service",
+  "actualUnitProperties": "MainPID=0\nControlGroup=\nActiveState=inactive\nSubState=dead\n",
+  "remaining": [],
+  "ownedListeners": [],
+  "scratchRemaining": false,
+  "profileRemaining": false,
+  "tunnelCreated": false,
+  "foreignProcessesModified": false
+}

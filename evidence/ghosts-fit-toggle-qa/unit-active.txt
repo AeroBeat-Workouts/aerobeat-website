@@ -1,0 +1,4 @@
+MainPID=2523819
+AllowedCPUs=8-15
+MemoryMax=4294967296
+ActiveState=active

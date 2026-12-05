@@ -1,0 +1,6 @@
+# Actual command executed from website worktree on Pico, after copying only
+# verify-ghosts-fit-toggle.mjs, png-pins.json and run-spark.cjs into unique remote scratch.
+# No app server/tunnel. Assigned retained C4 claim; no registry mutation.
+set -o pipefail
+ssh -o BatchMode=yes dgx-spark-c 'systemd-run --user --unit=ghost-fit-toggle-81e798bc --wait --pipe --property=AllowedCPUs=8-15 --property=MemoryMax=4294967296 --working-directory=/tmp/ghost-fit-toggle-81e798bc /usr/bin/env TMPDIR=/tmp/ghost-fit-toggle-81e798bc/profile GHOST_FIT_LIVE_HTML_SHA=4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd GHOST_FIT_BROWSER_MACHINE=dgx-spark-c GHOST_FIT_BROWSER_CLAIM=f54952b6c61c43f79c91ed2b1958f83a GHOST_FIT_BROWSER_WINDOW=C4-assigned-static-qa-81e798bc GHOST_FIT_PNG_PINS=/tmp/ghost-fit-toggle-81e798bc/png-pins.json GHOST_FIT_QA_OUT=/tmp/ghost-fit-toggle-81e798bc/out AEROBEAT_PLAYWRIGHT_MODULE=/home/derrick/aerobeat-menu-int/aerobeat-web-assembly-release-candidate/node_modules/playwright/index.js /home/derrick/aerobeat-menu-int/node/bin/node run-spark.cjs' 2>&1 | tee evidence/ghosts-fit-toggle-qa/run.log
+# Exit0. Actual scratch/profile removed after result collection; C4 claim retained.

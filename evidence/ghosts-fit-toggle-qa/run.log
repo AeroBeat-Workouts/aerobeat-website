@@ -1,0 +1,9 @@
+Running as unit: ghost-fit-toggle-81e798bc.service; invocation ID: a6ac050c45314902be46e36ccf0db02e
+PASS desktop 1280x900: both poses, both states, exact bytes, independent framing, caption, clean requests
+PASS mobile 390x844: both poses, both states, exact bytes, independent framing, caption, clean requests
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 7.627s
+CPU time consumed: 3.479s
+Memory peak: 10.1M
+Memory swap peak: 0B

@@ -1,0 +1,15 @@
+{
+  "status": "functional-screenshot-candidates-not-goldens",
+  "build": "4f21a239f2702222cb10409842e88b5a252e2e45241c8b3900c3e30b3eb7bfbd",
+  "captureDirectory": "/home/derrick/.dsh/projects/aerobeat/.ghosts-fit-toggle-qa-81e798bc",
+  "gitPolicy": "Raw captures retained outside Git; no PNG duplication, following existing publication evidence practice.",
+  "captureMethod": "Actual Playwright page.screenshot fullPage:true, viewport1280x900 desktop or390x844 mobile, DPR1. Full-page dimensions1280x2472 or390x1191. No image generation, source PNG modification or matcher.",
+  "inspectionMethod": "All four actual screenshot files opened with read_image after public browser test.",
+  "captures": [
+    { "file": "desktop-flow-ghost-only.png", "sha256": "b9314f978d2584af80a313870bd2dd764661d816c02a8e90664e345cb2bc9bb5", "observed": "Flow white untextured silhouette on black; Ghost only selected. Boxing reference overlay unchanged. Honest caption and controls visible; intact square framing." },
+    { "file": "desktop-boxing-with-reference.png", "sha256": "9e99026ed66c3cc481d24f7f762e81bb309219cf10206a1ac4a6b4abbd4b4063", "observed": "Both reference overlays visible, both With reference buttons selected. Complete poses and frames; no missing artwork or clipping." },
+    { "file": "mobile-flow-ghost-only.png", "sha256": "cdcbb46313df36a631a7943f0ad209ff2f97e58e61ccf642f874c2ef427a244e", "observed": "Readable wrapping caption; Flow white untextured silhouette with Ghost only selected; Boxing reference unchanged. Controls fit phone width; complete frames." },
+    { "file": "mobile-boxing-with-reference.png", "sha256": "bba613ef77262eb2dc2dea29ddcdff10d8104d91ccb8d890a27e56dcbbba058c", "observed": "Both reference overlays visible at phone width with both With reference buttons selected. Readable controls/caption; no visible clipping or horizontal overflow." }
+  ],
+  "limits": "No golden certification, pixel-diff metric, fit rendering, anatomy approval, runtime shader/particle acceptance, or83% verification. Approved PNG byte identity and fixed framing are the fidelity checks."
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "prepared-not-executed",
+  "ownerSession": "81e798bc-09e1-4053-8dc8-86855f9376e2",
+  "bead": "aerobeat-web-assembly-qkfnc",
+  "reference": "source-packet-cf974807",
+  "sourceChecks": [
+    { "command": "node --check scripts/verify-ghosts-fit-toggle.mjs", "exitCode": 0 },
+    { "command": "git diff --check", "exitCode": 0 }
+  ],
+  "publicCheckExecuted": false,
+  "browserStarted": false,
+  "missing": ["parent LIVE HTML SHA and four PNG SHA identities", "C4 assigned machine/window/claim and dedicated browser endpoint"],
+  "dependency": "/home/derrick/.dsh/projects/aerobeat/aerobeat-web-assembly/node_modules/playwright/index.js",
+  "commitStatus": "Not staged/committed; coherent owned commit required after actual public results."
+}
