@@ -1,0 +1,18 @@
+{
+    "Id": "IALHL8DCAM5B9WSAE67NJXCAUO",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T00:39:48.122000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 5,
+            "Items": [
+                "/review/index.html",
+                "/review/ghosts-concepts/*",
+                "/review/ghosts/",
+                "/review/ghosts/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796431187-763381"
+    }
+}

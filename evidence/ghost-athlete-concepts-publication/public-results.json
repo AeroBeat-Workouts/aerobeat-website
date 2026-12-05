@@ -1,0 +1,350 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/ghosts-concepts/",
+  "landingUrl": "https://www.aerobeat-workouts.com/review/ghosts/",
+  "indexUrl": "https://www.aerobeat-workouts.com/review/",
+  "archiveSha256": "2db26106d5de65f88f9310db8d2fd9ed6e5073b89c1703f586385266f9f53e84",
+  "artifactFiles": 7,
+  "PNGFiles": 6,
+  "publicationBead": "aerobeat-web-assembly-jlo99",
+  "beadOwnership": "Parent6364claimretained/open, childdidnotclaimreleaseblockclose",
+  "checkpointCommit": "01bda691aca19f620dd36da42570beaffe5be3b7",
+  "checkedAt": "2026-12-05T00:40:13.259179+00:00",
+  "old15CardsPreserved": true,
+  "HomeRound3LabelsPreserved": true,
+  "oldLandingBytesPreserved": true,
+  "bothNewButtonsExactlyOnce": true,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    }
+  ],
+  "withdrawnBinaries": [
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    }
+  ],
+  "boundary": "NativehumanA/B/Cbodyconceptchoice, exactAIimagebundle; notproductionmodel/gameplay/physicalproof. Replyinchat/navigationonly/no playablechange. Ownerpublicdesktopmobile/navigationQA PENDING; nopublisherbrowser/model/render/repack/SDK/APIpaidIAM",
+  "sourceAuthority": "C4directapprovedexacttar; producerGitcheckpointfollows/noadditionalprovenancegate",
+  "assets": [
+    {
+      "path": "review/ghosts-concepts/a-streamline-boxing.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1099549,
+      "sourceSha256": "90c5414937bad7eb79b4689a29e987b7d6d6eff61137b024876a6f9a94bd91ca",
+      "publicSha256": "90c5414937bad7eb79b4689a29e987b7d6d6eff61137b024876a6f9a94bd91ca",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/a-streamline-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1119027,
+      "sourceSha256": "650c114f7cd2d5141d63e335a546227992753a930e7794379e4be85971889f53",
+      "publicSha256": "650c114f7cd2d5141d63e335a546227992753a930e7794379e4be85971889f53",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/b-contour-boxing.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 949367,
+      "sourceSha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "publicSha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/b-contour-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1092817,
+      "sourceSha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "publicSha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/c-scanform-boxing.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 857294,
+      "sourceSha256": "1d0cf080e44dfb7887af5937965cb94ac23a7193a387a38c52e56a1a32c856cb",
+      "publicSha256": "1d0cf080e44dfb7887af5937965cb94ac23a7193a387a38c52e56a1a32c856cb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/c-scanform-flow.png",
+      "status": 200,
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "bytes": 1182778,
+      "sourceSha256": "b6aa5db5105e942fc2759bdb791aad893dfd0e0f6ae220343ebedeae32cbfe4d",
+      "publicSha256": "b6aa5db5105e942fc2759bdb791aad893dfd0e0f6ae220343ebedeae32cbfe4d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts-concepts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8196,
+      "sourceSha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "publicSha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5377,
+      "sourceSha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "publicSha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "byteMatch": true,
+      "oldLandingBytesPreserved": true,
+      "exactNewButtonOnce": true
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2340,
+      "sourceSha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "publicSha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "byteMatch": true,
+      "old15CardsPreserved": true,
+      "HomeRound3LabelsPreserved": true,
+      "exactNewButtonOnce": true,
+      "cardCount": 16
+    },
+    {
+      "path": "review/ghosts-concepts/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 8196,
+      "sourceSha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "publicSha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/ghosts/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 5377,
+      "sourceSha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "publicSha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "byteMatch": true,
+      "oldLandingBytesPreserved": true,
+      "exactNewButtonOnce": true
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2340,
+      "sourceSha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "publicSha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "byteMatch": true,
+      "old15CardsPreserved": true,
+      "HomeRound3LabelsPreserved": true,
+      "exactNewButtonOnce": true,
+      "cardCount": 16
+    }
+  ]
+}
