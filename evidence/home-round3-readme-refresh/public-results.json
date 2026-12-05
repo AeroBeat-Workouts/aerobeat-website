@@ -1,0 +1,343 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/README.md",
+  "sourcePin": "c30191c93263be33f795769bc4ef8c95ad2327b1",
+  "sourcePath": "design/menu-layouts/README.md",
+  "publicationBead": "aerobeat-web-assembly-vv46e",
+  "taskStatus": "OPENpendingparentexactbyteproofclosure/nohumanapprovalneeded",
+  "checkpointCommit": "3d0bfd8a077087f5508ba52534c44f6aa9e2feb7",
+  "checkedAt": "2026-12-05T01:13:36.483816+00:00",
+  "uploadedObjects": 1,
+  "result": {
+    "status": 200,
+    "mime": "text/markdown; charset=utf-8",
+    "cacheControl": "no-cache",
+    "bytes": 48867,
+    "sourceSha256": "c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51",
+    "publicSha256": "c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51",
+    "byteMatch": true
+  },
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+      "mime": "text/html",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2340,
+      "sha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2340,
+      "sha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "0d1f722bdb6d448b9c0262301eb3cfecb46e27cda96b72ed592d038234836c64",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/assets/integration-C6KUSdiz.js",
+      "status": 200,
+      "bytes": 3953282,
+      "sha256": "c40252c21ced0c8711090be0743db6236a279645773a3a9f8eadc895042c77e7",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/index.html",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/webcam-capture/capture.js",
+      "status": 200,
+      "bytes": 6833,
+      "sha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-concepts/",
+      "status": 200,
+      "bytes": 8196,
+      "sha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5377,
+      "sha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+      "mime": "text/html",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2340,
+      "sha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2340,
+      "sha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "0d1f722bdb6d448b9c0262301eb3cfecb46e27cda96b72ed592d038234836c64",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/assets/integration-C6KUSdiz.js",
+      "status": 200,
+      "bytes": 3953282,
+      "sha256": "c40252c21ced0c8711090be0743db6236a279645773a3a9f8eadc895042c77e7",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/integration/index.html",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/webcam-capture/capture.js",
+      "status": 200,
+      "bytes": 6833,
+      "sha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-concepts/",
+      "status": 200,
+      "bytes": 8196,
+      "sha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5377,
+      "sha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "withdrawnBinaries": [
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    }
+  ],
+  "sourceDelta": "OnlyREADME+sourceplan; runtime/gallery86shotsunchangedfrom48e",
+  "boundary": "Doccorrectiononly/owner3373publicPASS18of18attributed/no newbrowser/nativeQA/runtime/index/sourceSDK/APIauthpaidchanges; 6emucclosednotreopened;t9zhfuntouched"
+}
