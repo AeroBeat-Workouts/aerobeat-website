@@ -1,0 +1,19 @@
+{
+    "Id": "IBUGSUZCS4W6G0VTIZKH70B3GF",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T03:26:51.029000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 6,
+            "Items": [
+                "/review/home-v2/shots/142-home-v2-narrow-pan-0-flat.jpg",
+                "/review/home-v2/shots/146-home-v2-narrow-rotate-1-flat.jpg",
+                "/review/home-v2/shots/147-home-v2-narrow-rotate-2-flat.jpg",
+                "/review/home-v2/shots/145-home-v2-narrow-rotate-0-flat.jpg",
+                "/review/home-v2/shots/144-home-v2-narrow-pan-2-flat.jpg",
+                "/review/home-v2/shots/143-home-v2-narrow-pan-1-flat.jpg"
+            ]
+        },
+        "CallerReference": "cli-1796441208-228162"
+    }
+}
