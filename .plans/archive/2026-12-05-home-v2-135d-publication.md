@@ -1,6 +1,6 @@
 # Home v2 135d — approved same-folder publication
 
-Status: LIVE/HTTP-verified13:05; owner813 PUBLIC receipt pending. Parent6364 owns claimed j1spi and all ledger updates; child ledger stayed READONLY/no default-Derrick writes. EARLY actual URL/JS/gallery/countbytes/CF/protection receipt was sent BEFORE proof commit for parent→813+C4.
+Status: COMPLETE REVIEW PUBLICATION ONLY. Owner813's independent actual PUBLIC Run28 on SparkD passed3641/0 against the served Home135d page, live JS c72e16c4 independently verified, cleanup complete. Parentj1spi CLOSED normally/Dolt-pushed after that receipt. Static proof81d74e0 is pushed/remote-exact. This is public mockup delivery/behavior acceptance, NOT production implementation/golden/physical approval. No further upload, rebuild or test replay. Parent6364 owns claimed j1spi and all ledger updates; child ledger stayed READONLY/no default-Derrick writes. EARLY actual URL/JS/gallery/countbytes/CF/protection receipt was sent BEFORE proof commit for parent→813+C4.
 
 ## Authority and delivered source
 
@@ -22,4 +22,4 @@ Frozen index/gallery have no visible CANDIDATES/pending label. Existing index co
 
 Prepared-manifest.json/prepared-protection-scope.json preserve the prior no-public-action preparation record. Final manifest.json records actual110closure/97uploads/13retained; public-results.json records allHTTP/aliases/278protection/CSP; protected-prechecks.json and invalidation.json retain the actual window and narrow CF reference. All safe evidence is in evidence/home-v2-135d-publication/.
 
-The owned core/dependency snapshot was removed after verification; all owned jobs were collected. Only this plan and safe JSON are committed/pushed/remote-verified at handoff, no media Git duplication or other accepted-plan edits. Parent closes j1spi only after813 PUBLIC receipt. Publisher stops after final proof delivery; no waiting, polling, new gate or automatic future publication.
+The owned core/dependency snapshot was removed after verification; all owned jobs were collected. Only this plan and safe JSON are committed/pushed/remote-verified at handoff, no media Git duplication or other accepted-plan edits. Parent closed j1spi normally after813's actual PUBLIC Run28 passed3641/0 and independently verified the live JS hash; no more publication or QA replay remains for this tuple. Publisher stops after final proof delivery; no waiting, polling, new gate or automatic future publication.
