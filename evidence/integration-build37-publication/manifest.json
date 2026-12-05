@@ -1,0 +1,1474 @@
+{
+  "sourcePin": "77803b98648fe1707c02ccd2ec1d018480e4381f",
+  "sourcePayload": "/home/derrick/.dsh/projects/aerobeat/aerobeat-web-assembly-menu-integration/.tmp/013-preview37-dist",
+  "fileCount": 86,
+  "totalBytes": 98067075,
+  "uploadedCount": 2,
+  "uploadedBytes": 3955569,
+  "retainedCount": 84,
+  "retainedBytes": 94111506,
+  "files": [
+    {
+      "path": "assets/api-content-CoZs0i4l.js",
+      "bytes": 108638,
+      "sha256": "1c4822ee5dfeccc0052d8f95fbebbe1042bd062c394908eddf5c25e3b58ad194",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/api-content-CoZs0i4l.js",
+        "status": 200,
+        "bytes": 108638,
+        "sha256": "1c4822ee5dfeccc0052d8f95fbebbe1042bd062c394908eddf5c25e3b58ad194",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/b2b-shadowboxr-DYTuMwJN.json",
+      "bytes": 739363,
+      "sha256": "fa7e4906089af43d6be9a4c6e52b74d6cb01cadc31afdfea6acc290494da369b",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/b2b-shadowboxr-DYTuMwJN.json",
+        "status": 200,
+        "bytes": 739363,
+        "sha256": "fa7e4906089af43d6be9a4c6e52b74d6cb01cadc31afdfea6acc290494da369b",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/conversion-worker-BPm5u_6y.js",
+      "bytes": 90958,
+      "sha256": "fcb2592ce51a2850ca7a859a78d8d02a8d78a0f48fe439532a2ad2ddbed9b851",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/conversion-worker-BPm5u_6y.js",
+        "status": 200,
+        "bytes": 90958,
+        "sha256": "fcb2592ce51a2850ca7a859a78d8d02a8d78a0f48fe439532a2ad2ddbed9b851",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/cooperative-DV0X-604.js",
+      "bytes": 1511,
+      "sha256": "c0bc018832b88f562bcad71b111386ab0fc1acd6d3c4ca38955c737ff6d1606d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/cooperative-DV0X-604.js",
+        "status": 200,
+        "bytes": 1511,
+        "sha256": "c0bc018832b88f562bcad71b111386ab0fc1acd6d3c4ca38955c737ff6d1606d",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.config.json",
+      "bytes": 336,
+      "sha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.config.json",
+        "status": 200,
+        "bytes": 336,
+        "sha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.jpg",
+      "bytes": 2664010,
+      "sha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.jpg",
+        "status": 200,
+        "bytes": 2664010,
+        "sha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/alpine-river-valley-photosphere/1.0.0/manifest.json",
+      "bytes": 4147,
+      "sha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/alpine-river-valley-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4147,
+        "sha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.config.json",
+      "bytes": 336,
+      "sha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.config.json",
+        "status": 200,
+        "bytes": 336,
+        "sha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.jpg",
+      "bytes": 1689089,
+      "sha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.jpg",
+        "status": 200,
+        "bytes": 1689089,
+        "sha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/manifest.json",
+      "bytes": 4148,
+      "sha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4148,
+        "sha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.config.json",
+      "bytes": 332,
+      "sha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.config.json",
+        "status": 200,
+        "bytes": 332,
+        "sha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.jpg",
+      "bytes": 1983883,
+      "sha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.jpg",
+        "status": 200,
+        "bytes": 1983883,
+        "sha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/iceland-waterfall-photosphere/1.0.0/manifest.json",
+      "bytes": 4131,
+      "sha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/iceland-waterfall-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4131,
+        "sha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.config.json",
+      "bytes": 325,
+      "sha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.config.json",
+        "status": 200,
+        "bytes": 325,
+        "sha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.jpg",
+      "bytes": 1624217,
+      "sha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.jpg",
+        "status": 200,
+        "bytes": 1624217,
+        "sha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/igloo-toon-photosphere/1.0.0/manifest.json",
+      "bytes": 4074,
+      "sha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/igloo-toon-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4074,
+        "sha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.config.json",
+      "bytes": 333,
+      "sha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.config.json",
+        "status": 200,
+        "bytes": 333,
+        "sha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.jpg",
+      "bytes": 2210289,
+      "sha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.jpg",
+        "status": 200,
+        "bytes": 2210289,
+        "sha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/luminious-ice-cave-photosphere/1.0.0/manifest.json",
+      "bytes": 4869,
+      "sha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/luminious-ice-cave-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4869,
+        "sha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-2-photosphere/1.0.0/manifest.json",
+      "bytes": 4076,
+      "sha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-2-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4076,
+        "sha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.config.json",
+      "bytes": 326,
+      "sha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.config.json",
+        "status": 200,
+        "bytes": 326,
+        "sha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.jpg",
+      "bytes": 1974340,
+      "sha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.jpg",
+        "status": 200,
+        "bytes": 1974340,
+        "sha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-photosphere/1.0.0/manifest.json",
+      "bytes": 4079,
+      "sha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4079,
+        "sha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.config.json",
+      "bytes": 324,
+      "sha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.config.json",
+        "status": 200,
+        "bytes": 324,
+        "sha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.jpg",
+      "bytes": 2010461,
+      "sha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.jpg",
+        "status": 200,
+        "bytes": 2010461,
+        "sha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/snow-mountain-with-lake-photosphere/1.0.0/manifest.json",
+      "bytes": 4187,
+      "sha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/manifest.json",
+        "status": 200,
+        "bytes": 4187,
+        "sha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.config.json",
+      "bytes": 338,
+      "sha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.config.json",
+        "status": 200,
+        "bytes": 338,
+        "sha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.jpg",
+      "bytes": 1821243,
+      "sha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.jpg",
+        "status": 200,
+        "bytes": 1821243,
+        "sha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/esm-Cf-iXCXK.js",
+      "bytes": 3067,
+      "sha256": "832e58291daff2e3e35c0a6fa0617fa9204268046c88749c6c420af2d94f2770",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/esm-Cf-iXCXK.js",
+        "status": 200,
+        "bytes": 3067,
+        "sha256": "832e58291daff2e3e35c0a6fa0617fa9204268046c88749c6c420af2d94f2770",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/ffmpeg-core-CI9Irx9p.js",
+      "bytes": 111804,
+      "sha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/ffmpeg-core-CI9Irx9p.js",
+        "status": 200,
+        "bytes": 111804,
+        "sha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/ffmpeg-core-CgUfceKH.wasm",
+      "bytes": 32232419,
+      "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7",
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/ffmpeg-core-CgUfceKH.wasm",
+        "status": 200,
+        "bytes": 32232419,
+        "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7",
+        "mime": "application/wasm",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/ffmpeg-core-CrdG1xvX.js",
+      "bytes": 88,
+      "sha256": "461260533c69a7ad7f78bd1c299f944be1e45cec03e5ead7d2a226f820a70561",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/ffmpeg-core-CrdG1xvX.js",
+        "status": 200,
+        "bytes": 88,
+        "sha256": "461260533c69a7ad7f78bd1c299f944be1e45cec03e5ead7d2a226f820a70561",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/ffmpeg-core-XDDQuDJl.js",
+      "bytes": 86,
+      "sha256": "f608574d3f940694d5834afb5584b99bec5b93f6cc907c09b1087189970abd3d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/ffmpeg-core-XDDQuDJl.js",
+        "status": 200,
+        "bytes": 86,
+        "sha256": "f608574d3f940694d5834afb5584b99bec5b93f6cc907c09b1087189970abd3d",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/any-note/outlined-circle-v1.glb",
+      "bytes": 142020,
+      "sha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/any-note/outlined-circle-v1.glb",
+        "status": 200,
+        "bytes": 142020,
+        "sha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/athlete-marker/sphere-v1.glb",
+      "bytes": 90520,
+      "sha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/athlete-marker/sphere-v1.glb",
+        "status": 200,
+        "bytes": 90520,
+        "sha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/bomb/urchin-v1.glb",
+      "bytes": 8364,
+      "sha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/bomb/urchin-v1.glb",
+        "status": 200,
+        "bytes": 8364,
+        "sha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/boxing-glove/boxing-glove-v1.glb",
+      "bytes": 17568,
+      "sha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/boxing-glove/boxing-glove-v1.glb",
+        "status": 200,
+        "bytes": 17568,
+        "sha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/directional-arrow/rounded-outline-v1.glb",
+      "bytes": 152916,
+      "sha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/directional-arrow/rounded-outline-v1.glb",
+        "status": 200,
+        "bytes": 152916,
+        "sha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/flow-saber/flow-saber-v1.glb",
+      "bytes": 6492,
+      "sha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/flow-saber/flow-saber-v1.glb",
+        "status": 200,
+        "bytes": 6492,
+        "sha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/guard/outlined-shield-v1.glb",
+      "bytes": 93944,
+      "sha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/guard/outlined-shield-v1.glb",
+        "status": 200,
+        "bytes": 93944,
+        "sha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/knee-pad/segmented-lightwrap-v1.glb",
+      "bytes": 113352,
+      "sha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/knee-pad/segmented-lightwrap-v1.glb",
+        "status": 200,
+        "bytes": 113352,
+        "sha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/knee-target/hover-shell-strike-v1.glb",
+      "bytes": 75152,
+      "sha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/knee-target/hover-shell-strike-v1.glb",
+        "status": 200,
+        "bytes": 75152,
+        "sha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/any-note/outlined-circle-v1.v1.json",
+      "bytes": 2344,
+      "sha256": "b863d7d3c2e724c5aac4ae2e57352bf001c8dd0e61df233d603f05dc4f7f049b",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/any-note/outlined-circle-v1.v1.json",
+        "status": 200,
+        "bytes": 2344,
+        "sha256": "b863d7d3c2e724c5aac4ae2e57352bf001c8dd0e61df233d603f05dc4f7f049b",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/athlete-marker/sphere-v1.v1.json",
+      "bytes": 2205,
+      "sha256": "504596f14466f076e60b3db4cf61a1e1755defc03d1f4413c4180e3492ceb128",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/athlete-marker/sphere-v1.v1.json",
+        "status": 200,
+        "bytes": 2205,
+        "sha256": "504596f14466f076e60b3db4cf61a1e1755defc03d1f4413c4180e3492ceb128",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/bomb/urchin-v1.v1.json",
+      "bytes": 1501,
+      "sha256": "e9703e94c383320e6a2cb992f0201287a6943a65d3c1fb9ae0e41b5e83bd345f",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/bomb/urchin-v1.v1.json",
+        "status": 200,
+        "bytes": 1501,
+        "sha256": "e9703e94c383320e6a2cb992f0201287a6943a65d3c1fb9ae0e41b5e83bd345f",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/directional-arrow/rounded-outline-v1.v1.json",
+      "bytes": 3117,
+      "sha256": "c35b4b254600281225eac87a808347d319459568ecc50b16cda7688f4ce3255e",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/directional-arrow/rounded-outline-v1.v1.json",
+        "status": 200,
+        "bytes": 3117,
+        "sha256": "c35b4b254600281225eac87a808347d319459568ecc50b16cda7688f4ce3255e",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/guard/outlined-shield-v1.v1.json",
+      "bytes": 2669,
+      "sha256": "799a0ff95de86d83805f027104d86f1bdbd234a270f9241e6a2a8e8bff1aa4c0",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/guard/outlined-shield-v1.v1.json",
+        "status": 200,
+        "bytes": 2669,
+        "sha256": "799a0ff95de86d83805f027104d86f1bdbd234a270f9241e6a2a8e8bff1aa4c0",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/knee-pad/segmented-lightwrap-v1.v1.json",
+      "bytes": 1366,
+      "sha256": "0724bf7657e41b7c70490974e9d9f3d43c088979912e6a936fc3c83c24dc4549",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/knee-pad/segmented-lightwrap-v1.v1.json",
+        "status": 200,
+        "bytes": 1366,
+        "sha256": "0724bf7657e41b7c70490974e9d9f3d43c088979912e6a936fc3c83c24dc4549",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/knee-target/hover-shell-strike-v1.v1.json",
+      "bytes": 1316,
+      "sha256": "3368943ce9385d7be3127f04f8cfdc98cc4bfa73aed7fbe9ac4d68db711ef1ff",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/knee-target/hover-shell-strike-v1.v1.json",
+        "status": 200,
+        "bytes": 1316,
+        "sha256": "3368943ce9385d7be3127f04f8cfdc98cc4bfa73aed7fbe9ac4d68db711ef1ff",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/track/blue-glass-v1.v1.json",
+      "bytes": 2010,
+      "sha256": "362063a206df91e4c5b7bbdc0728b3365c4d09c79813a8fdaca95f3eaba4a9ca",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/track/blue-glass-v1.v1.json",
+        "status": 200,
+        "bytes": 2010,
+        "sha256": "362063a206df91e4c5b7bbdc0728b3365c4d09c79813a8fdaca95f3eaba4a9ca",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/manifests/wall/red-glass-v1.v1.json",
+      "bytes": 1981,
+      "sha256": "6f439554c2d75c3eb2aa36f6854cb4cb42f6193c528d6984855ddc60b7e945ea",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/manifests/wall/red-glass-v1.v1.json",
+        "status": 200,
+        "bytes": 1981,
+        "sha256": "6f439554c2d75c3eb2aa36f6854cb4cb42f6193c528d6984855ddc60b7e945ea",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/sets/default-v1.json",
+      "bytes": 453,
+      "sha256": "50a9c8cf1a59e23338a08bb6b08f4c879467294ef86e4f4d869a9ca3673b1363",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/sets/default-v1.json",
+        "status": 200,
+        "bytes": 453,
+        "sha256": "50a9c8cf1a59e23338a08bb6b08f4c879467294ef86e4f4d869a9ca3673b1363",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/track/blue-glass-v1.glb",
+      "bytes": 2652,
+      "sha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/track/blue-glass-v1.glb",
+        "status": 200,
+        "bytes": 2652,
+        "sha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/gameplay/0.0.13/wall/red-glass-v1.glb",
+      "bytes": 2316,
+      "sha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/gameplay/0.0.13/wall/red-glass-v1.glb",
+        "status": 200,
+        "bytes": 2316,
+        "sha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+        "mime": "model/gltf-binary",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/integration-BwIrKoO_.js",
+      "bytes": 3953375,
+      "sha256": "74917472b8a5878c0b4e0b6643c3c3a3e4939f59123a7c38106aa278f4b5a53d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "upload",
+      "beforePublic": {
+        "path": "/review/integration/assets/integration-BwIrKoO_.js",
+        "status": 403,
+        "bytes": 111,
+        "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+        "mime": "application/xml",
+        "cacheControl": null,
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/integration-YbUVaQxI.css",
+      "bytes": 1078,
+      "sha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/integration-YbUVaQxI.css",
+        "status": 200,
+        "bytes": 1078,
+        "sha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+        "mime": "text/css; charset=utf-8",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe-worker-YE-0n1i5.js",
+      "bytes": 24303,
+      "sha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe-worker-YE-0n1i5.js",
+        "status": 200,
+        "bytes": 24303,
+        "sha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "mime": "application/octet-stream",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/pose_landmarker_lite.task",
+        "status": 200,
+        "bytes": 5777746,
+        "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+        "mime": "application/octet-stream",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/vision_bundle.js",
+      "bytes": 155465,
+      "sha256": "98db72469ffb176f5e9f2687be0f70783893aca681f7789c34b872b0a764371a",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/vision_bundle.js",
+        "status": 200,
+        "bytes": 155465,
+        "sha256": "98db72469ffb176f5e9f2687be0f70783893aca681f7789c34b872b0a764371a",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_internal.js",
+      "bytes": 323377,
+      "sha256": "e170ee67dd4e16c1a6fcd8840a206687e5a59b22c20e4a902bc445b095454d73",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_internal.js",
+        "status": 200,
+        "bytes": 323377,
+        "sha256": "e170ee67dd4e16c1a6fcd8840a206687e5a59b22c20e4a902bc445b095454d73",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_internal.wasm",
+      "bytes": 11756954,
+      "sha256": "8da277a733926eacd0474b8704b36742d6ec3231c57a860c5b889dff8f1df886",
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_internal.wasm",
+        "status": 200,
+        "bytes": 11756954,
+        "sha256": "8da277a733926eacd0474b8704b36742d6ec3231c57a860c5b889dff8f1df886",
+        "mime": "application/wasm",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_module_internal.js",
+      "bytes": 323415,
+      "sha256": "da8934057f147b622e82cfb4c0dbd85461c598e268588b5a8ba9ca963a8ff82d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_module_internal.js",
+        "status": 200,
+        "bytes": 323415,
+        "sha256": "da8934057f147b622e82cfb4c0dbd85461c598e268588b5a8ba9ca963a8ff82d",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_module_internal.wasm",
+      "bytes": 11756972,
+      "sha256": "2dabd8e23c60984628beb7bb338764c81a08e6837145273f59578684b5d53c1b",
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_module_internal.wasm",
+        "status": 200,
+        "bytes": 11756972,
+        "sha256": "2dabd8e23c60984628beb7bb338764c81a08e6837145273f59578684b5d53c1b",
+        "mime": "application/wasm",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_nosimd_internal.js",
+      "bytes": 323180,
+      "sha256": "e81d715a3d42cc3373602eb2f7aff795d164934db680e32496b65dab537f9658",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_nosimd_internal.js",
+        "status": 200,
+        "bytes": 323180,
+        "sha256": "e81d715a3d42cc3373602eb2f7aff795d164934db680e32496b65dab537f9658",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/mediapipe/wasm/vision_wasm_nosimd_internal.wasm",
+      "bytes": 10960242,
+      "sha256": "a28483cd42e74e855bf5ebdb6b40d9b66a5b49e35e95020bc97669e6822a3192",
+      "mime": "application/wasm",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/mediapipe/wasm/vision_wasm_nosimd_internal.wasm",
+        "status": 200,
+        "bytes": 10960242,
+        "sha256": "a28483cd42e74e855bf5ebdb6b40d9b66a5b49e35e95020bc97669e6822a3192",
+        "mime": "application/wasm",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/package-import-worker-Cqbcx4Er.js",
+      "bytes": 80599,
+      "sha256": "e16fe24a28d393b81c9179d2326d21adbe49134d83c7e42acb19966e6ddc57fc",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/package-import-worker-Cqbcx4Er.js",
+        "status": 200,
+        "bytes": 80599,
+        "sha256": "e16fe24a28d393b81c9179d2326d21adbe49134d83c7e42acb19966e6ddc57fc",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/preview.json",
+      "bytes": 130,
+      "sha256": "809b5f27f399b7b92b7811f77212b6d820036af5d1f20a3a2983819719291a81",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/preview.json",
+        "status": 200,
+        "bytes": 130,
+        "sha256": "809b5f27f399b7b92b7811f77212b6d820036af5d1f20a3a2983819719291a81",
+        "mime": "application/json",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/research-xUde2SDx.js",
+      "bytes": 2193,
+      "sha256": "fcc4df74a59b8706084919449bacff0853d375c94b128d948d21b4fe8c72d955",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/research-xUde2SDx.js",
+        "status": 200,
+        "bytes": 2193,
+        "sha256": "fcc4df74a59b8706084919449bacff0853d375c94b128d948d21b4fe8c72d955",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/round5-frutiger-aero-89Is7vo3.jpg",
+      "bytes": 35668,
+      "sha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/round5-frutiger-aero-89Is7vo3.jpg",
+        "status": 200,
+        "bytes": 35668,
+        "sha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/round5-frutiger-aqua-DRGvU5Ju.jpg",
+      "bytes": 27164,
+      "sha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/round5-frutiger-aqua-DRGvU5Ju.jpg",
+        "status": 200,
+        "bytes": 27164,
+        "sha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/sky-kloofendal48-upper.jpg",
+        "status": 200,
+        "bytes": 234395,
+        "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/sky/frutiger-aero-360-V4d.jpg",
+      "bytes": 1624196,
+      "sha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/sky/frutiger-aero-360-V4d.jpg",
+        "status": 200,
+        "bytes": 1624196,
+        "sha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/train/train.png",
+      "bytes": 125645,
+      "sha256": "886a524d44a54b249f0ded6057185f5640700ed70253d5383e27c847e2d7a06f",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/train/train.png",
+        "status": 200,
+        "bytes": 125645,
+        "sha256": "886a524d44a54b249f0ded6057185f5640700ed70253d5383e27c847e2d7a06f",
+        "mime": "image/png",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/vorbis-encoder-CIKbUnNl.js",
+      "bytes": 1341,
+      "sha256": "6266fd859e28108f5f7a871544452b91d1c6c61c8a2ae85d1f6a9b8fe02f847c",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/vorbis-encoder-CIKbUnNl.js",
+        "status": 200,
+        "bytes": 1341,
+        "sha256": "6266fd859e28108f5f7a871544452b91d1c6c61c8a2ae85d1f6a9b8fe02f847c",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "assets/worker-BzdDEeh7.js",
+      "bytes": 2458,
+      "sha256": "67984dc41467a79fffee725d5c2cb1e4b0358b5371db9f105bc6e654011d78fd",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/assets/worker-BzdDEeh7.js",
+        "status": 200,
+        "bytes": 2458,
+        "sha256": "67984dc41467a79fffee725d5c2cb1e4b0358b5371db9f105bc6e654011d78fd",
+        "mime": "application/javascript",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "favicon.ico",
+      "bytes": 12114,
+      "sha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "mime": "image/x-icon",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/favicon.ico",
+        "status": 200,
+        "bytes": 12114,
+        "sha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+        "mime": "image/x-icon",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "bytes": 1417,
+      "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/GUST-FONT-LICENSE.txt",
+        "status": 200,
+        "bytes": 1417,
+        "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+        "mime": "text/plain; charset=utf-8",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/SELAWIK-OFL.txt",
+      "bytes": 4509,
+      "sha256": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c",
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/SELAWIK-OFL.txt",
+        "status": 200,
+        "bytes": 4509,
+        "sha256": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c",
+        "mime": "text/plain; charset=utf-8",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "bytes": 135204,
+      "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/aqua-sans-bold.otf",
+        "status": 200,
+        "bytes": 135204,
+        "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+        "mime": "font/otf",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "bytes": 133600,
+      "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "mime": "font/otf",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/aqua-sans-regular.otf",
+        "status": 200,
+        "bytes": 133600,
+        "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+        "mime": "font/otf",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/selawk.woff2",
+      "bytes": 14632,
+      "sha256": "0f11afe1e85c8fd5d35d33e0142bd140e460a48cf3b42317d0c34e40c2b7118b",
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/selawk.woff2",
+        "status": 200,
+        "bytes": 14632,
+        "sha256": "0f11afe1e85c8fd5d35d33e0142bd140e460a48cf3b42317d0c34e40c2b7118b",
+        "mime": "font/woff2",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/selawkb.woff2",
+      "bytes": 14424,
+      "sha256": "e8e9896309b2b003e2eefca4c51f82d2d3fb693a440cb969dd0650f0d5070012",
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/selawkb.woff2",
+        "status": 200,
+        "bytes": 14424,
+        "sha256": "e8e9896309b2b003e2eefca4c51f82d2d3fb693a440cb969dd0650f0d5070012",
+        "mime": "font/woff2",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "fonts/selawksb.woff2",
+      "bytes": 14896,
+      "sha256": "83767c05ef6b99e054a20e85ed538223c3d3147fd3bea8c372ca9c46764d8c5b",
+      "mime": "font/woff2",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/fonts/selawksb.woff2",
+        "status": 200,
+        "bytes": 14896,
+        "sha256": "83767c05ef6b99e054a20e85ed538223c3d3147fd3bea8c372ca9c46764d8c5b",
+        "mime": "font/woff2",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "integration.html",
+      "bytes": 2194,
+      "sha256": "f679b0bbf750b962148409738644d24111b14116399300c60c7d8bd32e76ec92",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "action": "upload",
+      "beforePublic": {
+        "path": "/review/integration/integration.html",
+        "status": 200,
+        "bytes": 2194,
+        "sha256": "0d1f722bdb6d448b9c0262301eb3cfecb46e27cda96b72ed592d038234836c64",
+        "mime": "text/html; charset=utf-8",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "theme-previews/frutiger-aero.jpg",
+      "bytes": 158774,
+      "sha256": "41106d28caa3b7e4c8f5c669ef217bafb7409416e737c5aced461f7bdc0db8fd",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/theme-previews/frutiger-aero.jpg",
+        "status": 200,
+        "bytes": 158774,
+        "sha256": "41106d28caa3b7e4c8f5c669ef217bafb7409416e737c5aced461f7bdc0db8fd",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    },
+    {
+      "path": "theme-previews/frutiger-aqua.jpg",
+      "bytes": 59330,
+      "sha256": "47e1db3aea07d834be8bf25481dee059249dddb3a068abac35fbe293925a1c07",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "action": "retained",
+      "beforePublic": {
+        "path": "/review/integration/theme-previews/frutiger-aqua.jpg",
+        "status": 200,
+        "bytes": 59330,
+        "sha256": "47e1db3aea07d834be8bf25481dee059249dddb3a068abac35fbe293925a1c07",
+        "mime": "image/jpeg",
+        "cacheControl": "no-cache",
+        "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+      }
+    }
+  ]
+}
