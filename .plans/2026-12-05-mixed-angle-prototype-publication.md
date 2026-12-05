@@ -1,0 +1,20 @@
+# Mixed-angle prototype — approved in-place static publication
+
+Approved now: C4 standing12:30 GO conditions satisfied14:12 by owner71 FULL actual Flow1131 and Boxing1134 exit0 on immutable840b11650204B. Parent6364 owns claimed q3rtv and all ledger writes; child ledger is READONLY/no default-Derrick updates. Parent closes only after BOTH actual PUBLIC Flow+Boxing receipts. Publisher does not run another browser/QA or close producer1ggl0.
+
+## Exact frozen static input
+
+Websitebd95b99/currentreview branch/README/status read. HTML and bootstrap read entirely. Use ONLY .mixed-angle-prototype-review-71/build/aerobeat-web-assembly/dist,42regularstaticfiles/20,595,051B. Main assets/index-_fY6q7LA.js3742557B/SHAe04c09301e3c3c9e644f4476bdee97ca4553ca23f24aa5efd5b06b780ebcfa1a. Genericbootstrap4283B/SHA2d9330f5fa6d0d1c8e1f5778afd8ad20c83b6eaaaa186e9c43a3378a1f78b4da; HTML633B/SHA0863486a5ee36f5542c7a49b384859a66264ba4bb4559a8c75aec24055c3b224. No rebuild, restamp, donor copy, repin or source edit.
+
+Consumer3899f06063409d01cb636c8627a3ffbbb078b750; gameplay370e4b4020af102611aa69d8d202d414ce06d94c; authoring562bb3d0eb90df0360566ea9ae8a07c3caa0fa57; content2d8f7f5b6d695c8f0fa895e8112b4250cd35280a; audio731e2df88adfa302e757d87d3c8e1bc260032c68; renderer29dc9f5d92d78257a852490ddca1c786203d324b; retained pins/trees checked by existing read-only release helper. Actual compiled source fingerprintfbee623bb91cc32b0eed9d3794badfbbb25c8685b7b41d8c73a400928d0d80b8/cache0.1.0-fbee623bb91cc32b MATCH exactsource/dependency recomputation; not a literal commit map. Later driver/doc HEAD is not new product. No source generation or test run.
+
+## Bounded transaction
+
+1. Checkpoint this plan BEFORE AWS. Freeze only42dist bytes. Mandatory privacy: no symlinks/song/audio/chart/AEROPKG/musicalsidecar/privatepackage/metadata/rawnativefixture/trace/privatecapture/credentials. Normal16environmentJSON/8panoramaJPEG/11GLB/runtimeJS/CSS/favicon/HTML are allowed. Classify only known renderer4096-byte RNG/noise table against prior approved static code. Bootstrap is generic local chooser; user supplies LOCAL FULL840b, never copied or inspected as a publication input.
+2. Publish EXISTING /review/lane-change-prototype/ INPLACE only, actual changed-file delta and all42HTTP200/frozenSHA/bytes/normalMIME/no-cache. Old own-prefix HTML/bootstrap are AUTHORIZED changes, not immutable protections; keep historical hashed assets/no deletes. CF ONLYprototypeprefix, waitCompleted; NOreviewindex invalidation or write.
+3. Reviewindex18 exact SHA d90bc4c579e066f6faacc7d6003c75f996b464fcdff4ad74c4861cfd20a4b69f and exactone existing label/URL remain untouched. Derive protection list from accepted81d Home135d110/core97/mainc72/gallery9ea/49states94shots and current accepted other scopes, NOTold1579or live source worktrees. Preserve Integration40/Knee3be/Birthday39/GhostB30+94playable/Theme/import/concepts/C301/default8cea/FULL44449aliases/old403/CSP. Actual own-prefix delta is disclosed; all OTHER states beforeafter match status/bytesSHA/MIME/cache. Observe CSP honestly; no policy/profile/principal/clone/restore/retry/APIauth/SDK/backend/model/paid/hardware/recording action. OldR2privateevidence stays immutable.
+4. EARLY actual URL/fullmanifest/tuple/FPcache/privacy/index18/protections/CF BEFOREproofcommit to parent→71+C4 for immediate PUBLIC Flow→Boxing with LOCAL840b. Then ownplan/safeJSON ONLY commitpushremoteverify/removeownsnapshot/collectjobsSTOP. No old plan or index/source changes. On concrete artifact mismatch report error/endturn, not a speculative gate/audit loop.
+
+## Evidence limits and documentation
+
+Owner native1131/1134 actual14GPU/naturalroutes/end12/prepjudgements-realScore/1500–2500graces/body/audio/fulltransport/freshnormalrestart/cleanup PASS is attributed NATIVE/LOCAL evidence, NOT public, physical or original-six acceptance. Driver-only normalTpose65a53/Boxshadow726 corrections did not change product/data/gates. No false overall physical/full-feature PASS. This plan and safe static privacy/HTTP/protection manifests document delivery; parent owns functional/public acceptance.
