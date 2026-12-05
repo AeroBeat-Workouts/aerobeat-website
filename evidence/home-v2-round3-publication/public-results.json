@@ -1,0 +1,1247 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
+  "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
+  "sourcePin": "48e41548471e7980189b71d056a177977c8f5ef3",
+  "publicationBead": "aerobeat-web-assembly-6emuc",
+  "beadOwnership": "Parent6364claimretained/open; no childclaimreleaseclosure",
+  "checkpointCommit": "8a23a8f60b486a80ffa26a97a11315db96e101d5",
+  "checkedAt": "2026-12-05T00:33:15.472225+00:00",
+  "requestedFiles": 90,
+  "galleryStates": 48,
+  "JPEGFiles": 86,
+  "flat": 48,
+  "vr": 38,
+  "sourceManifestFiles": [
+    "index.html",
+    "assets/index-BXf-q_jG.js",
+    "gallery.html",
+    "README.md",
+    "shots/126-home-v2-guest-flat.jpg",
+    "shots/126-home-v2-guest-vr.jpg",
+    "shots/127-home-v2-free-flat.jpg",
+    "shots/127-home-v2-free-vr.jpg",
+    "shots/128-home-v2-pro-flat.jpg",
+    "shots/128-home-v2-pro-vr.jpg",
+    "shots/129-home-v2-loading-flat.jpg",
+    "shots/129-home-v2-loading-vr.jpg",
+    "shots/130-home-v2-empty-flat.jpg",
+    "shots/130-home-v2-empty-vr.jpg",
+    "shots/131-home-v2-error-flat.jpg",
+    "shots/131-home-v2-error-vr.jpg",
+    "shots/132-home-v2-activity-flat.jpg",
+    "shots/132-home-v2-activity-vr.jpg",
+    "shots/133-home-v2-friends-offline-flat.jpg",
+    "shots/133-home-v2-friends-offline-vr.jpg",
+    "shots/134-home-v2-friends-empty-flat.jpg",
+    "shots/134-home-v2-friends-empty-vr.jpg",
+    "shots/135-home-v2-two-rows-flat.jpg",
+    "shots/135-home-v2-two-rows-vr.jpg",
+    "shots/136-home-v2-two-rows-lower-flat.jpg",
+    "shots/136-home-v2-two-rows-lower-vr.jpg",
+    "shots/137-home-v2-settings-flat.jpg",
+    "shots/137-home-v2-settings-vr.jpg",
+    "shots/138-home-v2-narrow-settings-flat.jpg",
+    "shots/139-home-v2-lobby-flat.jpg",
+    "shots/139-home-v2-lobby-vr.jpg",
+    "shots/140-home-v2-weekly-settings-flat.jpg",
+    "shots/140-home-v2-weekly-settings-vr.jpg",
+    "shots/141-home-v2-weekly-signup-flat.jpg",
+    "shots/141-home-v2-weekly-signup-vr.jpg",
+    "shots/142-home-v2-narrow-pan-0-flat.jpg",
+    "shots/143-home-v2-narrow-pan-1-flat.jpg",
+    "shots/144-home-v2-narrow-pan-2-flat.jpg",
+    "shots/145-home-v2-narrow-rotate-0-flat.jpg",
+    "shots/146-home-v2-narrow-rotate-1-flat.jpg",
+    "shots/147-home-v2-narrow-rotate-2-flat.jpg",
+    "shots/148-home-v2-narrow-tabs-stats-flat.jpg",
+    "shots/149-home-v2-narrow-tabs-workouts-flat.jpg",
+    "shots/150-home-v2-narrow-tabs-community-flat.jpg",
+    "shots/151-home-v2-friends-scrolled-flat.jpg",
+    "shots/151-home-v2-friends-scrolled-vr.jpg",
+    "shots/152-home-v2-activity-scrolled-flat.jpg",
+    "shots/152-home-v2-activity-scrolled-vr.jpg",
+    "shots/153-home-v2-preview-flat.jpg",
+    "shots/153-home-v2-preview-vr.jpg",
+    "shots/154-home-v2-playlist-preview-flat.jpg",
+    "shots/154-home-v2-playlist-preview-vr.jpg",
+    "shots/155-home-v2-calibrate-webcam-flat.jpg",
+    "shots/155-home-v2-calibrate-webcam-vr.jpg",
+    "shots/156-home-v2-calibrate-vr-flat.jpg",
+    "shots/156-home-v2-calibrate-vr-vr.jpg",
+    "shots/157-home-v2-achievements-flat.jpg",
+    "shots/157-home-v2-achievements-vr.jpg",
+    "shots/158-home-v2-audio-limits-flat.jpg",
+    "shots/158-home-v2-audio-limits-vr.jpg",
+    "shots/159-home-v2-signup-multiplayer-adult-flat.jpg",
+    "shots/159-home-v2-signup-multiplayer-adult-vr.jpg",
+    "shots/160-home-v2-signup-multiplayer-teen-flat.jpg",
+    "shots/160-home-v2-signup-multiplayer-teen-vr.jpg",
+    "shots/161-home-v2-settings-multiplayer-flat.jpg",
+    "shots/161-home-v2-settings-multiplayer-vr.jpg",
+    "shots/162-home-v2-settings-safety-flat.jpg",
+    "shots/162-home-v2-settings-safety-vr.jpg",
+    "shots/163-home-v2-settings-data-flat.jpg",
+    "shots/163-home-v2-settings-data-vr.jpg",
+    "shots/164-home-v2-safety-block-confirm-flat.jpg",
+    "shots/164-home-v2-safety-block-confirm-vr.jpg",
+    "shots/165-home-v2-data-delete-confirm-flat.jpg",
+    "shots/165-home-v2-data-delete-confirm-vr.jpg",
+    "shots/166-home-v2-search-genre-flat.jpg",
+    "shots/166-home-v2-search-genre-vr.jpg",
+    "shots/167-home-v2-search-time-flat.jpg",
+    "shots/167-home-v2-search-time-vr.jpg",
+    "shots/168-home-v2-search-creator-flat.jpg",
+    "shots/168-home-v2-search-creator-vr.jpg",
+    "shots/169-home-v2-search-description-flat.jpg",
+    "shots/169-home-v2-search-description-vr.jpg",
+    "shots/170-home-v2-light-home-flat.jpg",
+    "shots/170-home-v2-light-home-vr.jpg",
+    "shots/171-home-v2-light-search-flat.jpg",
+    "shots/171-home-v2-light-search-vr.jpg",
+    "shots/172-home-v2-light-settings-flat.jpg",
+    "shots/172-home-v2-light-settings-vr.jpg",
+    "shots/173-home-v2-light-audio-flat.jpg",
+    "shots/173-home-v2-light-audio-vr.jpg"
+  ],
+  "exactTwoHomeTextChangesOnly": true,
+  "rootCards": 15,
+  "protectedBefore": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5304,
+      "sha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5304,
+      "sha256": "3543c658ec6ee7df08af6d0eff5f550cd1ce7b35705122fcd8f6a36ee9324cea"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "5d7cd637b328533aa172f19273cdcd50f4a01a15e26c3aebc54b94b1915f43d4"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f"
+    }
+  ],
+  "sharedAssetsRetainedNotUploaded": [
+    {
+      "path": "/review/home-v2/assets/sky-kloofendal48-upper.jpg",
+      "status": 200,
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f"
+    },
+    {
+      "path": "/review/home-v2/assets/beatsaver-D52GFjGn.png",
+      "status": 200,
+      "bytes": 1721,
+      "sha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d"
+    }
+  ],
+  "withdrawnBinaries": [
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "aeroPackageMagicPresent": false
+    }
+  ],
+  "ownerEvidence": "813SparkDrun15native3370PASS/0fail/48states86JPG/0pageerrors/cleanup attributed only",
+  "readmeNote": "ExactpinnedREADMEpublishedunchanged; retainsolderin-progressDB3narrative, notrewrittenby publisher",
+  "boundary": "Designmockup/newpublicQA813pending, no publisherbrowser/golden/physical/production/runtimeAPIacceptance; held7a/provisionaleb43NOTpublished; no Ghostnextdispatchwrites",
+  "assets": [
+    {
+      "path": "review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "bytes": 2706110,
+      "sourceSha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "publicSha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/gallery.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 4884,
+      "sourceSha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "publicSha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/README.md",
+      "status": 200,
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 48476,
+      "sourceSha256": "92a40c1bdf69c0da34d74a47079c9b061d7c9058c2a618864b01d20bb9ae013a",
+      "publicSha256": "92a40c1bdf69c0da34d74a47079c9b061d7c9058c2a618864b01d20bb9ae013a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/126-home-v2-guest-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 206153,
+      "sourceSha256": "2af92bc97455be427d233d39debff47fb4ba60e891d135e6198d718126621b6f",
+      "publicSha256": "2af92bc97455be427d233d39debff47fb4ba60e891d135e6198d718126621b6f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/126-home-v2-guest-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138001,
+      "sourceSha256": "a42d225714175a3b1ec44d49dfe379348165c14657ca705d4679157024e63f67",
+      "publicSha256": "a42d225714175a3b1ec44d49dfe379348165c14657ca705d4679157024e63f67",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/127-home-v2-free-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 217270,
+      "sourceSha256": "dd8d9b755b01126baac2d949d1b4351258507778ab2c03a7f459fcad563061d1",
+      "publicSha256": "dd8d9b755b01126baac2d949d1b4351258507778ab2c03a7f459fcad563061d1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/127-home-v2-free-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140022,
+      "sourceSha256": "c9105c1b8b18529485b50c033f309362edfb8a2d0449fd7b982df5e27e174c5d",
+      "publicSha256": "c9105c1b8b18529485b50c033f309362edfb8a2d0449fd7b982df5e27e174c5d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/128-home-v2-pro-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 216675,
+      "sourceSha256": "8529b517039d749628b0f40dcc731c2264110dc3e8c06069e7052a17e45067d8",
+      "publicSha256": "8529b517039d749628b0f40dcc731c2264110dc3e8c06069e7052a17e45067d8",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/128-home-v2-pro-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140121,
+      "sourceSha256": "5771e97e7f067ee2cdb30f8522ac6f9beeb34cac014e5eb801695174b6564ebb",
+      "publicSha256": "5771e97e7f067ee2cdb30f8522ac6f9beeb34cac014e5eb801695174b6564ebb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/129-home-v2-loading-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 172436,
+      "sourceSha256": "1c836796f4a7bf1b5017c5a109144cc44555a8041faeba976d4fd488baf341df",
+      "publicSha256": "1c836796f4a7bf1b5017c5a109144cc44555a8041faeba976d4fd488baf341df",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/129-home-v2-loading-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 131854,
+      "sourceSha256": "fe093c46d6603579b6f38fa0f88378c1d91fe85d322438ee9569c2569ab27091",
+      "publicSha256": "fe093c46d6603579b6f38fa0f88378c1d91fe85d322438ee9569c2569ab27091",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/130-home-v2-empty-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 174601,
+      "sourceSha256": "8796e3ef3dceecab585c2e5b3d1bb0493029bed79599095445a7e93770ae97ee",
+      "publicSha256": "8796e3ef3dceecab585c2e5b3d1bb0493029bed79599095445a7e93770ae97ee",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/130-home-v2-empty-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 134232,
+      "sourceSha256": "bd59556f89364a5ddc697afd7a0057bddf1692503c33c37b55026a26ebac4390",
+      "publicSha256": "bd59556f89364a5ddc697afd7a0057bddf1692503c33c37b55026a26ebac4390",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/131-home-v2-error-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 172595,
+      "sourceSha256": "26fe155862be951310fe801b02294f7a36c26ea43dba10e3f23749d7464c3b33",
+      "publicSha256": "26fe155862be951310fe801b02294f7a36c26ea43dba10e3f23749d7464c3b33",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/131-home-v2-error-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 133957,
+      "sourceSha256": "d39ee49cdc43d2100671b3ef436473335a8dd2e1ad0c9fe238c47e5e932f49fb",
+      "publicSha256": "d39ee49cdc43d2100671b3ef436473335a8dd2e1ad0c9fe238c47e5e932f49fb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/132-home-v2-activity-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 225767,
+      "sourceSha256": "6813998b2eff52be5def45347f9a9268853ee063e7b82e0a8d1a89c2b2c19347",
+      "publicSha256": "6813998b2eff52be5def45347f9a9268853ee063e7b82e0a8d1a89c2b2c19347",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/132-home-v2-activity-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139099,
+      "sourceSha256": "9a6fb4e15010337dc7fd348b4168e96f82bce034b4688b51be24573c825bf2c1",
+      "publicSha256": "9a6fb4e15010337dc7fd348b4168e96f82bce034b4688b51be24573c825bf2c1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/133-home-v2-friends-offline-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 212090,
+      "sourceSha256": "ca408bcd7b0271114ca8dcb353100eb0d855fcff555dee2c1bfa58aa835bb66a",
+      "publicSha256": "ca408bcd7b0271114ca8dcb353100eb0d855fcff555dee2c1bfa58aa835bb66a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/133-home-v2-friends-offline-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138503,
+      "sourceSha256": "dfc64355a08d762a6eef3e25182c3f2f73f5363b1381262bb7feb54c909bd5bb",
+      "publicSha256": "dfc64355a08d762a6eef3e25182c3f2f73f5363b1381262bb7feb54c909bd5bb",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/134-home-v2-friends-empty-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 207586,
+      "sourceSha256": "f3d935735842f57251ceb80a0160cc0eb74abdbedd1a622ae164fcc07e56ffac",
+      "publicSha256": "f3d935735842f57251ceb80a0160cc0eb74abdbedd1a622ae164fcc07e56ffac",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/134-home-v2-friends-empty-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138179,
+      "sourceSha256": "4794324b8f6142df2cbf926b7747716bd8b092f709957c1390d7cb0e86900f56",
+      "publicSha256": "4794324b8f6142df2cbf926b7747716bd8b092f709957c1390d7cb0e86900f56",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/135-home-v2-two-rows-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 204638,
+      "sourceSha256": "81bfc922f04baefa3195deabfd32537ccceb3fd74fe04bb0ffeafe7bcbc75e8c",
+      "publicSha256": "81bfc922f04baefa3195deabfd32537ccceb3fd74fe04bb0ffeafe7bcbc75e8c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/135-home-v2-two-rows-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138810,
+      "sourceSha256": "015c4a9cdb47a389a2b8bc48f238cbf86ee64f8abbfaafb897efdd8880aac031",
+      "publicSha256": "015c4a9cdb47a389a2b8bc48f238cbf86ee64f8abbfaafb897efdd8880aac031",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/136-home-v2-two-rows-lower-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 203492,
+      "sourceSha256": "6124efeee1ae26a54b210a1298304d81d67e2d6e93976c1e908807a6f372cb70",
+      "publicSha256": "6124efeee1ae26a54b210a1298304d81d67e2d6e93976c1e908807a6f372cb70",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/136-home-v2-two-rows-lower-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 137884,
+      "sourceSha256": "dde33b9362c3af7be144b87cf443e019851b9153da109c270cf210c687eb59c8",
+      "publicSha256": "dde33b9362c3af7be144b87cf443e019851b9153da109c270cf210c687eb59c8",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/137-home-v2-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 187473,
+      "sourceSha256": "0cbd6f14985a904bf85df31a217d28772d031e6969f44cf25b472cd3dc52b8a2",
+      "publicSha256": "0cbd6f14985a904bf85df31a217d28772d031e6969f44cf25b472cd3dc52b8a2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/137-home-v2-settings-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 130498,
+      "sourceSha256": "bff4a4e7eed2aa9ee57aa29dbc72c92dbf58fbc1301747bf76a0fe89071f819a",
+      "publicSha256": "bff4a4e7eed2aa9ee57aa29dbc72c92dbf58fbc1301747bf76a0fe89071f819a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/138-home-v2-narrow-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 45596,
+      "sourceSha256": "edb1c98aabf61d29b4191c69089cee176af0dadfacfdb0847372f8dc90414d68",
+      "publicSha256": "edb1c98aabf61d29b4191c69089cee176af0dadfacfdb0847372f8dc90414d68",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/139-home-v2-lobby-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 181071,
+      "sourceSha256": "abb3b6e2ae09453904a8a811bb80c82628c9afa283faefc6f98f70468b68e662",
+      "publicSha256": "abb3b6e2ae09453904a8a811bb80c82628c9afa283faefc6f98f70468b68e662",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/139-home-v2-lobby-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 130160,
+      "sourceSha256": "cff967a6260ffa8bccde6a0285b0014d374ddc4c3141d8e3812ab596e2ffc91a",
+      "publicSha256": "cff967a6260ffa8bccde6a0285b0014d374ddc4c3141d8e3812ab596e2ffc91a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/140-home-v2-weekly-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 243386,
+      "sourceSha256": "ca1013f9143f8f4b0cd1243203b0985ffcad9651c698cc429d3d193fd6b1afd7",
+      "publicSha256": "ca1013f9143f8f4b0cd1243203b0985ffcad9651c698cc429d3d193fd6b1afd7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/140-home-v2-weekly-settings-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 141624,
+      "sourceSha256": "e6e01e4a96e159f1f8e4d9fd7d00a971ca527790acc95c2b7761c20588f6e9af",
+      "publicSha256": "e6e01e4a96e159f1f8e4d9fd7d00a971ca527790acc95c2b7761c20588f6e9af",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/141-home-v2-weekly-signup-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 244745,
+      "sourceSha256": "5b9b3cb1a34c8aa325b3ed4af2dc65746ffb11f5a49f1655393b63d415d19bf0",
+      "publicSha256": "5b9b3cb1a34c8aa325b3ed4af2dc65746ffb11f5a49f1655393b63d415d19bf0",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/141-home-v2-weekly-signup-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 142988,
+      "sourceSha256": "cfa7a29ae89552ae179f3961dad659c808b9bd882b0472ac47c7d8769fcbb311",
+      "publicSha256": "cfa7a29ae89552ae179f3961dad659c808b9bd882b0472ac47c7d8769fcbb311",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/142-home-v2-narrow-pan-0-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 50500,
+      "sourceSha256": "2d8c11f2c3a636f28df4265dbd12f680d424167acc6251502802704c8cf1dd0c",
+      "publicSha256": "2d8c11f2c3a636f28df4265dbd12f680d424167acc6251502802704c8cf1dd0c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/143-home-v2-narrow-pan-1-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 54332,
+      "sourceSha256": "14cfe50f3213862ee838ed182d637b9aea8415fe3c4bc897f9fb77a6b440429a",
+      "publicSha256": "14cfe50f3213862ee838ed182d637b9aea8415fe3c4bc897f9fb77a6b440429a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/144-home-v2-narrow-pan-2-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 43036,
+      "sourceSha256": "6145a7bf75e17c15ca9d15b29c4190de8ade20812994a805cc4fe99b45000ed2",
+      "publicSha256": "6145a7bf75e17c15ca9d15b29c4190de8ade20812994a805cc4fe99b45000ed2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/145-home-v2-narrow-rotate-0-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 45303,
+      "sourceSha256": "5cfe9ff1aea47274d7451c8119e7de54b7842960cada3a6272852d9d8a23b4ed",
+      "publicSha256": "5cfe9ff1aea47274d7451c8119e7de54b7842960cada3a6272852d9d8a23b4ed",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/146-home-v2-narrow-rotate-1-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 54288,
+      "sourceSha256": "28b10baff8da9130337da7e0148ee066ca1b05159d7447dec0146b9d99cdc29d",
+      "publicSha256": "28b10baff8da9130337da7e0148ee066ca1b05159d7447dec0146b9d99cdc29d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/147-home-v2-narrow-rotate-2-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 43593,
+      "sourceSha256": "1b17306752b40c4395ce38507752b24a2481e82b24209081a3697db1856a7e5b",
+      "publicSha256": "1b17306752b40c4395ce38507752b24a2481e82b24209081a3697db1856a7e5b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/148-home-v2-narrow-tabs-stats-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 54919,
+      "sourceSha256": "695115df506440879b4cf24ac55c4dee60af165b2dfa97f925c69fff0a133dd6",
+      "publicSha256": "695115df506440879b4cf24ac55c4dee60af165b2dfa97f925c69fff0a133dd6",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/149-home-v2-narrow-tabs-workouts-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 53230,
+      "sourceSha256": "f5274058f0c9b165d4ee918bee787474485f8215f4614c832888c76fd693ed32",
+      "publicSha256": "f5274058f0c9b165d4ee918bee787474485f8215f4614c832888c76fd693ed32",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/150-home-v2-narrow-tabs-community-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 51324,
+      "sourceSha256": "35fa7f115a01ae04ba1284eabd9241ab147dfc839a6cd2f8c120ab7e0c3c261e",
+      "publicSha256": "35fa7f115a01ae04ba1284eabd9241ab147dfc839a6cd2f8c120ab7e0c3c261e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/151-home-v2-friends-scrolled-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 214616,
+      "sourceSha256": "21952e54f820cd3fcc7a4d7efee07fcfbf1adf9977554b503d063fad15663f15",
+      "publicSha256": "21952e54f820cd3fcc7a4d7efee07fcfbf1adf9977554b503d063fad15663f15",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/151-home-v2-friends-scrolled-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 134878,
+      "sourceSha256": "b5ba82929c0e0ed4198f4ce6e6df4077fc5aec447250af15d69ce4d075c8375c",
+      "publicSha256": "b5ba82929c0e0ed4198f4ce6e6df4077fc5aec447250af15d69ce4d075c8375c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/152-home-v2-activity-scrolled-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 224839,
+      "sourceSha256": "c4c172a92b4919247bd0a9234d35d6fd711501d1da93d05147c81384ad64fe41",
+      "publicSha256": "c4c172a92b4919247bd0a9234d35d6fd711501d1da93d05147c81384ad64fe41",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/152-home-v2-activity-scrolled-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139485,
+      "sourceSha256": "51fa0ae1cf09fa307a291ea1475e67a8f06db06aff42cb89792d621b4731bfa8",
+      "publicSha256": "51fa0ae1cf09fa307a291ea1475e67a8f06db06aff42cb89792d621b4731bfa8",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/153-home-v2-preview-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 245508,
+      "sourceSha256": "8a2e6a6c191519b7d3472c627c7c60aaff161c7de2f9c7dc707a536620633ecd",
+      "publicSha256": "8a2e6a6c191519b7d3472c627c7c60aaff161c7de2f9c7dc707a536620633ecd",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/153-home-v2-preview-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138528,
+      "sourceSha256": "9c1f2b64fabcd324e0aaa6ad3141fd076d93828e9552cbfcbd4e795ecbffccd0",
+      "publicSha256": "9c1f2b64fabcd324e0aaa6ad3141fd076d93828e9552cbfcbd4e795ecbffccd0",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/154-home-v2-playlist-preview-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 262843,
+      "sourceSha256": "df40ff012df8c0b0fd00ec0a665e02d0333933298f80c7308ba9f2f189c92ae2",
+      "publicSha256": "df40ff012df8c0b0fd00ec0a665e02d0333933298f80c7308ba9f2f189c92ae2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/154-home-v2-playlist-preview-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 143156,
+      "sourceSha256": "e255be3111aeec1d9aa9da88bda5f15848ae1f9b81f327238617d8aa4b6681ae",
+      "publicSha256": "e255be3111aeec1d9aa9da88bda5f15848ae1f9b81f327238617d8aa4b6681ae",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/155-home-v2-calibrate-webcam-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 187523,
+      "sourceSha256": "08e96b866acba58d52c92fd6cc7a16d787c070e4e2314ef82aed8a4f5e212f8b",
+      "publicSha256": "08e96b866acba58d52c92fd6cc7a16d787c070e4e2314ef82aed8a4f5e212f8b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/155-home-v2-calibrate-webcam-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 133782,
+      "sourceSha256": "aa904742cf9306faecbe18abb58645955ead9dc79ee8fd1fb302cf68a87fd0e7",
+      "publicSha256": "aa904742cf9306faecbe18abb58645955ead9dc79ee8fd1fb302cf68a87fd0e7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/156-home-v2-calibrate-vr-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 164170,
+      "sourceSha256": "37ebdc9021dc3b308043ad9516ab58195ce4651cc3bf1fd7715999e6297978e3",
+      "publicSha256": "37ebdc9021dc3b308043ad9516ab58195ce4651cc3bf1fd7715999e6297978e3",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/156-home-v2-calibrate-vr-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 130746,
+      "sourceSha256": "2f0af22e89762f958652938fdb0e684f9e6c2fe7e386da3b9e3d1cd47430df72",
+      "publicSha256": "2f0af22e89762f958652938fdb0e684f9e6c2fe7e386da3b9e3d1cd47430df72",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/157-home-v2-achievements-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 186318,
+      "sourceSha256": "85f822b319954b343b5cad62aea766fe2236b6cfa7a93b9488057724dd27db35",
+      "publicSha256": "85f822b319954b343b5cad62aea766fe2236b6cfa7a93b9488057724dd27db35",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/157-home-v2-achievements-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 132321,
+      "sourceSha256": "66eb06ab59583b1228308d80983ecdb06b96948da294a2c2dd03c69c14b1af8d",
+      "publicSha256": "66eb06ab59583b1228308d80983ecdb06b96948da294a2c2dd03c69c14b1af8d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/158-home-v2-audio-limits-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 162593,
+      "sourceSha256": "6cbd0c61dd94b517eb075a71cf86d675d8c952b48817ea7ed85a515395fb1cd9",
+      "publicSha256": "6cbd0c61dd94b517eb075a71cf86d675d8c952b48817ea7ed85a515395fb1cd9",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/158-home-v2-audio-limits-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 128523,
+      "sourceSha256": "09e30a529ff97ffa33845221a7115a9ba9f18ac01efdb8c008f378a31ff6bdd9",
+      "publicSha256": "09e30a529ff97ffa33845221a7115a9ba9f18ac01efdb8c008f378a31ff6bdd9",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/159-home-v2-signup-multiplayer-adult-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 251384,
+      "sourceSha256": "0a18e304c860fb423bc8578ca46b043d3b369679501a2b62241b81bca8ff45ad",
+      "publicSha256": "0a18e304c860fb423bc8578ca46b043d3b369679501a2b62241b81bca8ff45ad",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/159-home-v2-signup-multiplayer-adult-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 137900,
+      "sourceSha256": "1f6541a55503745c06639cf81495dfa03508a50667c9969d1e700677c052abc3",
+      "publicSha256": "1f6541a55503745c06639cf81495dfa03508a50667c9969d1e700677c052abc3",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/160-home-v2-signup-multiplayer-teen-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 247424,
+      "sourceSha256": "1a7b9c4c4eebdc47bc7f72b91562b80d8e933f6811df44e3548c6ba18d5e6d2e",
+      "publicSha256": "1a7b9c4c4eebdc47bc7f72b91562b80d8e933f6811df44e3548c6ba18d5e6d2e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/160-home-v2-signup-multiplayer-teen-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 135759,
+      "sourceSha256": "4d57280eaae914966ce667974debf3e4abbc4d1529370884d54498b14debc6fa",
+      "publicSha256": "4d57280eaae914966ce667974debf3e4abbc4d1529370884d54498b14debc6fa",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/161-home-v2-settings-multiplayer-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 246973,
+      "sourceSha256": "6158cf48edfc5a85ce71c0c97c0b902682cb6e96e376e54fb9fceb4b13013e9d",
+      "publicSha256": "6158cf48edfc5a85ce71c0c97c0b902682cb6e96e376e54fb9fceb4b13013e9d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/161-home-v2-settings-multiplayer-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138411,
+      "sourceSha256": "307f30eddf82453fd825c806ff7edb8183d0840b7086842c4f2556c624c0b6d1",
+      "publicSha256": "307f30eddf82453fd825c806ff7edb8183d0840b7086842c4f2556c624c0b6d1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/162-home-v2-settings-safety-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 211779,
+      "sourceSha256": "01265b0cd6b8e2d75aa7541b92596fde01c1769dcf5e184f1c66455851fa78a7",
+      "publicSha256": "01265b0cd6b8e2d75aa7541b92596fde01c1769dcf5e184f1c66455851fa78a7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/162-home-v2-settings-safety-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 135306,
+      "sourceSha256": "fd0b9ac1e58dfb8ac348cb473b08eecf01aec0dfd660e2758c6c25e079e1bc84",
+      "publicSha256": "fd0b9ac1e58dfb8ac348cb473b08eecf01aec0dfd660e2758c6c25e079e1bc84",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/163-home-v2-settings-data-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 223115,
+      "sourceSha256": "73a2f5650082b808edfce48a00af6fd135116aea91a494c0f941abc30f0c7b34",
+      "publicSha256": "73a2f5650082b808edfce48a00af6fd135116aea91a494c0f941abc30f0c7b34",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/163-home-v2-settings-data-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 134466,
+      "sourceSha256": "a6f2b2b03a929709f0229b6e4a687d39430d6014704394535354e86f2c841c09",
+      "publicSha256": "a6f2b2b03a929709f0229b6e4a687d39430d6014704394535354e86f2c841c09",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/164-home-v2-safety-block-confirm-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 173235,
+      "sourceSha256": "b81cf785dae14b7df9c51669a1acec6f7362ae4de8a28ffedec76653387843d0",
+      "publicSha256": "b81cf785dae14b7df9c51669a1acec6f7362ae4de8a28ffedec76653387843d0",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/164-home-v2-safety-block-confirm-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 129560,
+      "sourceSha256": "865df335e03ca9fb0f5ef0fb477784a562461d4f8ad72ba22597ad9bde2ac2b2",
+      "publicSha256": "865df335e03ca9fb0f5ef0fb477784a562461d4f8ad72ba22597ad9bde2ac2b2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/165-home-v2-data-delete-confirm-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 187793,
+      "sourceSha256": "72a7d4de5b3f7e0d4c92716911d678576b531a787bb4e675db0b39441577d20e",
+      "publicSha256": "72a7d4de5b3f7e0d4c92716911d678576b531a787bb4e675db0b39441577d20e",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/165-home-v2-data-delete-confirm-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 129719,
+      "sourceSha256": "3609b20a9264d2af65ae607a9677cd9337583e874f1061d8e62b78fac02ff59c",
+      "publicSha256": "3609b20a9264d2af65ae607a9677cd9337583e874f1061d8e62b78fac02ff59c",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/166-home-v2-search-genre-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 245309,
+      "sourceSha256": "a864dcfcffaf60ba638fbc3f58250d345c766ccb82f7355afeb2d2b363bb304f",
+      "publicSha256": "a864dcfcffaf60ba638fbc3f58250d345c766ccb82f7355afeb2d2b363bb304f",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/166-home-v2-search-genre-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 137859,
+      "sourceSha256": "6ce71136006eb052a589af5c1b83d2913b791b187bbbaf26cc68c7e3d114a762",
+      "publicSha256": "6ce71136006eb052a589af5c1b83d2913b791b187bbbaf26cc68c7e3d114a762",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/167-home-v2-search-time-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 246399,
+      "sourceSha256": "17396b1dbeb5d16efba027072dab21b89f307594d51409a36b2d41de934133f7",
+      "publicSha256": "17396b1dbeb5d16efba027072dab21b89f307594d51409a36b2d41de934133f7",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/167-home-v2-search-time-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 136961,
+      "sourceSha256": "9d7d1bc0b0fc59977230f887c434d377af08424fb8d60e77eccf366ce9205242",
+      "publicSha256": "9d7d1bc0b0fc59977230f887c434d377af08424fb8d60e77eccf366ce9205242",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/168-home-v2-search-creator-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 208259,
+      "sourceSha256": "057380c628efb91c5dad36ce7ff213dabf760549f21c4930575eb0cbc7191b0b",
+      "publicSha256": "057380c628efb91c5dad36ce7ff213dabf760549f21c4930575eb0cbc7191b0b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/168-home-v2-search-creator-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 133884,
+      "sourceSha256": "1fbe3e6a376ced435ea6aa2a151902b3cb27422b2460a9e77cc84e693db6b8e1",
+      "publicSha256": "1fbe3e6a376ced435ea6aa2a151902b3cb27422b2460a9e77cc84e693db6b8e1",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/169-home-v2-search-description-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 248557,
+      "sourceSha256": "a814aa1c722d817b3222af94593fa815a40ec22afae7feaa83d404c9457bfa98",
+      "publicSha256": "a814aa1c722d817b3222af94593fa815a40ec22afae7feaa83d404c9457bfa98",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/169-home-v2-search-description-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 138432,
+      "sourceSha256": "f5081d0203fc790cafc84ad7f0a99c8446e33856164562f5d0e1b5483136bc3b",
+      "publicSha256": "f5081d0203fc790cafc84ad7f0a99c8446e33856164562f5d0e1b5483136bc3b",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/170-home-v2-light-home-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 230717,
+      "sourceSha256": "398ee35d7da06c446987b9795962110c0812ca7df5d4f94d4493cb93081eefa3",
+      "publicSha256": "398ee35d7da06c446987b9795962110c0812ca7df5d4f94d4493cb93081eefa3",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/170-home-v2-light-home-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 140456,
+      "sourceSha256": "a3c82e00399af22d24b739984e4d1a9bbbcfb6ace6be37e962b7a1c3fb530d00",
+      "publicSha256": "a3c82e00399af22d24b739984e4d1a9bbbcfb6ace6be37e962b7a1c3fb530d00",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/171-home-v2-light-search-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 248200,
+      "sourceSha256": "c6230609fbb24a65cc77aab072a8e5744b41bf1fd74dc67541f3dc707ed3d880",
+      "publicSha256": "c6230609fbb24a65cc77aab072a8e5744b41bf1fd74dc67541f3dc707ed3d880",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/171-home-v2-light-search-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 139180,
+      "sourceSha256": "0e0857ee9f11ab8b180241d186634a938aaf734ef4a3e1744f73a65f54166d97",
+      "publicSha256": "0e0857ee9f11ab8b180241d186634a938aaf734ef4a3e1744f73a65f54166d97",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/172-home-v2-light-settings-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 190897,
+      "sourceSha256": "f380b1615ef6ca532866553eecc9a163c2982f91a70931d4defc20635ff4f89d",
+      "publicSha256": "f380b1615ef6ca532866553eecc9a163c2982f91a70931d4defc20635ff4f89d",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/172-home-v2-light-settings-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 132435,
+      "sourceSha256": "eac0d3a351ca54e859dae3ccac3b9e62e474bd6a25467832d0e0f85c92552f90",
+      "publicSha256": "eac0d3a351ca54e859dae3ccac3b9e62e474bd6a25467832d0e0f85c92552f90",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/173-home-v2-light-audio-flat.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 167435,
+      "sourceSha256": "e4207da6183b1611b68db6475051f77944e20597916e7071a28411cc862ec994",
+      "publicSha256": "e4207da6183b1611b68db6475051f77944e20597916e7071a28411cc862ec994",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/shots/173-home-v2-light-audio-vr.jpg",
+      "status": 200,
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "bytes": 129217,
+      "sourceSha256": "a92c8854a086f58a77c3746d6d49471a393f489d56c2dc838eb691a0ce11986a",
+      "publicSha256": "a92c8854a086f58a77c3746d6d49471a393f489d56c2dc838eb691a0ce11986a",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "publicSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/index.html",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2252,
+      "sourceSha256": "6a6fd0e4600f2e46fa80658596e8c9be55a5759e2d55037472eec00f9664fefb",
+      "publicSha256": "6a6fd0e4600f2e46fa80658596e8c9be55a5759e2d55037472eec00f9664fefb",
+      "byteMatch": true,
+      "exactTwoHomeTextChangesOnly": true,
+      "cardCount": 15,
+      "allURLsOrderStyleOtherBytesPreserved": true
+    },
+    {
+      "path": "review/home-v2/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "publicSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/home-v2/?review=home-v2",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 1852,
+      "sourceSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "publicSha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "byteMatch": true
+    },
+    {
+      "path": "review/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "bytes": 2252,
+      "sourceSha256": "6a6fd0e4600f2e46fa80658596e8c9be55a5759e2d55037472eec00f9664fefb",
+      "publicSha256": "6a6fd0e4600f2e46fa80658596e8c9be55a5759e2d55037472eec00f9664fefb",
+      "byteMatch": true,
+      "exactTwoHomeTextChangesOnly": true,
+      "cardCount": 15,
+      "allURLsOrderStyleOtherBytesPreserved": true
+    }
+  ]
+}
