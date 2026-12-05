@@ -1,35 +1,25 @@
-# Home v2 135d — preparation only, publication awaits parent GO
+# Home v2 135d — approved same-folder publication
 
-Status: PUBLICATION AUTHORIZED/IN PROGRESS. Parent explicitly confirmed C4's12:54 GO at13:02 for EXACT135d8801/index-B5cVXBkT/49states94images, SAMEHomefolder/gallery, no newcard. The preparation-only hold is satisfied; no further question or new gate is required. C4 also preapproved future Layouts Home republications within this same bounded scope, not an instruction to publish another tuple now. Use the unchanged retained snapshot and normal guarded workflow. Core97 plus13 referenced normal runtime/support files form the110-file required closure; measure actual necessary uploads/retention rather than guessing or publishing tooling. README remains untouched. Record this authority before AWS. Parent6364 owns claimed j1spi and all ledger writes; child ledger remains READONLY/no default-Derrick updates.
+Status: LIVE/HTTP-verified13:05; owner813 PUBLIC receipt pending. Parent6364 owns claimed j1spi and all ledger updates; child ledger stayed READONLY/no default-Derrick writes. EARLY actual URL/JS/gallery/countbytes/CF/protection receipt was sent BEFORE proof commit for parent→813+C4.
 
-## Frozen source and prepared result
+## Authority and delivered source
 
-README/status/accepted last-Home workflow read. Website starts db88a82/currentreview branch, tracked clean except old private.tmp. Canonical assembly is read only through Git objects/archive at135d880174c77d501b19804c7f4de7926c35d02c. No checkout/reset/pull/stage/commit or working-tree reads/overlays there.
+Parent explicitly confirmed C4's12:54 GO at13:02 for EXACT135d880174c77d501b19804c7f4de7926c35d02c/index-B5cVXBkT/49states94images, same review/home-v2/+gallery, no newcard. That satisfied the prior preparation-only hold. C4 also preapproved future Layouts Home republications within this same bounded scope; no other tuple was executed now.
 
-Core snapshot contains exactly97files/18,652,633B: index, required new main, gallery and94 approved mock JPEGs. Gallery has49states:49flat+45VR, including175–178Mixed Mode/Lane changes,179Country,180You're ready. Literal-aware parsing correctly preserves the escaped apostrophe. Main index-B5cVXBkT.js2729305B/SHA c72e16c43671d0f39a0ae5b9763bb11d717ac1582ea7a3840ae1590ea6c91988; gallery4971B/SHA9ea69aa2a70bb91bb93614b5da9183202ee92999d614a35db6721332a28007bb; index1852B/SHAb923d1835b64d4bc317929714f237f50ce0cd2e2b2f6bd8f26dbafb757220b3d. No README/source/tooling/node_modules/native traces/video/camera/song/chart/package/credentials are in core payload.
+Preparation194747a froze immutable Git objects/archive only. No canonical working-tree reads/overlay/build/checkout/reset/pull/stage/commit occurred; extensive foreign dirty work remains untouched. Approval checkpointd48c1ac preceded AWS. Unchanged core97files/18,652,633B were uploaded: index, main, gallery and94approved mockJPEGs. All13referenced runtime/support dependencies/638,385B were IDENTICAL and retained, ZERO support uploads. Full required110files/19,291,018B plus entry/query aliases returned200/exactGitbytes/SHA/normalMIME/no-cache. No source/tooling/node_modules/rawnative/video/camera/chart/song/package/AEROPKG/privatecapture/credential publication.
 
-Runtime-reference inspection also found13 normal support dependencies: logo/sky, two fonts+license, four theme previews, report/copyright pages and their CSS/JS. Frozen separately:638,385B. Combined retained freeze110files/19,291,018B. These dependencies are NOT silently added to an upload list. Their live retention/delta and final approved closure will be established only after explicit GO. The source design folder has540files; it was not copied wholesale.
+Main index-B5cVXBkT.js2729305B/SHA c72e16c43671d0f39a0ae5b9763bb11d717ac1582ea7a3840ae1590ea6c91988. Gallery4971B/SHA9ea69aa2a70bb91bb93614b5da9183202ee92999d614a35db6721332a28007bb. Index1852B/SHAb923d1835b64d4bc317929714f237f50ce0cd2e2b2f6bd8f26dbafb757220b3d. Gallery49states/49flat+45VR=94images includes175–178MixedMode/Lanechanges,179Country,180You'reready. Literal-aware parsing preserves the escaped apostrophe. Runtime fonts/logo/sky/previews/report helper files matched frozen support hashes without modification.
 
-Privacy checks passed for the selected static bytes, no symlinks or private payload. Approved mock JPEGs are allowed. Known renderer RNG/noise encoding matches the already approved knee bundle; it is not a package/audio payload. No unexplained encoding/audio URI/credential literals found. Only Git blobs were read; extensive foreign canonical work remains untouched.
+## Protection and boundaries
 
-## Candidate-label observation and limits
+CF I9IM6BSFW45EAHRFGZDSDKSTIX/E3OZ36G08CUEF8 Completed ONLY /review/home-v2/*. Actual278protected paths retain before/after status/bytes/SHA/MIME/cache. CurrentreviewINDEX18/alllabelsURLsstyle is exact and untouched. Accepted6615533 prototype42+alias/mainBydod114/bootstrapc3e59/FP354bc is exact; no SAMD3v4 source/dist/evidence was used. CurrentIntegration40/Knee3be/Birthday39/GhostB30+94playable/Theme/import/concepts/C301/old403/default8cea/FULL44449capture/aliases are preserved. OldREADME and historical hashes remain; six retired142–147shots remain403. No deletion, root/default writes, new card, APIauth/SDK/policy/clone/profile/permission workaround/model/paid/hardware/browser/newQA/privateData action. No CSPdifference was OBSERVED during the recorded window; no policy action occurred.
 
-Frozen index/gallery do NOT show a visible CANDIDATES/pending label. Index has the existing design-mockup/not-game-code comment. Pinned README explicitly describes fake-data design mockups and says finished-looking screens intentionally lack developer labels. This observation is reported, not hidden or fixed by rewriting frozen bytes and not invented as a new acceptance gate. OwnerSparkD27 native3638/0/49states94images/pageerrors0/exactcleanup is MOCK/source QA attributed only; not production/live-app/golden acceptance. New onboarding/common panel kit is owner source, not publisher design or SDK work.
+## Honest mockup classification
 
-## Retained preparation artifacts
+Frozen index/gallery have no visible CANDIDATES/pending label. Existing index comment says design mockup/not game code; pinned README says fake-data design mockups and that finished-looking screens intentionally lack developer labels. This was reported during prep and frozen bytes were not rewritten or held behind a new gate. OwnerSparkD27 native3638/0/collector49states94images/pageerrors0/exactcleanup is MOCK/source QA attributed ONLY, not production/live-app/golden acceptance. No publisher layout/default/material choice or implementation claim.
 
-Core snapshot: .tmp/home-v2-135d-publish/design/menu-layouts/
-Separate dependency snapshot: .tmp/home-v2-135d-publish/runtime-dependencies/design/menu-layouts/
-Safe exact hash/MIME/source manifest: evidence/home-v2-135d-publication/prepared-manifest.json
-Future protection path scope: evidence/home-v2-135d-publication/prepared-protection-scope.json
+## Durable result and stop
 
-Protection scope is277deduplicated paths derived from ACCEPTED6615533 publication evidence, never SAMD3v4 worktrees. It binds CURRENTindex18 and accepted prototype42/mainBydo d114d8ff/bootstrapc3e59016/FP354bc49e plus integration40/Knee3be/Birthday39/GhostB30+94playable/Theme/import/concepts/C301/old403/default8cea/FULL44449capture/aliases. This is a prepared path list, NOT fresh before/after HTTP or CSP evidence. Public operations this turn: S3PUT0, CF0, HTTP0. No browser/newQA/model/paid/APIauth/SDK/policy/permission workaround, source/R2/native-v4 artifacts untouched.
+Prepared-manifest.json/prepared-protection-scope.json preserve the prior no-public-action preparation record. Final manifest.json records actual110closure/97uploads/13retained; public-results.json records allHTTP/aliases/278protection/CSP; protected-prechecks.json and invalidation.json retain the actual window and narrow CF reference. All safe evidence is in evidence/home-v2-135d-publication/.
 
-## Exact resume point — next turn only
-
-1. Require explicit parent-confirmed C4 GO bound to135d and same Home folder. Use retained snapshot and exact manifest; never dirty canonical filesystem.
-2. Resolve approved core/support closure from prepared references, measure necessary live delta and fresh protected before state/count/CSP. Same /review/home-v2/+gallery only; index18/labels/URLs/styles/default/root app unchanged. Retain historical hashes/retired absences; no deletion. CF only Home prefix.
-3. Verify every required public file against frozen bytes/SHA/MIME/no-cache,49states94refs and protected after state. Report EARLY actual Home/gallery URLs, JS/gallery identities/CF/protection to parent→813+C4 BEFORE proof commit. No mockup-to-production claim or publisher browser gate.
-4. Commit/push/remote-verify only own plan/safe JSON, collect jobs/remove own retained snapshot and stop. Parent closes j1spi only after owner PUBLIC receipt. No archived accepted plans or other task edits.
-
-Current preparation checkpoint is local only; normal final push remains for the later authorized publication turn. Snapshot is intentionally retained for that exact resume point. Do not wait/poll for GO in this turn.
+The owned core/dependency snapshot was removed after verification; all owned jobs were collected. Only this plan and safe JSON are committed/pushed/remote-verified at handoff, no media Git duplication or other accepted-plan edits. Parent closes j1spi only after813 PUBLIC receipt. Publisher stops after final proof delivery; no waiting, polling, new gate or automatic future publication.
