@@ -1,0 +1,16 @@
+{
+    "Id": "ICQZMQTTIQZM08C89BP31WIGML",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T04:00:03.692000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/ghosts-model/*",
+                "/review/ghosts/",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796443202-927232"
+    }
+}

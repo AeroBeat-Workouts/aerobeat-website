@@ -1,0 +1,219 @@
+{
+  "sourceCommit": "e47b01d018e85aa6f5ddb97943e6b04345332440",
+  "ownerSuppliedPin": "6349",
+  "ownerSuppliedBuild": "596",
+  "fileCount": 30,
+  "totalBytes": 17070813,
+  "files": [
+    {
+      "path": "assets/b-contour-boxing.png",
+      "bytes": 949367,
+      "sha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/b-contour-flow.png",
+      "bytes": 1092817,
+      "sha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/body.glb",
+      "bytes": 123428,
+      "sha256": "7db555a879fdfb694d1aa3bae56930cf3a1c013eb623ead24ee014e6656e581d",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/camera-boxing.png",
+      "bytes": 1015993,
+      "sha256": "4835c801bf60dfc50ab47b1c08053ffe1f74c67aec6b276003d3efdf6a8d32f7",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/camera-boxing.webm",
+      "bytes": 468837,
+      "sha256": "0c56315bd0bc674d777620c2e6a4fc1b6eb72b7875911edf00ccd32fb17db42e",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/camera-flow.png",
+      "bytes": 989097,
+      "sha256": "2e39872b59ebaa01d0a8ffc9e35a625d9806a30e7121bea26e5353f278ad6b29",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/camera-flow.webm",
+      "bytes": 433060,
+      "sha256": "72520a9514d70c740f9a374b5e1ce34b928c94827f0b594d8abe7b65c29a8587",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/studio-back.png",
+      "bytes": 170972,
+      "sha256": "d490e6354ed6a39a297685233724c2b062009c8d69508b885a3a08a37e886012",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/studio-front.png",
+      "bytes": 161913,
+      "sha256": "4dda6597b9789365790a0ebbe251bf5520b073ddcd6dc690b1ad71eba951faa0",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/studio-orbit.webm",
+      "bytes": 1455201,
+      "sha256": "e5d7a672772b09c043245e9790559cddb29f9322c5cfa7bc7151fcfc263817e0",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/studio-side.png",
+      "bytes": 159614,
+      "sha256": "c5de747ebd8d3852ddf5d8d89d74d5b45c750d2055ac083f9ea1230c63abbc29",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/xr-boxing.png",
+      "bytes": 881357,
+      "sha256": "781f3ac00c335e3247cf66db0a6f2b6470f44ba0a6c29ab8a02d04bb9bed9d17",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/xr-boxing.webm",
+      "bytes": 424622,
+      "sha256": "cc5724e63007fc6fca651f478579a050ae546c718cad0f7b80dc083c20fa73d1",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/xr-flow.png",
+      "bytes": 993786,
+      "sha256": "c365fd8d69f480d176d4b6c37b3270777eebc9116e96b3c0b0ba850d1fe07ab8",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/particles/xr-flow.webm",
+      "bytes": 350193,
+      "sha256": "9fea880780b62ab788d9c3c2b4bfb911ba7f7b78b5bb6fe1c8f807fdf2a2110c",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/body.glb",
+      "bytes": 155808,
+      "sha256": "ecaa92883b0672f14cf125d742917fc0cf615c22b5233fce07a426d249f87385",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/camera-boxing.png",
+      "bytes": 1004956,
+      "sha256": "178bec394d7ebb43b707defe19b56f1835b5f525377464b382121517c01cfaef",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/camera-boxing.webm",
+      "bytes": 406092,
+      "sha256": "d1b7c46cdfb6c63e4754efcbc5f4bdc2baaaf8ea71233dac03fee3d9885863f5",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/camera-flow.png",
+      "bytes": 975477,
+      "sha256": "72f946964df9dd26ad001144f6461ce5e20ee0445990709a2cf3448128657283",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/camera-flow.webm",
+      "bytes": 421041,
+      "sha256": "c6f258a4082a16ed3f44833ffdbaf727a470bf7d031b2adad4e4ef9f2f4b1755",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/studio-back.png",
+      "bytes": 170759,
+      "sha256": "ad53c2b4f7ba4d91143da7336b91cc8324a39bf41ee2c85078fda5f1e9759cd6",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/studio-front.png",
+      "bytes": 163548,
+      "sha256": "c46774b2681ac91e81dc7429fc345b2b795f795f46ba21529796a5c9ae545682",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/studio-orbit.webm",
+      "bytes": 1344781,
+      "sha256": "ae619b2620944a62a182bf706882a4d3f3a1bacd83e8222741704ba1c041cdd8",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/studio-side.png",
+      "bytes": 156662,
+      "sha256": "62adc4ae996fb023278e3b38349a8d08187cc12823cbf245662c64cfd302974f",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/xr-boxing.png",
+      "bytes": 815891,
+      "sha256": "a96683f9d45b9f9a4348896ab1679780cee4027ac6c5d5a2f9d299156c084f06",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/xr-boxing.webm",
+      "bytes": 451509,
+      "sha256": "614ae50046e2041f1fc6cb6d30237707593154f3b5f6be1549f10a562fb495c3",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/xr-flow.png",
+      "bytes": 938844,
+      "sha256": "cafe2ade1d09dac11c1453d6e31c9c68e7bfebb4d06c08d19a8f8ce8fa02c0d2",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/shader/xr-flow.webm",
+      "bytes": 331944,
+      "sha256": "b6dfdc51c462e18223b634fb4a3ee8e2be21484c43d220f5eae029730f1c15ff",
+      "mime": "video/webm",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "index.html",
+      "bytes": 20287,
+      "sha256": "a0b7b1ab4cba2ddaaae8dcd62599bf4da00e4057f597cebac6549439b72af420",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "measurements.json",
+      "bytes": 42957,
+      "sha256": "db2eea81b600f56c37fdf364039b675ab61c2f416207a292946066c8ecb8ad20",
+      "mime": "application/json",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
