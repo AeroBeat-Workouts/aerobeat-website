@@ -1,6 +1,6 @@
 # Home v2 135d — preparation only, publication awaits parent GO
 
-Status: PREPARED; NO PUBLIC GO CONFIRMED. This turn stops after local manifest/checkpoint. Do not perform S3 PUT, CloudFront invalidation, public readback or publication until a later turn explicitly confirms the parent's exact C4 GO. Owner813's reported GO is not substituted for that confirmation. Parent6364 owns claimed j1spi and all ledger writes; child ledger remains READONLY/no default-Derrick updates.
+Status: PUBLICATION AUTHORIZED/IN PROGRESS. Parent explicitly confirmed C4's12:54 GO at13:02 for EXACT135d8801/index-B5cVXBkT/49states94images, SAMEHomefolder/gallery, no newcard. The preparation-only hold is satisfied; no further question or new gate is required. C4 also preapproved future Layouts Home republications within this same bounded scope, not an instruction to publish another tuple now. Use the unchanged retained snapshot and normal guarded workflow. Core97 plus13 referenced normal runtime/support files form the110-file required closure; measure actual necessary uploads/retention rather than guessing or publishing tooling. README remains untouched. Record this authority before AWS. Parent6364 owns claimed j1spi and all ledger writes; child ledger remains READONLY/no default-Derrick updates.
 
 ## Frozen source and prepared result
 
