@@ -1,0 +1,14 @@
+{
+    "Id": "I35B32MSYIA11BUF8XK9QT6JI3",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T04:32:29.484000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/integration/*"
+            ]
+        },
+        "CallerReference": "cli-1796445149-874806"
+    }
+}
