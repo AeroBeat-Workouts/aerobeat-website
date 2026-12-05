@@ -1,0 +1,14 @@
+{
+    "Id": "IB2R7XN5JYH800Q2C9Y0W7I8GZ",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T05:31:04.304000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/birthday-screens/*"
+            ]
+        },
+        "CallerReference": "cli-1796448664-489198"
+    }
+}

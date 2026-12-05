@@ -1,0 +1,115 @@
+{
+  "sourcePin": "8e8a77d46a0aaadda7a615280c59e851ece11975",
+  "runtimeAssembly": "ef50cbad63f6538f748c19bd2446c54bf7968d07",
+  "runtimeMainSHA256": "9401d0a4cec263b2173eafded9101a2798e9874155a304e2f91785d5c577994f",
+  "captureDate": "2026-12-04",
+  "captureWindow": "23:44\u201323:49 America/New_York",
+  "realTodayAtCapture": "2026-12-04",
+  "publicationDate": "2026-12-05",
+  "candidateCount": 9,
+  "PNGBytes": 5978361,
+  "HTMLBytes": 5508,
+  "HTMLSHA256": "d541b1d35cc7c7ec3c97f2ddf9018cbf935dac6d5f18bd2fe42a3d9fef23dca7",
+  "status": "CANDIDATESpendingDerrick/no goldenfidelityapproval",
+  "files": [
+    {
+      "state": "birthday-day-served39-setup-unknown",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-setup-unknown.png",
+      "path": "birthday-day-served39-setup-unknown.png",
+      "bytes": 667839,
+      "sha256": "39f5b991a8f31cafc95a86e04b0be48760801434c5d575c71074e47d6d6e98c3",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-editor-unknown",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-editor-unknown.png",
+      "path": "birthday-day-served39-editor-unknown.png",
+      "bytes": 661924,
+      "sha256": "38c8579f20ba094658e880d02fe3002cda60b29550bb0e806e7f2fc240ea32cc",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-editor-known-leap",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-editor-known-leap.png",
+      "path": "birthday-day-served39-editor-known-leap.png",
+      "bytes": 668091,
+      "sha256": "3b8f6672002d17761d9619fd52f385878c900bd8974859c85670175c70547ce4",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-editor-invalid-leap",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-editor-invalid-leap.png",
+      "path": "birthday-day-served39-editor-invalid-leap.png",
+      "bytes": 670460,
+      "sha256": "e92d8e8457b17c46be06e0bb08e79e0427f620ad3a2db4a227f6a01c33002eaf",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-confirmation-corrected",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-confirmation-corrected.png",
+      "path": "birthday-day-served39-confirmation-corrected.png",
+      "bytes": 654480,
+      "sha256": "ba432e7b01de8145b217a43d77c110d00ec973319a7f38e0adf6662a434cd4a2",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-confirmation-today",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-confirmation-today.png",
+      "path": "birthday-day-served39-confirmation-today.png",
+      "bytes": 650101,
+      "sha256": "752810098e157092b92d8079bf16d8c476cf4d82162330ec6d32711b57dc1245",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-home-happy-birthday",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-home-happy-birthday.png",
+      "path": "birthday-day-served39-home-happy-birthday.png",
+      "bytes": 753610,
+      "sha256": "e351afbe38740f7c7545513d62115dd557495595b7a8d29b1a44254e4336a15b",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-under13-confirmation",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-under13-confirmation.png",
+      "path": "birthday-day-served39-under13-confirmation.png",
+      "bytes": 649616,
+      "sha256": "25a45dd21fbe154e7d23814dfcfea43b7082f75f29164146141979941873b1ca",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "state": "birthday-day-served39-under13-guest-message",
+      "sourcePath": "design/integration-goldens/candidates/birthday-day-served39-under13-guest-message.png",
+      "path": "birthday-day-served39-under13-guest-message.png",
+      "bytes": 602240,
+      "sha256": "01796c4ddfe23b2305a2ca80ce5f2e9736f472892b8c7b99aa7d9bc6147fdd59",
+      "width": 1280,
+      "height": 720,
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
