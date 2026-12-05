@@ -1,0 +1,1203 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/knee-strike-play/",
+  "publicationBead": "aerobeat-web-assembly-nc07l",
+  "taskStatus": "OPENpendingparentC19served46check/closure",
+  "checkpointCommit": "5b2b6e7287d3ceaf7ecb1a9236d9b7170db282f5",
+  "checkedAt": "2026-12-05T02:14:37.962228+00:00",
+  "wrapperCommit": "8dcb963cfb377b05792518093c6490b20d27d9a7",
+  "nativeTestedCommit": "90799e7da4816f8ab6d798aa110a8c9f7f169b81",
+  "declaredReleasePins": [
+    {
+      "name": "@aerobeat/web-hash",
+      "commit": "60de87b9b1b54c852dae79feb1162a7bd8c04fe6",
+      "tree": "2b4ca3ddb12cad8d2230adbd868af03e88dc4625"
+    },
+    {
+      "name": "@aerobeat/web-vendor-beatsaver",
+      "commit": "4c5d08d71d261e1eff6d8e26dd8bd1785da603ae",
+      "tree": "029126af61b64b27b9089b2a2ac58ce7e42fcc62"
+    },
+    {
+      "name": "@aerobeat/web-content-authoring",
+      "commit": "4b04a82eabbdf25dedc5d53881baa24435c004ed",
+      "tree": "bbefa19df5dcf273d211f883328cc7bf27b90e95"
+    },
+    {
+      "name": "@aerobeat/web-content",
+      "commit": "29466239508c0d3cf668fc7769921908a31e0cb8",
+      "tree": "2161e696cde98ceb4a387b94fb129fd352c53b0a"
+    },
+    {
+      "name": "@aerobeat/web-audio",
+      "commit": "c74fcb0c1fa31074cf764d807e9398a0de997b38",
+      "tree": "8d2e8b0359d7e6eb4162f67ab5bd68ebd1f63592"
+    },
+    {
+      "name": "@aerobeat/web-contracts",
+      "commit": "5b6e536edc0a3502beeb77d0b5f6bcab66aa8f1f",
+      "tree": "bbf0d1769c414ca16b21a56920786ab55e2e6660"
+    },
+    {
+      "name": "@aerobeat/web-renderer",
+      "commit": "2c34e514cf6a23d719e5f8980d034c8378ae09fd",
+      "tree": "4ff5203882312c5f4bca14a016e11bf61d2ef4e7"
+    },
+    {
+      "name": "@aerobeat/web-gameplay",
+      "commit": "b8c7cc712f869a14003d56923feacbba7e870f8f",
+      "tree": "ccde9eadb6ece5f8a48101ff6f3db22be9b6fd8f"
+    },
+    {
+      "name": "@aerobeat/web-input",
+      "commit": "2eb22ab6ea4fb074d2c195cf46e0f57629357eea",
+      "tree": "a7b6e34d5edad8e72a83ef83b833767ea906579e"
+    },
+    {
+      "name": "@aerobeat/web-ui",
+      "commit": "efa45a60b708c8f1d27207e8017f2ab31ed11955",
+      "tree": "5968a2c23ec00ed9c4d6df04a97bf895f20aa18c"
+    }
+  ],
+  "payloadFiles": 46,
+  "payloadBytes": 21334110,
+  "manifestSha256": "e9ea697f85507702c3f6504b6af91e683be71725d48a622ab4ce137f394eea5f",
+  "checksumSha256": "5b3ce34ae0676edcc9f62fc56a90c417c6c955082421f4b93db4fc5613c41878",
+  "auditSha256": "95f84632f981391ca114147b48942b63a2d3c86d0f1ed72e2efe91ca29147752",
+  "rootBeforeSha256": "e599a1d59c3034625214efd3841eb149bf75d619e7657662aa614f0548f7010e",
+  "rootAfterSha256": "34ee98ff41c24522282d8ba43a9655ea842139e17754eb4b316039dda55c5d54",
+  "rootCards": 17,
+  "newButtonExactlyOnce": true,
+  "allOld16AndOtherBytesPreserved": true,
+  "protectedBefore": [
+    {
+      "path": "/review/integration/index.html",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/favicon.ico",
+      "status": 200,
+      "bytes": 12114,
+      "sha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "mime": "image/x-icon",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-B1XsFaTu.js",
+      "status": 200,
+      "bytes": 3850015,
+      "sha256": "93671a1bf1f6c93d93b3a8a4492f7d2ca539b94d3eeb6ecba137faa41823a23e",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/preload-helper-HclGiUj8.js",
+      "status": 200,
+      "bytes": 1211,
+      "sha256": "bba5840eec0028b00854bcd58fba80694d02d41e98417656424c05b26db7120c",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/api-content-BzKRScNK.js",
+      "status": 200,
+      "bytes": 102477,
+      "sha256": "cc2db4fae36ce18608618e8ef29bf8ec233f75236c4aa7148f87d6109a4c8431",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-YbUVaQxI.css",
+      "status": 200,
+      "bytes": 1078,
+      "sha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/capture.js",
+      "status": 200,
+      "bytes": 6833,
+      "sha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/index.html",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "ced53bbc9c403a33cfa1d06c829091c33d1e5157f64b3e38bd7909f878565678"
+    },
+    {
+      "path": "/review/ghosts-concepts/",
+      "status": 200,
+      "bytes": 8196,
+      "sha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5377,
+      "sha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/README.md",
+      "status": 200,
+      "bytes": 48867,
+      "sha256": "c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "f679b0bbf750b962148409738644d24111b14116399300c60c7d8bd32e76ec92",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-BwIrKoO_.js",
+      "status": 200,
+      "bytes": 3953375,
+      "sha256": "74917472b8a5878c0b4e0b6643c3c3a3e4939f59123a7c38106aa278f4b5a53d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-playable/",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-playable/index.html",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "path": "/review/integration/index.html",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "8cea9b4090f00e7d6d2de65b519efd0fd7ad01ca81cc660a21a3fda25da1eb82",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/favicon.ico",
+      "status": 200,
+      "bytes": 12114,
+      "sha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "mime": "image/x-icon",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-B1XsFaTu.js",
+      "status": 200,
+      "bytes": 3850015,
+      "sha256": "93671a1bf1f6c93d93b3a8a4492f7d2ca539b94d3eeb6ecba137faa41823a23e",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/preload-helper-HclGiUj8.js",
+      "status": 200,
+      "bytes": 1211,
+      "sha256": "bba5840eec0028b00854bcd58fba80694d02d41e98417656424c05b26db7120c",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/api-content-BzKRScNK.js",
+      "status": 200,
+      "bytes": 102477,
+      "sha256": "cc2db4fae36ce18608618e8ef29bf8ec233f75236c4aa7148f87d6109a4c8431",
+      "mime": "text/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-YbUVaQxI.css",
+      "status": 200,
+      "bytes": 1078,
+      "sha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/capture.js",
+      "status": 200,
+      "bytes": 6833,
+      "sha256": "b910a5270d6b09589b1b3affeb8661505f9e0702e0ac5873f210c220a5aab997",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/webcam-capture/index.html",
+      "status": 200,
+      "bytes": 3477,
+      "sha256": "8ce9354c0238dcefed1d3c25deb2a7d2197e9fef260452158a6a8578736e9ab0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2197,
+      "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+      "mime": "text/html",
+      "cacheControl": "no-cache",
+      "cspSha256": "ced53bbc9c403a33cfa1d06c829091c33d1e5157f64b3e38bd7909f878565678"
+    },
+    {
+      "path": "/review/ghosts-concepts/",
+      "status": 200,
+      "bytes": 8196,
+      "sha256": "b9e59995dea314f54d7f280d65a09bf1d47d1eb783466bb9d0b0e991d11a344f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts/",
+      "status": 200,
+      "bytes": 5377,
+      "sha256": "8f1bf0386f6c24b0404d0cb2647adadda580e0d289adaf29a74f15431cc73c80",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts-model/",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "f585bf87a86e63e695db9ceb3f8bfbd89a4ffa20b12bb3be69a2d839320d47de",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/ghosts-ingame/",
+      "status": 200,
+      "bytes": 2281,
+      "sha256": "36387658f279e38dfac7824cafd2f8db8eca9640f257d692a4dc274f89057f30",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "faccd43dd66da57b967e787e6c92df629f7df469007105c19adb57949f4163d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/README.md",
+      "status": 200,
+      "bytes": 48867,
+      "sha256": "c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BXf-q_jG.js",
+      "status": 200,
+      "bytes": 2706110,
+      "sha256": "36cc632c51b7f19f37a2b9ca0c69d5065fcce13482e09c60e0254fbf21bad681",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 4884,
+      "sha256": "61ce67a40ab6f1fc70ed6dbc718bb0205b0ff90f5a0007a7675a809759ceb52f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/theme-panels/",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "6dd0f42c7f052c799c7402f4ad737c4edd253a99e2aff3fd6a0076aa468204c1",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/birthday-screens/",
+      "status": 200,
+      "bytes": 5114,
+      "sha256": "568762cac5624de9e05008adedc5b5925efca360482c0b29f66267795ac1d467",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-models/",
+      "status": 200,
+      "bytes": 3047,
+      "sha256": "4749fbdb7a395bffdc316895cc3cf3daa762af7e5177bd6fe1ea9845bc6a94a9",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike/",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "b1cf3a5238da7709bed3f146f0d14b9e525ecb3b1c10d25a55d51c74760f084c",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-cue/",
+      "status": 200,
+      "bytes": 31011,
+      "sha256": "42dae6944ea1c3a64af39868a4f902e3d637cce232d8c95e36869d316997b615",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/",
+      "status": 200,
+      "bytes": 630,
+      "sha256": "7610a35a5b1501e0e4b28dcfcc4fe6dcb7096a233279e386228cca1ee3cdd048",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/assets/index-DNkADvxB.js",
+      "status": 200,
+      "bytes": 3737549,
+      "sha256": "b78fe0aed7371ddcc745f090e36afdc49798129ead7fc6ffd7597c807b851f4f",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/integration.html",
+      "status": 200,
+      "bytes": 2194,
+      "sha256": "f679b0bbf750b962148409738644d24111b14116399300c60c7d8bd32e76ec92",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/integration/assets/integration-BwIrKoO_.js",
+      "status": 200,
+      "bytes": 3953375,
+      "sha256": "74917472b8a5878c0b4e0b6643c3c3a3e4939f59123a7c38106aa278f4b5a53d",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-playable/",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike-playable/index.html",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/transition-engine/transition-review.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    },
+    {
+      "path": "/review/knee-strike/knee-playable.aeropkg",
+      "status": 403,
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938",
+      "mime": "application/xml",
+      "cacheControl": null,
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164"
+    }
+  ],
+  "packetAuditClassificationsReused": true,
+  "noHostedSongChartArchive": true,
+  "ownerNativeEvidence": "Controlledemulated FlowGreat100/BoxingGood50 ordinary449/280+1knee68s; productionbaseonly1378modulesexit0,44otherfilesmatch907 attributed",
+  "honestGaps": "OriginalR2runnerEXIT1/mediawindow; lateroriginalassertionsnotrun/timeddescentcontactpicturesmissing/lowerBoxingstarscropped. C4explicitmedianonblockingforhumanplay; no originaldriverPASS/physicalcomfort/humanmodel/humanscoredhitacceptance.",
+  "boundary": "PublisherHTTPonly/no browser/rebuild/rewrite/sourceSDK/physicsFOVcamera/API/CSP/paid/cleanup/vendorbranchactions;6begy37pendingownerreceiptstatusuntouched.",
+  "assets": [
+    {
+      "path": "/review/knee-strike-play/assets/15e09-HciOqs58.json",
+      "status": 200,
+      "bytes": 58144,
+      "sha256": "fbfda8d94e5435d88b6f87e8d846c1784c57d6fa0b71e4a84e158ee0e597ea27",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "fbfda8d94e5435d88b6f87e8d846c1784c57d6fa0b71e4a84e158ee0e597ea27",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/6b55-CdGQ6M2l.json",
+      "status": 200,
+      "bytes": 66378,
+      "sha256": "ec349a1ca736da7614dc421fbef183b2a562f37b99d2bf4f1837a70684619dae",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "ec349a1ca736da7614dc421fbef183b2a562f37b99d2bf4f1837a70684619dae",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/conversion-worker-BaI5O3pL.js",
+      "status": 200,
+      "bytes": 90894,
+      "sha256": "ba019399700c4cf477e2b23c9c9ebce1578fe85a4525616794da082a2badf52e",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "ba019399700c4cf477e2b23c9c9ebce1578fe85a4525616794da082a2badf52e",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.config.json",
+      "status": 200,
+      "bytes": 336,
+      "sha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "69a62f73bc1193b0e9414c2698a269e24ed06c309616dc345a3f5cf80966f977",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/alpine-river-valley-photosphere/1.0.0/alpine-river-valley-photosphere.jpg",
+      "status": 200,
+      "bytes": 2664010,
+      "sha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "7a529a6e0c1bee343633273d672a22f346f8ffc7406bf6a40812ae5435f3260b",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/alpine-river-valley-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4147,
+      "sha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "10be1ad8a8847239df7ad75aa8e4ad010972b5f218b441e028cafc32bfbfe8fc",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.config.json",
+      "status": 200,
+      "bytes": 336,
+      "sha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "d016f6025b203711187572bd336486a153a679f5d15013767c7ec9801dde01f2",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/icebergs-on-sea-shore-photosphere.jpg",
+      "status": 200,
+      "bytes": 1689089,
+      "sha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "aa91137af632f15d03d1e900006cb490bd1229c761b47aebef94ae300678fe12",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/icebergs-on-sea-shore-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4148,
+      "sha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "f62821ae9dc2cf48ac41592472f6e11ff3e4fab55c6c9ea697be2e7fd997b9ab",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.config.json",
+      "status": 200,
+      "bytes": 332,
+      "sha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "c129f38beea688e3c43399a72ace098befb621655fb43aaed9da34a2bec8bdd5",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/iceland-waterfall-photosphere/1.0.0/iceland-waterfall-photosphere.jpg",
+      "status": 200,
+      "bytes": 1983883,
+      "sha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "282f69ba1cad321074a8bdb84dd79d747d3c14a3df7408146837da1b08713c09",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/iceland-waterfall-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4131,
+      "sha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "137da54aaae3162ae1cc3a3a895ad3d91dc9bcfc8482cf1392c0b10bf8767692",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.config.json",
+      "status": 200,
+      "bytes": 325,
+      "sha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "481329192d693584da295139d800647c326016c5c2ff5f2c29efa6c6a9ebc271",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/igloo-toon-photosphere/1.0.0/igloo-toon-photosphere.jpg",
+      "status": 200,
+      "bytes": 1624217,
+      "sha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "c8deae4e235ba529c093ce9ec28aed9d0088d94c379dafe7a23b9c82aac06477",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/igloo-toon-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4074,
+      "sha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "d66a0b5f49590dfe63c6a27454b8b21194b6b93be9ca86edcaf197b4495018a1",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.config.json",
+      "status": 200,
+      "bytes": 333,
+      "sha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "57729755f3ba686e60314cd69c1921305bab1a19037effabedb59322c4e67443",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/luminious-ice-cave-photosphere/1.0.0/luminious-ice-cave-photosphere.jpg",
+      "status": 200,
+      "bytes": 2210289,
+      "sha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "ff142b3ce3d3509ab3cfafcfc6a8cc2d3b0ff737852072d3a7aea8075478eed5",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/luminious-ice-cave-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4869,
+      "sha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "524c7a5623dfbafb65590a9b3b78dc894d4341165d564ac267d470f03acf7e80",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-2-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4076,
+      "sha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "36c3c0f7ceb0fcd5e881a615157f30563ebe0b4720c47f2b86cf66c52cc88c48",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.config.json",
+      "status": 200,
+      "bytes": 326,
+      "sha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "f651188606f49506bfe9c627bf06718fa8c616f5dec30a1a55065fbfd0c6600f",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-2-photosphere/1.0.0/salt-lake-2-photosphere.jpg",
+      "status": 200,
+      "bytes": 1974340,
+      "sha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "beebe837d370302e201b4e0dbf6ac28010afc35dc9ec115b01256032737ed474",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4079,
+      "sha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "f955189d3002f484940fa9ad6aa8f656400667eab8e26f88277ee6e455508121",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.config.json",
+      "status": 200,
+      "bytes": 324,
+      "sha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "4f602515f85343c8e44ebc0271b5ccadd6a8848d917bb311cc742deea04af5c7",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/salt-lake-photosphere/1.0.0/salt-lake-photosphere.jpg",
+      "status": 200,
+      "bytes": 2010461,
+      "sha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "2768567c95424d33a0b1727f1c50a48e3e063902d021132642ea7b6f5851185c",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/manifest.json",
+      "status": 200,
+      "bytes": 4187,
+      "sha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "1e39c718c7033aaac2caff8f58d5e1d63d809d73020f3a1c2babc66057db4af2",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.config.json",
+      "status": 200,
+      "bytes": 338,
+      "sha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "5c0c8f0da565e92c8372e6f92b0fdbb05e34c6608776b3292edb497b94d6b5e5",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/environments/snow-mountain-with-lake-photosphere/1.0.0/snow-mountain-with-lake-photosphere.jpg",
+      "status": 200,
+      "bytes": 1821243,
+      "sha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "f501bec5b23357dc06be0fe8df8cb8ca39e901ca2b3230c66019fb2eaa08029e",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/any-note/outlined-circle-v1.glb",
+      "status": 200,
+      "bytes": 142020,
+      "sha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "eb1368f09fe3034b9690e18f17e066ea4af7d20522f7c3ee009888c01f5235a6",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/athlete-marker/sphere-v1.glb",
+      "status": 200,
+      "bytes": 90520,
+      "sha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "f376934f218a25c11f2f31928c67684611aaf9c73aa1724548682ae280b5cbcc",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/bomb/urchin-v1.glb",
+      "status": 200,
+      "bytes": 8364,
+      "sha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "63d61feff050c284f2e3a228d345ea794c25bab48ab56cd4801d554c923def85",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/boxing-glove/boxing-glove-v1.glb",
+      "status": 200,
+      "bytes": 17568,
+      "sha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "1012d4677617ec41180e22771b3f8427e995e16d7a6f80b9e52b30cd0b8bcd20",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/directional-arrow/rounded-outline-v1.glb",
+      "status": 200,
+      "bytes": 152916,
+      "sha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "75435bc79c0278da5488ab05d1a97ac409cdab390e10483748c30a5aa67ad7e4",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/flow-saber/flow-saber-v1.glb",
+      "status": 200,
+      "bytes": 6492,
+      "sha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "ed4fce456f4b665f5d3589861a2233b6c67becd86a0fcf5765bb5f48289f40d3",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/guard/outlined-shield-v1.glb",
+      "status": 200,
+      "bytes": 93944,
+      "sha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "5c456ed0d6db8fbc500b7d9815ac72a2f5e40ae86ee582f01b80b40e4c03e09e",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/knee-pad/segmented-lightwrap-v1.glb",
+      "status": 200,
+      "bytes": 113352,
+      "sha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "2dc4a861acb672d177654123bcb06a9b7155ac5a9cedc4fe860fa24e644a1326",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/knee-target/hover-shell-strike-v1.glb",
+      "status": 200,
+      "bytes": 75152,
+      "sha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "ab9237a84cb01a4965a0aa7b929c4300652548b043655ec2998b9772e0c6fbb6",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/track/blue-glass-v1.glb",
+      "status": 200,
+      "bytes": 2652,
+      "sha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "93e8dc45f7f6be58aa90ddc7a2def16b54b830ad6882b881fe72dc558f42dfba",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/gameplay/0.0.13/wall/red-glass-v1.glb",
+      "status": 200,
+      "bytes": 2316,
+      "sha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "6a336116709c2f3c1d92453fe1b3a2821e03d31128dae72d0fc700627fa94cd7",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/index-B2rfupiS.js",
+      "status": 200,
+      "bytes": 3715758,
+      "sha256": "880d016fd5bf9116561e5bc5f539a012f8113e842de51e71ce590d9c84988d52",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "880d016fd5bf9116561e5bc5f539a012f8113e842de51e71ce590d9c84988d52",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/index-YbUVaQxI.css",
+      "status": 200,
+      "bytes": 1078,
+      "sha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "6641496826454d7408ff65badcb84e285de9b01ef974128e0147875456dd3a35",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/knee-strike/dcad70e4/grabber.glb",
+      "status": 200,
+      "bytes": 444468,
+      "sha256": "2e659e1dcbb7098bdd9ab64ac8c78ab23fcc9b090206a296293df61a8886b072",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "2e659e1dcbb7098bdd9ab64ac8c78ab23fcc9b090206a296293df61a8886b072",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/knee-strike/dcad70e4/target.glb",
+      "status": 200,
+      "bytes": 174444,
+      "sha256": "64f7b7e069b590a6b472e409e8ad41371ff335d4039f18b55131e009b392efcd",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "64f7b7e069b590a6b472e409e8ad41371ff335d4039f18b55131e009b392efcd",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/knee-strike/dcad70e4/trail.glb",
+      "status": 200,
+      "bytes": 25740,
+      "sha256": "5649696805a7a86e35f4ebaeea6a8787961aab237c7239022556ba1a00cd2fa8",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "5649696805a7a86e35f4ebaeea6a8787961aab237c7239022556ba1a00cd2fa8",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/assets/mediapipe-worker-YE-0n1i5.js",
+      "status": 200,
+      "bytes": 24303,
+      "sha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "5e79c450f9bd3e693520b78b67c63dfe47221dae06c6713c40131539c85d8212",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/favicon.ico",
+      "status": 200,
+      "bytes": 12114,
+      "sha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "mime": "image/x-icon",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/knee-strike-play/index.html",
+      "status": 200,
+      "bytes": 1600,
+      "sha256": "72f8cddb04a5f88582a76278702e4298484face53eeb9512d819479bfc34110d",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "72f8cddb04a5f88582a76278702e4298484face53eeb9512d819479bfc34110d",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2434,
+      "sha256": "34ee98ff41c24522282d8ba43a9655ea842139e17754eb4b316039dda55c5d54",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "34ee98ff41c24522282d8ba43a9655ea842139e17754eb4b316039dda55c5d54",
+      "byteMatch": true,
+      "cardCount": 17,
+      "newButtonExactlyOnce": true,
+      "allOld16AndOtherBytesPreserved": true
+    },
+    {
+      "path": "/review/knee-strike-play/",
+      "status": 200,
+      "bytes": 1600,
+      "sha256": "72f8cddb04a5f88582a76278702e4298484face53eeb9512d819479bfc34110d",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "72f8cddb04a5f88582a76278702e4298484face53eeb9512d819479bfc34110d",
+      "byteMatch": true
+    },
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2434,
+      "sha256": "34ee98ff41c24522282d8ba43a9655ea842139e17754eb4b316039dda55c5d54",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspSha256": "a22da6ffffc9c09c5b07979724faaf4bc2fa01798bb26b5c8728b870f1d12164",
+      "sourceSha256": "34ee98ff41c24522282d8ba43a9655ea842139e17754eb4b316039dda55c5d54",
+      "byteMatch": true,
+      "cardCount": 17,
+      "newButtonExactlyOnce": true,
+      "allOld16AndOtherBytesPreserved": true
+    }
+  ]
+}
