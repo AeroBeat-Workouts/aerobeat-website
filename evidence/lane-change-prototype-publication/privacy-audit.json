@@ -1,0 +1,25 @@
+{
+  "PASS": true,
+  "staticDistOnly": true,
+  "noSymlinks": true,
+  "noSongAudioChartMusicalSidecarAEROPKGOrPrivatePackage": true,
+  "noPrivateRawTraceFixtureCaptureMedia": true,
+  "JSONFiles": "16environmentmetadata/configONLY",
+  "normalJPEGs": "8environmentpanoramas",
+  "normalGLBs": 11,
+  "noAudioDataURIOrCredentialsFound": true,
+  "encodingClassifications": [
+    {
+      "path": "assets/index-Bydo7BxO.js",
+      "classification": "Existingrenderer4096byteRNGnoisetable/identicalapprovedkneemain",
+      "decodedSHA256": "40d3b20423371b36e143d1ae39f40e9c827943b1ea789880b2fb13aedff50c31"
+    }
+  ],
+  "bootstrap": {
+    "path": "private-lane-change-review-bootstrap.js",
+    "bytes": 4253,
+    "sha256": "c3e59016106743a511899b48168a99e4f1c8ced542913ed4f1baafaa36d206f2",
+    "classification": "GenericlocalfilechooserONLY/noembeddedproducerprivatepackage"
+  },
+  "noProducerCachePackageEvidenceCopied": true
+}
