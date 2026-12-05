@@ -1,0 +1,9 @@
+{
+  "approvedCompositeExceptionExactlyTwo": true,
+  "onlyFlowBoxingCompositeCopied": true,
+  "noSiblingsReferenceRealMasksDiffScoreRawQAGLBPrivateExtras": true,
+  "noRendersResizeConversionOrImageChanges": true,
+  "noSourceImagesDeletedOrMutated": true,
+  "noPNGGitDuplication": true,
+  "noExtraAppUIBadgeMetricOrAcceptanceClaim": true
+}

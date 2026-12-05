@@ -1,0 +1,42 @@
+{
+  "authority": "Derrick16:03viaC4explicit2existingcompositesONLY",
+  "fileCount": 3,
+  "totalBytes": 1513768,
+  "PNGCount": 2,
+  "PNGBytes": 1512808,
+  "exactCaption": "The translucent white runtime ghost-body silhouette is overlaid on the cyan reference artwork to compare body fit.",
+  "indexLabel": "Ghost body fit (83%)",
+  "requested83TitleNotNewVerifiedMetric": true,
+  "files": [
+    {
+      "path": "flow-comparison.png",
+      "sourcePath": "/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/design/ghosts/evidence/round4-parent-gpu-fit-footframe-001/iteration-049/flow/comparison/composite.png",
+      "bytes": 823660,
+      "sha256": "6c72958b101cafc78a82434bab3b7211e056af4d0e6b1f838db042af1dd3b234",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024,
+      "sourceHumanApprovedExactlyThisComposite": true
+    },
+    {
+      "path": "boxing-comparison.png",
+      "sourcePath": "/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/design/ghosts/evidence/round4-parent-gpu-fit-footframe-001/iteration-049/boxing/comparison/composite.png",
+      "bytes": 689148,
+      "sha256": "e8e98bb77433e1174a7a4143e3f02f72233bfd5dd7c2b006cebf6971d4576ce6",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1024,
+      "height": 1024,
+      "sourceHumanApprovedExactlyThisComposite": true
+    },
+    {
+      "path": "index.html",
+      "sourcePath": "review/ghosts-fit/index.html",
+      "bytes": 960,
+      "sha256": "f32ed1adbf1aea49abde2c138aa5f5bfd0855b6742fec999f3210d1a2c9f0eb1",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ]
+}

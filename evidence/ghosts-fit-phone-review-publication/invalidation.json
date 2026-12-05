@@ -1,0 +1,16 @@
+{
+    "Id": "I15NNQPWT2LZGW6STPS9RX0Z0",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T21:14:13.692000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/index.html",
+                "/review/ghosts-fit/*",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796505253-541270"
+    }
+}
