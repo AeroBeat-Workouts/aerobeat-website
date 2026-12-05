@@ -1,0 +1,7 @@
+# Home round 3 README — one-file correction
+
+Authorized inside existing C4 Home standing scope, owner813 request20:08. Existing vv46e read/claimed beforeAWS; no new Bead or reopening6emuc. Website branch started bf9811f, clean except retained private candidates. Source c30191c93263be33f795769bc4ef8c95ad2327b1 pushed menu-layouts. Named Git archive ONLY design/menu-layouts/README.md,48867B/SHA c5fb8bd0d9fec3d4ff3525800757eb0b7f2fb2cb9ee5535c5e384bc0cb785f51. Corrected text read: Round3 complete/public3373/0/tracker18/18. Source diff versus48e contains only README and source plan; no runtime/gallery change.
+
+Checkpoint this plan BEFOREAWS. Upload ONLY review/home-v2/README.md exactGitblob, text/markdown;charset=utf-8/no-cache using existing WEBSITEprofile/bucket/CLI. Invalidate ONLY /review/home-v2/README.md, waitCompleted. ActualHTTP200/exactsourceSHA/bytes/MIME/cache; preserve CURRENT Homeentry/main36cc/gallery61ce/root16, integration36/defaultindex/capture/fullprotectedotherpages and oldmusic403 absences. No source rewrite/rebuild/runtime/gallery/86shots/index/button/SDK/otherprefix/cachepolicy/auth/paid/browser/native3373rerun or new gate.
+
+EARLYonefileactualURL/HTTPidentity/CF/protectedreceipt BEFOREproofcommit for parent→813+C4. Then ownplan/safeevidence only commitpushremote/collectjobs/removeownonefileextractionSTOP. Leave vv46e OPEN for parentclosure on exactbyteproof (no humanapproval required). Keep t9zhf/467 status untouched; no Home/Ghost plan reopening/archival work. Owner public3373PASS is attributed, not new publisherQA.
