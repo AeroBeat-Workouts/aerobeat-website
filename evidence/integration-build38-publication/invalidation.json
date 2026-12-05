@@ -1,0 +1,14 @@
+{
+    "Id": "ICBCAGFB433PNV9HVI219Y0SV3",
+    "Status": "Completed",
+    "CreateTime": "2026-12-05T03:43:28.022000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/integration/*"
+            ]
+        },
+        "CallerReference": "cli-1796442207-842734"
+    }
+}
