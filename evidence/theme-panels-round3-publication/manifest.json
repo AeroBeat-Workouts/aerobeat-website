@@ -1,0 +1,128 @@
+{
+  "sourcePin": "4dcce9ba9275c6d96d306180c92384c0377efa64",
+  "fileCount": 17,
+  "totalBytes": 4919221,
+  "bundleBytes": 1911252,
+  "bundleSha256": "8901b2e5c07033fdf8ee5923cb6313ac49e6ed7c629fb9becf686a1f598080de",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 1898,
+      "sha256": "56e8a6f3dcc81a98d28d11412def12893469aba0e3b8eff578670ca1a3318f89",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "style.css",
+      "bytes": 3030,
+      "sha256": "44d688760a3b00adcb6098cc9f9491643b73252045961a69b6e4aa116c2eacd0",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "app.js",
+      "bytes": 6637,
+      "sha256": "7cc19725dc1567ca53e81a942f2c2270f30fb49285bfaabc879502b6ae540cf9",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "styles.js",
+      "bytes": 1880,
+      "sha256": "eed33fb325f7dffddaf0d14453d5641a6bb9cd402a28b01735d1124178cf13b8",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "panel.js",
+      "bytes": 14603,
+      "sha256": "edee832bbb6c63e15399657c8eac795d8e19a45c6bdbfb8fa78c65dfa3021cf6",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "environments.js",
+      "bytes": 1834,
+      "sha256": "f8a2f92676a3ea5c50d8936e65ee06d17dcf44295ed019d69e1c1c11b77db465",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "webgl-panel.js",
+      "bytes": 141,
+      "sha256": "7d3c58faa8f4f45aca9819586aaf311f9cd2ea3738775fb04fa7e0ab9c931c15",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "webgl/panel.bundle.js",
+      "bytes": 1911252,
+      "sha256": "8901b2e5c07033fdf8ee5923cb6313ac49e6ed7c629fb9becf686a1f598080de",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "webgl/PLAYCANVAS-LICENSE.txt",
+      "bytes": 1064,
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34",
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "webgl/native/LICENSE.md",
+      "bytes": 2685,
+      "sha256": "67eff9ecac9d54b45dda8c225bd4ad1e5b8c9abda31d8abbf2d123e9df6ec878",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "bytes": 133600,
+      "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+      "mime": "font/otf",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "bytes": 135204,
+      "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+      "mime": "font/otf",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "bytes": 1417,
+      "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+      "mime": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "environments/aqua-sea.png",
+      "bytes": 775470,
+      "sha256": "49aec8356b6b3a55ef59adc45947fb3c127d3839914b0a0d8f371d451d38dc9f",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "environments/winter-panorama.webp",
+      "bytes": 258424,
+      "sha256": "b445b72c3aeaa435069d3a884af4a13c7bbfedbd1b76989cc0e7bb8ead9cf7ef",
+      "mime": "image/webp",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "environments/newyear-harbour.webp",
+      "bytes": 45886,
+      "sha256": "208cbe0d9d4771ab703d10371ae8aa3bbfb97f1e16ed6ae86cbb75b50d992a2f",
+      "mime": "image/webp",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "environments/aero-panorama.jpg",
+      "bytes": 1624196,
+      "sha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069",
+      "mime": "image/jpeg",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
