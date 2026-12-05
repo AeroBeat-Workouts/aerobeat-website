@@ -18,6 +18,6 @@ Owner813's actual PUBLIC SparkD run16 passed3373checks/0failures, including the 
 
 Pre-publication checkpoint8a23a8f; final proof6cac8c284a0186ea76e0458b9b0334f7b5322d2f was pushed and remote-verified. Full source/HTTP manifest, protected pages and completed invalidation are in `evidence/home-v2-round3-publication/`. Early runtime/gallery HTTP status, bytes, hashes and invalidation reached the owner/C4 before the proof commit, enabling the independent public run.
 
-The frozen README was correctly copied unchanged. Low-priority follow-upvv46e asks the source owner to clarify its older DB3 in-progress narrative when convenient; it does not assume all DB3 work is finished and does not block this publication.
+The frozen README was correctly copied unchanged. Follow-up vv46e is now resolved: the owner's corrected README from c30191c9 was published alone, with exact bytes and a single-path invalidation. Runtime/gallery were unchanged; proof2db8697 and the archived README-refresh plan record that separate documentation correction.
 
 No rebuilding, rendering, repacking, source/SDK changes, old-asset cleanup, broader deployment, paid models, browser or hardware work was performed by the publisher. Own snapshot/jobs were collected and removed; older private candidates remain. Future rounds need their own final prepared source and approved scope.
