@@ -1,0 +1,387 @@
+{
+  "at": "2026-12-06T08:02:05.955Z",
+  "hostname": "dgx-spark-c",
+  "unit": "ghosts-r6-006-public-qa.service",
+  "mine": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+  "memoryMax": "8589934592",
+  "swapMax": "0",
+  "cpusetEffective": "8-15",
+  "processes": [
+    {
+      "pid": 3047916,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/node/bin/node",
+        "/home/derrick/ghosts-r6-006-public-qa/browser.cjs"
+      ],
+      "tasks": [
+        {
+          "tid": "3047916",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047917",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047918",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047919",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047920",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047921",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047922",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047934",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047935",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047936",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047937",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047938,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --remote-debugging-pipe --no-startup-window --noerrdialogs --ozone-platform=headless --ozone-override-screen-size=800,600"
+      ],
+      "tasks": [
+        {
+          "tid": "3047938",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047944",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047947",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047948",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047949",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047950",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047951",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047952",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047953",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047954",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047955",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047956",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047957",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047958",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047959",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047960",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047961",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047962",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047963",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047964",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047965",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047966",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047967",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047981",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047982",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047989",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047990",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047991",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047992",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047993",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047994",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047995",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047940,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome_crashpad_handler",
+        "--monitor-self",
+        "--monitor-self-annotation=ptype=crashpad-handler",
+        "--database=/home/derrick/.config/chromium/Crash Reports",
+        "--annotation=lsb-release=Ubuntu 24.04.5 LTS",
+        "--annotation=plat=Linux",
+        "--annotation=prod=Chrome_Linux",
+        "--annotation=ver=151.0.7922.34",
+        "--initial-client-fd=7",
+        "--shared-client-connection"
+      ],
+      "tasks": [
+        {
+          "tid": "3047940",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047943",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047942,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome_crashpad_handler",
+        "--no-periodic-tasks",
+        "--monitor-self-annotation=ptype=crashpad-handler",
+        "--database=/home/derrick/.config/chromium/Crash Reports",
+        "--annotation=lsb-release=Ubuntu 24.04.5 LTS",
+        "--annotation=plat=Linux",
+        "--annotation=prod=Chrome_Linux",
+        "--annotation=ver=151.0.7922.34",
+        "--initial-client-fd=4",
+        "--shared-client-connection"
+      ],
+      "tasks": [
+        {
+          "tid": "3047942",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047945,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=zygote --no-zygote-sandbox --no-sandbox --headless --crashpad-handler-pid=3047940 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --change-stack-guard-on-fork=enable --no-first-run --ozone-platform=headless --ozone-override-screen-size=800,600 --use-angle=swiftshader-webgl"
+      ],
+      "tasks": [
+        {
+          "tid": "3047945",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047946,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=zygote --no-sandbox --headless --crashpad-handler-pid=3047940 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --change-stack-guard-on-fork=enable --no-first-run --ozone-platform=headless --ozone-override-screen-size=800,600 --use-angle=swiftshader-webgl"
+      ],
+      "tasks": [
+        {
+          "tid": "3047946",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047968,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=gpu-process --no-sandbox --disable-dev-shm-usage --disable-breakpad --headless --ozone-platform=headless --use-angle=swiftshader --enable-unsafe-swiftshader --crashpad-handler-pid=3047940 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --change-stack-guard-on-fork=enable --gpu-preferences=YAAAAAAAAAAgAAAEAAAAAAAAAAAAAGAASAAAAAAAAAABAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAQAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=3,i,9452902386198714054,4104099878305001845,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrowserSignIn"
+      ],
+      "tasks": [
+        {
+          "tid": "3047968",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047969",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047970",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047971,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-sandbox --disable-dev-shm-usage --use-angle=swiftshader --mute-audio --crashpad-handler-pid=3047940 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,9452902386198714054,4104099878305001845,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrowserSignIn --variations-seed-version --pseudonymization-salt-handle=7,i,13814970249024022399,11674544877425428068,4 --trace-process-track-uuid=3190708989122997041"
+      ],
+      "tasks": [
+        {
+          "tid": "3047971",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047972",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047973",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047974",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047975",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047976",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047977",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047978",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047979",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047996",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047997",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 3047980,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-006-public-qa.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --no-sandbox --disable-dev-shm-usage --use-angle=swiftshader --mute-audio --crashpad-handler-pid=3047940 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/ghosts-r6-006-public-qa/tmp/playwright_chromiumdev_profile-8Yj6Y5 --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,9452902386198714054,4104099878305001845,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrowserSignIn --variations-seed-version --pseudonymization-salt-handle=7,i,13814970249024022399,11674544877425428068,4 --trace-process-track-uuid=3190"
+      ],
+      "tasks": [
+        {
+          "tid": "3047980",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047983",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047984",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047985",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047986",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047987",
+          "mask": "8-15"
+        },
+        {
+          "tid": "3047988",
+          "mask": "8-15"
+        }
+      ]
+    }
+  ]
+}

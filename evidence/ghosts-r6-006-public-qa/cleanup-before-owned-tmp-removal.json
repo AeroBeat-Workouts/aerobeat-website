@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-06T08:05:09Z",
+  "ownedPids": [
+    3047916,
+    3047938,
+    3047940,
+    3047942,
+    3047945,
+    3047946,
+    3047968,
+    3047971,
+    3047980
+  ],
+  "remainingPids": [],
+  "profiles": {},
+  "rootExists": true,
+  "tmpEntries": [
+    "/home/derrick/ghosts-r6-006-public-qa/tmp/org.chromium.Chromium.z2mcQ6",
+    "/home/derrick/ghosts-r6-006-public-qa/tmp/org.chromium.Chromium.z2mcQ6/SingletonCookie",
+    "/home/derrick/ghosts-r6-006-public-qa/tmp/org.chromium.Chromium.z2mcQ6/SingletonSocket"
+  ],
+  "port": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n"
+}

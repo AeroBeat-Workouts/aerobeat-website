@@ -1,0 +1,10 @@
+MainPID=0
+Result=success
+MemoryPeak=[not set]
+ActiveState=inactive
+SubState=dead
+Dec 06 03:02:05 dgx-spark-c systemd[2133176]: Started ghosts-r6-006-public-qa.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r6-006-public-qa/browser.cjs.
+Dec 06 03:02:05 dgx-spark-c node[3047916]: BROWSER_READY_UNMODIFIED_PROOF_RETAINED
+Dec 06 03:02:06 dgx-spark-c node[3047916]: READY_CONTAINED
+Dec 06 03:05:06 dgx-spark-c systemd[2133176]: ghosts-r6-006-public-qa.service: Sent signal SIGTERM to main process 3047916 (node) on client request.
+Dec 06 03:05:06 dgx-spark-c systemd[2133176]: ghosts-r6-006-public-qa.service: Consumed 5min 51.852s CPU time, 1.5M memory peak, 0B memory swap peak.

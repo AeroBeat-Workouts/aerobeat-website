@@ -1,0 +1,25 @@
+CAPTURE Mesh rest/high/front
+CAPTURE Mesh rest/high/side
+CAPTURE Mesh rest/high/back
+CAPTURE Mesh rest/high/threeQuarter
+CAPTURE Mesh rest/low/front
+CAPTURE Mesh rest/low/side
+CAPTURE Mesh rest/low/back
+CAPTURE Mesh rest/low/threeQuarter
+CAPTURE Mesh flow/high/front
+CAPTURE Mesh flow/high/side
+CAPTURE Mesh flow/high/back
+CAPTURE Mesh flow/high/threeQuarter
+CAPTURE Mesh flow/low/front
+CAPTURE Mesh flow/low/side
+CAPTURE Mesh flow/low/back
+CAPTURE Mesh flow/low/threeQuarter
+CAPTURE Mesh boxing/high/front
+CAPTURE Mesh boxing/high/side
+CAPTURE Mesh boxing/high/back
+CAPTURE Mesh boxing/high/threeQuarter
+CAPTURE Mesh boxing/low/front
+CAPTURE Mesh boxing/low/side
+CAPTURE Mesh boxing/low/back
+CAPTURE Mesh boxing/low/threeQuarter
+{"pass":true,"captureComplete":true,"meshViews":24,"styles":12,"errors":[],"failure":null,"contextsClosed":true,"out":"/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-006-public-qa/r6-driver"}
