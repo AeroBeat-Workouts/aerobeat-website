@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ghost R5 — model evaluation</title>  <script type="module" crossorigin src="./assets/ghosts-r5-C6djALsS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/ghosts-r5-Cf8ZCe5j.css">
+</head>
+<body><main>
+<header><p class="eyebrow">AeroBeat · R5 evaluation</p><h1>New model candidate</h1><p>Actual engine mesh · static design poses on an inferred rig. Not recordings or gameplay.</p></header>
+<fieldset id="controls" disabled><legend>Evaluate the actual body</legend>
+<div class="controls" role="group" aria-label="Surface style"><button data-style="mesh" aria-pressed="true">Mesh</button><button data-style="particles" aria-pressed="false">Particles</button><button data-style="shader" aria-pressed="false">Shader</button></div>
+<div class="controls" role="group" aria-label="Mesh detail"><button data-lod="low" aria-pressed="true">Low</button><button data-lod="high" aria-pressed="false">High</button></div>
+<div class="controls" role="group" aria-label="Design pose"><button data-mode="flow" aria-pressed="true">Flow design pose</button><button data-mode="boxing" aria-pressed="false">Boxing design pose</button></div>
+<div class="controls"><button id="pause" aria-pressed="false">Pause orbit</button><button id="front">Front</button><button id="reference" aria-pressed="false">Show concept comparison</button></div>
+</fieldset>
+<p id="status" role="status" aria-live="polite">Loading the supplied high/low model files…</p><p id="error" role="alert" hidden></p>
+<div id="views"><section aria-label="Actual engine model"><h2>Actual body</h2><canvas id="model" width="1024" height="1024" aria-label="Real GPU-skinned R5 model turntable"></canvas><p id="metrics">No model loaded.</p></section>
+<section id="concept-panel" aria-label="Separate concept reference" hidden><h2>Concept B reference — not runtime</h2><img id="concept" width="1024" height="1024" alt="Original concept B Flow illustration, separate from the actual rendered body"><p>Original concept image. No reference detail is drawn onto the engine body. Comparison resets to the locked front camera and stops orbit.</p></section></div>
+<footer><p>Evaluation only · new model candidate · not the protected playable.</p><p>Fixed 1024 × 1024 engine canvas, DPR 1. Low target: fewer than 6,000 triangles, zero maps, one body draw per view. Counts are geometry facts, not physical Quest performance or frame-rate acceptance.</p></footer>
+</main></body></html>

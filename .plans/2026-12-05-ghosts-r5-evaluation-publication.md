@@ -1,6 +1,6 @@
 # Ghost R5 evaluation publication
 
-Status: EXECUTING qualified handoff received21:28ET. Parent6364 owns Bead ho5a7 and ledger; sole publisher210 owns website publication. C4's18:41 conditional publication GO is fulfilled; no extra routine approval. Next: publish the exact seven-file bundle, then run actual public index/desktop/mobile controls QA in a C4-assigned browser lane.
+Status: EXECUTING qualified handoff received21:28ET. Parent6364 owns Bead ho5a7 and ledger; sole publisher210 owns website publication. C4's18:41 conditional publication GO is fulfilled; no extra routine approval. Next: publisher copies/publishes ONLY the exact seven-file bundle and second index card, sends EARLY actual HTTP/hash/index closure BEFORE CF wait/bookkeeping, then finishes prefix/index-only CF/protection/safe proof. Actual GPU desktop/mobile controls QA belongs to the parent's separately launched fresh worker/C4 browser assignment; publisher does NOT launch browser/model/shape checks. Checkpoint389fe58 is the pre-change authority. All .90 body-fit targets remain FAIL; evaluation only, no model/runtime/default adoption.
 
 ## Frozen input and allowed output
 
