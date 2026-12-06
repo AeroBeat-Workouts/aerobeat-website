@@ -1,0 +1,14 @@
+{
+    "Id": "IBG44EJ279T70M63RFB3SXKKJQ",
+    "Status": "Completed",
+    "CreateTime": "2026-12-06T05:30:26.647000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/home-v2/*"
+            ]
+        },
+        "CallerReference": "cli-1796535026-147582"
+    }
+}
