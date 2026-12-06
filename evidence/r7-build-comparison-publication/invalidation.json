@@ -1,0 +1,16 @@
+{
+    "Id": "I1Y8VI3OXX2MF0V89DJGJTYE4Q",
+    "Status": "Completed",
+    "CreateTime": "2026-12-06T18:10:58.143000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/ghosts-r7-reference/index.html",
+                "/review/ghosts-r7-reference/",
+                "/review/ghosts-r7-reference/references/masculine-front.png"
+            ]
+        },
+        "CallerReference": "cli-1796580657-328287"
+    }
+}

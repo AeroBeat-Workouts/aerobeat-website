@@ -1,0 +1,29 @@
+{
+  "checkpoint": "2a46a8389c5d289948d5aa304299e04bb3aae8d4",
+  "producerCommit": "2cd8498a3447978873ea91e6690548a53e01429b",
+  "sourceOnly": "round7-reference-001/trial-009-b-proportions/front/front.png",
+  "corrected009MasculineNot008UnisexOrProvenExactB": true,
+  "fileCount": 2,
+  "totalBytes": 719258,
+  "sourcePNG1536SquareOriginalBytes": true,
+  "oldFourUnisexAndCSSIndexNoPUT": true,
+  "pendingStatement": "Side / back / three-quarter pending \u2014 profile failed T-pose check; no approved turnaround.",
+  "requiredInferenceAndMetadataIdentityDisclosuresVisible": true,
+  "noRetouchCropResizeFailedProfileGuessedViewsOrPrivateSourceCopies": true,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 7175,
+      "sha256": "de8fdfdcfd5257e98fe71862b5734a2d4871259c50de622d6d0e070c5e39f4a4",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "references/masculine-front.png",
+      "bytes": 712083,
+      "sha256": "4557a079dd27c366b5422655e31b571e2b700772ad6ba8507ec5dfa3402f47cd",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
