@@ -1,22 +1,30 @@
 # R7 reference public functional QA
 
-Status: PREPARED; waiting for publisher's qualified actual-public manifest/GO. No browser launched, lease taken, cases run, or acceptance claimed. Parent6364 owns ezjtk/QA irimw and the ledger; child ledger READONLY.
+Status: COMPLETE. Actual public index/desktop/mobile passed first run; physical cleanup verified. Awaiting Derrick approval remains visible. Website functional acceptance is not reference/art approval or permission to model.
 
-## Scope and next step
+## Outcome and ownership
 
-Main plan checkpoint7eec31d authorizes this bounded slice. Own only this plan and evidence/ghosts-r7-reference-public-qa/. Protect publisher static six files/index/main plan/publication evidence, foreign.tmp and .tmp/. No children, source-image edits, model checks, scoring, new framework or extra audit.
+This child's native tracker owns exactly three required installed functional rows: r7-reference-index, r7-reference-desktop, r7-reference-mobile. Native revision8934 reports3/3 verified,100%, installed. Build publicR7-e9768ce0-css83e702e7-index89ee04d1-front47ea-sidee8c9-back873e-3q9b7b; reference main-plan7eec31d/publicGO4c624ad. No golden/body/CLIP/3D/turnaround/model/performance/Quest claim.
 
-Upon qualified public pin, configure this child's fresh native acceptance tracker to the actual four PNG + page/index hash build and exactly three required installed functional rows: r7-reference-index, r7-reference-desktop, r7-reference-mobile. All pending until real tests pass. No golden/art/reference-approval rows. Page must remain awaiting Derrick approval; modelling is separately gated by actual human approval.
+Parent6364 owns ezjtk/QA irimw and ledger; child ledger READONLY. Own only this plan and evidence/ghosts-r7-reference-public-qa/. Publisher static files/index/main plan/publication evidence, foreign.tmp and .tmp/ protected. No children/source-image changes.
 
-1. COMPLETE preparation: README/status/main plan read first; reuse existing R6-006 CDP launcher and browser/image/layout patterns, adapting only this page, image controls and output identity.
-2. PENDING qualified public manifest/GO. Then verify actual23-card index (Quest/R5/R6/R7 first four), navigation/back, all four candidates plus two separate original concept-B images HTTP200/hash/decode/natural aspect/full uncropped layout, exact caveats and useful full-size links.
-3. PENDING one contained software browser, sequential desktop1440×1100/mobile390×844 contexts, real full-page/index and compact notice/candidate/layout anchors, no overflow, legible controls, network/page errors[].
-4. PENDING close all contexts and owned unit/PIDs/profile/TMP/socket/root/port/tunnel; retain first unmodified proofs, raw failures and physical cleanup JSON. Update documentation/native rows, commit/push only owned files and report to parent, then stop.
+## Completed checks
 
-## Preparation observations
+1. README/status/main plan7eec31d read first. Prep6074b80 pushed, reusing existing R6-006 CDP launcher/patterns. Actual public GO source4c624ad consumed. Fresh Spark-C network page/index hashes matched before cases; no stale POP/retry.
+2. `node evidence/ghosts-r7-reference-public-qa/check-public.mjs > evidence/ghosts-r7-reference-public-qa/run.log 2>&1`: bash-1903 first run exit0, pass=true/errors[]/contextsClosed=true. Index23/cards Quest/R5/R6/R7/title/caption/navigation/back; removing only R7 card restores previous22/rest exact against575d0e6. HTML/CSS/4candidate/2concept HTTP200/exact bytes/SHA/MIME. Candidates1536square total2680494B; concepts1024square.
+3. Sequential desktop1440×1100/mobile390×844 DPR1: six decoded full-natural-aspect uncropped images, no transforms/opacity/clipping/center overlay; separate originalB; exact caveats/plain labels. Four text original links plus six image links actually clicked per viewport; no overflow; text links>=44px/font>=16. Actual index.png, desktop-full.png, mobile-full.png and compact notice/front/comparison anchors retained. Desktop full and mobile notice personally opened: visible full candidate frames/caveats/separation/legibility confirmed. Actual screenshots, not goldens. No model/R6/recording cases.
+4. Contexts closed and all owned resources physically absent. Native3 rows recorded; documentation and own-only commit/push complete this slice. No additional gate/auditor or product complexity finding.
 
-2026-12-06 10:25–10:26 ET: branch review/legal-policy-publication-1610348 at7eec31d, upstream aligned; unrelated untracked .tmp/ preserved. Registry confirms standing Spark-C claim f54952b6c61c43f79c91ed2b1958f83a, gpu=false, owner C4 unchanged. SSH actual hostname dgx-spark-c/aarch64 verified; no existing Chrome/Chromium/browser launcher processes and port37562 empty. No claim mutation or release.
+## Containment and cleanup
 
-Reused evidence/ghosts-r6-006-public-qa/browser.cjs recipe: installed ARM Playwright, existing Node and Chromium, unique ghosts-r7-reference-qa-6364 root/unit, port37562, AllowedCPUs/CPUAffinity8–15 MemoryMax8G MemorySwapMax0, local disabled DBus only. Retain FIRST unit/READY proofs before taskset; bind ALL owned PIDs/threads and verify before tunnel/cases. No setup or browser started while waiting.
+Registry read before preparation/cases confirms unchanged standing Spark-C claimf54952b6c61c43f79c91ed2b1958f83a/gpu=false, no release. Exact dgx-spark-c/aarch64, no competing browser and port37562 empty before launch. Existing ARM Playwright/Node/Chrome reused; no install/global controller/DBus change. Unique root/unit ghosts-r7-reference-qa-6364, port37562.
 
-Documentation is this plan plus evidence results/README at completion. No concrete avoidable complexity observed during preparation. Readiness is not installed acceptance. Native tracker queried pristine revision-1; actual build configuration deferred until the qualified public manifest arrives, as requested.
+Launch command: `systemd-run --user --unit=ghosts-r7-reference-qa-6364 --property=AllowedCPUs=8-15 --property=CPUAffinity=8-15 --property=MemoryMax=8G --property=MemorySwapMax=0 --property=RuntimeMaxSec=1900 --property=KillMode=control-group --setenv=DBUS_SESSION_BUS_ADDRESS=disabled /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r7-reference-qa-6364/browser.cjs`.
+
+FIRST unmodified unit/READY/journal retained before taskset; before-context verifies all9PIDs/70threads8–15/same cgroup/memory8589934592/swap0 before tunnel/cases. One software browser. Tunnel bash-1902 killed/collected; local/remote37562 empty.
+
+Raw teardown failure retained: immediate systemctl stop after SIGTERM raced launcher's final ps proof, producing exit1/missing after-context.json; subsequent scp failed. QA teardown bookkeeping only; no product/test failure or fabricated passing rerun. Independent physical cleanup JSON verifies all original9PIDs absent/root/TMP/socket entries removed. Initial cleanup profile array empty because Chrome cmdline is a combined argv string; supplemental cleanup-profile-unit.json binds exact profile from original proof: /home/derrick/ghosts-r7-reference-qa-6364/tmp/playwright_chromiumdev_profile-o18EVd, absent. Failed owned unit reset after raw journal retained; final LoadState=not-found/ActiveState=inactive/MainPID0. Endpoint scratch removed locally. No resource remains. Simpler future teardown: let SIGTERM handler finish before explicit stop; no refactor/new gate here.
+
+## Boundaries unchanged
+
+Awaiting Derrick approval remains visible. Mostly flat2D-guide-conditioned silhouettes/inferred depth and hidden contours/neutral lengths/hands/feet/3Q shortening/unresolved hand proxy/unverified back direction and3Q angle/not measured3D or reconstruction or approved art caveats checked. No modelling before actual approval. Form0okon closed/EndP1 open/source guestFlow complete and other work unchanged. STOP after own-only final push/report.

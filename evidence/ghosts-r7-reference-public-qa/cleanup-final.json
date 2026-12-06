@@ -1,0 +1,33 @@
+{
+  "hostname": "dgx-spark-c",
+  "ownedPids": [
+    3391445,
+    3391466,
+    3391468,
+    3391470,
+    3391473,
+    3391474,
+    3391496,
+    3391499,
+    3391509
+  ],
+  "ownedPidsAbsent": true,
+  "profiles": [],
+  "profilesAbsent": true,
+  "unit": "MainPID=0\nResult=exit-code\nActiveState=failed\nSubState=failed\n",
+  "beforeRemovalEntries": [
+    "/home/derrick/ghosts-r7-reference-qa-6364/before-context.json",
+    "/home/derrick/ghosts-r7-reference-qa-6364/tmp",
+    "/home/derrick/ghosts-r7-reference-qa-6364/first-unmodified-ready.json",
+    "/home/derrick/ghosts-r7-reference-qa-6364/browser.cjs",
+    "/home/derrick/ghosts-r7-reference-qa-6364/browser-endpoint.txt",
+    "/home/derrick/ghosts-r7-reference-qa-6364/tmp/org.chromium.Chromium.bnNXR3",
+    "/home/derrick/ghosts-r7-reference-qa-6364/tmp/org.chromium.Chromium.bnNXR3/SingletonSocket",
+    "/home/derrick/ghosts-r7-reference-qa-6364/tmp/org.chromium.Chromium.bnNXR3/SingletonCookie"
+  ],
+  "root": "/home/derrick/ghosts-r7-reference-qa-6364",
+  "rootAbsent": true,
+  "tmpSocketsRemovedWithOwnedRoot": true,
+  "remotePortEmpty": true,
+  "listeners": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n"
+}

@@ -1,0 +1,21 @@
+Dec 06 10:33:11 dgx-spark-c systemd[2133176]: Started ghosts-r7-reference-qa-6364.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r7-reference-qa-6364/browser.cjs.
+Dec 06 10:33:11 dgx-spark-c node[3391445]: BROWSER_READY_UNMODIFIED_PROOF_RETAINED
+Dec 06 10:33:11 dgx-spark-c node[3391445]: READY_CONTAINED
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: ghosts-r7-reference-qa-6364.service: Sent signal SIGTERM to main process 3391445 (node) on client request.
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: Stopping ghosts-r7-reference-qa-6364.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r7-reference-qa-6364/browser.cjs...
+Dec 06 10:35:49 dgx-spark-c node[3391445]: Error: Command failed: ps -e -o pid=,ppid=
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at genericNodeError (node:internal/errors:983:15)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at wrappedFn (node:internal/errors:537:14)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at checkExecSyncError (node:child_process:916:11)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at Object.execFileSync (node:child_process:952:15)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at owned (/home/derrick/ghosts-r7-reference-qa-6364/browser.cjs:11:34)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at proof (/home/derrick/ghosts-r7-reference-qa-6364/browser.cjs:12:308)
+Dec 06 10:35:49 dgx-spark-c node[3391445]:     at /home/derrick/ghosts-r7-reference-qa-6364/browser.cjs:19:61
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: ghosts-r7-reference-qa-6364.service: Main process exited, code=exited, status=1/FAILURE
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: ghosts-r7-reference-qa-6364.service: Failed with result 'exit-code'.
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: Stopped ghosts-r7-reference-qa-6364.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r7-reference-qa-6364/browser.cjs.
+Dec 06 10:35:49 dgx-spark-c systemd[2133176]: ghosts-r7-reference-qa-6364.service: Consumed 40.020s CPU time, 1.2M memory peak, 0B memory swap peak.
+MainPID=0
+Result=exit-code
+ActiveState=failed
+SubState=failed
