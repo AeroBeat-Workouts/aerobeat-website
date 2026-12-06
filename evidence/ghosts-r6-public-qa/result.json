@@ -1,0 +1,6806 @@
+{
+  "pass": true,
+  "evidenceLevel": "installed public; software WebGL, not physical GPU/Quest/performance",
+  "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/",
+  "errors": [],
+  "index": {
+    "cards": [
+      {
+        "href": "https://www.aerobeat-workouts.com/review/integration/integration.html",
+        "text": "0.1.3 Quest check (build 40)Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home."
+      },
+      {
+        "href": "/review/ghosts-r5/",
+        "text": "Ghost R5 evaluationEvaluation only — new body candidate, not the playable."
+      },
+      {
+        "href": "/review/ghosts-r6/",
+        "text": "Ghost R6 evaluation (T-pose rig)Evaluation only — T-pose rig candidate, not the playable."
+      },
+      {
+        "href": "/review/boxing-comparison/",
+        "text": "Boxing comparison"
+      },
+      {
+        "href": "/review/home-v2/?review=home-v2",
+        "text": "Home v2 round 3"
+      },
+      {
+        "href": "/review/home-v2/gallery.html",
+        "text": "Home v2 round 3 gallery"
+      },
+      {
+        "href": "/review/theme-panels/",
+        "text": "Theme panel styles"
+      },
+      {
+        "href": "/review/home-round5/shots/",
+        "text": "Next-release screens"
+      },
+      {
+        "href": "/review/transition-cue/",
+        "text": "Transition cue v6"
+      },
+      {
+        "href": "/review/transition-engine/",
+        "text": "Play transition signs in-gamePrivate real-engine / Quest-playable internal review; public link, not access-controlled."
+      },
+      {
+        "href": "/review/ghosts/",
+        "text": "Ghosts design"
+      },
+      {
+        "href": "/review/ghosts-concepts/",
+        "text": "Ghost athlete concepts"
+      },
+      {
+        "href": "/review/ghosts-model/",
+        "text": "Ghost style comparison (particles vs shader)"
+      },
+      {
+        "href": "/review/ghosts-ingame/",
+        "text": "Play in-game ghost review"
+      },
+      {
+        "href": "/review/webcam-gestures/",
+        "text": "Webcam gestures"
+      },
+      {
+        "href": "/review/webcam-capture/",
+        "text": "Webcam capture"
+      },
+      {
+        "href": "/review/knee-strike-design/",
+        "text": "View knee-strike design concepts"
+      },
+      {
+        "href": "/review/birthday-screens/",
+        "text": "Birthday screens"
+      },
+      {
+        "href": "/review/knee-strike-models/",
+        "text": "View knee-strike model review"
+      },
+      {
+        "href": "/review/knee-strike-play/",
+        "text": "Play knee strike (The Wall)"
+      },
+      {
+        "href": "/review/lane-change-prototype/",
+        "text": "Play lane-change prototype"
+      },
+      {
+        "href": "/review/ghosts-fit/",
+        "text": "Ghost body fit (83%)"
+      }
+    ],
+    "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/index.png",
+    "linkOpenedActualEvaluation": true
+  },
+  "desktop": [
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+        "nonBlackPixels": 149318,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 0,
+          "drawnPoints": 2902,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "99a5198eea9c8d3d9914ada20c530687de416d93d941937137e98ffd3a65ad23",
+        "nonBlackPixels": 30618,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 0,
+            "drawnPoints": 2902,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "6ee8757fa8fdc2f6ee76cc767b643188983b73625f0d526856bda250dca7f26b",
+        "nonBlackPixels": 149318,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "b1906115428f59f929d9a93a8011cc03bc2a46b0aee6a2f50b3a1ad0638933f2",
+        "nonBlackPixels": 149696,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/desktop-flow-high-mesh.png"
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 0,
+          "drawnPoints": 52610,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "66cc5e65343c4a8df33953bc8d76e7c8fc721d98c5ce51e54526dd5e89758560",
+        "nonBlackPixels": 137015,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 0,
+            "drawnPoints": 52610,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "950dce850bb79dbfa4b0a82b5c532a1f9ce63c3b6e6691e85d807a0c0497b82a",
+        "nonBlackPixels": 149696,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "257db9604923073a77c60bb0ba5119e5152ee02f666c897f9072b9881310b9b4",
+        "nonBlackPixels": 143288,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 0,
+          "drawnPoints": 2902,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "39c9ec4ee31c0c7a8ffbd39d825c24de3bf18e74bfffdab66d6c81020da30e7d",
+        "nonBlackPixels": 31594,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 0,
+            "drawnPoints": 2902,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "efe9e0f32be405a556275eee6655e6aaae82bae8db2e2cac625f3678b8edf9db",
+        "nonBlackPixels": 143288,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "986642e8593eda60ae1216cc1122c2455c7d3b6a4c1c65e21323ef524e2eef18",
+        "nonBlackPixels": 143555,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/desktop-boxing-high-mesh.png"
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 0,
+          "drawnPoints": 52610,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "1ef951dc7cffd182b8237a2307484bfa0e9d98bbbb21ac6006d7b9107c3a55e6",
+        "nonBlackPixels": 131268,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 0,
+            "drawnPoints": 52610,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "2baa219be59a2dbb19ecc970daf50505569853f08a7dc3f3e3adf7055226d731",
+        "nonBlackPixels": 143555,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    }
+  ],
+  "mobile": [
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+        "nonBlackPixels": 149318,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 0,
+          "drawnPoints": 2902,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "99a5198eea9c8d3d9914ada20c530687de416d93d941937137e98ffd3a65ad23",
+        "nonBlackPixels": 30618,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 0,
+            "drawnPoints": 2902,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "6ee8757fa8fdc2f6ee76cc767b643188983b73625f0d526856bda250dca7f26b",
+        "nonBlackPixels": 149318,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "low",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "b1906115428f59f929d9a93a8011cc03bc2a46b0aee6a2f50b3a1ad0638933f2",
+        "nonBlackPixels": 149696,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 0,
+          "drawnPoints": 52610,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "66cc5e65343c4a8df33953bc8d76e7c8fc721d98c5ce51e54526dd5e89758560",
+        "nonBlackPixels": 137015,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 0,
+            "drawnPoints": 52610,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "high",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "950dce850bb79dbfa4b0a82b5c532a1f9ce63c3b6e6691e85d807a0c0497b82a",
+        "nonBlackPixels": 149696,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "high",
+          "mode": "flow",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.16,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "257db9604923073a77c60bb0ba5119e5152ee02f666c897f9072b9881310b9b4",
+        "nonBlackPixels": 143288,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 0,
+          "drawnPoints": 2902,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "39c9ec4ee31c0c7a8ffbd39d825c24de3bf18e74bfffdab66d6c81020da30e7d",
+        "nonBlackPixels": 31594,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 0,
+            "drawnPoints": 2902,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "low",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "efe9e0f32be405a556275eee6655e6aaae82bae8db2e2cac625f3678b8edf9db",
+        "nonBlackPixels": 143288,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "low",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "986642e8593eda60ae1216cc1122c2455c7d3b6a4c1c65e21323ef524e2eef18",
+        "nonBlackPixels": 143555,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "particles",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 0,
+          "drawnPoints": 52610,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "points"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "1ef951dc7cffd182b8237a2307484bfa0e9d98bbbb21ac6006d7b9107c3a55e6",
+        "nonBlackPixels": 131268,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "particles",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 0,
+            "drawnPoints": 52610,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "points"
+          }
+        }
+      }
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "shader",
+        "lod": "high",
+        "mode": "boxing",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.21,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "2baa219be59a2dbb19ecc970daf50505569853f08a7dc3f3e3adf7055226d731",
+        "nonBlackPixels": 143555,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "shader",
+          "lod": "high",
+          "mode": "boxing",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "authored-rotation-clip",
+          "bodyPlacement": [
+            0,
+            -0.21,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      }
+    }
+  ],
+  "publicFiles": [
+    {
+      "path": "",
+      "bytes": 2575,
+      "sha256": "c0ba501c83318f3877f1a3ef14a39be303dd8e2ab8e597683002949aadc4e32c"
+    },
+    {
+      "path": "assets/ghosts-r5-_nVuIs9r.js",
+      "bytes": 2361977,
+      "sha256": "87ee594a1ae631c84557c9ca55ab1f9fad95e99ee69eb942de75f82df45a521c"
+    },
+    {
+      "path": "assets/ghosts-r5-Cf8ZCe5j.css",
+      "bytes": 1495,
+      "sha256": "271bc8fd7d2857ca42db6790b615dd0442a386b166a1930c689b6e9f765dfdd0"
+    },
+    {
+      "path": "assets/high.glb",
+      "bytes": 2991980,
+      "sha256": "de9d849a2e68a18e5a6f0444ca7393edbc2417d2e08ad9a96a2d970aeccd9cda"
+    },
+    {
+      "path": "assets/low.glb",
+      "bytes": 208148,
+      "sha256": "5006f97c95a17aaf4d70029c5824b14ef45453d50ea358b9edd940d679381f9f"
+    },
+    {
+      "path": "references/b-contour-boxing.png",
+      "bytes": 949367,
+      "sha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51"
+    },
+    {
+      "path": "references/b-contour-flow.png",
+      "bytes": 1092817,
+      "sha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00"
+    }
+  ],
+  "geometry": {
+    "high": {
+      "bytes": 2991980,
+      "vertices": 52610,
+      "indices": 315648,
+      "triangles": 105216,
+      "joints": 31,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "indexComponentType": 5123
+    },
+    "low": {
+      "bytes": 208148,
+      "vertices": 2902,
+      "indices": 17400,
+      "triangles": 5800,
+      "joints": 31,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "indexComponentType": 5123
+    }
+  },
+  "contextsClosed": true,
+  "indexSha256": "a1885defa5dc8a6df620d70f551f06fe4652b08cf11d3e7cc6888af672867262",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+  "desktopCamera": {
+    "orbitBefore": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "orbitAfter": {
+      "sha256": "bc2f76dc4c6411e59fd2e1f972cfd55688855a07cecf1ca5adff85614a19da93",
+      "nonBlackPixels": 148646,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": true,
+        "orbitRadians": 0.11665499999999973,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0.8163108825683594,
+            1.649999976158142,
+            -6.965879440307617
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "pausedBefore": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "pausedAfter": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "front": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "comparison": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": true,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "side": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/desktop-side.png"
+    },
+    "separation": {
+      "separate": true,
+      "visible": true,
+      "natural": [
+        1024,
+        1024
+      ],
+      "overlap": 0
+    },
+    "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/desktop-comparison.png"
+  },
+  "mobileRest": [
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "rest",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "gltf-rest",
+        "bodyPlacement": [
+          0,
+          0,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 17400,
+      "uploadedVertices": 2902,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "748ab038f61a2a4568293343ece8f9ab27a4e0871abf16d3304a41db02f41e4f",
+        "nonBlackPixels": 154385,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "low",
+          "mode": "rest",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 2902,
+            "triangleCount": 5800,
+            "drawnTriangles": 5800,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 208148
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "gltf-rest",
+          "bodyPlacement": [
+            0,
+            0,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 17400,
+            "vertexCount": 2902,
+            "pointCount": 2902,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/mobile-rest-low-mesh.png"
+    },
+    {
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "high",
+        "mode": "rest",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 52610,
+          "triangleCount": 105216,
+          "drawnTriangles": 105216,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 2991980
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "gltf-rest",
+        "bodyPlacement": [
+          0,
+          0,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 315648,
+          "vertexCount": 52610,
+          "pointCount": 52610,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "streamParity": {
+        "positions": true,
+        "normals": true,
+        "joints": true,
+        "weights": true
+      },
+      "indexParity": true,
+      "actualUploadedIndices": 315648,
+      "uploadedVertices": 52610,
+      "jointNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftArmTwist",
+        "LeftForeArm",
+        "LeftForeArmTwist",
+        "LeftWrist",
+        "LeftHand",
+        "LeftElbow",
+        "RightShoulder",
+        "RightArm",
+        "RightArmTwist",
+        "RightForeArm",
+        "RightForeArmTwist",
+        "RightWrist",
+        "RightHand",
+        "RightElbow",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "paletteLength": 512,
+      "finiteMatrices": true,
+      "pixels": {
+        "sha256": "235bf57a93b1b820b0b4d95b8cc2aa18ce9c113e773c727087bf72c6f8c0b2e2",
+        "nonBlackPixels": 154357,
+        "bottom8NonBlackPixels": 0,
+        "state": {
+          "ready": true,
+          "error": null,
+          "style": "mesh",
+          "lod": "high",
+          "mode": "rest",
+          "orbiting": false,
+          "orbitRadians": 0,
+          "comparison": false,
+          "effectTimeMs": 10000,
+          "solidMask": false,
+          "designFixtureNotRecorded": true,
+          "evaluationOnly": true,
+          "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+          "metrics": {
+            "vertices": 52610,
+            "triangleCount": 105216,
+            "drawnTriangles": 105216,
+            "drawnPoints": 0,
+            "maps": 0,
+            "bodyDraws": 1,
+            "equipmentDraws": 0,
+            "glbBytes": 2991980
+          },
+          "assets": {
+            "high": {
+              "url": "./assets/high.glb",
+              "bytes": 2991980,
+              "rig": "standard-v1",
+              "boneCount": 31
+            },
+            "low": {
+              "url": "./assets/low.glb",
+              "bytes": 208148,
+              "rig": "standard-v1",
+              "boneCount": 31
+            }
+          },
+          "rig": "standard-v1",
+          "bodyPoseSource": "gltf-rest",
+          "bodyPlacement": [
+            0,
+            0,
+            0
+          ],
+          "camera": {
+            "position": [
+              0,
+              1.649999976158142,
+              -7
+            ],
+            "target": [
+              0,
+              1.65,
+              0
+            ],
+            "fov": 30,
+            "lockedFront": true
+          },
+          "renderSettings": {
+            "width": 1024,
+            "height": 1024,
+            "pixelRatio": 1,
+            "deviceType": "webgl2",
+            "antialias": false
+          },
+          "uploadedStreamInfo": {
+            "triangleIndexFormat": 1,
+            "indexCount": 315648,
+            "vertexCount": 52610,
+            "pointCount": 52610,
+            "jointType": "unnormalized-uint8x4",
+            "weightType": "float32x4",
+            "boneCount": 31,
+            "selectedPrimitive": "triangles"
+          }
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/mobile-rest-high-mesh.png"
+    }
+  ],
+  "resumedFrom": "attempt1: index/desktop passed; mobile INVALID missing rest UI selector, corrected to existing setMode API",
+  "mobileCamera": {
+    "orbitBefore": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "orbitAfter": {
+      "sha256": "c71f6ee52a293423ba04910ac4fbb3fa5f3323209644a11c2e1c7aefa19815e3",
+      "nonBlackPixels": 148644,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": true,
+        "orbitRadians": 0.11662000000000027,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0.8160661458969116,
+            1.649999976158142,
+            -6.96589994430542
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "pausedBefore": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "pausedAfter": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "front": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "comparison": {
+      "sha256": "7b2263a6cd1d5eea9c7ca9fbbc43de2bce47b4b64209663eff23f7023c35afe2",
+      "nonBlackPixels": 149318,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 0,
+        "comparison": true,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.649999976158142,
+            -7
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": true
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      }
+    },
+    "side": {
+      "sha256": "f90b88b6f5b8ef4a1d7bd5f15b9d452de6900caefb54771a9fccdc660bdeb618",
+      "nonBlackPixels": 66193,
+      "bottom8NonBlackPixels": 0,
+      "state": {
+        "ready": true,
+        "error": null,
+        "style": "mesh",
+        "lod": "low",
+        "mode": "flow",
+        "orbiting": false,
+        "orbitRadians": 1.5982750000000012,
+        "comparison": false,
+        "effectTimeMs": 10000,
+        "solidMask": false,
+        "designFixtureNotRecorded": true,
+        "evaluationOnly": true,
+        "rendererRevision": "453d94aa162b4b3a16f3b3922e8787877b3d6082",
+        "metrics": {
+          "vertices": 2902,
+          "triangleCount": 5800,
+          "drawnTriangles": 5800,
+          "drawnPoints": 0,
+          "maps": 0,
+          "bodyDraws": 1,
+          "equipmentDraws": 0,
+          "glbBytes": 208148
+        },
+        "assets": {
+          "high": {
+            "url": "./assets/high.glb",
+            "bytes": 2991980,
+            "rig": "standard-v1",
+            "boneCount": 31
+          },
+          "low": {
+            "url": "./assets/low.glb",
+            "bytes": 208148,
+            "rig": "standard-v1",
+            "boneCount": 31
+          }
+        },
+        "rig": "standard-v1",
+        "bodyPoseSource": "authored-rotation-clip",
+        "bodyPlacement": [
+          0,
+          -0.16,
+          0
+        ],
+        "camera": {
+          "position": [
+            7.996225357055664,
+            1.649999976158142,
+            0.21978098154067993
+          ],
+          "target": [
+            0,
+            1.65,
+            0
+          ],
+          "fov": 30,
+          "lockedFront": false
+        },
+        "renderSettings": {
+          "width": 1024,
+          "height": 1024,
+          "pixelRatio": 1,
+          "deviceType": "webgl2",
+          "antialias": false
+        },
+        "uploadedStreamInfo": {
+          "triangleIndexFormat": 1,
+          "indexCount": 17400,
+          "vertexCount": 2902,
+          "pointCount": 2902,
+          "jointType": "unnormalized-uint8x4",
+          "weightType": "float32x4",
+          "boneCount": 31,
+          "selectedPrimitive": "triangles"
+        }
+      },
+      "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/mobile-side.png"
+    },
+    "separation": {
+      "separate": true,
+      "visible": true,
+      "natural": [
+        1024,
+        1024
+      ],
+      "overlap": 0
+    },
+    "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/mobile-comparison.png"
+  },
+  "mobileLayout": {
+    "viewport": 390,
+    "scrollWidth": 390,
+    "buttons": [
+      {
+        "text": "Mesh",
+        "width": 66.125,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Particles",
+        "width": 91.453125,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Shader",
+        "width": 80.6875,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Low",
+        "width": 55.515625,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "High",
+        "width": 60.78125,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Flow design pose",
+        "width": 161.90625,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Boxing design pose",
+        "width": 179.859375,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Resume orbit",
+        "width": 130.484375,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Front",
+        "width": 64.46875,
+        "height": 44,
+        "disabled": false
+      },
+      {
+        "text": "Hide concept comparison",
+        "width": 227.875,
+        "height": 44,
+        "disabled": false
+      }
+    ]
+  },
+  "mobileBoxingScreenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/mobile-boxing-comparison.png"
+}

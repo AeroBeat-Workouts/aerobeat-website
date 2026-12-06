@@ -1,0 +1,10 @@
+MainPID=2993192
+ControlGroup=/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r6-public-qa-6364.service
+EffectiveCPUs=8-15
+AllowedCPUs=8-15
+MemoryMax=8589934592
+MemorySwapMax=0
+CPUAffinity=8-15
+Dec 06 01:58:53 dgx-spark-c systemd[2133176]: Started ghosts-r6-public-qa-6364.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r6-public-qa-6364/browser.cjs.
+Dec 06 01:58:53 dgx-spark-c node[2993192]: BROWSER_READY_UNMODIFIED_PROOF_RETAINED
+Dec 06 01:58:53 dgx-spark-c node[2993192]: READY_CONTAINED

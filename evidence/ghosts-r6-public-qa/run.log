@@ -1,0 +1,13 @@
+PASS desktop flow low mesh
+PASS desktop flow low particles
+PASS desktop flow low shader
+PASS desktop flow high mesh
+PASS desktop flow high particles
+PASS desktop flow high shader
+PASS desktop boxing low mesh
+PASS desktop boxing low particles
+PASS desktop boxing low shader
+PASS desktop boxing high mesh
+PASS desktop boxing high particles
+PASS desktop boxing high shader
+{"pass":false,"desktop":12,"mobile":0,"errors":[],"failure":"locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-mode=\"rest\"]')\n\n    at click (/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/check-public.mjs:17:60)\n    at state (/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/check-public.mjs:24:8)\n    at /home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/ghosts-r6-public-qa/check-public.mjs:51:72","contextsClosed":true}

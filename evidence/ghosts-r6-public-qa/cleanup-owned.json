@@ -1,0 +1,23 @@
+{
+  "pids": [
+    2993192,
+    2993214,
+    2993216,
+    2993218,
+    2993221,
+    2993222,
+    2993242,
+    2993245,
+    2993255
+  ],
+  "remainingPids": [],
+  "profiles": [
+    "/home/derrick/ghosts-r6-public-qa-6364/tmp/playwright_chromiumdev_profile-UUbSEF"
+  ],
+  "remainingProfiles": [],
+  "ownedTmpExists": false,
+  "finalMasks": [
+    "8-15"
+  ],
+  "finalSameCgroup": true
+}

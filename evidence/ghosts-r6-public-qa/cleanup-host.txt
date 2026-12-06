@@ -1,0 +1,39 @@
+MainPID=0
+Result=success
+ActiveState=inactive
+SubState=dead
+    PID    PPID COMMAND         COMMAND
+   2046       1 python3         /usr/bin/python3 /usr/local/libexec/dsh-spark-proxy
+ 208217  207868 sshd            sshd: derrick
+ 333525  333162 sshd            sshd: derrick
+2133176       1 systemd         /usr/lib/systemd/systemd --user
+2133177 2133176 (sd-pam)        (sd-pam)
+2133219 2133176 pipewire        /usr/bin/pipewire
+2133221 2133176 pipewire        /usr/bin/pipewire -c filter-chain.conf
+2133222 2133176 user-session-he /snap/snapd-desktop-integration/404/usr/bin/user-session-helper /snap/snapd-desktop-integration/404/usr/bin/snapd-desktop-integration
+2133223 2133176 wireplumber     /usr/bin/wireplumber
+2133225 2133176 pipewire-pulse  /usr/bin/pipewire-pulse
+2133237 2133176 dbus-daemon     /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+2133307 2133176 xdg-document-po /usr/libexec/xdg-document-portal
+2133318 2133176 xdg-permission- /usr/libexec/xdg-permission-store
+2134493 2133176 at-spi-bus-laun /usr/libexec/at-spi-bus-launcher
+2134500 2134493 dbus-daemon     /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+2134521 2133176 at-spi2-registr /usr/libexec/at-spi2-registryd --use-gnome-session
+2134523 2133176 gnome-keyring-d /usr/bin/gnome-keyring-daemon --start --foreground --components=secrets
+2134527 2133176 gnome-keyring-d /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+2521755 2521564 sshd            sshd: derrick
+2944646 2944468 sshd            sshd: derrick@notty
+2995185 2995017 sshd            sshd: derrick@notty
+2995186 2995185 bash            bash -c systemctl --user stop ghosts-r6-public-qa-6364.service; systemctl --user show ghosts-r6-public-qa-6364 -p ActiveState -p SubState -p MainPID -p Result; ps -u derrick -o pid,ppid,comm,args; ss -ltnp; nvidia-smi --query-compute-apps=pid,process_name --format=csv,noheader
+2995189 2995186 ps              ps -u derrick -o pid,ppid,comm,args
+State  Recv-Q Send-Q                          Local Address:Port  Peer Address:PortProcess                           
+LISTEN 0      4096                               127.0.0.54:53         0.0.0.0:*                                     
+LISTEN 0      4096                                  0.0.0.0:22         0.0.0.0:*                                     
+LISTEN 0      4096                            127.0.0.53%lo:53         0.0.0.0:*                                     
+LISTEN 0      4096                100.104.252.20%tailscale0:47430      0.0.0.0:*                                     
+LISTEN 0      4096                                127.0.0.1:631        0.0.0.0:*                                     
+LISTEN 0      4096                                127.0.0.1:11000      0.0.0.0:*                                     
+LISTEN 0      128                                 127.0.0.1:30001      0.0.0.0:*    users:(("python3",pid=2046,fd=4))
+LISTEN 0      4096                                     [::]:22            [::]:*                                     
+LISTEN 0      4096   [fd7a:115c:a1e0::552e:fc15]%tailscale0:63650         [::]:*                                     
+LISTEN 0      4096                                    [::1]:631           [::]:*                                     
