@@ -1,6 +1,6 @@
 # R7 four-view reference approval page
 
-Status: PREPARING THE PAGE ONLY; WAITING FOR QUALIFIED IMAGES. Parent6364 owns ezjtk. C4 confirmed08:08 publication at /review/ghosts-r7-reference/ AFTER Ghosts ownerac7 hands off personally inspected, usable new R7 PNGs. C4 also approved one index card, “Ghost R7 reference (awaiting approval)”, immediately after R6. Do not publish incomplete images or start a browser now.
+Status: TWO-FILE PAGE PREPARED; WAITING FOR QUALIFIED IMAGES. The HTML/CSS shell is source-only, with no R7 PNGs bound yet. No browser, server, GPU, model, public upload or index edit has started. Actual installed page/image acceptance remains untested until the real handoff. Parent6364 owns ezjtk. C4 confirmed08:08 publication at /review/ghosts-r7-reference/ AFTER Ghosts ownerac7 hands off personally inspected, usable new R7 PNGs. C4 also approved one index card, “Ghost R7 reference (awaiting approval)”, immediately after R6. Do not publish incomplete images or start a browser now.
 
 ## Approved outcome and boundary
 
