@@ -1,0 +1,7 @@
+# Urgent Quest build40 review button
+
+Approved C4/Derrick21:03, parent-owned f8p9k priority0; child ledger READONLY. Derrick is in VR now. Current website5ca5185/readREADME/status verified; live reviewindex19 exactly matches source2645B/SHA1128a04b4bdd630eeed29439e26ec4826724d0a78eec24f3172df28cc81c4735. Existing integration/integration.html returns200. Preserve all foreign work/current branch.
+
+Checkpoint this plan BEFORE edit/upload. Add ONLY one existing-style TOP card: “0.1.3 Quest check (build 40)” linking exactly https://www.aerobeat-workouts.com/review/integration/integration.html. Exact caption: “Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home.” Removing only this card must restore ALL existing19 entries/captions/order/style and every other index byte. No other page, game asset, integration source, default, private package, GhostR5, account or policy/CSP write. Parent holds CSP separately.
+
+Commit/push only intended index source before single owned review/index.html PUT. Invalidate ONLY /review/ and /review/index.html; waitCompleted. Real GET both aliases verifies top position/exact label/href/caption/20cards/old19inverse/exactbytes/MIME/no-cache. No browser/build/heavy retest. Send EARLY live URL/hash/count to parent immediately BEFORE later bookkeeping so C4 can use it. Then ownplan/safeJSON proof commitpushremoteverify/collectSTOP; no snapshot needed. Parent closes ledger. Documentation is this plan and minimal actualHTTP/indexdelta/CF evidence; no new acceptance claim or gate.
