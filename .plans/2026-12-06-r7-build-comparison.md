@@ -1,6 +1,6 @@
 # R7 unisex versus masculine reference comparison
 
-Status: APPROVED PREPARATION ONLY. Source owner ac7 relayed C4/Derrick's12:11 comparison request. Parent6364 owns Beadqa0w2. No new images have been supplied. Hold all new bindings and publication until all four masculine images are personally inspected and handed off with exact hashes and disclosures.
+Status: SOURCE PREPARED, UNPUBLISHED. Checkpoint24c5307 preceded HTML changes. Existing grid now pairs current-unisex and plain pending-masculine figures under each view; no new image bindings, CSS, JavaScript or public writes. Python standard HTMLParser checks passed: four paired views, unique IDs, six existing images, four pending text slots; all four current PNG hashes and caveats unchanged. Scoped diff check passed. This is source-only, not browser/layout acceptance. Await the full personally inspected new handoff. APPROVED PREPARATION ONLY. Source owner ac7 relayed C4/Derrick's12:11 comparison request. Parent6364 owns Beadqa0w2. No new images have been supplied. Hold all new bindings and publication until all four masculine images are personally inspected and handed off with exact hashes and disclosures.
 
 ## Smallest change
 
