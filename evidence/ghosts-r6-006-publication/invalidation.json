@@ -1,0 +1,15 @@
+{
+    "Id": "IBI74CSFS44Q79IAJPBI7SA48A",
+    "Status": "Completed",
+    "CreateTime": "2026-12-06T07:58:29.669000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 2,
+            "Items": [
+                "/review/ghosts-r6/assets/high.glb",
+                "/review/ghosts-r6/assets/low.glb"
+            ]
+        },
+        "CallerReference": "cli-1796543909-65879"
+    }
+}
