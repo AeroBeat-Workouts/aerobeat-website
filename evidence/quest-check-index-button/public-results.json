@@ -1,0 +1,46 @@
+{
+  "publicUrl": "https://www.aerobeat-workouts.com/review/",
+  "checkedAt": "2026-12-06T02:06:17.186381+00:00",
+  "sourceCommit": "1e2d87b864fc04814289a837a8381a15af20db99",
+  "label": "0.1.3 Quest check (build 40)",
+  "href": "https://www.aerobeat-workouts.com/review/integration/integration.html",
+  "caption": "Calibrate \u2192 Flow song + pause/resume \u2192 between songs \u2192 Boxing song \u2192 Results \u2192 Home.",
+  "topCard": true,
+  "cardsBefore": 19,
+  "cardsAfter": 20,
+  "allPreviousBytesRestoredByRemovingOnlyNewCard": true,
+  "beforeSHA256": "1128a04b4bdd630eeed29439e26ec4826724d0a78eec24f3172df28cc81c4735",
+  "afterSHA256": "0f3a8e29c642103eeb2ade63f28b616993b727c8a2b62af1d5803103f913614e",
+  "bytes": 2893,
+  "targetObservedHTTP200BeforePublication": true,
+  "onlyPUTKey": "review/index.html",
+  "CFId": "IAS5K0E722QMC3CQMXT8TY8U28",
+  "CFStatus": "Completed",
+  "CFPaths": [
+    "/review/",
+    "/review/index.html"
+  ],
+  "noCSPPolicyAccountOrOtherPathWrites": true,
+  "noPageGameAssetBuildBrowserDefaultPrivatePackageOrGhostR5Changes": true,
+  "parentBead": "f8p9k/parent6364ownsledger/childREADONLY",
+  "aliases": [
+    {
+      "path": "/review/",
+      "status": 200,
+      "bytes": 2893,
+      "sha256": "0f3a8e29c642103eeb2ade63f28b616993b727c8a2b62af1d5803103f913614e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspObserved": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/index.html",
+      "status": 200,
+      "bytes": 2893,
+      "sha256": "0f3a8e29c642103eeb2ade63f28b616993b727c8a2b62af1d5803103f913614e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "cspObserved": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    }
+  ]
+}
