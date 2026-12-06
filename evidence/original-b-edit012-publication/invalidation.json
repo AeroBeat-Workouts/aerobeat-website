@@ -1,0 +1,16 @@
+{
+    "Id": "I8I9KF44PCBQJMYXUS8XLZN84Q",
+    "Status": "Completed",
+    "CreateTime": "2026-12-06T18:57:33.591000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/ghosts-r7-reference/references/original-b-edit-front.png",
+                "/review/ghosts-r7-reference/index.html",
+                "/review/ghosts-r7-reference/"
+            ]
+        },
+        "CallerReference": "cli-1796583453-301210"
+    }
+}
