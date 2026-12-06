@@ -1,7 +1,7 @@
 # Home v2 bounded republish
 
-Status: APPROVED, source confirmed; checkpoint before public writes.
-Owner: delegated publisher; parent6364 owns Bead and ledger (read-only here; ID pending).
+Status: COMPLETE at publisher HTTP boundary. Early actual HTTP receipt sent to parent at14:03 ET before final CloudFront/evidence paperwork. Original Home owner retains browser acceptance.
+Owner: delegated publisher; parent6364 owns Bead and ledger (read-only here; no ID supplied before delivery).
 
 ## Current action
 Publish the exact immutable assembly `d5b7da5b978deef2dcee88aace288bbc3e3347ae` design/menu-layouts tuple to the existing `/review/home-v2/` only, under standing authorized Home publication requested by owner81394790. No new approval or browser gate.
@@ -10,9 +10,9 @@ Confirmed entry references assets/index-DWHYfQvN.js, SHA256 `301b6e20f08936d5743
 
 ## Tasks
 1. Complete: README/status, previous Home publication pattern, exact pin/hash/gallery closure; push this checkpoint before AWS writes.
-2. Pending: compare actual HTTP and upload only missing/different approved files, index last. Preserve old/unrequested files; no deletes. Report actual Home/gallery URLs and bundle hash early, before final evidence/invalidation paperwork.
-3. Pending: exactly one CloudFront invalidation `/review/home-v2/*` on existing E3OZ36G08CUEF8; wait Completed. Verify all165 actual HTTP objects by source SHA/bytes/MIME, gallery87/148, entry aliases and required references. Preserve review index bytes and unrelated public paths.
-4. Pending: record safe JSON evidence and documentation here; remove only owned scratch; commit only this plan and evidence/home-v2-refresh safe files, push current review/legal-policy-publication-1610348 branch and verify alignment; collect jobs and stop.
+2. Complete: compared actual HTTP; uploaded152 files/29,622,959 bytes, index last; retained13 support files/638,385 bytes already exact. No deletes. Early actual Home/gallery URLs and bundle hash reported before final evidence/invalidation paperwork.
+3. Complete: exactly one CloudFront invalidation `/review/home-v2/*`, IBATHY7KDV2NUVFPBIEUWAPU3K on E3OZ36G08CUEF8, waiter and readback Completed. All165 actual HTTP objects match source SHA/bytes/MIME/no-cache; gallery87/148 and both entry aliases pass. Review index and six other protected paths retain exact before/after status/bytes/SHA/MIME/cache.
+4. Complete: safe JSON evidence and documentation recorded here; owned scratch removed; scoped final commit/push and remote alignment checked in delivery handoff. Both owned jobs bash-2029 and bash-2032 collected with exit0. Stop after delivery.
 
 ## Boundaries and acceptance
 Existing AWS profile aerobeat, region us-east-1, bucket aerobeat-site-843645575621; exact Home object keys only. Reuse existing Home manifest/MIME/cache patterns. No root deploy, broad sync/delete, index card change, CSP/IAM/API/environment/default/private writes, source edits, rebuild, browser, model, hardware or children. Foreign R7 publisher HTML/PNG/plan/evidence, QA6ed and .tmp remain untouched and unstaged. Parent j9dmzR7 unrelated.

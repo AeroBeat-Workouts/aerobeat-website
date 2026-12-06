@@ -1,0 +1,62 @@
+{
+  "sourcePin": "d5b7da5b978deef2dcee88aace288bbc3e3347ae",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
+  "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
+  "galleryStates": 87,
+  "galleryJPGs": 148,
+  "critical": [
+    {
+      "path": "/review/home-v2/index.html",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "37cd819350607b109d4f667f80754faf3ae2d28594fe26537dbac05b6f7f73d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/assets/index-DWHYfQvN.js",
+      "status": 200,
+      "bytes": 2825152,
+      "sha256": "301b6e20f08936d5743521b5973f6a253b37b50fe475ee5c4f3097e1734506cb",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 8095,
+      "sha256": "10336a5aca569af4e5e947ed19681b46c0b8c0b5839676425217d0d1c996cd9f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/README.md",
+      "status": 200,
+      "bytes": 56286,
+      "sha256": "82d037ffdf135666a80eea11abd9ae22d05881dc9926734ac780e356b552d20f",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "aliases": [
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "37cd819350607b109d4f667f80754faf3ae2d28594fe26537dbac05b6f7f73d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/?review=home-v2",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "37cd819350607b109d4f667f80754faf3ae2d28594fe26537dbac05b6f7f73d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "uploadedCount": 152,
+  "retainedCount": 13,
+  "checkedAt": "2026-12-06T19:02:45.328003+00:00"
+}

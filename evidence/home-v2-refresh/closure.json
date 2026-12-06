@@ -1,0 +1,19 @@
+{
+  "sourcePin": "d5b7da5b978deef2dcee88aace288bbc3e3347ae",
+  "all165MatchGitObjects": true,
+  "galleryStates": 87,
+  "galleryJPGs": 148,
+  "runtimeReferences": "entry JS; import.meta-relative fonts/sky/previews; same-assets BeatSaver PNG; local report/copyright HTML/CSS/JS; all published source-exact",
+  "fonts": [
+    "fonts/aqua-sans-regular.otf",
+    "fonts/aqua-sans-bold.otf",
+    "fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "browserAcceptance": "Not rerun; source owner owns native6014/0 and actual public acceptance",
+  "checkpointBeforePublicWrites": "ed7c2c0785eae789c0f3d8bfc93df7b0396e9b3a",
+  "ownScratchRemoved": true,
+  "jobsCollected": [
+    "bash-2029 exit0",
+    "bash-2032 exit0"
+  ]
+}
