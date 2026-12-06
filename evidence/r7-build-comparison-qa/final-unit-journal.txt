@@ -1,0 +1,5 @@
+Dec 06 13:14:20 dgx-spark-c systemd[2133176]: Started ghosts-r7-comparison-qa-6364.service - /home/derrick/aerobeat-menu-int/node/bin/node /home/derrick/ghosts-r7-comparison-qa-6364/browser.cjs.
+Dec 06 13:14:20 dgx-spark-c node[3539498]: BROWSER_READY_UNMODIFIED_PROOF_RETAINED
+Dec 06 13:14:20 dgx-spark-c node[3539498]: READY_CONTAINED
+Dec 06 13:17:21 dgx-spark-c systemd[2133176]: ghosts-r7-comparison-qa-6364.service: Sent signal SIGTERM to main process 3539498 (node) on client request.
+Dec 06 13:17:21 dgx-spark-c systemd[2133176]: ghosts-r7-comparison-qa-6364.service: Consumed 45.276s CPU time, 639.9M memory peak, 0B memory swap peak.

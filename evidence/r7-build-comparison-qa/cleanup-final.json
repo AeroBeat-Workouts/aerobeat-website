@@ -1,0 +1,37 @@
+{
+  "hostname": "dgx-spark-c",
+  "pids": [
+    3539498,
+    3539520,
+    3539522,
+    3539524,
+    3539527,
+    3539528,
+    3539548,
+    3539551,
+    3539561
+  ],
+  "allPidsAbsent": true,
+  "exactProfiles": [
+    "/home/derrick/ghosts-r7-comparison-qa-6364/tmp/playwright_chromiumdev_profile-vqsfuV"
+  ],
+  "profilesAbsent": true,
+  "root": "/home/derrick/ghosts-r7-comparison-qa-6364",
+  "rootAbsent": true,
+  "beforeRemovalEntries": [
+    "/home/derrick/ghosts-r7-comparison-qa-6364/before-context.json",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/after-context.json",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/tmp",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/first-unmodified-ready.json",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/browser.cjs",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/browser-endpoint.txt",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/tmp/org.chromium.Chromium.JVMuS9",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/tmp/org.chromium.Chromium.JVMuS9/SingletonSocket",
+    "/home/derrick/ghosts-r7-comparison-qa-6364/tmp/org.chromium.Chromium.JVMuS9/SingletonCookie"
+  ],
+  "ownedTmpSocketsRemoved": true,
+  "remotePortEmpty": true,
+  "listeners": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n",
+  "unit": "MainPID=0\nResult=success\nLoadState=not-found\nActiveState=inactive\n",
+  "gracefulExit": "success"
+}
