@@ -1,0 +1,25 @@
+PASS desktop flow low mesh
+PASS desktop flow low particles
+PASS desktop flow low shader
+PASS desktop flow high mesh
+PASS desktop flow high particles
+PASS desktop flow high shader
+PASS desktop boxing low mesh
+PASS desktop boxing low particles
+PASS desktop boxing low shader
+PASS desktop boxing high mesh
+PASS desktop boxing high particles
+PASS desktop boxing high shader
+PASS mobile flow low mesh
+PASS mobile flow low particles
+PASS mobile flow low shader
+PASS mobile flow high mesh
+PASS mobile flow high particles
+PASS mobile flow high shader
+PASS mobile boxing low mesh
+PASS mobile boxing low particles
+PASS mobile boxing low shader
+PASS mobile boxing high mesh
+PASS mobile boxing high particles
+PASS mobile boxing high shader
+{"pass":true,"desktop":12,"mobile":12,"errors":[],"failure":null,"contextsClosed":true}

@@ -1,0 +1,8 @@
+MainPID=2728259
+ControlGroup=/user.slice/user-1000.slice/user@1000.service/app.slice/ghosts-r5-public-qa-201e.service
+EffectiveCPUs=0-7
+AllowedCPUs=0-7
+MemoryMax=8589934592
+MemorySwapMax=0
+CPUAffinity=0-7
+ActiveState=active
