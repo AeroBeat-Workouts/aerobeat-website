@@ -1,7 +1,7 @@
 # Home v2 Avatar mockup republish
 
 Status: COMPLETE at publisher HTTP boundary. Early actual URL/hash receipt sent16:03 ET before CloudFront/proof paperwork. Original Home owner retains native/visual acceptance.
-Owner: delegated publisher; parent6364 owns Bead/ledger, read-only here (ID pending).
+Owner: publisherde1688b4; parent6364 owns Beadcyc2y and ledger. Parent closes verified publication and archives this plan; original Home owner retains native/visual acceptance. Final proof893ba8d is pushed; no new follow-up or browser gate.
 
 ## Current action and acceptance
 Under standing same-folder approval and Homeowner813's15:59 request, publish only assembly Git tree e8594f0925eca168e84310eea686ffda483cef7d/design/menu-layouts to existing /review/home-v2/. Settings > Avatar mockup follows Derrick12:19 instruction. Entry assets/index-BsUxfV5g.js SHA2569457a420693f3680f8ec0b33eaf62520e20d41c596886a0af2bc395def235945. Gallery89 states/152 exact referenced JPGs. Frozen closure169 files/31,104,207 bytes includes README and same13 required runtime/support files. Git archive only; no source working-tree overlay, checkout or build.
