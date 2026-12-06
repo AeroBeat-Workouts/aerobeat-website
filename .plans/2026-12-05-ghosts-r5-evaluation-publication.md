@@ -1,24 +1,27 @@
-# Ghost R5 evaluation publication — reserved
+# Ghost R5 evaluation publication
 
-Status: WAITING for the producer's final qualified model and engine-review bundle. Bead: aerobeat-web-assembly-ho5a7, owner6364. No R5 public files or index changes have been made.
+Status: EXECUTING qualified handoff received21:28ET. Parent6364 owns Bead ho5a7 and ledger; sole publisher210 owns website publication. C4's18:41 conditional publication GO is fulfilled; no extra routine approval. Next: publish the exact seven-file bundle, then run actual public index/desktop/mobile controls QA in a C4-assigned browser lane.
 
-## Approval and dependency
+## Frozen input and allowed output
 
-C4's18:41 approval, relayed by Ghost Lead ac7, authorizes publication when the nvdiffrast-free shape model and review are ready. Do not ask for another routine approval. Producer Bead6xko0 and its plan `/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/.plans/2026-12-05-ghosts-round5-image-to-3d.md` own model inference, rigging, engine import and geometry quality. Publication does not duplicate that work.
+Producer ac7/6xko0 owns model, rig and engine work. Sourcea71958a09045d124f690e5327b77a0512433a6da andSDK283d2da are pushed. Input is ONLY `/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/dist-ghosts-r5-rig009-orbitfix/`; manifest `/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/design/ghosts/evidence/round5-engine009-orbitfix-001/bundle.json`. Verify all seven named files and hashes before upload; total9,703,786B. Never copy the sibling private dist-ghosts-r5-motion009 or any recording/source directory.
 
-The shipped path must export geometry before any restricted textured exporter and must never call nvdiffrast. A later Blender bake is not clearance for earlier restricted use. The producer supplies the qualified final bundle; unqualified outputs stay internal.
+Publish under `/review/ghosts-r5/`. Map the supplied ghosts-r5.html to index.html without changing its bytes; preserve the six other relative paths and bytes. JSf8ad026937f49a49640dc9d8b36be2ca87ee2a1d82c600a8403d0bf7e1792ed2; high5,128,268B/150,178tris, low172,760B/5,990tris. Use correct MIME and normal cache rules, with no stale browser caching for unhashed model/reference names. No build, engine change, extra asset or new page design.
 
-## Reserved delivery
+Add exactly one existing-style index card: **Ghost R5 evaluation**, pointing to `/review/ghosts-r5/`, caption “Evaluation only — new body candidate, not the playable.” Keep the urgent **0.1.3 Quest check (build 40)** FIRST; insert R5 immediately after it. Preserve all current20 cards and every other index byte. Result21 cards. Preserve R4 captures/toggle page, current Home calibration review, mixed prototype, protected playable/default and every unrelated object.
 
-- Publish only the handed-off engine review and named public assets under `/review/ghosts-r5/`. Label it **evaluation**. Add one index button, **Ghost R5 evaluation**, through the existing review index.
-- Reuse the actual engine model/material paths. Required controls: Mesh / Particles / Shader, High / Low, concept comparison and real interactive model rotation. A video, drawing or static screenshot is not the requested model viewer.
-- Preserve all current19 index cards, R4 captures and fitting-toggle page, current Home calibration review, mixed prototype and protected playable/default/security headers. R4's rejected~83% body fit is not upgraded by the earlier toggle-function pass or by R5 publication.
-- Sole publisher210 performs the bounded publication after the final frozen handoff. No placeholder or broad source-folder upload, default promotion, private recording/music export, model rerun or policy change.
+## Qualification and limits
 
-## Acceptance after assets arrive
+The producer confirms actual installed TRELLIS shape-only inference never calls nvdiffrast/restricted exporters; geometry was exported before Blender CPU derivatives. This is not blanket license clearance. Local engine controls passed5/5, but ALL original .90 body-fit targets still FAIL (about .77 Flow/.769 Boxing); known arm/hand ridges and high-mesh holes remain. The page says EVALUATION; no body acceptance, golden promotion, physical Quest performance or default adoption is claimed.
 
-Use the exact handed-off source/build and normal asset closure. Check actual served identities, aliases and prefix-only invalidation; send the early live route to the producer before final bookkeeping. Then verify the public desktop/mobile controls, both real mesh levels, all three rendering modes, concept comparison and genuine model rotation. Capture actual candidate screenshots; this is evaluation, not a new golden, silhouette-threshold or physical Quest acceptance.
+Required actual controls: Mesh / Particles / Shader, High / Low, Flow/Boxing design pose, orbit/pause/front and separate concept comparison. It must show the actual rigged engine model and genuine rotation, not a video/drawing or concept overlay pretending to be the body.
 
-Arrange a compatible C4-assigned browser/GPU window for actual3D QA. The earlier short static Spark-C permission does not imply a concurrent heavy model/browser run. Do not compete with the producer's Spark-B model allocation.
+## Publication and public check
 
-Next step: receive the final qualified asset bundle and source commit, claim this waiting publication, checkpoint before HTML/index/AWS edits, then publish and run the bounded public check. Until then, reserve ownership only. Parent owns ledger writes and closure; children remain ledger read-only.
+Checkpoint before changes. Upload only the seven mapped public files plus the shared index edit; use prefix/index-only invalidation. Return EARLY actual live URL/hash closure before final bookkeeping. The installed public QA uses a fresh dedicated verifier and its own native required rows for index navigation, desktop controls and mobile controls; screenshots are candidates and functional evidence is required. Do not reset the historical R4 tracker or service4/4 tracker. Reuse the producer's existing browser checks/read-only app boundary where practical; no parallel renderer, new QA framework or repeated body-fit scoring.
+
+C4 owns Spark-C claim f54952b6c61c43f79c91ed2b1958f83a. Producer reports its browser/tunnels/PIDs stopped. Request a compatible bounded3D browser assignment before launching; no browser beside an unapproved model recipe or claim takeover. Capture actual public desktop/mobile behavior, check both real meshes/all styles, orbit/pause/front/concept, and index navigation. Report actual gaps rather than fabricate a pass.
+
+CSP baseline changed with humanv11/C4 GO at21:10: default/review now include only the approved recordings origin in connect-src/media-src, ETags ETVPDKIKX0DER. Protect this CURRENT baseline; do not restore the historical packet Before. Publisher has NO CSP/IAM/API/env/ZIP/default-promotion or model-work authority.
+
+Documentation: update this plan and safe publication evidence; QA owns a separate public-QA plan/results. Commit/push only owned paths, preserve foreign work and private artifacts. Close ho5a7 only after actual publication and public checks pass; API recording deployment remains independently Backend2-owned.
