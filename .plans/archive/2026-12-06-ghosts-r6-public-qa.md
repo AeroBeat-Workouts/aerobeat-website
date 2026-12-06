@@ -2,7 +2,7 @@
 
 Status: COMPLETE. Functional public QA and physical cleanup verified. This plan and owned evidence are the safe QA delivery; commit/push reference is in the parent handoff and Git history.
 Owner: delegated public QA child of parent6364. Parent owns hr8rl/qqdak and ledger; child ledger read-only.
-Authority: approved publication plan checkpoint27c2519, `.plans/2026-12-06-ghosts-r6-evaluation-publication.md`.
+Authority: approved publication plan checkpoint27c2519, `.plans/archive/2026-12-06-ghosts-r6-evaluation-publication.md`.
 
 ## Scope and next check
 
