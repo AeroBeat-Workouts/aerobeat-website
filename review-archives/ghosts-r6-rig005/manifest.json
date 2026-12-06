@@ -1,0 +1,69 @@
+{
+  "producer": "45a591785bfe9354bc3af2e95fa73d3a480d233d/SDK453d94a/actual00531jointNOT004",
+  "fileCount": 7,
+  "totalBytes": 7608359,
+  "sourceOnly": "/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/dist-ghosts-r6-rig005",
+  "onlyNamedSevenFilesNoMotionPrivateRecordingAudioPBChartSourceReadOrCopied": true,
+  "legacyR5TemplateLabelsAndFilenamePreservedExactly": true,
+  "HTMLRenameBytesUnchanged": true,
+  "allPoint90BodyFitTargetsFAILWorseThan009": true,
+  "noDefaultAdoptionRetargetPhysicalGPUQuestPerformanceOrGoldenClaim": true,
+  "files": [
+    {
+      "path": "index.html",
+      "inputFile": "ghosts-r5.html",
+      "bytes": 2575,
+      "sha256": "c0ba501c83318f3877f1a3ef14a39be303dd8e2ab8e597683002949aadc4e32c",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/ghosts-r5-_nVuIs9r.js",
+      "inputFile": "assets/ghosts-r5-_nVuIs9r.js",
+      "bytes": 2361977,
+      "sha256": "87ee594a1ae631c84557c9ca55ab1f9fad95e99ee69eb942de75f82df45a521c",
+      "mime": "application/javascript",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "path": "assets/ghosts-r5-Cf8ZCe5j.css",
+      "inputFile": "assets/ghosts-r5-Cf8ZCe5j.css",
+      "bytes": 1495,
+      "sha256": "271bc8fd7d2857ca42db6790b615dd0442a386b166a1930c689b6e9f765dfdd0",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "path": "assets/high.glb",
+      "inputFile": "assets/high.glb",
+      "bytes": 2991980,
+      "sha256": "de9d849a2e68a18e5a6f0444ca7393edbc2417d2e08ad9a96a2d970aeccd9cda",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/low.glb",
+      "inputFile": "assets/low.glb",
+      "bytes": 208148,
+      "sha256": "5006f97c95a17aaf4d70029c5824b14ef45453d50ea358b9edd940d679381f9f",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "references/b-contour-boxing.png",
+      "inputFile": "references/b-contour-boxing.png",
+      "bytes": 949367,
+      "sha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "references/b-contour-flow.png",
+      "inputFile": "references/b-contour-flow.png",
+      "bytes": 1092817,
+      "sha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    }
+  ]
+}

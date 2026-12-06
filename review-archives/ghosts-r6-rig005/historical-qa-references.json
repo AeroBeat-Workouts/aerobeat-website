@@ -1,0 +1,12 @@
+{
+  "purpose": "Immutable local-only archive of exactly seven already-public rig005 files before qualified006 replacement; no public archive route or card",
+  "staticSourceCommit": "a46e583",
+  "publicationProofCommit": "0d150da2ed0421f9ff7f9c1eb7f59cb00414795e",
+  "installedQACommit": "a5cc195bdaac83e75298335a4e5c9df701a96b41",
+  "acceptedPlanArchiveCommit": "63f46f0197107b17cc61667f46d063b099856925",
+  "existingQAEvidencePath": "evidence/ghosts-r6-public-qa/",
+  "existingAcceptedPlanPath": ".plans/archive/2026-12-06-ghosts-r6-evaluation-publication.md",
+  "historicalScope": "rig005 ownerf32 three installed functional rows remain historical; never relabelled as006",
+  "allOriginalPoint90BodyFitTargetsStillFailed": true,
+  "noPrivateMotionRecordingAudioChartPBSourceOrQACaptureCopied": true
+}
