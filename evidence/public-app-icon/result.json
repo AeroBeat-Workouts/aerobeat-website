@@ -1,0 +1,20 @@
+{
+  "url": "https://www.aerobeat-workouts.com/icon-512.png",
+  "status": 200,
+  "mime": "image/png",
+  "bytes": 423754,
+  "width": 512,
+  "height": 512,
+  "sha256": "72a655963f977032c5197f217310da15c1b993d32e787c02ce9de0c2a5c167ca",
+  "cacheControl": "no-cache",
+  "faviconUnchanged": true,
+  "sourceFaviconSHA": "5e8ac126cbef7a8a82b00b86c91ea656b61ea34d2afb1bd445c3edfe594ddc65",
+  "largestSourceFrame": 64,
+  "conversion": "Existing favicon frame resized only; no new art.",
+  "writes": [
+    "s3://aerobeat-site-843645575621/icon-512.png"
+  ],
+  "invalidationPaths": [
+    "/icon-512.png"
+  ]
+}

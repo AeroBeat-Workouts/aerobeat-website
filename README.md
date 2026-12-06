@@ -18,6 +18,9 @@ S3 (private) behind CloudFront, with the same security headers the game's own se
 uses. Rerun to publish a new build; hashed `assets/` are cached for a year, everything
 else is revalidated. Everything is tagged `project=aerobeat`.
 
+`/icon-512.png` is the existing favicon art exported as a 512×512 PNG for external
+app metadata. Normal deployment includes this tracked file so the URL stays available.
+
 The legal pages are a plain-language starting point written by an agent, not by a
 lawyer. Have them reviewed before charging money at scale.
 
