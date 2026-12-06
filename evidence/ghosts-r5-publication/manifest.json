@@ -1,0 +1,68 @@
+{
+  "producer": "a71958a09045d124f690e5327b77a0512433a6da/SDK283d2da/qualifiedevaluationONLY",
+  "fileCount": 7,
+  "totalBytes": 9703786,
+  "sourceOnly": "/home/derrick/.dsh/projects/aerobeat/.ghosts-runtime-candidate/dist-ghosts-r5-rig009-orbitfix",
+  "noPrivateSiblingRecordingsSourceReadOrCopied": true,
+  "HTMLMappedBytesUnchanged": true,
+  "allPoint90BodyFitTargetsRemainFAIL": true,
+  "noRuntimeDefaultAdoptionOrBlanketLicenseClaim": true,
+  "files": [
+    {
+      "path": "assets/ghosts-r5-C6djALsS.js",
+      "inputFile": "assets/ghosts-r5-C6djALsS.js",
+      "bytes": 2356504,
+      "sha256": "f8ad026937f49a49640dc9d8b36be2ca87ee2a1d82c600a8403d0bf7e1792ed2",
+      "mime": "application/javascript",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "path": "assets/ghosts-r5-Cf8ZCe5j.css",
+      "inputFile": "assets/ghosts-r5-Cf8ZCe5j.css",
+      "bytes": 1495,
+      "sha256": "271bc8fd7d2857ca42db6790b615dd0442a386b166a1930c689b6e9f765dfdd0",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=31536000, immutable"
+    },
+    {
+      "path": "assets/high.glb",
+      "inputFile": "assets/high.glb",
+      "bytes": 5128268,
+      "sha256": "2e0607d2d49ac3b9ec80b781ab9b85aaeb9067d4cc4e439afdc2f76ba24f5f74",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "assets/low.glb",
+      "inputFile": "assets/low.glb",
+      "bytes": 172760,
+      "sha256": "80630c58b2d2c772da52395ec9f8784813769d6d6a184d99996a2ce5e53413c3",
+      "mime": "model/gltf-binary",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "index.html",
+      "inputFile": "ghosts-r5.html",
+      "bytes": 2575,
+      "sha256": "14fba0bd7d388c7460fd18dd0106f3ec0df211ff43eb2fd8a9743bcc388f8af6",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "references/b-contour-boxing.png",
+      "inputFile": "references/b-contour-boxing.png",
+      "bytes": 949367,
+      "sha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "references/b-contour-flow.png",
+      "inputFile": "references/b-contour-flow.png",
+      "bytes": 1092817,
+      "sha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    }
+  ]
+}

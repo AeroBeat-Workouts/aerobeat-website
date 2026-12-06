@@ -1,0 +1,16 @@
+{
+    "Id": "I83GO41IV0ZC2MMPTGTXDI3R2O",
+    "Status": "Completed",
+    "CreateTime": "2026-12-06T02:38:46.580000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/index.html",
+                "/review/ghosts-r5/*",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796524726-909094"
+    }
+}
