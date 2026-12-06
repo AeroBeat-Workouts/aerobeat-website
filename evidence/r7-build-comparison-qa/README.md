@@ -1,0 +1,3 @@
+# R7 build comparison QA evidence
+
+Prepared from existing evidence/ghosts-r7-reference-public-qa/browser.cjs and check-public.mjs. No browser or public case started before qualified manifest/GO. On GO, adapt only unique root/unit ghosts-r7-comparison-qa-6364, port37564, output directory, actual comparison DOM/images/links and manifest hashes; preserve installed dependencies, containment, sequential viewports and error/screenshot patterns. Retain first proofs and exact profile parsed from original cmdline. Graceful SIGTERM completion must precede any forced stop. Actual screenshots/results/cleanup will be written here; this readiness record is not acceptance.
