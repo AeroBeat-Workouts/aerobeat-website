@@ -11,7 +11,7 @@ Source ownerac7 personally opened these exact originals and handed them off10:12
 
 The visible profile shoulder circle is an unresolved end-on hand proxy, NOT resolved hand geometry. All depth, hidden contours, neutral lengths, hands and feet are inferred. The page must state these limits plainly: provisional silhouette candidates, not measured3D, cross-view reconstruction or approved art. No model/scoring or Blender/TRELLIS begins before actual Derrick approval. Keep original concept-B Flow/Boxing separate, never R5/R6 body renders as truth. Source front/helper checkpoint80e5bff1 is pushed; later side checkpoint is forthcoming, not a reason to invent a new gate or mutate the supplied files.
 
-Next action: checkpoint this changed preparation scope, copy ONLY these two exact PNGs byte-for-byte and add the plain inference/proxy notices. Back and front3Q are NOT handed off. Leave their bindings unfilled; publish NOTHING and do not edit the index or start a browser until the owner delivers/inspects the complete four-view set.
+Preparation completed after pushed checkpointd8e4ee0: ONLY these two exact PNGs were copied byte-for-byte and destination hashes reverified, with the plain inference/proxy notices added to the HTML. No source image edit, browser or publication occurred. Next action: await the remaining personally inspected views; no worker needs to run merely to wait. Back and front3Q are NOT handed off. Leave their bindings unfilled; publish NOTHING and do not edit the index or start a browser until the owner delivers/inspects the complete four-view set.
 
 ## Approved outcome and boundary
 
