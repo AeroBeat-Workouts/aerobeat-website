@@ -1,0 +1,3 @@
+# Original-B edit012 website QA evidence
+
+Prepared once; awaiting actual-public manifest/GO, no browser/cases/new acceptance. Reuse own evidence/r7-build-comparison-qa/browser.cjs, check-public.mjs and successful graceful cleanup patterns. Change only task root/unit ghosts-edit012-qa-6364, port37566, output directory, manifest pins and edit012 DOM/images/controls. Derive actual binding/unique/control counts from DOM, not old counts. Preserve first raw proofs, exact-profile parsing and graceful SIGTERM completion before proof copy. Results/screens/cleanup will be retained here; readiness is not installed acceptance or human reference approval.
