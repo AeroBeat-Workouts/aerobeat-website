@@ -1,7 +1,7 @@
 # Home v2 bounded republish
 
 Status: COMPLETE at publisher HTTP boundary. Early actual HTTP receipt sent to parent at14:03 ET before final CloudFront/evidence paperwork. Original Home owner retains browser acceptance.
-Owner: delegated publisher; parent6364 owns Bead and ledger (read-only here; no ID supplied before delivery).
+Owner: publisherde1688b4; parent6364 owns Beadeyqra and ledger. Parent closed the verified publication task after final proof8a7b4b7 and sent early/final URLs to Homeowner813 and C4. Browser acceptance remains with Home owner.
 
 ## Current action
 Publish the exact immutable assembly `d5b7da5b978deef2dcee88aace288bbc3e3347ae` design/menu-layouts tuple to the existing `/review/home-v2/` only, under standing authorized Home publication requested by owner81394790. No new approval or browser gate.
