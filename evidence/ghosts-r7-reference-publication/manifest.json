@@ -1,0 +1,69 @@
+{
+  "checkpoint": "7eec31d62e4ddb2beb2b708ef2cff4418dc6cb87",
+  "producerGuideMetadataCommit": "6591f9a712e9293f71ef1cccfa3209d201408847",
+  "fullFourPersonallyOpenedBySourceAndParent": true,
+  "fileCount": 6,
+  "totalBytes": 2686588,
+  "PNGCount": 4,
+  "PNGBytes": 2680494,
+  "allFour1536SquareOriginalBytes": true,
+  "noRetouchCropResizeOrSourceFolderPrivateMotionModelCopy": true,
+  "exactVisibleWarning": "Mostly flat, 2D-guide-conditioned FLUX silhouettes. Depth, hidden contours, neutral lengths/hands/feet and three-quarter shortening are inferred. Side circle is an unresolved end-on hand proxy. Back direction and exact three-quarter angle are not independently verified.",
+  "no3DReconstructionVerifiedTurnaroundOrArtApprovalClaim": true,
+  "separateOriginalBReferences": [
+    "/review/ghosts-r6/references/b-contour-flow.png",
+    "/review/ghosts-r6/references/b-contour-boxing.png"
+  ],
+  "files": [
+    {
+      "path": "references/front.png",
+      "bytes": 692222,
+      "sha256": "47eae6ac5f35147fcd0059df0d2c9fbca03bb3d1d9f90a2043de2418034959c0",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "path": "references/side.png",
+      "bytes": 662959,
+      "sha256": "e8c99e9822d9bf1e7c4f16335e26d3dbd8f03defc71bd57f0fca96f6571a758c",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "path": "references/back.png",
+      "bytes": 687312,
+      "sha256": "873eb068dbb15955a199a81fd4caf20513f8fa502eb445bff34ae4d99e5170b0",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "path": "references/three-quarter.png",
+      "bytes": 638001,
+      "sha256": "9b7b7d88c1aa98b1666eadcbbfba7875f8897975044b72ab269777eeb1ec317e",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "path": "index.html",
+      "bytes": 4402,
+      "sha256": "e9768ce04aab9bf576487829e76ab14631fca3ffd370df299ddb5165365b8a3e",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "style.css",
+      "bytes": 1692,
+      "sha256": "83e702e718a20111df9d050a2f5479e813aabc7aa8f336da04cafde0c414790c",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
