@@ -1,0 +1,63 @@
+{
+  "sourcePin": "e8594f0925eca168e84310eea686ffda483cef7d",
+  "publicUrl": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
+  "galleryUrl": "https://www.aerobeat-workouts.com/review/home-v2/gallery.html",
+  "galleryStates": 89,
+  "galleryJPGs": 152,
+  "critical": [
+    {
+      "path": "/review/home-v2/index.html",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "41d230e8ab04500bf89fd2e847fd3e2cefd72d7228042f90af98c0155b29f575",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/assets/index-BsUxfV5g.js",
+      "status": 200,
+      "bytes": 2839439,
+      "sha256": "9457a420693f3680f8ec0b33eaf62520e20d41c596886a0af2bc395def235945",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/gallery.html",
+      "status": 200,
+      "bytes": 8347,
+      "sha256": "a379ae8358fa455e708a117569ae6c390fb3a038c64f2b26964b421f2ec2c457",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/README.md",
+      "status": 200,
+      "bytes": 57264,
+      "sha256": "9c2eba4031b3a7fa57f38001e4dc43f4bfaefb16419e71cff3585df3b57c295e",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "aliases": [
+    {
+      "path": "/review/home-v2/",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "41d230e8ab04500bf89fd2e847fd3e2cefd72d7228042f90af98c0155b29f575",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/home-v2/?review=home-v2",
+      "status": 200,
+      "bytes": 1852,
+      "sha256": "41d230e8ab04500bf89fd2e847fd3e2cefd72d7228042f90af98c0155b29f575",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "uploadedCount": 156,
+  "uploadedBytes": 30465822,
+  "retainedCount": 13,
+  "checkedAt": "2026-12-06T21:03:23.112022+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "IEOJ05PLZF5Y16V87CMIPH3J1L",
+  "Status": "Completed",
+  "CreateTime": "2026-12-06T21:03:54.442000+00:00",
+  "InvalidationBatch": {
+    "Paths": {
+      "Quantity": 1,
+      "Items": [
+        "/review/home-v2/*"
+      ]
+    },
+    "CallerReference": "cli-1796591034-116545"
+  }
+}

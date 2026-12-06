@@ -1,6 +1,6 @@
 # Home v2 Avatar mockup republish
 
-Status: APPROVED; immutable tuple confirmed, checkpoint before public writes.
+Status: COMPLETE at publisher HTTP boundary. Early actual URL/hash receipt sent16:03 ET before CloudFront/proof paperwork. Original Home owner retains native/visual acceptance.
 Owner: delegated publisher; parent6364 owns Bead/ledger, read-only here (ID pending).
 
 ## Current action and acceptance
@@ -10,9 +10,9 @@ Publisher checks actual public HTTP200/source-byte SHA/size/MIME/no-cache, runti
 
 ## Tasks
 1. Complete: read README/status and prior archived publication; confirm exact source closure and push this minimal checkpoint before public writes.
-2. Pending: compare fresh HTTP, upload only missing/different approved Home files (index last), retain exact support and old/unrequested files. Send early actual Home/gallery URLs and bundle SHA before CF/proof paperwork.
-3. Pending: one existing E3OZ36G08CUEF8 invalidation /review/home-v2/*; wait/readback Completed. Verify all169 files and aliases source-exact over HTTP and protected paths unchanged.
-4. Pending: document results and safe JSON in evidence/home-v2-avatar-refresh/, remove owned scratch, collect jobs, scoped commit/push and upstream check, STOP. Parent handles ledger/archive.
+2. Complete: fresh HTTP comparison; uploaded156 Home files/30,465,822 bytes, index last; retained13 exact support files/638,385 bytes. All old/unrequested files preserved, no deletes. Early actual Home/gallery URLs and new bundle SHA reported16:03 ET before CF/proof paperwork.
+3. Complete: single E3OZ36G08CUEF8 invalidation IEOJ05PLZF5Y16V87CMIPH3J1L, only /review/home-v2/*, waiter/readback Completed. All169 files/31,104,207 bytes and both entry aliases actualHTTP200/source SHA/size/MIME/no-cache; gallery89/152. Review index and root/legal/copyright protection unchanged across seven actual paths.
+4. Complete: safe JSON evidence recorded in evidence/home-v2-avatar-refresh/. All169 frozen files rechecked against immutable Git objects; temporary scratch removed. Jobs bash-2057 and bash-2058 collected exit0. Scoped final commit/push and upstream check recorded in final delivery. STOP; parent owns ledger/archive.
 
 ## Boundaries and references
 Reuse evidence/home-v2-refresh/manifest.json and prior publication MIME/cache/delta procedure. Existing AWS profile aerobeat/us-east-1, bucket aerobeat-site-843645575621. Own only this plan and evidence/home-v2-avatar-refresh/. No tracked runtime binary publication pattern, so no bundle/media commits. No root deploy/broad sync/delete, outside-prefix write, index card, CSP/IAM/API/env/default/private action, source edit, rebuild, new framework, worker/browser/model/hardware. Protect all foreign WIP and .tmp; commit explicit owned paths only. Documentation is this scoped plan and actual HTTP evidence; no README rewrites.

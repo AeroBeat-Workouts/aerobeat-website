@@ -1,0 +1,58 @@
+[
+  {
+    "path": "/review/",
+    "status": 200,
+    "bytes": 3396,
+    "sha256": "89ee04d11b9a453a69fa1cb56c16e29d755d78eb2bab3e6c984003f497bcf993",
+    "mime": "text/html; charset=utf-8",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/review/index.html",
+    "status": 200,
+    "bytes": 3396,
+    "sha256": "89ee04d11b9a453a69fa1cb56c16e29d755d78eb2bab3e6c984003f497bcf993",
+    "mime": "text/html; charset=utf-8",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 2197,
+    "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+    "mime": "text/html",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/index.html",
+    "status": 200,
+    "bytes": 2197,
+    "sha256": "347ce4dd9da66a4e0ec43c16e7471458b0ec8dcfe86eb4d8ce049d777bce7931",
+    "mime": "text/html",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/legal/privacy/",
+    "status": 200,
+    "bytes": 7830,
+    "sha256": "f4e9f6e74d21f33569745a7ff552739ae0b43ede945dc73d9bd05ba3af74a45e",
+    "mime": "text/html",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/legal/terms/",
+    "status": 200,
+    "bytes": 3177,
+    "sha256": "c88649dde999466c2aef3fa5458f38065dec9578187ca1ecd0058b50163768b2",
+    "mime": "text/html",
+    "cacheControl": "no-cache"
+  },
+  {
+    "path": "/help/copyright/",
+    "status": 200,
+    "bytes": 10299,
+    "sha256": "ce08e10a00cd2aed1181cf8b290d211b44f6ad945703879b964424c4c8c95b4e",
+    "mime": "text/html; charset=utf-8",
+    "cacheControl": "no-cache"
+  }
+]
