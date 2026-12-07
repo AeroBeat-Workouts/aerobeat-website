@@ -1,6 +1,6 @@
 # Home v2 Quest review refresh
 
-Status: APPROVED; immutable closure confirmed, checkpoint before public writes.
+Status: COMPLETE at actual public HTTP delivery boundary; early actual URLs/servedJS SHA sent18:02 ET before CF/proof paperwork. Original Home owner retains browser/native/visual acceptance.
 Owner: publisherde1688b4; parent6364 owns Bead/ledger (ID pending), read-only here.
 
 ## Approved source and delivery
@@ -10,9 +10,9 @@ Changes: Quest3reviewitems1–17, webcam copy and Derrick-supplied calibration S
 
 ## Tasks
 1. Complete: read README/status/prior archived legibility plan, inspect actual pinned gallery/runtime/SVG/fonts closure; push this source checkpoint before public writes.
-2. Pending: fresh HTTP delta; upload only missing/different approved objects under existing /review/home-v2/, index last. Preserve exact support/old unrequested files, no deletes. Early actual Home/gallery URLs and servedJS SHA to parent immediately before CF/proof paperwork.
-3. Pending: all239 objects/aliases HTTP200/exactGitSHA/bytes/MIME/no-cache, gallery124/222. ONE /review/home-v2/* invalidation on E3OZ36G08CUEF8, wait/readback Completed. Fresh current index25/sky/R7/root/legal/non-Home paths retain exact bytes/headers.
-4. Pending: safe evidence in evidence/home-v2-quest-review-refresh/, own scratch cleanup, all jobs collected, scoped commit/push/upstream check, STOP. Parent owns ledger/archive; no new browser gate.
+2. Complete: fresh HTTP delta226uploads/38,621,599bytes under existing /review/home-v2/, index last.13exact support files/638,385bytes retained; all old unrequested files preserved, no deletes. Early actual Home/gallery URLs and servedJS SHA sent18:02 ET before CF/proof paperwork. Plancheckpoint384a36a pushed/remoteverified before public writes.
+3. Complete: all239 objects and both entry aliases actualHTTP200/exactGitSHA/bytes/MIME/no-cache, gallery124/222. ONE /review/home-v2/* invalidation I6P6E0JJCEMZDXHIPUQ128CP7D on E3OZ36G08CUEF8, waiter/readback Completed.31fresh protected current index25/sky/R7/root/legal/non-Home paths retain exact status/bytes/SHA/MIME/cache/CSP. Index3815bytes/SHA8a6605910d6dc71ceab671fde3e47202aa7f5fc5dbca458db487a3fa3024c6c6 unchanged. No outside writes or header policy change.
+4. Complete: safe evidence in evidence/home-v2-quest-review-refresh/. All239 source blobs checked against immutable Git; own scratch removed; jobs bash-138/bash-139 collected exit0. Scoped final commit/push/upstream check in delivery handoff. STOP; parent owns ledger/archive; no new browser gate.
 
 ## Boundaries and documentation
 Reuse prior manifest/HTTPdelta/MIME/cache procedure. AWS aerobeat/us-east-1/bucket aerobeat-site-843645575621; writes only Home. Own ONLY this plan and evidence/home-v2-quest-review-refresh/. No index25/sky/R7/root/CSP/default/privateAPI/IAM/env/otherprefix writes, broad sync/delete, source edit, build, new framework, worker/browser/nativeQA/model/hardware. Foreign.tmp and rock11 PREPONLY plan/work remain untouched. No bundle/media commits; documentation is this plan plus safe actual HTTP evidence and unchanged frozen README. Any source mismatch stops before writes for concrete Git inspection; no guessed fallback.
