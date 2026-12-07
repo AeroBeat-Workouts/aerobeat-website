@@ -1,0 +1,197 @@
+{
+  "sourceBundleCommit": "d8e56b94ad40aaccf5bb3dd6f7e56a58f38dd851",
+  "sourceWebsiteCommit": "675bf47/pushedbeforePUT",
+  "checkpointBeforeChanges": "e8c3e0a",
+  "beforeProducer": "b3040b241e121b35318d306924c258ef33b029f2",
+  "afterProducer": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
+  "fileCount": 22,
+  "PNGCount": 17,
+  "totalBytes": 54879010,
+  "changedPUTCount": 19,
+  "wholeBundleGitByteExact": true,
+  "fiveBeforeExactPriorAfter": true,
+  "tenCurrentAfterTwoHistorical": true,
+  "CSSGlobal44pxUnchangedNoPUT": true,
+  "index25UnchangedNoPUT": true,
+  "worldMatchingEyeProjectionVPFOV70Time18vs20Disclosed": true,
+  "isolatedIndependentlyFittedNotPixelAligned": true,
+  "originalProofHistoryPreservedInGitAndPriorManifest": true,
+  "allHumanRootPhysicalQuestDefaultLimitsUnchanged": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5841,
+      "sha256": "50c8f03e7798b1942f193bbf5c27c8c90112fd066232d593c681a095683d475b",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "evidence-summary.json",
+      "bytes": 10734,
+      "sha256": "3fa32ede7dd35700fb4e5e4ba3b3eec40f62be9e4dc541a533ad7a4ce78a7b99",
+      "mime": "application/json",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-back.png",
+      "bytes": 165265,
+      "sha256": "f4693ecfbb2aafad909fddcca9a42b48c8fffbdf093d2dd14f22f614e515d7cb",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-city-train.png",
+      "bytes": 6432687,
+      "sha256": "2e9add27d28f50fcae10b0bcac13dd752a7af9d8c3f135c29563d50897fcbb66",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-endpoint.png",
+      "bytes": 5249938,
+      "sha256": "b7feb50724c88055b3a3680983f1d041b5b77fd5782acac62e566565a8025409",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-front.png",
+      "bytes": 508604,
+      "sha256": "78f22bf525a76f4b35324de464455f8b165d26d21f034c2665b959c897d9f304",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-lateral.png",
+      "bytes": 4815616,
+      "sha256": "081f0fc08e4652808dac81f522297043261cd1afcaefc1ee7deec00e561ff8c7",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-low.png",
+      "bytes": 3525193,
+      "sha256": "14a76f53fc9110f8caf295e00855bbc03c000ec8ba7fe5da2a06abe778d6ad68",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-menu.png",
+      "bytes": 7095160,
+      "sha256": "65b998f7e73df1a52871bcfba525e6c0c88abc29796a51e8912e7d0f6b28fa62",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-side.png",
+      "bytes": 368603,
+      "sha256": "21c9d749aef58b07d9175eb1acb1e5881eef2617c7e475b6ae7410cdedf80976",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-threequarter.png",
+      "bytes": 662674,
+      "sha256": "2cc69564400e9f6d796ef599d5f0c94397190f79e2e6d9cb948aaefadcac4a0f",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-top.png",
+      "bytes": 821275,
+      "sha256": "ec162e6e3d1e951b312bde5313a3a359f4aa17cf64e00316f45faf960af36da1",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-train-later.png",
+      "bytes": 6417635,
+      "sha256": "e3e12041672ba67fdc815496c189121b3aebe7310c71564848aab97104fc25b2",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/after-west.png",
+      "bytes": 5164428,
+      "sha256": "b57184b21fc5346fcb658f293739256c57d7cbb4256da16599d51fd0eb59bf7e",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/before-front.png",
+      "bytes": 638923,
+      "sha256": "7d1fe1e780f8b924a2daeff0d870d85faa40ed782fb0742b7a939c9cc79be5a2",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/before-lateral.png",
+      "bytes": 5737905,
+      "sha256": "950c0d01aa73f594372d1282c7297e3d41d567693c08bba9592999d2caf4ccad",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/before-side.png",
+      "bytes": 427076,
+      "sha256": "ce53dbf5252e3701785cd435a72f404d50c75bbb1c3dd30cd51b0582f2bd0587",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/before-top.png",
+      "bytes": 727375,
+      "sha256": "8fdede12f73664765842c5b3d1c33a7b12f309726c8252e392fb3096cc888c87",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "images/before-west.png",
+      "bytes": 6092877,
+      "sha256": "495fd382d6cfc06d60278c172f9caff6d2182af2e89b4816cad06d1c71827d58",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7256,
+      "sha256": "66ee390db711b2e5bdaf7c795aa97f8105cbe6a1de9e26a66860d392a91b6298",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "review.css",
+      "bytes": 1689,
+      "sha256": "c561aa87677644692bcb3ef30d2150aa08b2f66571784dff1d5b666434c1d6c1",
+      "mime": "text/css; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "review.js",
+      "bytes": 2256,
+      "sha256": "1fecc7f9b91b6da6a587ba257f045e4bfb516cfda58d226e6dd000a78fea705f",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "changedPUTFiles": [
+    "README.md",
+    "evidence-summary.json",
+    "images/after-back.png",
+    "images/after-endpoint.png",
+    "images/after-front.png",
+    "images/after-lateral.png",
+    "images/after-low.png",
+    "images/after-menu.png",
+    "images/after-side.png",
+    "images/after-threequarter.png",
+    "images/after-top.png",
+    "images/after-west.png",
+    "images/before-front.png",
+    "images/before-lateral.png",
+    "images/before-side.png",
+    "images/before-top.png",
+    "images/before-west.png",
+    "index.html",
+    "review.js"
+  ]
+}
