@@ -1,0 +1,17 @@
+{
+    "Id": "I75EKBOG68RCLPIBI8CTJRWYSH",
+    "Status": "Completed",
+    "CreateTime": "2026-12-07T00:44:54.372000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 4,
+            "Items": [
+                "/review/ghosts-r7-reference/index.html",
+                "/review/ghosts-r7-reference/",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796604294-23548"
+    }
+}

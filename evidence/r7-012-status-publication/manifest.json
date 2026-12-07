@@ -1,0 +1,28 @@
+{
+  "scopeCheckpoint": "966a46e",
+  "parentReconciledLiveBaselineSHA256": "fccf9b5eb2d7f893982791e8db9d060587bea5036b0537ecdd22398e40e633e7",
+  "cardsBefore": 24,
+  "cardsAfter": 24,
+  "new014FirstCardPreservedExact": true,
+  "R7FifthOnlyTextChanged": true,
+  "other23CardsAndRestBytesExact": true,
+  "no013AssetReadCopiedBoundUploaded": true,
+  "firstPrePUTFailure": "2131assertion/liveindex3699fccfnotold3396/noPUTCFoccurred; parentreconciledactual24/NOTproducttestretry",
+  "approval": "012approvedstartingpoint19:14/handsfixedinBlender3D/notfinalmodelriggeometry/noSecondGate",
+  "files": [
+    {
+      "path": "/review/ghosts-r7-reference/index.html",
+      "bytes": 9924,
+      "sha256": "f0194045238336389f6a22097c045a99d69189d05a3243d064e10b8d7ba178af",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/review/index.html",
+      "bytes": 3717,
+      "sha256": "bd51f16e4619f1eaa518b35c9221ecc0973433d81a84a4c7a6f76bab92add55f",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
