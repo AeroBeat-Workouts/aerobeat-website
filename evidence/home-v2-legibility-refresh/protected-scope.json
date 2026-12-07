@@ -1,0 +1,37 @@
+{
+  "freshReviewIndex": {
+    "path": "/review/index.html",
+    "status": 200,
+    "bytes": 3717,
+    "sha256": "bd51f16e4619f1eaa518b35c9221ecc0973433d81a84a4c7a6f76bab92add55f",
+    "mime": "text/html; charset=utf-8",
+    "cacheControl": "no-cache",
+    "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+  },
+  "indexLinks": [
+    "/review/release/0.1.4/integration.html",
+    "/review/integration/integration.html",
+    "/review/ghosts-r5/",
+    "/review/ghosts-r6/",
+    "/review/ghosts-r7-reference/",
+    "/review/boxing-comparison/",
+    "/review/theme-panels/",
+    "/review/home-round5/shots/",
+    "/review/transition-cue/",
+    "/review/transition-engine/",
+    "/review/ghosts/",
+    "/review/ghosts-concepts/",
+    "/review/ghosts-model/",
+    "/review/ghosts-ingame/",
+    "/review/webcam-gestures/",
+    "/review/webcam-capture/",
+    "/review/knee-strike-design/",
+    "/review/birthday-screens/",
+    "/review/knee-strike-models/",
+    "/review/knee-strike-play/",
+    "/review/lane-change-prototype/",
+    "/review/ghosts-fit/",
+    "/review/REVIEW.md"
+  ],
+  "source": "Fresh current index24; non-Home local review targets protected, no old baseline assumption"
+}

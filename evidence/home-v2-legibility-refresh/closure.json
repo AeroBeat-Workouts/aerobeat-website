@@ -1,0 +1,20 @@
+{
+  "sourcePin": "e3811dd14d03fb076b926f588f136e1781a640d6",
+  "all219MatchGitObjects": true,
+  "galleryStates": 114,
+  "galleryJPGs": 202,
+  "runtimeReferences": "entryJS; import.meta-relative fonts/sky/fourpreviews; same-assets BeatSaverPNG; local report/copyright HTML/CSS/JS; all219actualHTTPsource-exact",
+  "fonts": [
+    "fonts/aqua-sans-regular.otf",
+    "fonts/aqua-sans-bold.otf",
+    "fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "sourceOwnerProof": "Spark D run61 native6789/0 collector114/noerrors/cleanup, attributed only",
+  "browserAcceptance": "Not rerun; original Home owner owns actual native/visual acceptance",
+  "checkpointBeforePublicWrites": "4742d79fbebfa9ac3ad6c471607da7348ceb0143",
+  "ownScratchRemoved": true,
+  "jobsCollected": [
+    "bash-2262 exit0",
+    "bash-2263 exit0"
+  ]
+}
