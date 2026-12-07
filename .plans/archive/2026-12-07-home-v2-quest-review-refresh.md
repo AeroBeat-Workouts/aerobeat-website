@@ -1,7 +1,7 @@
 # Home v2 Quest review refresh
 
 Status: COMPLETE at actual public HTTP delivery boundary; early actual URLs/servedJS SHA sent18:02 ET before CF/proof paperwork. Original Home owner retains browser/native/visual acceptance.
-Owner: publisherde1688b4; parent6364 owns Bead/ledger (ID pending), read-only here.
+Owner: publisherde1688b4; parent6364 owns Beadyhfgd and ledger. Delivery complete; proof9941ecdaa9923ad7e87778a2f636125018d64d30 pushed. No additional QA or public action needed.
 
 ## Approved source and delivery
 Homeowner813/Derrick17:13 requested immediate same-folder publication. ONLY assembly menu-layouts Git e04e1567b0e1dea63f8293ec5b85756ac417c011/design/menu-layouts. Entry assets/index-BFeDo5z0.js SHA256 cb97d3a073d605a01248c6785df2f8eb81f672995c697d18d620e124c1afb0cd. Exact frozen gallery124states/222JPGrefs all present. Closure239files/39,259,984bytes includes README and13normal required runtime/support files (both fonts/license, sky/BeatSaverPNG, four previews, local report/copyright HTML/CSS/JS). Supplied T-pose and calibration SVG markup is embedded verbatim in the compiled JS, not missing external SVG files; docname tpose-icon.svg is SVG metadata. Compiled runtime remains import.meta-relative for normal resources. No build or source working-tree overlay.
