@@ -1,0 +1,1000 @@
+{
+  "pass": true,
+  "build": "status012-f0194045-bd51f16e",
+  "evidenceLevel": "installed",
+  "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/",
+  "errors": [],
+  "files": [
+    {
+      "path": "",
+      "status": 200,
+      "bytes": 9924,
+      "sha256": "f0194045238336389f6a22097c045a99d69189d05a3243d064e10b8d7ba178af",
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "bytes": 1692,
+      "sha256": "83e702e718a20111df9d050a2f5479e813aabc7aa8f336da04cafde0c414790c",
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "path": "references/front.png",
+      "status": 200,
+      "bytes": 692222,
+      "sha256": "47eae6ac5f35147fcd0059df0d2c9fbca03bb3d1d9f90a2043de2418034959c0",
+      "mime": "image/png"
+    },
+    {
+      "path": "references/side.png",
+      "status": 200,
+      "bytes": 662959,
+      "sha256": "e8c99e9822d9bf1e7c4f16335e26d3dbd8f03defc71bd57f0fca96f6571a758c",
+      "mime": "image/png"
+    },
+    {
+      "path": "references/back.png",
+      "status": 200,
+      "bytes": 687312,
+      "sha256": "873eb068dbb15955a199a81fd4caf20513f8fa502eb445bff34ae4d99e5170b0",
+      "mime": "image/png"
+    },
+    {
+      "path": "references/three-quarter.png",
+      "status": 200,
+      "bytes": 638001,
+      "sha256": "9b7b7d88c1aa98b1666eadcbbfba7875f8897975044b72ab269777eeb1ec317e",
+      "mime": "image/png"
+    },
+    {
+      "path": "../ghosts-r6/references/b-contour-flow.png",
+      "status": 200,
+      "bytes": 1092817,
+      "sha256": "671fb46914c25c3509be07f0470d74e6f6a4b8d001897ac971507551b3ca7d00",
+      "mime": "image/png"
+    },
+    {
+      "path": "../ghosts-r6/references/b-contour-boxing.png",
+      "status": 200,
+      "bytes": 949367,
+      "sha256": "f0433c441e1a949532ee5b02e2f1be70ed57f78566a3a4ef2ec3c5970dcf9c51",
+      "mime": "image/png"
+    },
+    {
+      "path": "references/masculine-front.png",
+      "bytes": 712083,
+      "sha256": "4557a079dd27c366b5422655e31b571e2b700772ad6ba8507ec5dfa3402f47cd",
+      "mime": "image/png",
+      "status": 200
+    },
+    {
+      "path": "references/original-b-edit-front.png",
+      "bytes": 2774573,
+      "sha256": "ab550a19a6a902665b812bbf68aae5a8aed2a1c892bf4acc75240b61b4a4a228",
+      "mime": "image/png",
+      "status": 200
+    }
+  ],
+  "contextsClosed": true,
+  "index": {
+    "cards": [
+      {
+        "href": "https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html",
+        "text": "0.1.4 Quest review — common UIInternal review candidate; public URL, not access-controlled. Guest Flow, calibration, Pause/Resume and Results. Physical Quest review pending."
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/integration/integration.html",
+        "text": "0.1.3 Quest check (build 40)Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home."
+      },
+      {
+        "href": "/review/ghosts-r5/",
+        "text": "Ghost R5 evaluationEvaluation only — new body candidate, not the playable."
+      },
+      {
+        "href": "/review/ghosts-r6/",
+        "text": "Ghost R6 evaluation (T-pose rig)Evaluation only — T-pose rig candidate, not the playable."
+      },
+      {
+        "href": "/review/ghosts-r7-reference/",
+        "text": "Ghost R7 reference (starting point approved)Edit012 approved as starting point — hands will be fixed in the 3D model."
+      },
+      {
+        "href": "/review/boxing-comparison/",
+        "text": "Boxing comparison"
+      },
+      {
+        "href": "/review/home-v2/?review=home-v2",
+        "text": "Home v2 round 3"
+      },
+      {
+        "href": "/review/home-v2/gallery.html",
+        "text": "Home v2 round 3 gallery"
+      },
+      {
+        "href": "/review/theme-panels/",
+        "text": "Theme panel styles"
+      },
+      {
+        "href": "/review/home-round5/shots/",
+        "text": "Next-release screens"
+      },
+      {
+        "href": "/review/transition-cue/",
+        "text": "Transition cue v6"
+      },
+      {
+        "href": "/review/transition-engine/",
+        "text": "Play transition signs in-gamePrivate real-engine / Quest-playable internal review; public link, not access-controlled."
+      },
+      {
+        "href": "/review/ghosts/",
+        "text": "Ghosts design"
+      },
+      {
+        "href": "/review/ghosts-concepts/",
+        "text": "Ghost athlete concepts"
+      },
+      {
+        "href": "/review/ghosts-model/",
+        "text": "Ghost style comparison (particles vs shader)"
+      },
+      {
+        "href": "/review/ghosts-ingame/",
+        "text": "Play in-game ghost review"
+      },
+      {
+        "href": "/review/webcam-gestures/",
+        "text": "Webcam gestures"
+      },
+      {
+        "href": "/review/webcam-capture/",
+        "text": "Webcam capture"
+      },
+      {
+        "href": "/review/knee-strike-design/",
+        "text": "View knee-strike design concepts"
+      },
+      {
+        "href": "/review/birthday-screens/",
+        "text": "Birthday screens"
+      },
+      {
+        "href": "/review/knee-strike-models/",
+        "text": "View knee-strike model review"
+      },
+      {
+        "href": "/review/knee-strike-play/",
+        "text": "Play knee strike (The Wall)"
+      },
+      {
+        "href": "/review/lane-change-prototype/",
+        "text": "Play lane-change prototype"
+      },
+      {
+        "href": "/review/ghosts-fit/",
+        "text": "Ghost body fit (83%)"
+      }
+    ],
+    "other23AndRestExact": true,
+    "latestBaselineSha256": "fccf9b5eb2d7f893982791e8db9d060587bea5036b0537ecdd22398e40e633e7",
+    "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/index.png",
+    "navigationAndBack": true
+  },
+  "desktop": {
+    "images": [
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 652,
+        "height": 652,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png"
+      }
+    ],
+    "actualImageBindings": 9,
+    "actualUniqueImageCount": 8,
+    "layout": {
+      "width": 1440,
+      "scroll": 1440,
+      "topPair": [
+        {
+          "reference": "original-b-flow",
+          "x": 24,
+          "y": -4874.015625,
+          "width": 686,
+          "height": 805.21875
+        },
+        {
+          "reference": "original-b-edit012",
+          "x": 730,
+          "y": -4874.015625,
+          "width": 686,
+          "height": 805.21875
+        }
+      ],
+      "links": [
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        }
+      ]
+    },
+    "screens": {
+      "full": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/desktop-full.png",
+      "top": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/desktop-top.png",
+      "notice": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/desktop-notice.png",
+      "history": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/desktop-history.png",
+      "footer": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/desktop-footer.png"
+    },
+    "actualDOMControlCount": 16,
+    "controls": [
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "",
+        "aria": "Open original Flow concept B for direct comparison"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "text": "",
+        "aria": "Open original-B T-pose edit012 approved starting point"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "text": "",
+        "aria": "Open original R7 unisex front reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "text": "",
+        "aria": "Open original corrected009 masculine front reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "text": "",
+        "aria": "Open original R7 unisex side reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "text": "",
+        "aria": "Open original R7 unisex back reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "text": "",
+        "aria": "Open original R7 unisex three-quarter reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "",
+        "aria": "Open original concept B Flow illustration"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "text": "",
+        "aria": "Open original concept B Boxing illustration"
+      }
+    ],
+    "clicked": [
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      }
+    ]
+  },
+  "mobile": {
+    "images": [
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png"
+      },
+      {
+        "src": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "natural": [
+          1024,
+          1024
+        ],
+        "width": 332,
+        "height": 332,
+        "objectFit": "fill",
+        "clipPath": "none",
+        "transform": "none",
+        "opacity": "1",
+        "hit": true,
+        "clipped": false,
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png"
+      }
+    ],
+    "actualImageBindings": 9,
+    "actualUniqueImageCount": 8,
+    "layout": {
+      "width": 390,
+      "scroll": 390,
+      "topPair": [
+        {
+          "reference": "original-b-flow",
+          "x": 16,
+          "y": -6160.703125,
+          "width": 358,
+          "height": 449.609375
+        },
+        {
+          "reference": "original-b-edit012",
+          "x": 16,
+          "y": -5695.09375,
+          "width": 358,
+          "height": 504.828125
+        }
+      ],
+      "links": [
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        },
+        {
+          "height": 44,
+          "fontSize": "16px"
+        }
+      ]
+    },
+    "screens": {
+      "full": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/mobile-full.png",
+      "top": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/mobile-top.png",
+      "notice": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/mobile-notice.png",
+      "history": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/mobile-history.png",
+      "footer": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/r7-012-status-qa/mobile-footer.png"
+    },
+    "actualDOMControlCount": 16,
+    "controls": [
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "",
+        "aria": "Open original Flow concept B for direct comparison"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "text": "",
+        "aria": "Open original-B T-pose edit012 approved starting point"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "text": "",
+        "aria": "Open original R7 unisex front reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "text": "",
+        "aria": "Open original corrected009 masculine front reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "text": "",
+        "aria": "Open original R7 unisex side reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "text": "",
+        "aria": "Open original R7 unisex back reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "text": "",
+        "aria": "Open original R7 unisex three-quarter reference"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "text": "Open original image",
+        "aria": null
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "text": "",
+        "aria": "Open original concept B Flow illustration"
+      },
+      {
+        "href": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "text": "",
+        "aria": "Open original concept B Boxing illustration"
+      }
+    ],
+    "clicked": [
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/original-b-edit-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/masculine-front.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/side.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/back.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r7-reference/references/three-quarter.png",
+        "natural": [
+          1536,
+          1536
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-flow.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "url": "https://www.aerobeat-workouts.com/review/ghosts-r6/references/b-contour-boxing.png",
+        "natural": [
+          1024,
+          1024
+        ]
+      }
+    ]
+  }
+}

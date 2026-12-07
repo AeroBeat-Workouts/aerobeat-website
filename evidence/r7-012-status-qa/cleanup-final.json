@@ -1,0 +1,37 @@
+{
+  "hostname": "dgx-spark-c",
+  "pids": [
+    3835990,
+    3836011,
+    3836013,
+    3836015,
+    3836018,
+    3836019,
+    3836039,
+    3836042,
+    3836052
+  ],
+  "allPidsAbsent": true,
+  "exactProfiles": [
+    "/home/derrick/ghosts-012-status-qa-6364/tmp/playwright_chromiumdev_profile-LH2sdh"
+  ],
+  "profilesAbsent": true,
+  "root": "/home/derrick/ghosts-012-status-qa-6364",
+  "rootAbsent": true,
+  "beforeRemovalEntries": [
+    "/home/derrick/ghosts-012-status-qa-6364/before-context.json",
+    "/home/derrick/ghosts-012-status-qa-6364/after-context.json",
+    "/home/derrick/ghosts-012-status-qa-6364/tmp",
+    "/home/derrick/ghosts-012-status-qa-6364/first-unmodified-ready.json",
+    "/home/derrick/ghosts-012-status-qa-6364/browser.cjs",
+    "/home/derrick/ghosts-012-status-qa-6364/browser-endpoint.txt",
+    "/home/derrick/ghosts-012-status-qa-6364/tmp/org.chromium.Chromium.XMgIch",
+    "/home/derrick/ghosts-012-status-qa-6364/tmp/org.chromium.Chromium.XMgIch/SingletonSocket",
+    "/home/derrick/ghosts-012-status-qa-6364/tmp/org.chromium.Chromium.XMgIch/SingletonCookie"
+  ],
+  "ownedTmpSocketsRemoved": true,
+  "remotePortEmpty": true,
+  "listeners": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n",
+  "unit": "MainPID=0\nResult=success\nLoadState=not-found\nActiveState=inactive\n",
+  "gracefulExit": "success"
+}
