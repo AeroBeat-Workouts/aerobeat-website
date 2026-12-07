@@ -1,7 +1,7 @@
 # Home v2 next-release legibility republish
 
 Status: COMPLETE at actual public HTTP delivery boundary; early actual URLs/servedJS SHA sent09:41 ET before CF/proof paperwork. Original Home owner retains browser/native/visual acceptance.
-Owner: publisherde1688b4; parent6364 owns Bead/ledger (ID pending), read-only here.
+Owner: publisherde1688b4; parent6364 owns Bead tfc39 and ledger, read-only here. Parent supplied ID after actual publication completion; no additional public action or QA is needed.
 
 ## Approved source and next check
 Homeowner813 requested standing-authorized same-folder publication09:38 Dec7. Use ONLY assembly menu-layouts Git e3811dd14d03fb076b926f588f136e1781a640d6/design/menu-layouts; no working-tree overlay, build or asset rewrite. Entry assets/index-DfEhOdWM.js SHA256 f4cc55fd2577429e130a086c2854c68093c504a1a4d7a1766c25dfd6d8d48736. Frozen gallery114states/202exact referenced JPGs all exist. Measured closure219files/40,109,818 bytes, including README and13normal required runtime/support files: both fonts/license, sky, BeatSaverPNG, four previews, local report/copyright HTML/CSS/JS. Runtime resource references and import.meta-relative base checked; no outside-prefix resource write needed.
