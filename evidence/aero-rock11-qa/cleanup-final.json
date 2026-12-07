@@ -1,0 +1,37 @@
+{
+  "hostname": "dgx-spark-c",
+  "pids": [
+    795726,
+    795748,
+    795750,
+    795752,
+    795755,
+    795756,
+    795776,
+    795779,
+    795785
+  ],
+  "allPidsAbsent": true,
+  "exactProfiles": [
+    "/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv"
+  ],
+  "profilesAbsent": true,
+  "root": "/home/derrick/aero-rock11-qa-6364",
+  "rootAbsent": true,
+  "beforeRemovalEntries": [
+    "/home/derrick/aero-rock11-qa-6364/before-context.json",
+    "/home/derrick/aero-rock11-qa-6364/after-context.json",
+    "/home/derrick/aero-rock11-qa-6364/tmp",
+    "/home/derrick/aero-rock11-qa-6364/first-unmodified-ready.json",
+    "/home/derrick/aero-rock11-qa-6364/browser.cjs",
+    "/home/derrick/aero-rock11-qa-6364/browser-endpoint.txt",
+    "/home/derrick/aero-rock11-qa-6364/tmp/org.chromium.Chromium.5qdLJD",
+    "/home/derrick/aero-rock11-qa-6364/tmp/org.chromium.Chromium.5qdLJD/SingletonSocket",
+    "/home/derrick/aero-rock11-qa-6364/tmp/org.chromium.Chromium.5qdLJD/SingletonCookie"
+  ],
+  "ownedTmpSocketsRemoved": true,
+  "remotePortEmpty": true,
+  "listeners": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n",
+  "unit": "MainPID=0\nResult=success\nLoadState=not-found\nActiveState=inactive\n",
+  "gracefulExit": "success"
+}

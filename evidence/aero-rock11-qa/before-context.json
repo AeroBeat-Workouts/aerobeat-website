@@ -1,0 +1,387 @@
+{
+  "at": "2026-12-07T23:32:32.095Z",
+  "hostname": "dgx-spark-c",
+  "unit": "aero-rock11-qa-6364.service",
+  "mine": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+  "memoryMax": "8589934592",
+  "swapMax": "0",
+  "cpusetEffective": "8-15",
+  "processes": [
+    {
+      "pid": 795726,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/node/bin/node",
+        "/home/derrick/aero-rock11-qa-6364/browser.cjs"
+      ],
+      "tasks": [
+        {
+          "tid": "795726",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795727",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795728",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795729",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795730",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795731",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795732",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795744",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795745",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795746",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795747",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795748,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --remote-debugging-pipe --no-startup-window --noerrdialogs --ozone-platform=headless --ozone-override-screen-size=800,600"
+      ],
+      "tasks": [
+        {
+          "tid": "795748",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795754",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795757",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795758",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795759",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795760",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795761",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795762",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795763",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795764",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795765",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795766",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795767",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795768",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795769",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795770",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795771",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795772",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795773",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795774",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795775",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795786",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795787",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795788",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795790",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795791",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795793",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795797",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795803",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795804",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795805",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795806",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795750,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome_crashpad_handler",
+        "--monitor-self",
+        "--monitor-self-annotation=ptype=crashpad-handler",
+        "--database=/home/derrick/.config/chromium/Crash Reports",
+        "--annotation=lsb-release=Ubuntu 24.04.5 LTS",
+        "--annotation=plat=Linux",
+        "--annotation=prod=Chrome_Linux",
+        "--annotation=ver=151.0.7922.34",
+        "--initial-client-fd=7",
+        "--shared-client-connection"
+      ],
+      "tasks": [
+        {
+          "tid": "795750",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795753",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795752,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome_crashpad_handler",
+        "--no-periodic-tasks",
+        "--monitor-self-annotation=ptype=crashpad-handler",
+        "--database=/home/derrick/.config/chromium/Crash Reports",
+        "--annotation=lsb-release=Ubuntu 24.04.5 LTS",
+        "--annotation=plat=Linux",
+        "--annotation=prod=Chrome_Linux",
+        "--annotation=ver=151.0.7922.34",
+        "--initial-client-fd=4",
+        "--shared-client-connection"
+      ],
+      "tasks": [
+        {
+          "tid": "795752",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795755,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=zygote --no-zygote-sandbox --no-sandbox --headless --crashpad-handler-pid=795750 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --change-stack-guard-on-fork=enable --no-first-run --ozone-platform=headless --ozone-override-screen-size=800,600 --use-angle=swiftshader-webgl"
+      ],
+      "tasks": [
+        {
+          "tid": "795755",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795756,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=zygote --no-sandbox --headless --crashpad-handler-pid=795750 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --change-stack-guard-on-fork=enable --no-first-run --ozone-platform=headless --ozone-override-screen-size=800,600 --use-angle=swiftshader-webgl"
+      ],
+      "tasks": [
+        {
+          "tid": "795756",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795776,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=gpu-process --no-sandbox --disable-dev-shm-usage --disable-breakpad --headless --ozone-platform=headless --use-angle=swiftshader --enable-unsafe-swiftshader --crashpad-handler-pid=795750 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --change-stack-guard-on-fork=enable --gpu-preferences=YAAAAAAAAAAgAAAEAAAAAAAAAAAAAGAASAAAAAAAAAABAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAQAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=3,i,8286551449107145502,8315031348988014363,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrow"
+      ],
+      "tasks": [
+        {
+          "tid": "795776",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795777",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795778",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795779,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-sandbox --disable-dev-shm-usage --use-angle=swiftshader --mute-audio --crashpad-handler-pid=795750 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,8286551449107145502,8315031348988014363,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrowserSignIn --variations-seed-version --pseudonymization-salt-handle=7,i,2731254511796087052,10091586753480389200,4 --trace-process-track-uuid=3190708989122997041"
+      ],
+      "tasks": [
+        {
+          "tid": "795779",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795780",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795781",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795782",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795783",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795784",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795789",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795792",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795795",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795796",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795807",
+          "mask": "8-15"
+        }
+      ]
+    },
+    {
+      "pid": 795785,
+      "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/aero-rock11-qa-6364.service\n",
+      "argv": [
+        "/home/derrick/aerobeat-menu-int/.cache/ms-playwright/chromium-1234/chrome-linux/chrome --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --no-sandbox --disable-dev-shm-usage --use-angle=swiftshader --mute-audio --crashpad-handler-pid=795750 --enable-crash-reporter=, --noerrdialogs --user-data-dir=/home/derrick/aero-rock11-qa-6364/tmp/playwright_chromiumdev_profile-KmXIpv --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,8286551449107145502,8315031348988014363,262144 --enable-features=CDPScreenshotNewSurface --disable-features=AutoDeElevate,AvoidUnnecessaryBeforeUnloadCheckSync,BlockOriginHeaderModificationOnRedirect,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,OptimizationHints,PaintHolding,ThirdPartyStoragePartitioning,Translate,msEdgeUpdateLaunchServicesPreferredVersion,msForceBrowserSignIn --variations-seed-version --pseudonymization-salt-handle=7,i,2731254511796087052,10091586753480389200,4 --trace-process-track-u"
+      ],
+      "tasks": [
+        {
+          "tid": "795785",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795794",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795798",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795799",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795800",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795801",
+          "mask": "8-15"
+        },
+        {
+          "tid": "795802",
+          "mask": "8-15"
+        }
+      ]
+    }
+  ]
+}
