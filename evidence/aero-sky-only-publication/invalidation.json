@@ -1,0 +1,16 @@
+{
+    "Id": "I2X3IGHJ4TA1IJ1Z7QQ1W6GQR6",
+    "Status": "Completed",
+    "CreateTime": "2026-12-07T19:13:50.957000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/index.html",
+                "/review/aero-sky-only/*",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796670828-912458"
+    }
+}
