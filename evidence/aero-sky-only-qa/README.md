@@ -1,0 +1,3 @@
+# Aero sky-only hosted review QA evidence
+
+Prepared once pending qualified actual-public manifest/GO and fresh Coordinator-assigned hardware confirmation. Existing successful CDP launcher/driver/image-layout/control/screens/gracefulcleanup patterns reused; unique aero-sky-qa-6364 root/unit/37570. Source README/JS/JSON/HTML/CSS/plan read; actual5view×3mode expectations derived from source. No browser/unit/tunnel/new acceptance yet. New native sky-index/desktop/mobile exactly3required installed functional rows/currentactualbuild/reference069b72a, not historical R7 acceptance. Website delivery/controls only: source residuals/train18unproven/city3qblank/scenerygoldenpending remain honest; not themeart/performance/Root/physicalQuest approval or newcaptureloop.
