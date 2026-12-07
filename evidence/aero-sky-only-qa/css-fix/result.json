@@ -1,0 +1,1619 @@
+{
+  "pass": true,
+  "build": "aero-sky-87224206-8a660591-cssc561aa87",
+  "sourceCSS": "215e3a87bf8c102e610223e194b70a276cf62bd0",
+  "errors": [],
+  "contextsClosed": true,
+  "desktop": {
+    "cssSHA256": "c561aa87677644692bcb3ef30d2150aa08b2f66571784dff1d5b666434c1d6c1",
+    "cacheDisabled": true,
+    "rows": [
+      {
+        "key": "west",
+        "mode": "before",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 486.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/desktop-west-before.png"
+      },
+      {
+        "key": "west",
+        "mode": "after",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/desktop-west-after.png"
+      },
+      {
+        "key": "west",
+        "mode": "both",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            },
+            {
+              "x": 727,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/desktop-west-both.png"
+      },
+      {
+        "key": "lateral",
+        "mode": "before",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "lateral",
+        "mode": "after",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "lateral",
+        "mode": "both",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            },
+            {
+              "x": 727,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "before",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "after",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "both",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            },
+            {
+              "x": 727,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "before",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "after",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "both",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            },
+            {
+              "x": 727,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "before",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "after",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 1392,
+              "height": 769.40625,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "both",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 24,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            },
+            {
+              "x": 727,
+              "y": 270.53125,
+              "width": 689,
+              "height": 401.03125,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/desktop-top-both.png"
+      }
+    ]
+  },
+  "mobile": {
+    "cssSHA256": "c561aa87677644692bcb3ef30d2150aa08b2f66571784dff1d5b666434c1d6c1",
+    "cacheDisabled": true,
+    "rows": [
+      {
+        "key": "west",
+        "mode": "before",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 627.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/mobile-west-before.png"
+      },
+      {
+        "key": "west",
+        "mode": "after",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 16,
+              "y": 486.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/mobile-west-after.png"
+      },
+      {
+        "key": "west",
+        "mode": "both",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 486.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 16,
+              "y": 728.453125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/mobile-west-both.png"
+      },
+      {
+        "key": "lateral",
+        "mode": "before",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 223.828125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "lateral",
+        "mode": "after",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 16,
+              "y": 223.828125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "lateral",
+        "mode": "both",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 223.828125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 16,
+              "y": 465.40625,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "before",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 269.921875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "after",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 16,
+              "y": 269.921875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "front",
+        "mode": "both",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 269.921875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 16,
+              "y": 511.5,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "before",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "after",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "side",
+        "mode": "both",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 16,
+              "y": 488.453125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "before",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "after",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": false
+            },
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "key": "top",
+        "mode": "both",
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "controls": [
+            {
+              "tag": "SELECT",
+              "width": 255,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "before",
+              "width": 80.3125,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "after",
+              "width": 66.421875,
+              "height": 44,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "mode": "both",
+              "width": 125.1875,
+              "height": 44,
+              "minHeight": "44px"
+            }
+          ],
+          "pair": [
+            {
+              "x": 16,
+              "y": 246.875,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            },
+            {
+              "x": 16,
+              "y": 488.453125,
+              "width": 358,
+              "height": 227.578125,
+              "visible": true
+            }
+          ]
+        },
+        "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-sky-only-qa/css-fix/mobile-top-both.png"
+      }
+    ]
+  },
+  "unchangedIndexHTMLPins": true,
+  "carriedPriorEvidence": "../result.json unchanged22file/source/image/link/indexjourney results except CSS replaced by actual cachefresh c561aa87"
+}
