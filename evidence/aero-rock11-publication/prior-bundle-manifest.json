@@ -1,0 +1,120 @@
+{
+  "priorWebsiteCheckpoint": "e8c3e0a",
+  "priorBundlePin": "215e3a87bf8c102e610223e194b70a276cf62bd0",
+  "originalHistoryArtifact": "2b1ff688bb59e86b314b9e769131590f14daf954",
+  "historyPreservedInGit": true,
+  "precopyGuardCorrection": "UnrequestedJS-unchanged assumption removed; exact owning-sourceJS updates camera labels as authorized. No sourcepatch/publicwritesfromfailedguard.",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 6380,
+      "sha256": "8722420690b6b183966c7508f11d164c55b0699ae95b66f2203b838fed65021b"
+    },
+    {
+      "path": "review.js",
+      "bytes": 1742,
+      "sha256": "6755fb4cfcb8f257dcbcb1e7f3e2a5c9a1a36a3884feeb2dc25330d9e2fae374"
+    },
+    {
+      "path": "review.css",
+      "bytes": 1689,
+      "sha256": "c561aa87677644692bcb3ef30d2150aa08b2f66571784dff1d5b666434c1d6c1"
+    },
+    {
+      "path": "evidence-summary.json",
+      "bytes": 4460,
+      "sha256": "aaa7e04fd90442f56c8e2104cd8b1c0df779a63b02889a7e3ae6dc6f24a1f2bf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2688,
+      "sha256": "8f7cb94dad9de971dae7b2f18d475a54e9721a7eb15ea3521b4859464cbaea3f"
+    },
+    {
+      "path": "images/after-threequarter.png",
+      "bytes": 695710,
+      "sha256": "53e83b61ca5e658916e99468de792e4291d33563eb75392b671dd8b02fa74e3c"
+    },
+    {
+      "path": "images/before-top.png",
+      "bytes": 950801,
+      "sha256": "19d4f6d020af3822a37610db0191415a6038cfec3fbe9d3ded85d9e896ced75d"
+    },
+    {
+      "path": "images/before-side.png",
+      "bytes": 479017,
+      "sha256": "4a70c2908842543f564dbac3ab4c38f2e00c27fad9cb8f827340d15f8c0c5f75"
+    },
+    {
+      "path": "images/after-back.png",
+      "bytes": 174067,
+      "sha256": "fae2a9d6c38f76b8256123efc3a04c4b935d946d7a50c0b4bb2464df6595ba17"
+    },
+    {
+      "path": "images/before-front.png",
+      "bytes": 1593993,
+      "sha256": "996b8f54aecd8f06d6df977b9779b44c3d07359682b8df5a0d2d021759b1dedf"
+    },
+    {
+      "path": "images/after-train-later.png",
+      "bytes": 6417635,
+      "sha256": "e3e12041672ba67fdc815496c189121b3aebe7310c71564848aab97104fc25b2"
+    },
+    {
+      "path": "images/after-endpoint.png",
+      "bytes": 2829484,
+      "sha256": "e346afbdb0e79fa51862e953954a31a784ae0ad13839e7597479e5bd65417e1a"
+    },
+    {
+      "path": "images/after-menu.png",
+      "bytes": 7095948,
+      "sha256": "d102dc30fbd74903fbdebfc2dcfe2a8db1e42e3b2fe2ca8a47f0c542a5d9e38b"
+    },
+    {
+      "path": "images/after-front.png",
+      "bytes": 638923,
+      "sha256": "7d1fe1e780f8b924a2daeff0d870d85faa40ed782fb0742b7a939c9cc79be5a2"
+    },
+    {
+      "path": "images/after-lateral.png",
+      "bytes": 5737905,
+      "sha256": "950c0d01aa73f594372d1282c7297e3d41d567693c08bba9592999d2caf4ccad"
+    },
+    {
+      "path": "images/before-lateral.png",
+      "bytes": 6441712,
+      "sha256": "ed1ba44cc2f04ac4b9a86769f4d5a3d0a588716880ccb1bb69484baa3e9915c2"
+    },
+    {
+      "path": "images/before-west.png",
+      "bytes": 6885662,
+      "sha256": "a8c4ac2b38bc3edf65f0051c3a084db1bea28c894d7eb68fba4d31c1c5254fdb"
+    },
+    {
+      "path": "images/after-city-train.png",
+      "bytes": 6432687,
+      "sha256": "2e9add27d28f50fcae10b0bcac13dd752a7af9d8c3f135c29563d50897fcbb66"
+    },
+    {
+      "path": "images/after-low.png",
+      "bytes": 4000179,
+      "sha256": "1b9400c202b4c9e69643f317dcb8096f374b36a9667a45f4dba322cb1317c23e"
+    },
+    {
+      "path": "images/after-top.png",
+      "bytes": 727375,
+      "sha256": "8fdede12f73664765842c5b3d1c33a7b12f309726c8252e392fb3096cc888c87"
+    },
+    {
+      "path": "images/after-side.png",
+      "bytes": 427076,
+      "sha256": "ce53dbf5252e3701785cd435a72f404d50c75bbb1c3dd30cd51b0582f2bd0587"
+    },
+    {
+      "path": "images/after-west.png",
+      "bytes": 6092877,
+      "sha256": "495fd382d6cfc06d60278c172f9caff6d2182af2e89b4816cad06d1c71827d58"
+    }
+  ],
+  "index25SHA256": "8a6605910d6dc71ceab671fde3e47202aa7f5fc5dbca458db487a3fa3024c6c6"
+}
