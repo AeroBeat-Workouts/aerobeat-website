@@ -1,6 +1,14 @@
 # Refresh both Aero iteration2 review pages
 
-## Decoder P published07:27; affected installed startup retry pending
+## Complete: decoder fixed and all five installed checks pass
+
+QA6ed native135146 records5/5 required installed checks on aero-iter2-P6a2d379-C36cb281d. Both viewer states freshly passed under the unchanged public security policy: both texture bodies completed, the real scene rendered with GL0, desktop drag/mobile touch changed the camera, resize worked, unsupported VR was honestly disabled and no errors, warnings or pending/failed requests remained. The three earlier comparison/index passes were carried forward only after actual unchanged-component and updated-metadata readback; they were not rerun. Parent opened the real desktop/mobile scene screenshots and read the final cleanup record.
+
+The observed decoder bug is resolved without changing the visual world, maps, WASM or security policy. Preserve the original failed loading run and diagnosis as historical evidence. Final QA b8068ef and publication proof84f1bd6 are pushed/upstream aligned. All nine PIDs, profilePxe5oN, temporary sockets, port37578 and tunnel are gone; unit success/inactive-notfound/MainPID0, all jobs collected, C4 claim unchanged and workers stopped. Parent closes kanb3 and QA zilb5 before publicationxtjm3 and archives both completed plans.
+
+The new photo-versus-render page is separate approved work under4sjdm and its own active plan. It is not included in payloadP, was not copied from the partial source working tree and does not block this completed fix. No physical Quest, game-flow, performance, art or final human approval is inferred from these website checks.
+
+## Decoder P public delivery07:27
 
 - Exact payload P6a2d379a290e871e8c93104d0083428025eebe58 is live. Full81files/71,822,734bytes and both directory aliases return200 with P-exact SHA/bytes/MIME/no-cache. Frozen visual world S3e739dfe and decoder fix F2fc44588 are distinct identities. VR remains59files/13,573,646total bytes; core8,110,792bytes remains a source-qualified metric.
 - Only the five approved Git delta files were copied and PUT. Decoder asset preceded metadata and comparison index last. Glue:58,657bytes/SHA c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422. Comparison HTML:8810bytes/SHA36cb281dc1f589563d664c71e12d364aaee3f8569ddacb402e7dc9e9e1b00e60. Other76files—including all images, CSS, review.js, engine, WASM, maps and world modules—remain exact.
