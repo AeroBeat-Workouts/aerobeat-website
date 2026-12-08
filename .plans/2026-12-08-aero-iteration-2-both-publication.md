@@ -1,5 +1,13 @@
 # Refresh both Aero iteration2 review pages
 
+## Qualified decoder correction GO07:23 — checkpoint before intake
+
+Sourcef68/C4 authorize exact payload P6a2d379a290e871e8c93104d0083428025eebe58, not untracked partial references. Frozen visual world S3e739dfe remains unchanged; decoder fix F2fc44588c4255dcc4e510abc554fc176ee2585c3 is distinct. Git delta versus B71feb9a is exactly five files: index.html, README.md, evidence-summary.json, vr/theme/assets/rock/README.md and vr/theme/assets/rock/basis/basis.wasm.js. Copy/publish only these exact Git files; asset first, comparison index last. No images/CSS/review.js/engine/WASM/maps/world-module changes, new references/card, delete or CSP-policy relaxation.
+
+Source reports three safe generator closures with no eval fallback; native60mip old/new byte equality and strict JS-codegen-disabled initialization pass. These are source qualifications only, not installed viewer PASS. Final viewer remains59files, source-qualified core8,110,792B/total13,573,646B. Read source README/JSON, check syntax/full81-file P correspondence, commit/push before public writes, then send early glue/HTML SHA and exact P manifest to existing QA/C4/source immediately. Preserve initial viewer failure and the three passing comparison/index functional components; metadata readback only, no unchanged30-state rerun. QA owns two affected viewer rows.
+
+Fresh outside protection uses current completed Home c514 baseline (Home ayws6 closed/archive3c83afc), index27, board and R7. Scope remains aero sky subtree only; no index/Home/private/API/root/default/maintenance changes. Parentkanb3/xtjm3/QAchildzilb5 ledger read-only here. Only own mainplan/publication evidence changes; foreign QA and source WIP stay untouched.
+
 ## Current delivery: published, installed3/5; viewer load defect open
 
 Parent publicationxtjm3, QA childzilb5 and observed viewer bugkanb3 remain in progress. QA6ed native124146 records EXACT5 required installed rows: index-nav and comparison-desktop/mobile PASS; viewer-desktop FAIL after120s “Loading world…” and viewer-mobile PENDING (not blindly retried). Actual comparison30states, all17full-original popups per viewport, JSON link, labels/camera/pruned/history qualifications,44px controls/no overflow/errors pass. Parent opened desktop/mobile west-both captures. Source/HTTP correspondence remains true but is not a working-viewer claim.
