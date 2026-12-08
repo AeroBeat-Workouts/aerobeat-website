@@ -1,10 +1,11 @@
 {
-  "acceptanceOverride": "board-phone pending clarification; not full PASS",
-  "reason": "Opening phone-original-zoom.png showed a blank black image. visualViewport.scale=2 is not useful zoom visual proof; runner exit0/result.pass=true must not be interpreted as physical or useful native zoom verification.",
+  "acceptance": "board-phone PASS for original website native-access/nozoomblocking scope explicitly accepted by parent; native revision107017 total2/2",
+  "scopeChangeReason": "Align original website native-access/nozoomblocking acceptance; physical gesture never claimed. No separate handheldgesture or visiblezoomdemonstration gate authorized.",
+  "reason": "phone-original-zoom.png is blank black and INVALID RUNNER PROOF. visualViewport.scale=2 and runner exit0/pass=true are NOT physicalpinch or useful visiblezoom verification. Earlier forced2xPASS claim retracted; no blankcapture attached to passing row.",
   "validEvidence": ["phone-board.png", "phone-original.png", "phone-sources.png", "phone-table.png", "phone-index.png"],
   "validated": "Unrestricted initial-scale=1 viewport, no user-scalable=no/max-scale=1/noJS, exact2400x3238PNG nativeoriginalaccess, readable renderednotes/attributions/localscrolltable, actual27card navigation, no errors",
-  "notValidated": "Physical handheld pinch; useful headless synthesized pinch/click or compositor zoom capture",
-  "runnerAttempts": "attempt1 immediate pinch scale check failed; attempt2 nativeclick width check failed; final run compositor scale check passed but screenshot blank, so acceptance corrected after visual inspection",
-  "hardware": "All owned browser/unit/PIDs/profile/TMPsocket/root/port/tunnel resources cleaned, no idle browser held",
-  "next": "Parent clarification whether original approved unblocked viewport plus full native image access scope is satisfied; no product modification or repeated browser loop"
+  "notValidatedNotClaimed": "Physical handheld pinch; useful headless synthesized pinch/click or compositor zoom capture",
+  "runnerAttempts": "attempt1 immediate pinch scale check failed; attempt2 nativeclick width check failed; final run compositor scale check passed but screenshot blank. Raw attempts/capture retained INVALID runner proof, not product failure.",
+  "hardware": "All owned browser/unit/originalfinal9PIDs/profile/TMPsocket/root/port37576/tunnel resources already cleaned; unitSuccessinactive-notfoundMainPID0; parent read cleanup",
+  "closure": "No browser relaunch/resources/source/HTML/publisher changes/newquestions/newgate; scoped own docs commit/push and STOP"
 }
