@@ -1,6 +1,8 @@
 # Aero VR viewer publication
 
-## Current delivery: live at19:32; installed-page QA pending
+## Complete: live at19:32; installed-page QA passed3/3
+
+QA6ed native90443 has exactly3 required installed functional rows vr-index/vr-desktop/vr-mobile, allPASS on buildaero-vr-5828d852-d25e3599. Actual desktop/mobile WebGL scene, real drag camera motion, honest unsupportedVR status,44pxbutton/nooverflow/noerrors and all51Git-exact dependencies passed first actual run. Parent opened actual desktop/mobile scene screenshots and cleanup-final.json. Nine PIDs/profile/rootTMPsockets/tunnel37574 gone, unit success/inactive-notfound/MainPID0; claim unchanged. QAprep080dddf/final4efd09e pushed; sourcea330de7/proof850596b pushed. C4/source received early URL19:33/screens19:43. No physicalQuest enter/exit, human art, Root or default promotion claim. Parent closesx1reb+kdd21 and archives both completed plans; all resources cleaned and workers stopped.
 
 - Published the exact51-file,7,312,824-byte Git subtree from source `d25e359956fbb61296b0cc8ddfae183235a7d40e`. Both the directory and direct index return200. All51files match source SHA/bytes/MIME and use no-cache. Entry HTML:1215bytes, SHA5828d8528497e1e69f57f3a39983b0e9d7181e7ecb68b81be95c7ee073bb7f30.
 - Added only the requested last card, “Aero sky-only — VR viewer”. Fresh live25-card bytes matched before preparation and immediately before index PUT. Removing the new card restores every prior card/order/style/rest byte. Current index:26cards,3909bytes, SHAe553d06a1d9130851c00b264ce2d85759e31fc4860c14fae8c69758f4a5cb753.
