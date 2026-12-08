@@ -1,0 +1,957 @@
+{
+  "panels": [
+    {
+      "id": "CL-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/CL-01.png",
+        "pairs/CL-01.png",
+        "photos/N4.jpg",
+        "renders/CL-01.png",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://commons.wikimedia.org/wiki/File:Cliffs_of_Malham_-_geograph.org.uk_-_4525709.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "CL-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/CL-02.png",
+        "pairs/CL-02.png",
+        "photos/R1.jpg",
+        "renders/CL-02.png",
+        "https://polyhaven.com/license",
+        "https://polyhaven.com/a/rock_face_03"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "WF-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/WF-01.png",
+        "pairs/WF-01.png",
+        "photos/N5.jpg",
+        "renders/WF-01.png",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "WF-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/WF-02.png",
+        "pairs/WF-02.png",
+        "photos/N5.jpg",
+        "renders/WF-02.png",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "WF-03",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/WF-03.png",
+        "pairs/WF-03.png",
+        "photos/N5.jpg",
+        "renders/WF-03.png",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TW-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TW-01.png",
+        "pairs/TW-01.png",
+        "photos/A01.jpg",
+        "renders/TW-01.png",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_Westhafen_Tower_2011a.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TW-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TW-02.png",
+        "pairs/TW-02.png",
+        "photos/A02.jpg",
+        "renders/TW-02.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TW-03",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TW-03.png",
+        "pairs/TW-03.png",
+        "photos/A02.jpg",
+        "renders/TW-03.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TW-04",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TW-04.png",
+        "pairs/TW-04.png",
+        "photos/A03.jpg",
+        "renders/TW-04.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TW-05",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TW-05.png",
+        "pairs/TW-05.png",
+        "photos/A03.jpg",
+        "renders/TW-05.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "EN-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/EN-01.png",
+        "pairs/EN-01.png",
+        "photos/A05.jpg",
+        "renders/EN-01.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "EN-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/EN-02.png",
+        "pairs/EN-02.png",
+        "photos/A05.jpg",
+        "renders/EN-02.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "EN-03",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/EN-03.png",
+        "pairs/EN-03.png",
+        "photos/A05.jpg",
+        "renders/EN-03.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "EN-04",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/EN-04.png",
+        "pairs/EN-04.png",
+        "photos/A04.jpg",
+        "renders/EN-04.png",
+        "https://creativecommons.org/licenses/by/3.0",
+        "https://commons.wikimedia.org/wiki/File:Eden_Project_Temperate_Biome,_Cornwall.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "EN-05",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/EN-05.png",
+        "pairs/EN-05.png",
+        "photos/A05.jpg",
+        "renders/EN-05.png",
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "RL-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/RL-01.png",
+        "pairs/RL-01.png",
+        "photos/T02.jpg",
+        "renders/RL-01.png",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://commons.wikimedia.org/wiki/File:Tama_Monorail_tracks.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "RL-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/RL-02.png",
+        "pairs/RL-02.png",
+        "photos/T03.jpg",
+        "renders/RL-02.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Tama_Toshi_Monorail_near_Tachikawa_station_-_march7-2016.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TR-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TR-01.png",
+        "pairs/TR-01.png",
+        "photos/T01.jpg",
+        "renders/TR-01.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TR-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TR-02.png",
+        "pairs/TR-02.png",
+        "photos/T01.jpg",
+        "renders/TR-02.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TR-03",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TR-03.png",
+        "pairs/TR-03.png",
+        "photos/CAB.jpg",
+        "renders/TR-03.png",
+        "http://creativecommons.org/licenses/by-sa/3.0/",
+        "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "TR-04",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/TR-04.png",
+        "pairs/TR-04.png",
+        "photos/CAB.jpg",
+        "renders/TR-04.png",
+        "http://creativecommons.org/licenses/by-sa/3.0/",
+        "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "WI-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/WI-01.png",
+        "pairs/WI-01.png",
+        "photos/N2.jpg",
+        "renders/WI-01.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Enercon_E-53_Ebersheim.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "WI-02",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/WI-02.png",
+        "pairs/WI-02.png",
+        "photos/N1.jpg",
+        "renders/WI-02.png",
+        "https://commons.wikimedia.org/wiki/Template:PD-self",
+        "https://commons.wikimedia.org/wiki/File:Te_Apiti_wind_farm_in_early_evening_sunlight.jpg"
+      ],
+      "creditFont": 16
+    },
+    {
+      "id": "HI-01",
+      "dimensions": {
+        "width": 336.59375,
+        "height": 239.25,
+        "borderX": 2,
+        "borderY": 2,
+        "contentWidth": 334.59375,
+        "contentHeight": 237.25,
+        "page": 390,
+        "viewport": 390
+      },
+      "native": [
+        2200,
+        1560
+      ],
+      "hrefs": [
+        "pairs/HI-01.png",
+        "pairs/HI-01.png",
+        "photos/N3.jpg",
+        "renders/HI-01.png",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://commons.wikimedia.org/wiki/File:Te_Apiti_Wind_Farm,_New_Zealand_02.JPG"
+      ],
+      "creditFont": 16
+    }
+  ],
+  "representativeOpened": [
+    {
+      "name": "pair",
+      "href": "pairs/WF-01.png",
+      "dimensions": [
+        2200,
+        1560
+      ]
+    },
+    {
+      "name": "photo",
+      "href": "photos/N5.jpg",
+      "dimensions": [
+        1080,
+        720
+      ]
+    },
+    {
+      "name": "crop",
+      "href": "renders/WF-01.png",
+      "dimensions": [
+        950,
+        1010
+      ]
+    }
+  ],
+  "screens": {
+    "header": "evidence/aero-photo-render-reference-qa/reference-mobile-header.png",
+    "waterfall": "evidence/aero-photo-render-reference-qa/reference-mobile-WF01.png",
+    "geology": "evidence/aero-photo-render-reference-qa/reference-mobile-CL01.png",
+    "limits": "evidence/aero-photo-render-reference-qa/reference-mobile-limits.png"
+  },
+  "localHrefs": [
+    "../",
+    "../vr/",
+    "/review/",
+    "pairs/CL-01.png",
+    "pairs/CL-01.png",
+    "photos/N4.jpg",
+    "renders/CL-01.png",
+    "pairs/CL-02.png",
+    "pairs/CL-02.png",
+    "photos/R1.jpg",
+    "renders/CL-02.png",
+    "pairs/WF-01.png",
+    "pairs/WF-01.png",
+    "photos/N5.jpg",
+    "renders/WF-01.png",
+    "pairs/WF-02.png",
+    "pairs/WF-02.png",
+    "photos/N5.jpg",
+    "renders/WF-02.png",
+    "pairs/WF-03.png",
+    "pairs/WF-03.png",
+    "photos/N5.jpg",
+    "renders/WF-03.png",
+    "pairs/TW-01.png",
+    "pairs/TW-01.png",
+    "photos/A01.jpg",
+    "renders/TW-01.png",
+    "pairs/TW-02.png",
+    "pairs/TW-02.png",
+    "photos/A02.jpg",
+    "renders/TW-02.png",
+    "pairs/TW-03.png",
+    "pairs/TW-03.png",
+    "photos/A02.jpg",
+    "renders/TW-03.png",
+    "pairs/TW-04.png",
+    "pairs/TW-04.png",
+    "photos/A03.jpg",
+    "renders/TW-04.png",
+    "pairs/TW-05.png",
+    "pairs/TW-05.png",
+    "photos/A03.jpg",
+    "renders/TW-05.png",
+    "pairs/EN-01.png",
+    "pairs/EN-01.png",
+    "photos/A05.jpg",
+    "renders/EN-01.png",
+    "pairs/EN-02.png",
+    "pairs/EN-02.png",
+    "photos/A05.jpg",
+    "renders/EN-02.png",
+    "pairs/EN-03.png",
+    "pairs/EN-03.png",
+    "photos/A05.jpg",
+    "renders/EN-03.png",
+    "pairs/EN-04.png",
+    "pairs/EN-04.png",
+    "photos/A04.jpg",
+    "renders/EN-04.png",
+    "pairs/EN-05.png",
+    "pairs/EN-05.png",
+    "photos/A05.jpg",
+    "renders/EN-05.png",
+    "pairs/RL-01.png",
+    "pairs/RL-01.png",
+    "photos/T02.jpg",
+    "renders/RL-01.png",
+    "pairs/RL-02.png",
+    "pairs/RL-02.png",
+    "photos/T03.jpg",
+    "renders/RL-02.png",
+    "pairs/TR-01.png",
+    "pairs/TR-01.png",
+    "photos/T01.jpg",
+    "renders/TR-01.png",
+    "pairs/TR-02.png",
+    "pairs/TR-02.png",
+    "photos/T01.jpg",
+    "renders/TR-02.png",
+    "pairs/TR-03.png",
+    "pairs/TR-03.png",
+    "photos/CAB.jpg",
+    "renders/TR-03.png",
+    "pairs/TR-04.png",
+    "pairs/TR-04.png",
+    "photos/CAB.jpg",
+    "renders/TR-04.png",
+    "pairs/WI-01.png",
+    "pairs/WI-01.png",
+    "photos/N2.jpg",
+    "renders/WI-01.png",
+    "pairs/WI-02.png",
+    "pairs/WI-02.png",
+    "photos/N1.jpg",
+    "renders/WI-02.png",
+    "pairs/HI-01.png",
+    "pairs/HI-01.png",
+    "photos/N3.jpg",
+    "renders/HI-01.png",
+    "README.md"
+  ],
+  "externalAnchors": [
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/2.0",
+      "text": "CC BY-SA 2.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Malham_-_geograph.org.uk_-_4525709.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://polyhaven.com/license",
+      "text": "CC0"
+    },
+    {
+      "href": "https://polyhaven.com/a/rock_face_03",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/2.0",
+      "text": "CC BY 2.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/2.0",
+      "text": "CC BY 2.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/2.0",
+      "text": "CC BY 2.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/3.0",
+      "text": "CC BY 3.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Frankfurt_Westhafen_Tower_2011a.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/3.0",
+      "text": "CC BY 3.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Eden_Project_Temperate_Biome,_Cornwall.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "text": "CC0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/2.0",
+      "text": "CC BY 2.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama_Monorail_tracks.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama_Toshi_Monorail_near_Tachikawa_station_-_march7-2016.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "text": "CC BY-SA 3.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG",
+      "text": "Original source"
+    },
+    {
+      "href": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "text": "CC BY-SA 3.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Enercon_E-53_Ebersheim.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "text": "Public domain (author dedication, PD-self; not CC0)"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Te_Apiti_wind_farm_in_early_evening_sunlight.jpg",
+      "text": "Original source"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0",
+      "text": "CC BY-SA 4.0"
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Te_Apiti_Wind_Farm,_New_Zealand_02.JPG",
+      "text": "Original source"
+    }
+  ],
+  "pass": true
+}

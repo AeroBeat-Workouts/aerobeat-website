@@ -1,0 +1,38 @@
+{
+  "hostname": "dgx-spark-c",
+  "pids": [
+    1487411,
+    1487433,
+    1487435,
+    1487437,
+    1487440,
+    1487441,
+    1487461,
+    1487464,
+    1487474
+  ],
+  "allPidsAbsent": true,
+  "exactProfiles": [
+    "/home/derrick/aero-reference-qa-6364/tmp/playwright_chromiumdev_profile-Zn35Zi"
+  ],
+  "profilesAbsent": true,
+  "root": "/home/derrick/aero-reference-qa-6364",
+  "rootAbsent": true,
+  "beforeRemovalEntries": [
+    "/home/derrick/aero-reference-qa-6364/before-context.json",
+    "/home/derrick/aero-reference-qa-6364/after-context.json",
+    "/home/derrick/aero-reference-qa-6364/tmp",
+    "/home/derrick/aero-reference-qa-6364/first-unmodified-ready.json",
+    "/home/derrick/aero-reference-qa-6364/browser.cjs",
+    "/home/derrick/aero-reference-qa-6364/browser-endpoint.txt",
+    "/home/derrick/aero-reference-qa-6364/tmp/org.chromium.Chromium.kLaP2j",
+    "/home/derrick/aero-reference-qa-6364/tmp/org.chromium.Chromium.kLaP2j/SingletonSocket",
+    "/home/derrick/aero-reference-qa-6364/tmp/org.chromium.Chromium.kLaP2j/SingletonCookie"
+  ],
+  "ownedTmpSocketsRemoved": true,
+  "remotePortEmpty": true,
+  "listeners": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess\n",
+  "unit": "MainPID=0\nResult=success\nLoadState=not-found\nActiveState=inactive\n",
+  "gracefulExit": "success",
+  "freeze": "All historical/current evidence retained; only owned ephemeral root removed after proof copy"
+}
