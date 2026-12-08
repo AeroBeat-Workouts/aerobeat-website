@@ -1,6 +1,8 @@
 // Separate, complementary ground surfaces. North is -Z, floor is y=0, eye stays at 1.6m.
 // No panorama colour classification participates in the near shoreline topology.
-export const SHORELINE = Object.freeze({ radius: 600, segments: 4096 });
+// The approved city footprint reaches765.858m; retain real floor below its bases.
+// Scale the former4096-at600m sampling density to preserve the1.5cm bank error.
+export const SHORELINE = Object.freeze({ radius: 800, segments: 5462 });
 
 /** Smooth authored north bank, with a west inlet enclosing POOL [-29,8,5,6]. */
 export function shoreZ(x) {
@@ -67,15 +69,20 @@ export function shorelineShaders(floorFragment) {
   const surface = (water) => {
     let out = replace(fs, 'float wm = smoothstep(0.30, 0.60, wet);', `const float wm = ${water ? '1.0' : '0.0'};`);
     out = replace(out, 'vec3 col = mix(gr, w, wm);', `
-      // One narrow, world-anchored bank on the actual shared geometry edge.
-      // Land remains opaque grass/earth; water remains a separate opaque mesh.
+      // Keep near-bank detail; filter a distant bank over its screen footprint
+      // instead of drawing a high-contrast subpixel strip beside the pillars.
+      // Geometry and ordinary opaque depth ownership remain unchanged.
       float bankNoise = texture2D(uNoise, p * 0.38).g;
-      float bankWidth = 0.18 + 0.65 * bankNoise;
+      float distantBank = smoothstep(50.0, 150.0, t);
+      float bankPixel = max(fwidth(vUv.y), 0.02);
+      float bankWidth = mix(0.18 + 0.65 * bankNoise, max(1.5, 2.0 * bankPixel), distantBank);
       float bank = 1.0 - smoothstep(0.04, bankWidth, abs(vUv.y));
       vec3 earth = mix(vec3(0.31,0.37,0.22), vec3(0.55,0.56,0.36), bankNoise);
       vec3 col = ${water
         ? 'mix(w, mix(earth, vec3(0.28,0.69,0.60), 0.68), bank * 0.42)'
         : 'mix(gr, earth, bank * 0.64)'};
+      // Both sides meet the same muted wet-bank color at a distant shared edge.
+      col = mix(col, vec3(0.39, 0.63, 0.48), bank * distantBank);
     `);
     return out;
   };
@@ -87,7 +94,7 @@ export function shorelineShaders(floorFragment) {
  *   import { buildShoreline } from './shoreline.js';
  *   S.shoreline = buildShoreline(ctx, { material, floorFragment: SH.FS_FLOOR, order: ORDER.ground });
  * Existing material(ctx,name,fs,options) supplies SH.VS and borrowed uNoise.
- * Existing global uniforms remain: uTime, uPano, uMask (GREEN far-scenery only),
+ * Existing global uniforms remain: uTime, uPano, red-only uMask (water),
  * uEye0, uPool, uPanoYaw/uPanoTilt and per-eye view_position. No new textures.
  * Keep the current uTime update/freeze/reduced-motion path unchanged.
  * Parent removes grass atlas cells/clumps; remaining flowers should use

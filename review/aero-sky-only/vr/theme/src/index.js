@@ -15,9 +15,10 @@ import { parts } from './kit-parts.js';
 import { makeShaders, NB } from './shaders.js';
 import { quadXZ, makeNoiseTexture } from './geometry.js';
 import { buildShoreline } from './shoreline.js';
-import { buildRockCliff } from './cliff.js';
+import { buildRockCliff, loadRockTextures } from './cliff.js';
 import { buildDistantCity } from './distant-city.js';
 import { buildMeadow } from './meadow.js';
+import { buildWindTurbines } from './wind-turbines.js';
 import { loadSky, photoYawFor } from './sky.js';
 import { makeSkyEnvironment } from './environment-map.js';
 import { makeCanvas, infoCanvas, recCanvas, songCanvas, labelCanvas, actionCanvas, PANEL, probeOn } from './art.js';
@@ -27,9 +28,9 @@ import { platformMesh, PLATFORM } from './platform.js';
 
 const asset = (path) => new URL('../' + path, import.meta.url).href;
 /**
- * The 360-degree sky: one equirectangular panorama (2:1, north at the image centre, east to the
- * right): V4d, approved by Derrick (assets/sky/README.md). Swap the picture by changing this one path
- * (and re-measure SUN, POOL, CLIFF and the monorail's deck for it).
+ * Historical generated V4d composition and CPU geometry mask (2:1, north at centre).
+ * This is NOT the runtime sky or a photographic reference. loadSky supplies the actual
+ * CC0 photograph; V4d supplies only landmark placement and the mountain's geometry mask.
  */
 const PANORAMA = 'assets/sky/frutiger-aero-360-V4d.jpg';
 /**
@@ -56,7 +57,7 @@ const RIM = 0.62;     // the wrist drop's ink rim, in quad half-size units: the 
 // Theme-wide state, created in load().
 const S = { SH: null, noiseTex: null, cards: {}, uTime: null, uBub: null, FLAT: null, camInv: null, mask: null, blank: null,
   ripples: [], rippleNext: 0, panels: [], bubbles: [], drops: [], rings: [], probe: null, ctx: null,
-  train: null, city: null, decor: { balloons: [], mist: [] }, tmp: null, tmpV: null, tmpW: null };
+  train: null, city: null, wind: null, decor: { balloons: [], mist: [] }, tmp: null, tmpV: null, tmpW: null };
 
 let fontsReady = null;
 
@@ -612,7 +613,9 @@ function cliffCanvas(img) {
  */
 function buildCliff(ctx) {
   S.cliff = buildRockCliff(ctx, { cliff: CLIFF, cut: S.cliffCut, material,
-    billboard, shaders: S.SH, order: ORDER, mist: S.decor.mist });
+    billboard, shaders: S.SH, order: ORDER, mist: S.decor.mist, textures: S.rockTextures });
+  // Receiving-water shading follows the actual generated foot, including rock edits.
+  S.shoreline.water.material.setParameter('uAeroFallImpact', [S.cliff.foot[0], S.cliff.foot[2]]);
 }
 
 function buildEnvironment(ctx) {
@@ -623,6 +626,8 @@ function buildEnvironment(ctx) {
   buildCliff(ctx);
   S.city = buildDistantCity(ctx, { material, order: ORDER.train - 2 });
   S.train = buildMonorail(ctx, { material, order: ORDER.train });
+  S.wind = buildWindTurbines(ctx, { material, floorFragment: SH.FS_FLOOR,
+    order: ORDER.ground, sun: dirAt(SUN.bearing, SUN.elev) });
   // the athlete's white platform (src/platform.js): one mesh, one draw, fixed in the world. It is in the
   // manually ordered (blended) queue so it draws after the ground disc, which ignores depth (its alpha is 1)
   ctx.addRender(ctx.entity('platform'), platformMesh(ctx),
@@ -661,6 +666,7 @@ function buildEnvironment(ctx) {
 /** Ambient life: the train crosses, balloons drift, mist puffs; the ambient bubbles (updateBubbles). */
 function updateEnvironment(ctx, dt) {
   const amb = ctx.reduced || S.probe?.frozen ? 0 : 1, time = S.probe?.frozen ? 0 : ctx.time, d = S.decor;
+  S.wind?.update(amb ? time : 0);
   // the train: with reduced motion it stands at the station; a frozen probe frame has it mid-bridge
   if (S.train) {
     const T = S.probe?.trainT;
@@ -710,11 +716,15 @@ export const frutigerAero = {
     // A theme can be loaded again into a new menu (runtime theme switching): start clean.
     S.decor = { balloons: [], mist: [] };
     S.rippleNext = 0; S.panels = []; S.bubbles = []; S.drops = []; S.rings = []; S.probe = null; S.ctx = ctx;
-    const [cards, pano, sky] = await Promise.all([loadCards(), ctx.loadImage(asset(PANORAMA)), loadSky(ctx)]);
-    S.cards = cards; S.sky = sky;
+    const [cards, pano, sky, rockTextures] = await Promise.all([
+      loadCards(), ctx.loadImage(asset(PANORAMA)), loadSky(ctx), loadRockTextures(ctx)
+    ]);
+    // Packed normal and roughness alias one texture; release each prior allocation once.
+    for (const texture of new Set(Object.values(S.rockTextures || {}))) texture.destroy();
+    S.cards = cards; S.sky = sky; S.rockTextures = rockTextures;
     device.scope.resolve('uAeroSky').setValue(sky.texture);
     if (!pano) throw new Error('frutiger-aero: sky panorama failed to load: ' + PANORAMA);
-    S.train = null; S.city = null;
+    S.train = null; S.city = null; S.wind = null;
     S.camInv = ctx.cameraRotation.clone().invert();
     const [sx, sy, sz] = dirAt(SUN.bearing, SUN.elev);
     S.SH = makeShaders({ SUNDIR: { x: sx, y: sy, z: sz } });
@@ -735,7 +745,15 @@ export const frutigerAero = {
       for (const x of [-1024, 0, 1024]) g.drawImage(reflectionPano, x, 0, 1024, 512);
     }, 1);
     device.scope.resolve('uBlur').setValue(ctx.texture(blur, { repeat: true, mips: false }));
-    device.scope.resolve('uMask').setValue(ctx.texture(S.mask.canvas, { repeat: true, mips: false }));
+    // All current shaders read only red. Preserve every mask texel/filter/orientation
+    // while dropping unused GBA storage: 512KiB instead of2MiB, no image reduction.
+    S.maskTexture?.destroy();
+    S.maskTexture = new pc.Texture(device, { name: 'aero-water-mask',
+      width: S.mask.W, height: S.mask.H, format: pc.PIXELFORMAT_R8, mipmaps: false,
+      addressU: pc.ADDRESS_REPEAT, addressV: pc.ADDRESS_REPEAT,
+      minFilter: pc.FILTER_LINEAR, magFilter: pc.FILTER_LINEAR });
+    S.maskTexture.setSource(S.mask.canvas);
+    device.scope.resolve('uMask').setValue(S.maskTexture);
     device.scope.resolve('uEye0').setValue([P.x, P.y, P.z]);
     device.scope.resolve('uPanoYaw').setValue(0);      // probe only: turn and lower the sky (contrast sweep)
     device.scope.resolve('uPanoTilt').setValue(0);

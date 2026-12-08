@@ -35,7 +35,9 @@ export function makeNoiseTexture(pc, device) {
   }
   const t = new pc.Texture(device, {
     width: N, height: N, format: pc.PIXELFORMAT_RGBA8, mipmaps: true,
-    minFilter: pc.FILTER_LINEAR_MIPMAP_NEAREST, magFilter: pc.FILTER_LINEAR,
+    // Smooth mip transitions and grazing ground footprints; no extra texture storage.
+    minFilter: pc.FILTER_LINEAR_MIPMAP_LINEAR, magFilter: pc.FILTER_LINEAR,
+    anisotropy: Math.min(4, device.maxAnisotropy || 1),
     addressU: pc.ADDRESS_REPEAT, addressV: pc.ADDRESS_REPEAT,
   });
   const data = t.lock();

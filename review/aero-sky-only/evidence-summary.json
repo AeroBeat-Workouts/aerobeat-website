@@ -1,25 +1,25 @@
 {
-  "title": "Aero coherent mountain: accepted art iteration 11, qualified static review",
+  "title": "Aero iteration 2: frozen fifth, GO WITH FOLLOW-UPS; five native comparison images verified",
   "beforeSource": "b3040b241e121b35318d306924c258ef33b029f2",
-  "afterSource": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
-  "publication": "Qualified source bundle for the existing C4-approved bsgen6364 republication lane. Actual installed public-page checks are reported separately; static validation alone is not an installed pass.",
+  "afterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+  "candidate": "iteration-2/corrective-fifth",
+  "publication": "Locally qualified, all required LOCAL iteration2 gates pass; READY for bsgen. Parent commits/pushes comparison artifact, publishes BOTH viewer and comparison page, then performs installed QA. PUBLICATION and installed QA PENDING; no current installed acceptance claim.",
   "sourceIdentity": {
-    "method": "Parent byte-compared all four served-remote base source snapshots to the frozen producer; final affected QA copied back exact base modules. The existing native reader exposes production camera/mesh/material handles; raw loaded-source hashes include its instrumentation where applied. This is not installed Root or an unmodified shipped-build claim.",
-    "sha256": {
-      "cliff.js": "0a805b033cb36bb63d9c59b5d046feb509e2965868df75d581f31ee9bcd882c1",
-      "index.js": "06e409abef34c05a95c47e012199cb05862a279a47513d8c1190c845361b9fb0",
-      "shoreline.js": "e2028de5b1addeaaac1a61e6ef84674e6724c78aa4f027890dc7b58768a931b5",
-      "shaders.js": "afa4151defc8df206fd7e14a1697e6e7a530f0ce5a8254f34454a994abb40d51"
-    }
+    "qualifiedCommit": "3e739df",
+    "qualifiedHash": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+    "status": "Qualified WORLD SOURCE supplied by parent:31 owned source files actually committed and pushed origin/main. Hash is world Git identity, NOT whole-bundle identity or later comparison-document commit.",
+    "observedCorrespondence": "Full-normal QA records all17 deployed normal theme sources and actual HTTP response hashes matching immutable FIFTH, including city shader. Actual-built and served-copyback records identify rendered inputs; not installed Root or shipped game acceptance."
   },
   "artConsensus": {
-    "iteration": 11,
-    "direction": "Coherent restrained pale faceted stone across front, side and lower rock; continuous turf on real supporting crest and slope, with a thin opaque earth/root contact rim. Replaces the prior photo/style split, not the photographic sky.",
+    "iteration": 2,
+    "candidate": "corrective-fifth",
+    "direction": "Reference-guided procedural landscape: weathered scan-textured rock, crest-fed fall and anchored spray; curved glass city, supported planting/masts, grounded ribbed terminals and three-car monorail; continuous rolling hills and shaped wind turbines.",
     "critics": [
-      { "id": "66cd17a0-d2d1-46f1-9d32-acb51088cd4e", "freshIndependent": true, "verdict": "ACCEPT", "overall": 8.5, "coherence": 8.7, "transitions": 8.2, "volume": 8.4, "actualImagesOpened": 10 },
-      { "id": "3560ecc8-302b-498c-9e7f-da3a38197f28", "freshIndependent": true, "verdict": "ACCEPT", "overall": 8.1, "coherence": 8.4, "appeal": 8, "transitions": 7.9, "volume": 8.2, "actualImagesOpened": 11 }
+      { "reviewer": "I", "bead": "aerobeat-web-assembly-y4t1h.10", "freshIndependent": true, "verdict": "GO WITH FOLLOW-UPS", "originalPhotosIndividuallyOpened": 16, "actualStereoViewsIndividuallyOpened": 26, "bothEyeHalvesInspected": true },
+      { "reviewer": "J", "bead": "aerobeat-web-assembly-y4t1h.11", "freshIndependent": true, "verdict": "GO WITH FOLLOW-UPS", "originalPhotosIndividuallyOpened": 16, "actualStereoViewsIndividuallyOpened": 26, "bothEyeHalvesInspected": true }
     ],
-    "sharedFinding": "Both find no significant formation/contact defect and no meaningful bounded in-scope improvement. Still-image eye-half inspection is not physical-headset fusion, motion or human approval."
+    "sharedFinding": "No significant normal-standing reference-goal defect demonstrated in the supplied fifth set. Not photographic equivalence, technical acceptance, physical-headset proof or final human approval.",
+    "optionalFutureFollowups": { "bead": "aerobeat-web-assembly-y4t1h.13", "blocking": false, "items": ["Supported crown foliage naturalism", "Ground/hill saturation and surface variation", "Glass/metal richness and cab rounding", "Large rock recess rhythm", "Waterfall lip/impact definition"] }
   },
   "images": {
     "kind": "Untouched actual native framebuffer PNGs, left/right eyes side by side",
@@ -27,111 +27,131 @@
     "perEye": [1832, 1920],
     "runtime": "PlayCanvas 2.21.4 + IWER metaQuest3",
     "renderer": "software Vulkan llvmpipe, not physical Quest",
-    "beforeMapping": "Exact prior bundle after-{west,lateral,front,side,top}.png copied to before-* before overwriting after files. All five BEFORE images are prior-qualified b3040b2, NOT old 8e61577 images.",
-    "afterMapping": {
-      "after-west.png": "iteration-11/world-west.png",
-      "after-lateral.png": "iteration-11/world-lateral.png",
-      "after-front.png": "iteration-11/mountain-front.png",
-      "after-side.png": "iteration-11/mountain-side.png",
-      "after-top.png": "iteration-11/mountain-TOP.png",
-      "after-endpoint.png": "iteration-11/south-ground.png",
-      "after-low.png": "iteration-11/ground-low.png",
-      "after-threequarter.png": "iteration-11/mountain-threequarter.png",
-      "after-back.png": "iteration-11/mountain-back.png",
-      "after-menu.png": "final-affected/normal-menu-native.png"
+    "beforeMapping": "Preserve existing before-{west,lateral,front,side,top}.png byte-exact: original b3040b2 AFTER originals already copied in the previous qualified bundle. Never recopy newer AFTER pixels over them.",
+    "currentAfterCopyStatus": "VERIFIED byte-exact ROOT final job471 files; no attempt468/470 sources.",
+    "currentAfterMapping": { "after-west.png": "before-after/world-west.png", "after-lateral.png": "before-after/world-lateral.png", "after-front.png": "before-after/rock-front.png", "after-side.png": "before-after/rock-side.png", "after-top.png": "before-after/rock-TOP.png" },
+    "currentAfterSHA256": {
+      "after-west.png": "ca4f176168355c8f380835414b7045e92c79674d82d7032118aa341ed1cda9fa",
+      "after-lateral.png": "b7bdbd754a17a65ce0b985c9ac0bea8049be7b9cf6e701cf570e036490893d13",
+      "after-front.png": "01987f126f473121b269df20601425d15605073936c7116ce3f672da18171839",
+      "after-side.png": "da7dbc251e13c1b4f31d8cc96f6acfd5796d34002c3915eeb7d44aea717206ee",
+      "after-top.png": "2fdb2a040ec915f7433b3aca3cbd977299e1dd203f1775c700697e4692ff8244"
     },
+    "currentCapture": { "job": 471, "errors": [], "allFiveNativeGlError": 0, "all17NormalSourcesExact": true, "localSourceSHA256sMatch": true },
+    "currentlyDisplayedComparisonAfterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+    "currentlyDisplayedComparisonAfterStatus": "CURRENT frozen fifth final job471; qualified world Git pin supplied by parent. Runtime identity is exact; final documentation/preview bytes differ as recorded below.",
     "worldComparison": {
-      "beforeFrames": ["baseline-pose-world-west", "baseline-pose-world-lateral"],
-      "afterFrames": ["world-west", "world-lateral"],
+      "baselineReportFrames": ["baseline-pose-world-west", "baseline-pose-world-lateral"],
       "headPosesXYZYawPitch": [[0, 1.6, 0, 90, 5], [2, 1.6, 0, 90, 5]],
       "verticalFOVDegrees": 70,
-      "perEyePositionsExact": true,
-      "perEyeProjectionMatricesExact": true,
-      "perEyeViewProjectionMatricesExact": true,
+      "nativeOperatorReport": "Final root world-pose-comparison.json independently rechecked: exact requested poses/dimensions/per-eye positions/projections/viewports/native view-projection matrices against original baseline report. FOV70 verified from actual projection.",
+      "finalOutputsLocallyVerified": true,
       "beforeTimeSeconds": 18,
       "afterTimeSeconds": 20,
-      "limit": "Camera-exact against recorded prior final-report frames, but ambient/menu state differs. Not a same-state pixel golden."
+      "limit": "Deliberate different scene times. Camera matching is not a same-state or pixel-fidelity golden."
     },
-    "isolatedComparison": "Front/side/TOP fit each source asset's own bounds. Recorded camera poses differ. Explicitly NOT camera-exact or pixel-aligned; both sources already include the connected western slope.",
-    "retainedPriorSupplements": {
-      "source": "b3040b241e121b35318d306924c258ef33b029f2",
-      "files": ["after-train-later.png", "after-city-train.png"],
-      "status": "Original bytes retained; individually labeled PRIOR b3040b2 supplements, not iteration 11 proof or new train/city acceptance.",
-      "backSlot": "Original seventh BACK slot preserved. after-back.png is now the exact iteration-11/mountain-back.png, recorded nonblank/GL0, showing intentional open backing. No bridge/new slot is added; no closed-solid or gameplay-hole claim."
-    }
-  },
-  "functionalResults": {
-    "evidenceLevel": "Actual local-built PlayCanvas/IWER native stereo, not installed Root or physical Quest",
-    "artCaptureNonblankReadbacks": 22,
-    "artCaptureGlErrors": 0,
-    "artCaptureErrors": [],
-    "exactAffectedRuntimeModules": 4,
-    "postUpdateMistChecks": { "passed": 8, "renderFrame": 123, "timeSeconds": 20 },
-    "finalAffectedVerdict": "PASS",
-    "finalAffectedErrors": [],
-    "finiteSameGeneratorPruningReferences": 432,
-    "exactCurrentCurrentControls": 432,
-    "missingPixels": 0,
-    "addedPixels": 0,
-    "badControls": 0,
-    "actualEyesAndCameraTimeStateMatch": true,
-    "coverageScope": "ONLY iteration 11 rock-cliff-front/slope/sides. Reference uses the SAME current generator with only crown-pruning bypassed, reusing production mesh handles, static occluders, culling and depth state. Nine head positions (center plus eight radius2m ring points), heights0.6/1.6/2.2m, eight45-degree yaw steps and pitches0/-60, both eyes and63mm IPD. Finite samples are not continuous play-volume proof. No city/bridge/train comparisons rerun.",
-    "rawReportLabelLimit": "Final raw report inherits generic historical raw-ID/old meadow wording in referenceGeometry.method/baselineNote. Those labels do not describe the executed same-current-generator white-union check; boundedWhite.method/samples and the existing helper define this run."
+    "isolatedComparison": "Final front/side/TOP reuse inherited iteration11 actual-buffer rock-only front+sides visibility/bounds/frustum fit (TOP sphere fit) on CURRENT normal standing-pruned geometry:1975front+314sides triangles, FOV55. Slope/falls/mist/broad scene excluded. Independently fitted, NOT same-camera or pixel-aligned to BEFORE. Retained coloured facets/open-pruned portions are shown honestly; exterior/TOP is outside standing contract, not reconstructed FULL or an idealized closed model.",
+    "historicalGallery": [
+      { "files": ["after-endpoint.png", "after-menu.png", "after-low.png", "after-threequarter.png", "after-back.png"], "source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb", "status": "Untouched iteration11 history; individually labeled, not current fifth proof" },
+      { "files": ["after-train-later.png", "after-city-train.png"], "source": "b3040b241e121b35318d306924c258ef33b029f2", "status": "Untouched PRIOR b3040b2 supplements, not current fifth train/city acceptance" }
+    ]
   },
   "canonicalNormalScene": {
-    "durationMs": 8095.2,
-    "samples": 36,
-    "triangles": 39660,
-    "enabledVisibleMeshInstanceProxy": 77,
-    "gpuTextureBytes": 92476812,
-    "gpuTextureMiBApprox": 88.193,
-    "coreAssetBytes": 2061317,
-    "coreAndLazyAssetBytes": 2083769,
+    "status": "PASS: CURRENT fifth original full-normal menu/card/platform demo, not standalone viewer",
+    "durationMs": 8270,
+    "observedSamples": 36,
+    "sampleCountIsMinimumGate": false,
+    "triangles": 63559,
+    "enabledVisibleMeshInstanceProxy": 76,
+    "gpuTextureBytes": 99292596,
+    "gpuTextureMiBApprox": 94.692799,
+    "errors": [],
+    "nativeGlError": 0,
+    "bothEyeRegionsNonblankNonuniform": true,
     "strictCaps": { "triangles": 100000, "enabledVisibleMeshInstanceProxy": 80, "gpuTextureMiB": 96, "coreAssetMiB": 8, "totalAssetMiB": 25 },
-    "allStrictlyBelowCaps": true,
-    "separateRawEngineDrawDiagnostic": 104,
-    "important": "One normal-scene meter before isolation, no exclusions. 77 is the specified enabled-visible mesh-instance proxy, NOT a claim that raw stereo engine draw calls104 are <=80. Asset bytes use actual sizes of theme.json listed assets. This is not a Quest frame-time measurement."
+    "measuredRuntimeMetricsBelowCaps": true,
+    "separateRawStereoDrawDiagnostic": 108,
+    "allocatedTextureObjects": 63,
+    "allocatedTextureObjectByteSum": 99292596,
+    "coreAssetBytes": 8110309,
+    "coreAndLazyAssetBytes": 8132761,
+    "preview": { "width": 1280, "height": 720, "bytes": 179338, "status": "Parent actual current preview export complete" },
+    "finalPayloadBytes": 13573163,
+    "finalPayloadFiles": 59,
+    "payloadStatus": "Parent final normally built VIEWER59files/core8110309B/total13573163B including engine, passes8MiB/25MiB. Distinct from manifest core+lazy8132761B.",
+    "finalBundleCorrespondence": {
+      "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": true,
+      "wholeBundleByteIdentical": false,
+      "onlyDifferences": [
+        { "file": "theme/LICENSE.md", "fifthBytes": 3015, "finalBytes": 4256 },
+        { "file": "theme/assets/preview.jpg", "fifthBytes": 158774, "finalBytes": 179338, "dimensionsUnchanged": [1280, 720] },
+        { "file": "theme/assets/rock/README.md", "fifthBytes": 16827, "finalBytes": 17385 }
+      ]
+    },
+    "important": "36 is observed, not a minimum. Raw stereo draw108 is distinct from76 canonical mesh instances and is NOT claimed <=80. No physical Quest or frame-time pass."
   },
-  "geometry": {
-    "connectedMountainSlopeTriangles": 745,
-    "currentParts": { "front": 384, "slope": 320, "sides": 41 },
-    "sameGeneratorUnprunedTriangles": 824,
-    "unprunedParts": { "front": 384, "slope": 320, "sides": 120 },
-    "removedCrownTriangles": 79,
-    "retainedCrownTriangles": 9,
-    "mountainMaterialDraws": 3,
-    "newRockTexturesOrDraws": 0,
-    "originalSevenJoinPositionsBaseAndFall": "Preserved",
-    "unchangedWorld": "Real land/water, city, bridge and complete moving train remain; platformR1.5/flatR1.47/topY.012/bevel.03 and full2.52m track unchanged."
+  "finalContactReview": {
+    "status": "PASS, parent actual image inspection",
+    "actualContact2Normal70StereoPosesOpened": 3,
+    "additionalNativeOneToOneEyeViews": ["centre-left", "leanR-right"],
+    "finding": "No objectionable thin high-contrast contact band appears/disappears; near pool preserved, broad20–80m blend remains.",
+    "limit": "Finite reviewed poses/eye views, not continuous-volume or physical-headset/frame-time proof. No new gameplay-flow draw/join run."
+  },
+  "affectedCoverage": {
+    "status": "PASS",
+    "errors": [],
+    "finiteSameBuilderFullPrunedPoses": 432,
+    "missingPixels": 0,
+    "addedPixels": 0,
+    "scope": "Same current builder full/pruned static rock-front/slope/sides, city, city-structure, bridge and wind-hills with actual current platform control; actual geometry/camera/occlusion records retained.",
+    "platform": {
+      "currentTriangles": 504,
+      "referenceTriangles": 504,
+      "referenceKind": "CURRENT control, NOT buried FULL platform",
+      "vertices": 365,
+      "maximumWorldRadius": 1.4940000754151281,
+      "maximumWorldY": 0.012000000104308128,
+      "qualification": "C4 at05:45 accepted unchanged platform source plus current actual geometry/occlusion and historical paired proof.",
+      "newGameplayFlowJoinRun": false
+    },
+    "rotorGPUTimeAdvanced": true,
+    "headTrackingEyesMoved": true,
+    "headTrackingTrainBuffersUnchanged": true,
+    "train": { "rigidityDelta": 0.00005956747624935588, "eastDwell": true, "cityDwell": true, "allActualRanges": true },
+    "limit": "Finite sampled evidence, not continuous-volume proof. No new gameplay-flow join run. Later Integration owns actual real-game build/flow checks."
   },
   "historicalEvidence": {
     "priorQualifiedSource": "b3040b241e121b35318d306924c258ef33b029f2",
     "oldComparisonBeforeSource": "8e615775d094bc0119dba96853f1e29930ecc390",
     "oldComparisonReviewArtifact": "2b1ff688bb59e86b314b9e769131590f14daf954",
-    "oldArtQualification": "Prior b3040b2 had a pronounced dark/green triangular toe band and hard grass/photo material split, explicitly unfinished. This qualification belongs to historical art, not accepted iteration 11.",
-    "outerWallRepair": "Prior sky-only iteration repaired the exposed upright outer slope wall with a narrow ground roll; preserved as history, not a fresh iteration 11 test.",
-    "priorNativeReadbacks": 28,
-    "priorFiniteReferencesAndControls": "432 references plus432controls across cliff+city+bridge; zero missing/added. Historical, not new-build city/bridge evidence.",
-    "priorCanonical": { "durationMs": 8098, "samples": 39, "triangles": 39473, "enabledVisibleMeshInstanceProxy": 77, "gpuTextureBytes": 93074812, "rawDrawDiagnostic": 104 },
-    "trainJourney": { "actualAssertions": 21, "exit": 0, "rigidCarMaxDriftMm": 0.042460198, "headIndependent": true, "automaticMotionAndReducedMotionStation": true, "status": "Historical actual real-buffer journey, NOT rerun for iteration 11" },
-    "captureGaps": "Prior train5s identifiable; train18s not confidently identifiable in fixed north-facing frame. Cityside and bridge3quarter fit; city3quarter blank/unusable. These do not establish new train/city acceptance."
+    "iteration11Source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
+    "iteration11Art": "Former pale faceted stone/turf art accepted by U/V at8.5/8.1; historical and superseded by iteration2's approved reference-guided direction, not current fifth consensus.",
+    "priorArtQualification": "Original b3040b2 dark/green toe and grass/photo split were disclosed as unfinished; neither this qualification nor old captures are relabeled current fifth.",
+    "trainJourney": "Prior21-check real-buffer journey and later0245 formal28/28 are historical, not a new full fifth gameplay-flow run.",
+    "captureGaps": "Prior b3040b2 train5s identifiable; train18s unproven in fixed north-facing frame; city3quarter blank/unusable under historical yqnv0. Current26 fifth views and checks are separate; do not silently restamp old gaps as new proof.",
+    "platformPairedProof": "Retains historical attribution; C4 accepted unchanged source/current actual geometry and occlusion plus this history, not a new joined gameplay-flow run.",
+    "proxyWarning": "Historical24.38ms GB10 scaled proxy remains history, not a hardware pass or waiver."
   },
   "honestResiduals": [
-    "Full all-angle scenery golden remains pending under aerobeat-web-assembly-yqnv0: prior city3quarter blank/unusable and18s native train visibility unproven. No new captures or acceptance invented.",
-    "Open/pruned backing is intentional. Inspection front/side/TOP/three-quarter views may leave the playable envelope and do not establish a closed solid or continuous-pose coverage.",
-    "Southern wrap views include actual slope, not isolated sky. Do not infer separate full sky-texture seam acceptance.",
-    "Shared SparkD CPUs8-15/8GiB/one OWN browser; concurrent foreign Layouts work permitted and untouched. Not exclusive GPU or physical Quest timing.",
-    "Historical24.38ms GB10 scaled proxy warning remains, not a new hardware pass or waiver. Physical Quest sharpness/comfort/timing, installed Root and human art judgment remain separate.",
-    "Existing balloon and legacy-text follow-ups unchanged. No default theme promotion, release or publication authorized by this static refresh."
+    "Local artifact qualified against world source3e739df with final59file viewer counts. READY for parent bsgen BOTH publication, not a current publication/installed-QA pass.",
+    "Moderate art refinements are optional future.13 work, not a significant normal-standing blocker or proof of photographic equivalence.",
+    "Elevated isolated diagnostics can expose intentional outside-standing-envelope omissions. No closed-shell or continuous-standing-volume claim.",
+    "No new gameplay-flow join run; later Integration owns real game build/flow checks.",
+    "No physical Quest sharpness/comfort/timing, installed Root, final human approval, default promotion or release acceptance.",
+    "Shared software-Vulkan/IWER measurements are not exclusive GPU timing. Historical gallery images remain labeled history."
   ],
   "records": {
-    "plan": "2026-12-07-aero-rock-art-loop",
-    "bead": "aerobeat-web-assembly-t0av1",
-    "owner": "menu-themes Task Lead (parent integration)",
-    "actualArtEvidence": "project .review/qa6qe-capture/aero-rock-art/iteration-11/ (report.json, critics.md, original PNGs)",
-    "finalAffectedEvidence": "project .review/qa6qe-capture/aero-rock-art/final-affected/ (RESULT.md, report.json, normal-menu-native.png)",
-    "priorCameraEvidence": "project .review/qa6qe-capture/sky-only-dec7-final/report.json",
-    "historicalTrainEvidence": "project .review/qa6qe-capture/sky-only-dec7/train-journey/",
-    "selfContained": "All facts needed to interpret the static review are summarized here; evidence paths above are provenance text, not publication dependencies."
+    "plan": "2026-12-07-aero-iteration-2",
+    "parentBead": "aerobeat-web-assembly-y4t1h",
+    "coderBead": "aerobeat-web-assembly-y4t1h.14",
+    "owner": "Aero2 review bundle coder; parent owns integration/qualification/bsgen handoff",
+    "currentEvidenceRoot": "project .review/aero-iteration-2/corrective-fifth/",
+    "critics": ["critic-I.md", "critic-J.md"],
+    "actualStereoViews": ["first-six/", "remaining/"],
+    "normalResources": "full-theme-resources/result.md",
+    "affectedCoverage": "final-affected-coverage/summary.json",
+    "finalComparison": "before-after/ ROOT final job471: result.md, summary.json, world-pose-comparison.json, source-correspondence.json and five original PNGs",
+    "baselineCameraReport": "project .review/qa6qe-capture/sky-only-dec7-final/report.json",
+    "selfContained": "Paths above are provenance text, not required publication dependencies."
   }
 }

@@ -1,0 +1,336 @@
+{
+  "sourceBundleCommit": "71feb9a6474330198b5d6025db82d8682291b42d",
+  "worldSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+  "checkpointBeforeCode": "b36eb28/pushed",
+  "fileCount": 81,
+  "parentFileCount": 22,
+  "VRFileCount": 59,
+  "VRTotalBytes": 13573163,
+  "totalBytes": 71820380,
+  "changedFiles": [
+    "README.md",
+    "evidence-summary.json",
+    "images/after-front.png",
+    "images/after-lateral.png",
+    "images/after-side.png",
+    "images/after-top.png",
+    "images/after-west.png",
+    "index.html",
+    "review.js",
+    "vr/theme/LICENSE.md",
+    "vr/theme/assets/preview.jpg",
+    "vr/theme/assets/rock/README.md",
+    "vr/theme/assets/rock/basis/LICENSE",
+    "vr/theme/assets/rock/basis/basis.wasm.js",
+    "vr/theme/assets/rock/basis/basis.wasm.wasm",
+    "vr/theme/assets/rock/rock_face_03_albedo_2k.ktx2",
+    "vr/theme/assets/rock/rock_face_03_normal_rough_2k.ktx2",
+    "vr/theme/src/cliff.js",
+    "vr/theme/src/distant-city.js",
+    "vr/theme/src/geometry.js",
+    "vr/theme/src/index.js",
+    "vr/theme/src/monorail.js",
+    "vr/theme/src/shaders.js",
+    "vr/theme/src/shoreline.js",
+    "vr/theme/src/wind-turbines.js"
+  ],
+  "retainedOldUnreferencedFilesNoDelete": [],
+  "priorHashes": {
+    "index.html": {
+      "bytes": 7256,
+      "sha256": "66ee390db711b2e5bdaf7c795aa97f8105cbe6a1de9e26a66860d392a91b6298"
+    },
+    "review.js": {
+      "bytes": 2256,
+      "sha256": "1fecc7f9b91b6da6a587ba257f045e4bfb516cfda58d226e6dd000a78fea705f"
+    },
+    "review.css": {
+      "bytes": 1689,
+      "sha256": "c561aa87677644692bcb3ef30d2150aa08b2f66571784dff1d5b666434c1d6c1"
+    },
+    "evidence-summary.json": {
+      "bytes": 10734,
+      "sha256": "3fa32ede7dd35700fb4e5e4ba3b3eec40f62be9e4dc541a533ad7a4ce78a7b99"
+    },
+    "README.md": {
+      "bytes": 5841,
+      "sha256": "50c8f03e7798b1942f193bbf5c27c8c90112fd066232d593c681a095683d475b"
+    },
+    "images/after-threequarter.png": {
+      "bytes": 662674,
+      "sha256": "2cc69564400e9f6d796ef599d5f0c94397190f79e2e6d9cb948aaefadcac4a0f"
+    },
+    "images/before-top.png": {
+      "bytes": 727375,
+      "sha256": "8fdede12f73664765842c5b3d1c33a7b12f309726c8252e392fb3096cc888c87"
+    },
+    "images/before-side.png": {
+      "bytes": 427076,
+      "sha256": "ce53dbf5252e3701785cd435a72f404d50c75bbb1c3dd30cd51b0582f2bd0587"
+    },
+    "images/after-back.png": {
+      "bytes": 165265,
+      "sha256": "f4693ecfbb2aafad909fddcca9a42b48c8fffbdf093d2dd14f22f614e515d7cb"
+    },
+    "images/before-front.png": {
+      "bytes": 638923,
+      "sha256": "7d1fe1e780f8b924a2daeff0d870d85faa40ed782fb0742b7a939c9cc79be5a2"
+    },
+    "images/after-train-later.png": {
+      "bytes": 6417635,
+      "sha256": "e3e12041672ba67fdc815496c189121b3aebe7310c71564848aab97104fc25b2"
+    },
+    "images/after-endpoint.png": {
+      "bytes": 5249938,
+      "sha256": "b7feb50724c88055b3a3680983f1d041b5b77fd5782acac62e566565a8025409"
+    },
+    "images/after-menu.png": {
+      "bytes": 7095160,
+      "sha256": "65b998f7e73df1a52871bcfba525e6c0c88abc29796a51e8912e7d0f6b28fa62"
+    },
+    "images/after-front.png": {
+      "bytes": 508604,
+      "sha256": "78f22bf525a76f4b35324de464455f8b165d26d21f034c2665b959c897d9f304"
+    },
+    "images/after-lateral.png": {
+      "bytes": 4815616,
+      "sha256": "081f0fc08e4652808dac81f522297043261cd1afcaefc1ee7deec00e561ff8c7"
+    },
+    "images/before-lateral.png": {
+      "bytes": 5737905,
+      "sha256": "950c0d01aa73f594372d1282c7297e3d41d567693c08bba9592999d2caf4ccad"
+    },
+    "images/before-west.png": {
+      "bytes": 6092877,
+      "sha256": "495fd382d6cfc06d60278c172f9caff6d2182af2e89b4816cad06d1c71827d58"
+    },
+    "images/after-city-train.png": {
+      "bytes": 6432687,
+      "sha256": "2e9add27d28f50fcae10b0bcac13dd752a7af9d8c3f135c29563d50897fcbb66"
+    },
+    "images/after-low.png": {
+      "bytes": 3525193,
+      "sha256": "14a76f53fc9110f8caf295e00855bbc03c000ec8ba7fe5da2a06abe778d6ad68"
+    },
+    "images/after-top.png": {
+      "bytes": 821275,
+      "sha256": "ec162e6e3d1e951b312bde5313a3a359f4aa17cf64e00316f45faf960af36da1"
+    },
+    "images/after-side.png": {
+      "bytes": 368603,
+      "sha256": "21c9d749aef58b07d9175eb1acb1e5881eef2617c7e475b6ae7410cdedf80976"
+    },
+    "images/after-west.png": {
+      "bytes": 5164428,
+      "sha256": "b57184b21fc5346fcb658f293739256c57d7cbb4256da16599d51fd0eb59bf7e"
+    },
+    "vr/index.html": {
+      "bytes": 1215,
+      "sha256": "5828d8528497e1e69f57f3a39983b0e9d7181e7ecb68b81be95c7ee073bb7f30"
+    },
+    "vr/world.js": {
+      "bytes": 4909,
+      "sha256": "ff9e3cc7ae510c7d9e8eeaee363688f484b141bbd29454d5023e12374acc30be"
+    },
+    "vr/viewer.js": {
+      "bytes": 3393,
+      "sha256": "f3034cc4b1b04c160fe1e4bc73dd06ccd4878c221b863f3bf88dcdcaeafc264d"
+    },
+    "vr/lib/PLAYCANVAS-LICENSE": {
+      "bytes": 1064,
+      "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+    },
+    "vr/lib/playcanvas.min.mjs": {
+      "bytes": 2370756,
+      "sha256": "9e67185a76a737e981d4edc1d713701281819e1dcc573a1bca54783649c7e09d"
+    },
+    "vr/theme/LICENSE.md": {
+      "bytes": 3015,
+      "sha256": "051d669fd8bb25f04e093b33496053efca99da9bd5c40310aa16189714e8b3e9"
+    },
+    "vr/theme/fonts/selawksb.woff2": {
+      "bytes": 14896,
+      "sha256": "83767c05ef6b99e054a20e85ed538223c3d3147fd3bea8c372ca9c46764d8c5b"
+    },
+    "vr/theme/fonts/selawkb.woff2": {
+      "bytes": 14424,
+      "sha256": "e8e9896309b2b003e2eefca4c51f82d2d3fb693a440cb969dd0650f0d5070012"
+    },
+    "vr/theme/fonts/SELAWIK-OFL.txt": {
+      "bytes": 4509,
+      "sha256": "77b7c2506d4efb22e09c8ccf10159f4956eab3ef7c007fef95de136bcf45300c"
+    },
+    "vr/theme/fonts/selawk.woff2": {
+      "bytes": 14632,
+      "sha256": "0f11afe1e85c8fd5d35d33e0142bd140e460a48cf3b42317d0c34e40c2b7118b"
+    },
+    "vr/theme/src/kit-parts.js": {
+      "bytes": 5732,
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    "vr/theme/src/geometry.js": {
+      "bytes": 3389,
+      "sha256": "aaf0319c1726e102e5ab67c9f8684fac4fbc6e7dc765d6aaa7319e83877af3b7"
+    },
+    "vr/theme/src/scenery.js": {
+      "bytes": 6762,
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    "vr/theme/src/parts.js": {
+      "bytes": 9036,
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    },
+    "vr/theme/src/shaders.js": {
+      "bytes": 25391,
+      "sha256": "afa4151defc8df206fd7e14a1697e6e7a530f0ce5a8254f34454a994abb40d51"
+    },
+    "vr/theme/src/platform.js": {
+      "bytes": 3913,
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    "vr/theme/src/shoreline.js": {
+      "bytes": 6977,
+      "sha256": "e2028de5b1addeaaac1a61e6ef84674e6724c78aa4f027890dc7b58768a931b5"
+    },
+    "vr/theme/src/sky.js": {
+      "bytes": 1419,
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    "vr/theme/src/environment-map.js": {
+      "bytes": 1330,
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    "vr/theme/src/index.js": {
+      "bytes": 48691,
+      "sha256": "06e409abef34c05a95c47e012199cb05862a279a47513d8c1190c845361b9fb0"
+    },
+    "vr/theme/src/palette.js": {
+      "bytes": 525,
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    "vr/theme/src/meadow.js": {
+      "bytes": 6996,
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    "vr/theme/src/art.js": {
+      "bytes": 11614,
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    "vr/theme/src/distant-city.js": {
+      "bytes": 5414,
+      "sha256": "15fc0194701612ea153aa72580aadf5b6aaddd4509b653173b9b232e7d45dd66"
+    },
+    "vr/theme/src/monorail.js": {
+      "bytes": 14240,
+      "sha256": "fc5352efb55e8b787b25967ddd9cd23f9de664a2a246162686a1249d43eda39c"
+    },
+    "vr/theme/src/cliff.js": {
+      "bytes": 30313,
+      "sha256": "0a805b033cb36bb63d9c59b5d046feb509e2965868df75d581f31ee9bcd882c1"
+    },
+    "vr/theme/assets/cards/5-domes.webp": {
+      "bytes": 170960,
+      "sha256": "4e41091623e0c5b598c7b22c4037884677c1cf58b198d4b39d7eeae5c07963c1"
+    },
+    "vr/theme/assets/cards/11-grass.webp": {
+      "bytes": 111860,
+      "sha256": "2fae2450cd929297962332bfeb7fcd0a13b0a2e922334ed9b0555695082a72cd"
+    },
+    "vr/theme/assets/cards/9-balloon.webp": {
+      "bytes": 22452,
+      "sha256": "7f6209cf183fdfa0f4093257ee050821d277f2b50172d6e86ce8f945d71d249d"
+    },
+    "vr/theme/assets/cards/4-city.webp": {
+      "bytes": 71924,
+      "sha256": "fa905117362023929ac20e6b9cc2e3e1b7ac59c50554b732fa16232945e9b891"
+    },
+    "vr/theme/assets/cards/contact-sheet.png": {
+      "bytes": 539890,
+      "sha256": "cec766927cf2021c33d313a07493bc250ed67f50cb3bb1a9319c1b82c10f8726"
+    },
+    "vr/theme/assets/cards/10-leaves.webp": {
+      "bytes": 114940,
+      "sha256": "d4be058aef3ac9c43adf0e974a9e7ce7b4c6a0c41b20c159b28160d2eee29204"
+    },
+    "vr/theme/assets/cards/7-cliff.webp": {
+      "bytes": 156840,
+      "sha256": "36793d414f0a9664c1a6b63901d307514e9bd370944c63e591c719a569de046b"
+    },
+    "vr/theme/assets/cards/3-mountains.webp": {
+      "bytes": 83628,
+      "sha256": "93dd7c5e6e320ff261007dced741018e09f1b78780f7883a157361dcc4aadf6b"
+    },
+    "vr/theme/assets/cards/6-monorail.webp": {
+      "bytes": 25622,
+      "sha256": "e891fac6b4f7890fdd2f0e25ae1b7b47e5815ed421f731b251b2ca64e29b3f16"
+    },
+    "vr/theme/assets/cards/manifest.json": {
+      "bytes": 4406,
+      "sha256": "4b18ff94dee7296f317af1d8051de1763e3d260a6144382c011f4255746342e8"
+    },
+    "vr/theme/assets/cards/12-terrarium.webp": {
+      "bytes": 102932,
+      "sha256": "8ac10d78a57b610122a24e9265c6a60fef72f9eb7080016da706f61a87176262"
+    },
+    "vr/theme/assets/sky/frutiger-aero-360-V4d.jpg": {
+      "bytes": 1624196,
+      "sha256": "418e038e1a31453edcbb5403cd263998da66db94e438e38b2e80a93c78d70069"
+    },
+    "vr/theme/assets/sky/aero-kloofendal48-upper.jpg": {
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f"
+    },
+    "vr/theme/assets/sky/README.md": {
+      "bytes": 3446,
+      "sha256": "c5193e3c635d09b9fff35043be372cc2e18bdb7ae78cc23773fc3320a28f59ec"
+    },
+    "vr/theme/assets/cards-recommended/5-domes.webp": {
+      "bytes": 192456,
+      "sha256": "b3eb94760929ed90403d7e59306f48d818537003e170d3208bd6c5bc7f7156ce"
+    },
+    "vr/theme/assets/cards-recommended/11-grass.webp": {
+      "bytes": 111820,
+      "sha256": "ab1107f6d8b6b8d99fe75f000e29fc41ba59c6a9eab05c38c98f8df5f58fce6c"
+    },
+    "vr/theme/assets/cards-recommended/9-balloon.webp": {
+      "bytes": 37272,
+      "sha256": "7701a6abba0904a444c32f762d5aeedc32320064b1c82d1043f043c327dc617a"
+    },
+    "vr/theme/assets/cards-recommended/4-city.webp": {
+      "bytes": 80028,
+      "sha256": "f5dd830edf784aec5dde0c302a18ba56bf7c75c252f89e91371cafc65895c67b"
+    },
+    "vr/theme/assets/cards-recommended/contact-sheet.png": {
+      "bytes": 538753,
+      "sha256": "ef109b95f37f5b69932c3eab969caa2d87ae22fc5ee901501838427ad9934867"
+    },
+    "vr/theme/assets/cards-recommended/10-leaves.webp": {
+      "bytes": 114824,
+      "sha256": "357cc8f5c93867b9372d48d956694678c05aafa41facb42a0292956ea0b71987"
+    },
+    "vr/theme/assets/cards-recommended/7-cliff.webp": {
+      "bytes": 156840,
+      "sha256": "36793d414f0a9664c1a6b63901d307514e9bd370944c63e591c719a569de046b"
+    },
+    "vr/theme/assets/cards-recommended/3-mountains.webp": {
+      "bytes": 65380,
+      "sha256": "00186b1a560f495d0907e64556d7a1522fc54c31322c881ab81ca4344f3ce0d2"
+    },
+    "vr/theme/assets/cards-recommended/6-monorail.webp": {
+      "bytes": 25622,
+      "sha256": "e891fac6b4f7890fdd2f0e25ae1b7b47e5815ed421f731b251b2ca64e29b3f16"
+    },
+    "vr/theme/assets/cards-recommended/manifest.json": {
+      "bytes": 4717,
+      "sha256": "cf79936700c03344bad098629d59acbbad4aff42952e3c93e4dbc2145177aab8"
+    },
+    "vr/theme/assets/cards-recommended/12-terrarium.webp": {
+      "bytes": 103066,
+      "sha256": "fcb9f29cf587d322061d07e6ec1803790a6240155010c1e3164a54bbe716f3be"
+    }
+  },
+  "fiveOriginalBeforeExact": true,
+  "sevenHistoricalGalleryExact": true,
+  "CSS44pxExact": true,
+  "index27UnchangedSHA256": "265421e6874740d2259c7680f427844ebe6e8be08d7c53ce81a96b6bcac942d5"
+}

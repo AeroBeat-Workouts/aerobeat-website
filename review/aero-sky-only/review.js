@@ -1,9 +1,9 @@
 const views = {
-  west: ['Mountain against sky', 'Prior b3040b2 versus accepted iteration 11: matching actual stereo eye positions, view-projection matrices and 70° vertical field of view at head (0, 1.6, 0), yaw 90°, pitch 5°. Scene time differs (18s before / 20s after); this is not a same-state pixel golden.'],
-  lateral: ['Translated mountain view', 'Prior b3040b2 versus accepted iteration 11: matching actual stereo eye positions, view-projection matrices and 70° vertical field of view at head (2, 1.6, 0), yaw 90°, pitch 5°. Scene time differs (18s before / 20s after); this is not a same-state pixel golden.'],
-  front: ['Isolated front', 'Both sources include the connected western slope. Each asset is independently fitted to its own bounds; camera distance and scale differ. Not camera-exact or pixel-aligned.'],
-  side: ['Isolated side', 'Each asset is independently fitted to its own bounds. Inspect coherent stone depth, rooted contact and joined slope, not pixel alignment. These cameras are not exact matches.'],
-  top: ['Isolated top', 'Each asset is independently fitted to its own bounds, not camera-exact or pixel-aligned. Conservatively pruned crown and open backing are intentional; inspection views do not imply a closed solid.']
+  west: ['Mountain against sky', 'Preserved b3040b2 versus frozen fifth: exact matching head (0, 1.6, 0), yaw 90°, pitch 5°, FOV 70°, dimensions and full per-eye positions/projections/viewports/view-projection matrices. Before time 18s versus after 20s is deliberate, not a same-state or pixel-fidelity golden.'],
+  lateral: ['Translated mountain view', 'Preserved b3040b2 versus frozen fifth: exact matching head (2, 1.6, 0), yaw 90°, pitch 5°, FOV 70°, dimensions and full per-eye positions/projections/viewports/view-projection matrices. Before time 18s versus after 20s is deliberate, not a same-state or pixel-fidelity golden.'],
+  front: ['Isolated front', 'Current fifth normal standing-pruned rock front+sides only; slope, waterfall and mist excluded. Existing rock-only bounds/visibility fit is independently applied to current geometry, NOT same-camera or pixel-aligned to BEFORE. Not a reconstructed FULL closed model.'],
+  side: ['Isolated side', 'Current fifth normal standing-pruned rock front+sides only; slope, waterfall and mist excluded. Independently fitted rock-only diagnostic outside the standing camera contract, NOT camera-exact/pixel-aligned or a closed-shell claim.'],
+  top: ['Isolated top', 'Current fifth normal standing-pruned rock front+sides only; slope, waterfall and mist excluded. Inherited sphere fit to current rock-only bounds, NOT camera-exact/pixel-aligned to BEFORE. Elevated TOP can expose intentional outside-standing-envelope omissions; this is not a FULL closed model.']
 };
 const selector = document.querySelector('#view'), comparison = document.querySelector('#comparison');
 function updateView() {
@@ -12,7 +12,7 @@ function updateView() {
   for (const phase of ['before', 'after']) {
     const src = `images/${phase}-${key}.png`;
     document.querySelector(`#${phase}-img`).src = src;
-    document.querySelector(`#${phase}-img`).alt = `${phase === 'before' ? 'Before: prior qualified b3040b2' : 'After: accepted art iteration 11 / 50ed679'}: ${label}, native stereo`;
+    document.querySelector(`#${phase}-img`).alt = `${phase === 'before' ? 'Before: preserved prior qualified b3040b2' : 'After: locally qualified 3e739df frozen fifth, final job471 native capture'}: ${label}, native stereo`;
     document.querySelector(`#${phase}-link`).href = src;
   }
 }

@@ -114,6 +114,7 @@ export function makeShaders({ SUNDIR }) {
   }`;
   const FS_FLOOR = COMMON + `
   uniform sampler2D uNoise;
+  uniform vec2 uAeroFallImpact;
   varying vec3 vWorld;
   const vec3 GRASS = vec3(0.42, 0.62, 0.18); const vec3 GRASSD = vec3(0.30, 0.52, 0.13); const vec3 GRASSL = vec3(0.52, 0.66, 0.16);
   const vec3 WATERN = vec3(0.15, 0.70, 0.67); const vec3 WATERF = vec3(0.48, 0.81, 0.86);
@@ -124,7 +125,7 @@ export function makeShaders({ SUNDIR }) {
     vec3 P = vec3(vWorld.x, 0.0, vWorld.z);
     vec2 uv = groundUv(P);
     vec4 mk = texture2D(uMask, uv);
-    // Real land/water reach600m. Atmospheric distance haze contains SKY only;
+    // Real land/water reach800m, including the city bases. Haze contains SKY only;
     // no panorama pixels, silhouettes or painted bridge are a far-floor fallback.
     vec3 horizon = skyCol(normalize(vec3(d.x, 0.0, d.z)));
     float haze = smoothstep(180.0, 580.0, t);
@@ -148,6 +149,9 @@ export function makeShaders({ SUNDIR }) {
         vec3 Ng = normalize(vec3((m1.r - 0.5) * 1.1, 1.0, (m1.g - 0.5) * 1.1));
         gr += vec3(0.50, 0.70, 0.18) * pow(max(dot(reflect(d, Ng), SUNDIR), 0.0), 5.0) * 0.35 * near;
       }
+      // Nonlinear color thresholds can stripe even mipped noise at distance.
+      // Preserve the near meadow; fade distant contrast to the tested mean hue.
+      gr = mix(GRASS, gr, near);
     }
     if (wm > 0.005) {
       // lagoon: turquoise water, two scrolling normal-map samples (no per-pixel noise maths), mirroring the
@@ -156,7 +160,10 @@ export function makeShaders({ SUNDIR }) {
       vec4 n2 = texture2D(uNoise, p * 0.19 + vec2(-0.008, 0.012) * uTime);
       float fade = 1.0 / (1.0 + t * 0.07);
       vec2 g = (n1.rg - 0.5) * 0.9 + (n2.rg - 0.5) * 0.7;
-      vec3 N = normalize(vec3(g.x * 0.40 * fade, 1.0, g.y * 0.40 * fade));
+      float impactR = distance(p, uAeroFallImpact);
+      float impact = 1.0 - smoothstep(0.8, 4.6, impactR);
+      float waveStrength = 0.40 * fade + 0.18 * impact;
+      vec3 N = normalize(vec3(g.x * waveStrength, 1.0, g.y * waveStrength));
       float fr = min(0.03 + 0.97 * pow(1.0 - max(dot(N, -d), 0.0), 5.0), 0.7);
       vec3 body = mix(mix(WATERN, WATERF, smoothstep(8.0, 70.0, t)), LAGOON, 0.25 * near);
       float caus = smoothstep(0.42, 0.85, n2.b * 0.55 + n1.b * 0.55);
@@ -167,6 +174,11 @@ export function makeShaders({ SUNDIR }) {
       float tw = fract(uTime * 0.9 + n2.b * 3.0);                       // glints twinkle (a ramp, not a sin per pixel)
       w += vec3(1.0) * sp * (1.0 - tw) * 1.6 * (0.45 + 0.55 * fade);
       w = mix(w, vec3(1.0), exp(-sq((wet - 0.32) / 0.07)) * 0.45 * near);    // a lapping foam line
+      // Local aeration, using the same moving noise and the actual waterfall foot.
+      // Soft irregular patches, not a new floating disc or repeated ring texture.
+      float impactFoam = impact * smoothstep(0.33, 0.72, n1.r * 0.55 + n2.g * 0.45);
+      impactFoam = max(impactFoam, (1.0 - smoothstep(0.5, 1.7, impactR)) * 0.8);
+      w = mix(w, vec3(0.88, 0.94, 0.94), impactFoam * 0.9);
     }
     vec3 col = mix(gr, w, wm);
     gl_FragColor = vec4(mix(col, horizon, haze), 1.0);

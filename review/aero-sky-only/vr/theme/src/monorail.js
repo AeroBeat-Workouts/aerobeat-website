@@ -1,9 +1,11 @@
-// Real opaque monorail: one merged static bridge, one moving three-car train.
-// DECK/FEET retain the cleared V4d composition measurements (2048x1024 reference).
-// Existing robust route fitting and half-metre arc sampling are unchanged.
-// No image ribbon, camera-facing rotation, texture or depth-only painted-bridge clip.
-// Static faces use a conservative R2m / 0.6–2.2m eye potential-facing test;
-// every face of each moving car is retained. Actual rendered coverage is parent QA.
+// T01–T03 real Tama monorail references: narrow straddle beam, bearing/crosshead,
+// grounded shafts and full-bodied cab/intermediate cars. No photo is shipped as artwork.
+// The historical DECK/FEET trace retains the approved middle-route COMPOSITION only;
+// it is generated V4d placement data, not a photographic construction reference.
+// Both terminal approaches now use the actual city-owned anchors/platform levels.
+// Two opaque draws, existing sky/noise samplers only; moving surfaces never pruned.
+import { cityTerminals } from './distant-city.js';
+import { photoYawFor } from './sky.js';
 
 const DECK = [[936, 494.2], [944, 490.9], [952, 488.3], [960, 485.9], [968, 483.8], [976, 481.9], [984, 480.2],
   [992, 479.0], [1000, 476.9], [1008, 475.2], [1016, 473.9], [1024, 472.3], [1032, 471.5], [1040, 470.4],
@@ -21,7 +23,7 @@ export const WATER_BELOW = 8.4;
 const TRAIN_LEN = 48;              // m (the painted train: 70 px on 2048)
 const BACK = 2;                    // m: centre behind measured near deck edge
 export const TRAIN_HEIGHT = 3.9, TRAIN_WIDTH = 3.2;
-export const TRAVEL = 25;          // s: one crossing
+export const TRAVEL = 75;          // s: longer two-terminal route; generic urban-monorail speed, not maglev
 const DWELL = 4;                   // s: the stop at each end
 
 const lon = (x) => (x / PW - 0.5) * 2 * Math.PI, lat = (y) => (0.5 - y / PH) * Math.PI;
@@ -101,26 +103,61 @@ function at(path, s, out) {
   return out;
 }
 
-// Both opaque surfaces share inexpensive sun/haze shading; UVs mark train windows only.
+const PHOTO_YAW=photoYawFor({x:Math.sin(2*Math.PI/3)*Math.cos(45.9703*Math.PI/180),y:Math.sin(45.9703*Math.PI/180),z:-Math.cos(2*Math.PI/3)*Math.cos(45.9703*Math.PI/180)});
 export const FS_MONORAIL = `
   precision highp float;
-  uniform vec3 view_position; uniform float uTrain;
+  uniform vec3 view_position; uniform float uTrain; uniform float uPanoYaw;
+  uniform sampler2D uAeroSky; uniform sampler2D uNoise;
   varying vec2 vUv; varying vec3 vNormal; varying vec3 vWorld;
+  float band(float x,float lo,float hi){float a=max(fwidth(x),0.0002);return smoothstep(lo-a,lo+a,x)*(1.0-smoothstep(hi-a,hi+a,x));}
+  vec3 reflectedPhoto(vec3 r){
+    if(r.y<0.0)return mix(vec3(.13,.23,.19),vec3(.40,.58,.58),exp(r.y*12.0));
+    vec2 uv=vec2(atan(r.x,-r.z)/6.2831853+${PHOTO_YAW.toFixed(8)}+uPanoYaw,clamp(1.0-asin(clamp(r.y,0.0,1.0))*0.63661977,.003,.997));
+    return pow(texture2D(uAeroSky,uv).rgb,vec3(1.18))*vec3(1.06,1.10,1.14);
+  }
   void main(){
-    vec3 n = normalize(vNormal);
-    vec3 c = vec3(0.91,0.96,0.94);
-    if(uTrain > 0.5){
-      float band = step(0.16,vUv.y) * (1.0-step(0.23,vUv.y));
-      c = mix(c,vec3(0.22,0.66,0.72),band);
-      float windows = step(0.43,vUv.y)*(1.0-step(0.77,vUv.y));
-      windows *= step(0.12,vUv.x)*(1.0-step(0.88,vUv.x));
-      windows *= step(0.09,fract(vUv.x*7.0));
-      windows *= 1.0-step(0.6,abs(n.y));
-      c = mix(c,vec3(0.11,0.36,0.46),windows);
+    vec3 n=normalize(vNormal),v=normalize(view_position-vWorld),sun=normalize(vec3(.602,.719,.347));
+    float ndl=max(dot(n,sun),0.0),light=.53+.47*ndl;
+    float grain=texture2D(uNoise,vWorld.xz*.035+vWorld.y*.011).r-.5;
+    vec3 c=vec3(.64,.66,.63)*(light+grain*.045);
+    if(uTrain>.5){
+      float y=vUv.y,x=vUv.x,glass=0.0,cab=0.0;
+      c=vec3(.76,.79,.78)*light;
+      if(x<1.5){
+        // Two paired-door bays and repeated passenger windows; no operator livery.
+        float bays=band(fract(x*8.0),.10,.90);
+        float doors=max(band(x,.215,.325),band(x,.675,.785));
+        float seam=max(band(abs(x-.27),.052,.057),band(abs(x-.73),.052,.057));
+        seam=max(seam,max(band(abs(x-.27),0.0,.0025),band(abs(x-.73),0.0,.0025))*doors);
+        float side=1.0-smoothstep(.45,.7,abs(n.y));
+        glass=band(y,.48,.82)*max(bays,doors)*band(x,.045,.955)*side;
+        c=mix(c,vec3(.22,.25,.25)*light,seam*band(y,.29,.87)*side);
+        float hatches=band(fract(x*9.0),.04,.07)*band(y,.035,.27)*side;
+        c=mix(c,c*.63,hatches);
+        c=mix(c,vec3(.34,.47,.48)*light,band(y,.37,.385)*side);
+      }else{
+        float z=fract(x);
+        if(x<3.5){
+          cab=1.0;
+          // T01/supplement: one quiet gasket and centre division, not added cab geometry.
+          float surround=band(z,.11,.89)*band(y,.43,.89);
+          float divider=band(z,.485,.515);
+          glass=band(z,.14,.86)*band(y,.46,.865)*(1.0-divider);
+          c=mix(c,vec3(.16,.19,.195)*light,surround);
+          // Broad lower equipment recess stays distinct from both glass and pale skirts.
+          c=mix(c,vec3(.27,.30,.30)*light,band(z,.17,.83)*band(y,.325,.415));
+          c=mix(c,c*.78,1.0-smoothstep(.24,.32,y));
+        }else c=mix(c,vec3(.09,.115,.12)*light,band(z,.29,.71)*band(y,.26,.87)); // inner gangway/end door
+      }
+      float fres=.12+.16*cab+.66*pow(1.0-max(dot(n,v),0.0),5.0);
+      vec3 env=reflectedPhoto(reflect(-v,n));
+      // Retain the same photo lookup; a broad upper-glass tint lifts the dark cab.
+      vec3 glassTint=mix(vec3(.055,.095,.10),vec3(.10,.15,.17),cab*smoothstep(.46,.865,y));
+      c=mix(c,mix(glassTint*light,env,fres),glass);
+      c+=vec3(.10)*pow(max(dot(reflect(-sun,n),v),0.0),64.0)*(1.0-glass)*ndl;
     }
-    c *= 0.74 + 0.26*max(dot(n,normalize(vec3(0.55,0.8,0.3))),0.0);
-    c = mix(c,vec3(0.80,0.90,0.93),1.0-exp(-length(vWorld-view_position)/1800.0));
-    gl_FragColor = vec4(c,1.0);
+    c=mix(c,vec3(.80,.90,.93),1.0-exp(-length(vWorld-view_position)/2400.0));
+    gl_FragColor=vec4(c,1.0);
   }`;
 const cross = (a,b) => [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 const sub = (a,b) => a.map((v,i)=>v-b[i]);
@@ -152,50 +189,100 @@ function frame(path,s) {
 }
 const transform = (f,p) => [0,1,2].map(k=>f.p[k]+f.t[k]*p[0]+f.up[k]*p[1]+f.side[k]*p[2]);
 
-/** Pure production mesh data, used by the runtime and source fixtures. No image dependencies. */
+/** Flat station approaches keep every car and its floor aligned to the real platform. */
+function route(E) {
+  const traced=resample(deckLine(E).map(([x,y,z])=>{const h=Math.hypot(x-E.x,z-E.z);return [x+(x-E.x)/h*BACK,y,z+(z-E.z)/h*BACK];}));
+  // The generated panorama trace contains metre-scale wiggles, not surveyed railway curves.
+  // Smooth over32m before making the real beam, so a15.6m rigid car clears it on bends.
+  const sigma=32,step=traced.len/(traced.pts.length-1),reach=Math.ceil(3*sigma/step);
+  const original=resample(traced.pts.map((p,i)=>{
+    const sum=[0,0,0];let weight=0;
+    for(let j=Math.max(0,i-reach);j<=Math.min(traced.pts.length-1,i+reach);j++){
+      const w=Math.exp(-.5*((j-i)*step/sigma)**2);weight+=w;
+      for(let k=0;k<3;k++)sum[k]+=traced.pts[j][k]*w;
+    }
+    return sum.map(v=>v/weight);
+  }));
+  const stations=cityTerminals(E),[city,east]=stations;
+  const point=(station,s)=>[station.centre[0]+station.forward[0]*s,station.railY,station.centre[2]+station.forward[2]*s];
+  const raw=[],appendStraight=(station,a,b)=>{for(let i=0;i<=Math.ceil(b-a);i++)raw.push(point(station,a+(b-a)*i/Math.ceil(b-a)));};
+  const bezier=(a,b,c,d)=>{for(let i=1;i<=120;i++){const t=i/120,u=1-t;raw.push(a.map((v,k)=>u*u*u*v+3*u*u*t*b[k]+3*u*t*t*c[k]+t*t*t*d[k]));}};
+  appendStraight(city,-44,44);
+  const a=raw.at(-1),b=original.pts[0],f=frame(original,0);
+  bezier(a,a.map((v,k)=>v+city.forward[k]*80),b.map((v,k)=>v-f.t[k]*80),b);
+  // Retain the historical centre composition; replace the final70m by a flat station throat.
+  for(let s=.5;s<original.len-70;s+=.5)raw.push(at(original,s,[0,0,0]));
+  const c=raw.at(-1),d=point(east,-44),g=frame(original,original.len-70);
+  bezier(c,c.map((v,k)=>v+g.t[k]*8),d.map((v,k)=>v-east.forward[k]*8),d);
+  appendStraight(east,-44,44);
+  // Avoid a duplicate endpoint at the joins; all other sampling remains half-metre arc length.
+  const clean=raw.filter((p,i)=>i===0||Math.hypot(...sub(p,raw[i-1]))>1e-7),centre=resample(clean);
+  return {centre,stations:stations.map((q,i)=>({...q,s:i?centre.len-44:44,stop:[q.centre[0],q.railY,q.centre[2]]}))};
+}
+/** Ear-clipped concave cross-section: the underbody slot is NOT filled by a cap fan. */
+function capTriangles(profile) {
+  const ids=profile.map((_,i)=>i),out=[],turn=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
+  while(ids.length>3){
+    let found=false;
+    for(let j=0;j<ids.length;j++){
+      const a=ids[(j+ids.length-1)%ids.length],b=ids[j],c=ids[(j+1)%ids.length];
+      if(turn(profile[a],profile[b],profile[c])<=1e-9)continue;
+      const inside=ids.some(k=>k!==a&&k!==b&&k!==c&&turn(profile[a],profile[b],profile[k])>=-1e-9&&turn(profile[b],profile[c],profile[k])>=-1e-9&&turn(profile[c],profile[a],profile[k])>=-1e-9);
+      if(inside)continue;
+      out.push([a,b,c]);ids.splice(j,1);found=true;break;
+    }
+    if(!found)throw new Error('Invalid train cross-section');
+  }
+  return [...out,ids];
+}
+
+/** Pure production mesh data. Geometry has no image dependencies or camera-facing motion. */
 export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
-  const line=deckLine(E), deck=resample(line);
-  const centre=resample(line.map(([x,y,z])=>{const h=Math.hypot(x-E.x,z-E.z);return [x+(x-E.x)/h*BACK,y,z+(z-E.z)/h*BACK];}));
-  const bridge=batch(), train=batch(), parts=[];
+  const {centre,stations}=route(E),deck=centre,bridge=batch(),train=batch(),parts=[],supports=[];
   bridge.prune=prune;
-  // Solid, bevelled deck follows the original measured route; underside is real geometry.
-  const section=[[-3,0],[3,0],[3,-0.65],[2.2,-1.4],[-2.2,-1.4],[-3,-0.65]],rings=[];
-  const count=160;
+  // T02: 0.85m-wide,1.8m-deep beam. Its top enters the closed car's underside slot.
+  const section=[[-.425,.9],[.425,.9],[.425,-.9],[-.425,-.9]],rings=[];
+  const count=Math.ceil(centre.len/5);
   for(let i=0;i<=count;i++) {
     const f=frame(centre,centre.len*i/count);
-    rings.push(section.map(([w,y])=>[f.p[0]+f.side[0]*w,f.p[1]+y,f.p[2]+f.side[2]*w]));
+    rings.push(section.map(([w,y])=>transform(f,[0,y,w])));
   }
   for(let i=0;i<count;i++) for(let j=0;j<section.length;j++) {
-    const k=(j+1)%section.length, a=section[j],b=section[k],f=frame(centre,centre.len*(i+.5)/count);
+    const k=(j+1)%section.length,a=section[j],b=section[k],f=frame(centre,centre.len*(i+.5)/count);
     const normal=[f.side[0]*-(b[1]-a[1]),b[0]-a[0],f.side[2]*-(b[1]-a[1])];
     face(bridge,[rings[i][j],rings[i+1][j],rings[i+1][k],rings[i][k]],normal);
   }
   face(bridge,rings[0],frame(centre,0).t.map(v=>-v));
   face(bridge,rings[count],frame(centre,centre.len).t);
-  // Measured pillar bearings; all feet at the original far-lagoon level.
-  for(const [x] of FEET.filter(([x])=>x>=X0&&x<=X1)) {
-    const i=Math.round((x-X0)/(X1-X0)*(line.length-1)),p=line[i];
-    const h=p[1]-1.0+WATER_BELOW;
-    box(bridge,p[0],-WATER_BELOW+h/2,p[2],1.8,h,1.8);
-    box(bridge,p[0],p[1]-0.9,p[2],4.2,0.8,3.8);
+  // Existing burial level is unchanged. New supports are required by the extended actual route,
+  // not a fix for contact2 (distant grass aliasing belongs to the parent's ground shader).
+  for(let s=44+42;s<centre.len-44-38;s+=42){
+    if(stations.some(q=>Math.abs(q.s-s)<q.halfLength+3))continue;
+    const p=at(centre,s,[0,0,0]),bottom=-WATER_BELOW,shaftTop=p[1]-1.65;
+    box(bridge,p[0],(bottom+shaftTop)/2,p[2],1.8,shaftTop-bottom,1.8);
+    box(bridge,p[0],p[1]-1.35,p[2],2.6,.6,2.6); // physical crosshead
+    box(bridge,p[0],p[1]-.975,p[2],.72,.15,.72); // bearing meets beam underside at y-.9
+    supports.push({s,centre:p,bottom,shaftTop,beamBottom:p[1]-.9});
   }
-  // Three closed rigid rounded cars, 15.6m each, separated by 0.6m gaps: 48m total.
-  const profile=[[-1.15,0],[1.15,0],[1.6,.45],[1.6,3.15],[1.0,3.9],[-1.0,3.9],[-1.6,3.15],[-1.6,.45]];
+  // T01: broad rounded-rectangle cabs, only at outward ends; full-size intermediate car.
+  // The concave lower section wraps a 2.4m bogie/beam slot, clearing the beam on bends.
+  const profile=[[-1.4,0],[-1.2,0],[-1.2,1.2],[1.2,1.2],[1.2,0],[1.4,0],[1.6,.45],[1.6,3.15],[1.0,3.9],[-1.0,3.9],[-1.6,3.15],[-1.6,.45]];
+  const caps=capTriangles(profile);
   for(const offset of [-16.2,0,16.2]) {
     const first=train.p.length/3;
-    const sections=[[-7.8,.28],[-7.3,.75],[-6.2,1],[6.2,1],[7.3,.75],[7.8,.28]];
-    const rings=sections.map(([x,r])=>profile.map(([z,y])=>[x,1.95+(y-1.95)*r,z*r]));
+    const sections=offset<0?[[-7.8,.94],[-7.1,1],[7.8,1]]:offset>0?[[-7.8,1],[7.1,1],[7.8,.94]]:[[-7.8,1],[7.8,1]];
+    const rings=sections.map(([x,r])=>profile.map(([z,y])=>[x,y,z*r]));
     for(let i=0;i<rings.length-1;i++) for(let j=0;j<profile.length;j++) {
-      const k=(j+1)%profile.length;
-      const pts=[rings[i][j],rings[i+1][j],rings[i+1][k],rings[i][k]];
-      const [z,y]=profile[j],[zz,yy]=profile[k];
-      face(train,pts,[0,-(zz-z),yy-y],true,pts.map(p=>[(p[0]+7.8)/15.6,p[1]/3.9]));
+      const k=(j+1)%profile.length,pts=[rings[i][j],rings[i+1][j],rings[i+1][k],rings[i][k]],a=profile[j],b=profile[k];
+      face(train,pts,[0,-(b[0]-a[0]),b[1]-a[1]],true,pts.map(p=>[(p[0]+7.8)/15.6,p[1]/3.9]));
     }
-    face(train,rings[0],[-1,0,0],true,rings[0].map(p=>[0,p[1]/3.9]));
-    face(train,rings.at(-1),[1,0,0],true,rings.at(-1).map(p=>[1,p[1]/3.9]));
-    parts.push({offset,first,count:train.p.length/3-first});
+    for(const end of [0,1]){
+      const ring=end?rings.at(-1):rings[0],outward=offset<0&&!end||offset>0&&end;
+      for(const ids of caps){const pts=ids.map(i=>ring[i]);face(train,pts,[end?1:-1,0,0],true,pts.map(p=>[(outward?2:4)+(p[2]+1.61)/3.22,p[1]/3.9]));}
+    }
+    parts.push({offset,role:offset===0?'intermediate':'cab',first,count:train.p.length/3-first});
   }
-  return {bridge,train,parts,centre,deck,s0:TRAIN_LEN/2+2,s1:centre.len-TRAIN_LEN/2-6};
+  return {bridge,train,parts,centre,deck,stations,supports,beamWidth:.85,beamDepth:1.8,underbodySlotWidth:2.4,underbodySlotHeight:1.2,s0:stations[0].s,s1:stations[1].s};
 }
 
 /** Existing call remains valid, but texFrom/img are no longer needed or allocated. */
@@ -248,5 +335,6 @@ export function describeMonorail(tr) {
   for(const q of tr.deck.pts){const d=Math.abs(Math.atan2(q[0],-q[2])-bearing);if(d<bd){bd=d;best=q;}}
   return {s:tr.s,len:tr.centre.len,s0:tr.s0,s1:tr.s1,centre:c,deck:best,height:tr.h,sink:0,
     bottom:c,top:transform(f,[0,tr.h,0]),pixels:{deck:DECK,size:[PW,PH]},
-    cars:tr.parts.map(p=>({centre:frame(tr.centre,tr.s+p.offset).p,length:15.6,width:TRAIN_WIDTH,height:tr.h})),cost:tr.cost};
+    cars:tr.parts.map(p=>({role:p.role,centre:frame(tr.centre,tr.s+p.offset).p,length:15.6,width:TRAIN_WIDTH,height:tr.h})),
+    stations:tr.stations,beam:{width:tr.beamWidth,depth:tr.beamDepth,topAboveCarBottom:.9,slotWidth:tr.underbodySlotWidth,slotHeight:tr.underbodySlotHeight},supportCount:tr.supports.length,cost:tr.cost};
 }
