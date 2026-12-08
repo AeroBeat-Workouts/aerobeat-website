@@ -1,6 +1,6 @@
 # Photo-versus-render references actual website QA — complete
 
-Native155305: EXACT7requiredINSTALLEDfunctionalrows PASS7/7 on aero-P6a2-R3389-index09fd2f9c. Freshreference-desktop/mobile/index-nav; FOURpriorcomp/viewerrows explicitly CARRIED FORWARD only after all81Psource+actualpubliccomponents unchanged. No fresh30state/worldstartup/art verdict claimed. Parent4sjdm/QA n3yyz; ledgerREADONLY.
+Native159339: EXACT7requiredINSTALLEDfunctionalrows PASS7/7 on canonical aero-P6a2-R3389-H5ba8d130-I09fd2f9c. LABELONLY alignment to finalreceipt: same tested artifact/pins as preserved rawrunneralias aero-P6a2-R3389-index09fd2f9c. No newcase/request/browser/resource for repeatedreceipt; no artifact restamping or deletion. Freshreference-desktop/mobile/index-nav; FOURpriorcomp/viewerrows explicitly CARRIED FORWARD only after all81Psource+actualpubliccomponents unchanged. No fresh30state/worldstartup/art verdict claimed. Parent4sjdm/QA n3yyz; ledgerREADONLY.
 
 ActualR66files59,673,748B match immutable3389f4aa GitSHA/bytes/MIME/no-cache/200. Desktop1440×1100/phone390×844 both decodeALL24combinedpairs2200×1560;24IDs/allpaneltext-alt-hrefs/16pxsourcecredits-license/cropcamera/pruned-elevated/noGLB/proceduralhighesttip caveats exact and legible/nooverflow/errors. ONEWF01pair2200×1560/photo1080×720/nativecrop950×1010actualopen EACHviewport; allprovidedhrefs map to closure, not126popups/externalcrawler. Desktop/mobileWF01screens personallyopened and earlyforwarded withheader/CL01/limits. Sourcevalidator pixels/crops is source-only, no artcriterion/newrender.
 
