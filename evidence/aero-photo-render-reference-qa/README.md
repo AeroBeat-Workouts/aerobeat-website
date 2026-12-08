@@ -1,0 +1,7 @@
+# Photo-versus-render references website QA
+
+Prepared once pendingactualRmanifestGO; no browser/unit/tunnel/cases/nativechange. ExactR3389f4aa subtreeverified66files/59,673,748B,76lineREADME+HTML+23line references.css/freshindex/currentpublicationplan read. Planned7requiredINSTALLEDfunctionalrows: newreference-desktop/mobile, updatedindex28/WF-01thumb/newlasttitle/removeonlynewcard restoresold27rest265421e6/nav; fourpriorcomp/viewerpasses carried ONLY after unchangedsource+actualpublicreadback, not new30state/worldstartup tests.
+
+Twoactual1440desktop/390×844phonecases decode24paired2200×1560images, retain24IDs/16pxcredits-license/source/crop/camera/prunedgap/geology-material/proceduralhighesttip caveats, all66HTTPGitSHAbytesMIMEcacheclosure/mapallprovidedhrefs, ONErepresentativepair+photo+nativecropopen/decodeEACHviewport/nooverflow/errors/screens. No126popup/zoom/reset/artcritique/newcapture/IWER/perf/gameFlow/Quest/newgate. FreshC4Cgpufalse/8–15/8GiBswap0oneSWbrowser/uniqueaero-reference-qa-6364rootunit37582/FIRSTRAWALLthreadsBEFOREcases/fullgracefulphysicalcleanup/earlyparent-sourceC4screens/ownpushSTOP onpass. No localPicoChrome/claimrelease/install/Dblinduse.
+
+FLEETFREEZE: preserveALLhistorical/currentacceptanceartifacts. NEVER dsh-cleanup-stale-work --apply ANYevidence/ or acceptance-cited path untilchipfix. OnlyordinaryownedephemeralbrowserTMPteardownAFTER durableproofcopied allowed; no stale-evidencecleanup. Publisher/sourceprotected/ledgerREADONLY/parent4sjdm-QAn3yyz.
