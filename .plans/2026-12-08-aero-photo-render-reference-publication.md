@@ -17,6 +17,12 @@ Inventory:24photo-LEFT/render-RIGHT paired PNGs2200×1560;24exact native LEFT-ey
 
 Derrick approved this separate page through source owner f68; C4 confirmed the standing review-artifact button approval. Publish it at /review/aero-sky-only/references/ and add one working review-index card. This must not delay the qualified decoder correction or its two installed viewer checks. The source owner retains art acceptance.
 
+## Q preparation complete08:03 — PUBLIC WRITES HELD until explicit parent WRITEGO
+
+Exact three-file Q source81f4565a24abc172a8d2cf42c58e0a04118cb6fe is committed/pushed and remote-aligned after checkpoint9698e02. All147source files correspond to Q; other144files including R66 and viewer59 are unchanged, as is index28. JSON checks confirm all four actual payload paths/sizes, decoder SHA and false whole-runtime/bundle-byte-identity flags. HTML control/image/script/style structure is unchanged. Source notes preserve actual P5/5 attribution as two fresh viewer checks plus three explicit component-qualified carryforwards, with prospective every-asset/every-round panel IDs and no false historical I/J claim.
+
+Prepared HTML9076B/SHA62fd1abd3fa3042c8dcaba4d8d878a0e2c04ad938856d384c7b3495ed6932b0c; README9233B/SHAff9aceedb3571338ee3d7b8e7c08808f012ccff4a833f00213e50bb10451b297; JSON14312B/SHA1f21bc7cd579385c6259f04a34c3bf5d6b3a4fefc55f029bf1b54258d65fa1b3. Preparation receipt: evidence/aero-photo-render-reference-publication/metadata-Q/intake.json. NO public HTTP check, S3 PUT, CF action, browser or QA rerun occurred during prep. Foreign QA/evidence and every cited artifact remain untouched. Jobs528/529 collected. END TURN waiting for explicit WRITEGO; do not poll or infer permission from test files appearing.
+
 ## Separate metadata correction received07:57 — PREP ONLY, PUBLIC WRITES HELD
 
 Checkpoint before intake: prepare/source-commit the exact three-file Q delta, then END TURN and wait for the parent's explicit WRITEGO after the running R QA driver finishes its P-component readback. Do not infer write authority from source readiness, elapsed time or a QA artifact appearing. No S3 PUT or CF action during preparation. Preserve every current/historical evidence or acceptance-cited artifact under the fleet freeze; never run cleanup --apply on these paths. This does not delay or change the already-live R page/index28.
