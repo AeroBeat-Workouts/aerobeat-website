@@ -1,12 +1,12 @@
 # Immediate Home v2 review refresh
 
-Status: APPROVED; exact immutable closure verified, checkpoint before public writes. Parent ledger read-only; Bead ID pending.
+Status: COMPLETE at actual public HTTP delivery boundary; early actualURLs/servedJS SHA sent07:09 ET before CF/fullproof. Parent ledger read-only; Bead ID pending. Original owner retains browser/native/visual acceptance.
 
 ## Executable checkpoint
 1. Complete: README/status/prior archive read; source c514a6d580355e7cc225be2a0f3c834e61875a87 entry/hash confirmed, gallery124states222JPGrefs all exist;239files/42,349,605bytes exact Git archive. Both fonts/license,13normal runtime/support files included. Supplied SVGs remain embedded in compiledJS, no external missing SVG; import.meta-relative dependency base intact. No source worktree operation.
-2. Pending: push this checkpoint, then fresh HTTP delta and Home-only uploads, assets/shots first and entries last. Early actual Home/gallery URLs + servedJS SHA immediately before CF/full proof.
-3. Pending: verify all239 HTTP200/exactGitSHA/bytes/MIME/no-cache and aliases,124/222gallery; one Home-prefix CloudFront invalidation Completed; fresh index27/Aero comparison+VR/board/R7/root/CSP protection only, no outside writes.
-4. Pending: safe evidence under evidence/home-v2-immediate-refresh/, own scratch cleanup, collect jobs, scoped commit/push/upstream check, STOP. Parent handles ledger/archive; source7169/0 attributed only, no new publisher browser QA.
+2. Complete: plancheckpoint88346e0 pushed/remoteverified before writes. Fresh HTTP delta141uploads/29,947,401bytes Home-only, assets/shots first and entries last;98source-exact files retained/12,402,204bytes (including13runtime support). Early actual Home/gallery URLs + servedJS SHA sent07:09 ET before CF/fullproof. All old/unrequested files preserved, no deletes.
+3. Complete: all239 HTTP200/exactGitSHA/bytes/MIME/no-cache and both entry aliases,124/222gallery. ONE /review/home-v2/* CloudFront invalidation I13V1NX637ZSWZG9Z7R95YDI5W/E3OZ36G08CUEF8 waiter/readback Completed.33fresh protected paths incl index27/Aero comparison+VR/board/R7/root/legal retain exact status/bytes/SHA/MIME/cache/CSP; no outside writes. Index4028bytes/SHA265421e6874740d2259c7680f427844ebe6e8be08d7c53ce81a96b6bcac942d5 unchanged.
+4. Complete: safe evidence under evidence/home-v2-immediate-refresh/. All239 blobs verified directly against immutable Git; own scratch removed; jobs bash-494/bash-495 collected exit0. Scoped final commit/push/upstream check in delivery handoff. STOP; parent owns ledger/archive; source7169/0 attributed only, no new publisher browser QA.
 
 
 Approved urgent Home owner813/Derrick request07:03ET under standing same-folder publication. Exact assembly Git commitc514a6d580355e7cc225be2a0f3c834e61875a87, branchmenu-layouts, dir design/menu-layouts. Working tree has extensive unrelated WIP: never checkout/reset/pull/stage/build/overlay it. Existing website branch is clean except protected.tmp. Publisherde168; parent6364 owns Bead. Aero viewer diagnosis is a separate disjoint lane.

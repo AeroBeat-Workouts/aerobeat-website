@@ -1,0 +1,21 @@
+{
+  "sourcePin": "c514a6d580355e7cc225be2a0f3c834e61875a87",
+  "all239MatchGitObjects": true,
+  "galleryStates": 124,
+  "galleryJPGs": 222,
+  "runtimeReferences": "entryJS; import.meta-relative fonts/sky/fourpreviews; same-assets BeatSaverPNG; local report/copyright HTML/CSS/JS; all239actualHTTPsource-exact",
+  "suppliedSVGs": "Embedded markup in exactcompiledJS; tpose-icon.svg is docname metadata, not externaldependency",
+  "fonts": [
+    "fonts/aqua-sans-regular.otf",
+    "fonts/aqua-sans-bold.otf",
+    "fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "sourceOwnerProof": "local7169/0 attributed only",
+  "browserAcceptance": "Not rerun; original owner owns native/visual acceptance",
+  "checkpointBeforePublicWrites": "88346e06931a3e231a1ba80bd3d58a3734d74fe1",
+  "ownScratchRemoved": true,
+  "jobsCollected": [
+    "bash-494 exit0",
+    "bash-495 exit0"
+  ]
+}
