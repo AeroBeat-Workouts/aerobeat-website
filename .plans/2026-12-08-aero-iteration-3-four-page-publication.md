@@ -1,6 +1,14 @@
 # Prepare the Aero iteration3 four-page review publication
 
-## Preparation complete11:30 — no payload intake or public writes
+## FINALGO11:47 — publish the available qualified packet for actual QA
+
+Sourcef68 technically accepted `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/I3R1/standing-main-1/` as the final available page packet. Its89files include33combined2200×1900panels,33native crops,19whole photos, index/input-map/crop-table and separate I3R1-DESTINATIONS.png. Parent read the composer README at the photo-render-panels parent and final crop-table; D1/D3 are full nativeLEFT standing30 detail, while P1/P3/FOREST retain true70/time114/622m distance views. Use this preserved packet and the exact65-file AS-IS viewer pointer below. No rebuild or another private packet revision is required.
+
+Authorized public-copy corrections only: D1 input-map's stale “Approved LARGE72m” wording must describe current technical dimensions, not human approval; S1 is delivered actual current normal frame/pair, not awaiting; D3-FOREST tree counts are current technical choices, not human-approved counts. Both options are reviewer-qualified, no winner or final human approval. Preserve every image portion, credit, occlusion, private cited set and numeric source fact. If an unchanged composite footer retains old diagnostic words, place an explicit correction beside it in readable HTML. Correct copied metadata/captions; do not regenerate panels, render, reframe or crop. Parent approval is technical acceptance for publication-for-QA, not a new human/art/release approval.
+
+Existing before/after history must stay honestly labeled. Use available frozen current sources and actual pose metadata for current views; never invent matching-pose/pixel-equality claims or relabel old images as iteration3. Send actual four-page URLs/package correspondence immediately for source-coordinated SparkD QA.29, including the remaining current balloon criterion. No all-requirements/installed claim yet.
+
+## Preparation checkpoint11:30
 
 Scope checkpoint1987b00 was committed/pushed before implementation. Read website README, active plan, branch/status and current index. No product files changed. One bounded read-only HTTP check observed index28/4430bytes/SHA09fd2f9c8e997f70cd67f6e63a0913adf0264e82f5c8a707f79b286dd4544c58 and these existing cards/routes, all200:
 
