@@ -1,0 +1,16 @@
+{
+    "Id": "IE0K2BC519GCEQCBW6Q5B4CS0X",
+    "Status": "Completed",
+    "CreateTime": "2026-12-08T00:31:31.505000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/aero-sky-only/vr/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796689886-408772"
+    }
+}
