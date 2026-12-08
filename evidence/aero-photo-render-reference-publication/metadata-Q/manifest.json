@@ -1,0 +1,35 @@
+{
+  "sourceQ": "b4f16b9841336e9ce18180c80c162c792339451b",
+  "preparedSourceCommit": "81f4565/pushedbeforewrites",
+  "explicitWriteGOCheckpoint": "a2e76ed/pushedbeforewrites",
+  "serialization": "ParentexplicitclearedafterRdriver527EXIT0/pass/componentreadbackcomplete",
+  "only3PUT": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9233,
+      "sha256": "ff9aceedb3571338ee3d7b8e7c08808f012ccff4a833f00213e50bb10451b297",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "evidence-summary.json",
+      "bytes": 14312,
+      "sha256": "1f21bc7cd579385c6259f04a34c3bf5d6b3a4fefc55f029bf1b54258d65fa1b3",
+      "mime": "application/json",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9076,
+      "sha256": "62fd1abd3fa3042c8dcaba4d8d878a0e2c04ad938856d384c7b3495ed6932b0c",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ],
+  "unchangedFunctionalControlStructure": true,
+  "actual4PayloadSchemaFalseWholeIdentity": true,
+  "allOther144SourceComponentsUnchangedByPreparedDiff": true,
+  "noBrowserNo147GETNoViewerComparisonReruns": true,
+  "fleetFreezeAllAcceptanceArtifactsPreserved": true
+}
