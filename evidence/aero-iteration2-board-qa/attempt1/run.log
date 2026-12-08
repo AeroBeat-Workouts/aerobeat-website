@@ -1,0 +1,1 @@
+{"pass":false,"errors":[],"failure":"AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(newScale>oldScale)\n\n    at file:///home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/check-phone.mjs:8:1594","contextsClosed":true}

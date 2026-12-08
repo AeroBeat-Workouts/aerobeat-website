@@ -1,0 +1,84 @@
+{
+  "pass": false,
+  "build": "board-7344cc73-61ae385b",
+  "errors": [],
+  "files": [
+    {
+      "path": "reference-board.png",
+      "bytes": 5580134,
+      "sha256": "61751818b5f07ecafcb5e7b5ca74a987f78b36a85ff046d24847b7d678acc2e8",
+      "mime": "image/png",
+      "cacheControl": "no-cache",
+      "status": 200
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 9457,
+      "sha256": "fd0929189273855436822f7f2a5910cda87763a21186b50ef42eea3e2c21cf05",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "status": 200
+    },
+    {
+      "path": "SCENE-MAP.md",
+      "bytes": 3086,
+      "sha256": "60a0b19422034baf84a7012941e74d1160dc2e58dcde9067e61b474c6bb3ed61",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "bytes": 18512,
+      "sha256": "7344cc73fb4e5b09109578a0d448d5cd8d8aa0f3e07fcfdf3f5e8a5d5ad5adb0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "status": 200
+    }
+  ],
+  "contextsClosed": true,
+  "phone": {
+    "meta": "width=device-width, initial-scale=1",
+    "layout": {
+      "width": 390,
+      "scroll": 390,
+      "image": {
+        "width": 358,
+        "height": 483,
+        "natural": [
+          2400,
+          3238
+        ],
+        "objectFit": "fill"
+      },
+      "href": "https://www.aerobeat-workouts.com/review/aero-iteration-2-board/reference-board.png",
+      "scale": 1
+    },
+    "screenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/phone-board.png",
+    "externalSourceLicenseAnchors": {
+      "count": 22,
+      "allExactClickableAnchors": true,
+      "noExtraSourcePhotosHosted": true
+    },
+    "sourcesScreenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/phone-sources.png",
+    "table": {
+      "client": 358,
+      "scroll": 932,
+      "overflow": "auto",
+      "page": 390,
+      "font": "16px",
+      "rows": 15
+    },
+    "tableScreenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/phone-table.png",
+    "originalScreenshot": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/phone-original.png",
+    "nativeOriginalAccess": true,
+    "originalZoomRestrictions": [
+      ""
+    ],
+    "nativePinch": {
+      "before": 0.16249999403953552,
+      "after": 0.16249999403953552
+    }
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(newScale>oldScale)\n\n    at file:///home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/evidence/aero-iteration2-board-qa/check-phone.mjs:8:1594"
+}
