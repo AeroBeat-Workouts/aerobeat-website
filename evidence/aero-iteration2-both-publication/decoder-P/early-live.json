@@ -1,0 +1,75 @@
+{
+  "comparisonUrl": "https://www.aerobeat-workouts.com/review/aero-sky-only/",
+  "viewerUrl": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/",
+  "payloadP": "6a2d379a290e871e8c93104d0083428025eebe58",
+  "actualChangedAndAliases": [
+    {
+      "path": "/review/aero-sky-only/README.md",
+      "status": 200,
+      "bytes": 8834,
+      "sha256": "53c27f5fcf406bca65eac325870b02e94324de3af44d56ce996f76c4c0d0b7b2",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/evidence-summary.json",
+      "status": 200,
+      "bytes": 13708,
+      "sha256": "a40749f6ace25bc91d9a9c99a7e86a5d44cb130292e1fd6a1de21495891c6d50",
+      "mime": "application/json",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/index.html",
+      "status": 200,
+      "bytes": 8810,
+      "sha256": "36cb281dc1f589563d664c71e12d364aaee3f8569ddacb402e7dc9e9e1b00e60",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/vr/theme/assets/rock/README.md",
+      "status": 200,
+      "bytes": 19317,
+      "sha256": "bdec7ddd33a797d4dbfb5c30b6d054005f6b8d2c8fa7dc46699b0a67c31fe521",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/vr/theme/assets/rock/basis/basis.wasm.js",
+      "status": 200,
+      "bytes": 58657,
+      "sha256": "c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422",
+      "mime": "application/javascript",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/",
+      "status": 200,
+      "bytes": 8810,
+      "sha256": "36cb281dc1f589563d664c71e12d364aaee3f8569ddacb402e7dc9e9e1b00e60",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/vr/",
+      "status": 200,
+      "bytes": 1215,
+      "sha256": "5828d8528497e1e69f57f3a39983b0e9d7181e7ecb68b81be95c7ee073bb7f30",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    }
+  ],
+  "onlyFivePUT": true,
+  "CF": "Notcreatedyet/earlypinsFIRST",
+  "QA": "InstalledstartupretryPENDING/sourcequalificationandHTTPnotviewerPASS",
+  "frozenVisualWorld": true,
+  "noPolicyChange": true
+}

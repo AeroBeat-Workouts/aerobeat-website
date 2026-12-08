@@ -1,5 +1,15 @@
 # Refresh both Aero iteration2 review pages
 
+## Decoder P published07:27; affected installed startup retry pending
+
+- Exact payload P6a2d379a290e871e8c93104d0083428025eebe58 is live. Full81files/71,822,734bytes and both directory aliases return200 with P-exact SHA/bytes/MIME/no-cache. Frozen visual world S3e739dfe and decoder fix F2fc44588 are distinct identities. VR remains59files/13,573,646total bytes; core8,110,792bytes remains a source-qualified metric.
+- Only the five approved Git delta files were copied and PUT. Decoder asset preceded metadata and comparison index last. Glue:58,657bytes/SHA c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422. Comparison HTML:8810bytes/SHA36cb281dc1f589563d664c71e12d364aaee3f8569ddacb402e7dc9e9e1b00e60. Other76files—including all images, CSS, review.js, engine, WASM, maps and world modules—remain exact.
+- No untracked partial references, references binding/card, index27 rewrite, source patch, policy/CSP relaxation or delete. Checkpoint0112f00 was pushed before intake; source2823b63 was pushed before public writes. Source README/JSON/syntax were checked fresh. Native60mip equality and strict-codegen-disabled initialization are source proof only, not actual public startup acceptance.
+- Early glue/HTML/P manifest pins went to the parent for QA/C4/source immediately before CF/full proof. CF IA9N0U66TBADFSO41ZV9A24LDS completed only for /review/aero-sky-only/*. All81public files and aliases were then checked against P. Six fresh outside routes—current completed Home baseline, index aliases, board/PNG and R7—remain exact including CSP.
+- Preserve the first viewer Loading-world failure. Keep the three passing comparison/index functional components; only changed metadata readback was checked, not another30-state browser loop. QA zilb5 owns the two affected viewer startup retries. This publisher ran no browser, art/render work or default/Root/private/API/maintenance action. Parentkanb3/xtjm3 ledger remains read-only here.
+
+Correction proof: evidence/aero-iteration2-both-publication/decoder-P/. Original B proof and failed installed evidence are retained unchanged. Own source-README scratch is removed; other workers' files stay protected.
+
 ## Qualified decoder correction GO07:23 — checkpoint before intake
 
 Sourcef68/C4 authorize exact payload P6a2d379a290e871e8c93104d0083428025eebe58, not untracked partial references. Frozen visual world S3e739dfe remains unchanged; decoder fix F2fc44588c4255dcc4e510abc554fc176ee2585c3 is distinct. Git delta versus B71feb9a is exactly five files: index.html, README.md, evidence-summary.json, vr/theme/assets/rock/README.md and vr/theme/assets/rock/basis/basis.wasm.js. Copy/publish only these exact Git files; asset first, comparison index last. No images/CSS/review.js/engine/WASM/maps/world-module changes, new references/card, delete or CSP-policy relaxation.
