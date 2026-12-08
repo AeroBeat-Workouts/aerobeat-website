@@ -1,6 +1,16 @@
 # Publish the Aero photo-versus-render reference page
 
-## Current delivery: live07:51; new installed-page QA pending
+## Complete: reference page, index card and status text delivered;7/7 web checks pass
+
+QA6ed native159339 records exactly7 required installed functional checks passing on canonical build aero-P6a2-R3389-H5ba8d130-I09fd2f9c. The two reference-page viewports and updated index were freshly exercised. Four unchanged comparison/viewer flows were carried forward only after component readback, not rerun. All24pair images decoded on desktop and phone; IDs, credits, qualifiers, full-size access, readable layout and navigation passed. The first phone attempt had an invalid border-box measurement; correcting the runner's content-box measurement required no product change. Its raw evidence remains preserved.
+
+Qb4f16b9 was published only after the reference driver's component readback finished. Only three root metadata files changed; actual current bodies and schema match Q. All other144components, including the66reference files and59viewer files, remain unchanged. QA separately recorded this three-body metadata overlay without relabeling earlier P bytes as current or starting another browser/world/comparison run. Metadata taskcbgkk is closed.
+
+Parent opened actual desktop/header/WF-01 and phone/WF-01 screenshots and read cleanup-final.json. All nine PIDs, profileZn35Zi, owned temporary sockets/root and37582tunnel are gone; unit success/inactive-notfound/MainPID0, all jobs collected and C4 claim unchanged. The fleet evidence-cleanup freeze is honored: every historical/current/cited artifact is retained; only owned ephemeral browser files were removed after durable copies. Publishers and QA stopped.
+
+Reference proofa2da4da, metadata proof0c2d54d and QA7d8a4af/abbfe42/edff5ba are pushed/upstream aligned. Parent closes QA n3yyz before publication4sjdm and archives both completed plans. Sourcef68 retains art acceptance; no physical Quest, game-flow, performance, closed-model or final human approval is inferred. The separately authorized morning nightly check rt35s remains a scheduled follow-up, not an unfinished review gate.
+
+## Reference delivery07:51
 
 - Exact R3389f4aab788d6edba923fabf9b029a2de27620d is published:66files/59,673,748bytes. All66files and the directory alias return200 with Git-exact SHA/bytes/MIME/no-cache. HTML35,719bytes/SHA5ba8d130210515283966a78e60bbe994135eb56af80e6a37b870ce007e7eb763. Early page+WF-01 image link went to the parent for C4/source/QA immediately, before index/CF/full proof.
 - Inventory remains24paired2200×1560PNGs,24nativeLEFT-eye crops and15whole supplied photographs plus HTML/CSS/README. Stable IDs, photoLEFT/renderRIGHT labels, full-size pair/photo/crop links, licenses/credits/crop bounds and standing-pruned/elevated gaps remain source-exact. GreyN4 versus brownR1 and N5flow/mist versus procedural highest-tip qualifications are unchanged. No new art, capture, cropping, critic verdict, framework or publisher browser.
