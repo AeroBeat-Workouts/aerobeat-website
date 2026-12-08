@@ -1,0 +1,42 @@
+{
+  "freshReviewIndex": {
+    "path": "/review/index.html",
+    "status": 200,
+    "bytes": 4555,
+    "sha256": "a77c787e7ab26aacce1773a88d0dcf51cf1e111670114fe48d4368d77e0efafd",
+    "mime": "text/html; charset=utf-8",
+    "cacheControl": "no-cache",
+    "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+  },
+  "indexLinks": [
+    "/review/release/0.1.4/integration.html",
+    "/review/integration/integration.html",
+    "/review/ghosts-r5/",
+    "/review/ghosts-r6/",
+    "/review/ghosts-r7-reference/",
+    "/review/boxing-comparison/",
+    "/review/theme-panels/",
+    "/review/home-round5/shots/",
+    "/review/transition-cue/",
+    "/review/transition-engine/",
+    "/review/ghosts/",
+    "/review/ghosts-concepts/",
+    "/review/ghosts-model/",
+    "/review/ghosts-ingame/",
+    "/review/webcam-gestures/",
+    "/review/webcam-capture/",
+    "/review/knee-strike-design/",
+    "/review/birthday-screens/",
+    "/review/knee-strike-models/",
+    "/review/knee-strike-play/",
+    "/review/lane-change-prototype/",
+    "/review/ghosts-fit/",
+    "/review/aero-sky-only/",
+    "/review/aero-sky-only/vr/",
+    "/review/aero-iteration-2-board/",
+    "/review/aero-sky-only/references/",
+    "/review/aero-sky-only/destinations/",
+    "/review/REVIEW.md"
+  ],
+  "source": "Fresh current indexcards/I3AerocomparisonVR/board/R7/nonHome targets"
+}

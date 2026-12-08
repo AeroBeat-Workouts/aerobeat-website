@@ -1,0 +1,21 @@
+{
+  "sourcePin": "27bc22590541baf7b8ae705e92970313daea399b",
+  "all239MatchGitObjects": true,
+  "galleryStates": 124,
+  "galleryJPGs": 222,
+  "runtimeReferences": "entryJS; import.meta-relative fonts/sky/fourpreviews; same-assets BeatSaverPNG; local report/copyright HTML/CSS/JS; all239actualHTTPsource-exact",
+  "suppliedSVGs": "Embedded markup in compiledJS; tpose-icon.svg metadata not externaldependency",
+  "fonts": [
+    "fonts/aqua-sans-regular.otf",
+    "fonts/aqua-sans-bold.otf",
+    "fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "sourceOwnerProof": "Sparkactual7171/0 attributed only; retainedcapture not relabelled",
+  "browserAcceptance": "Not rerun; original owner owns native/visual acceptance",
+  "checkpointBeforeCopyAndWrites": "274e6b6d132bcd416ea3b1b8fc8166e2605cb0cf",
+  "ownScratchRemoved": true,
+  "jobsCollected": [
+    "bash-847 exit0",
+    "bash-852 exit0"
+  ]
+}
