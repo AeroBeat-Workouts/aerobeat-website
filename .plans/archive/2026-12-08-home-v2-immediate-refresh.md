@@ -1,6 +1,6 @@
 # Immediate Home v2 review refresh
 
-Status: COMPLETE at actual public HTTP delivery boundary; early actualURLs/servedJS SHA sent07:09 ET before CF/fullproof. Parent ledger read-only; Bead ID pending. Original owner retains browser/native/visual acceptance.
+Status: COMPLETE at actual public HTTP delivery boundary. Beadayws6 is parent6364-owned and ready for closure; child ledger stayed read-only. Early actual URLs/served JS SHA were sent07:09ET to Home owner813 and Coordinator434 before CF/fullproof, final proof970094e pushed/upstream aligned07:12. Original owner retains browser/native/visual acceptance; local7169/0 is attributed, not a new publisher functional claim.
 
 ## Executable checkpoint
 1. Complete: README/status/prior archive read; source c514a6d580355e7cc225be2a0f3c834e61875a87 entry/hash confirmed, gallery124states222JPGrefs all exist;239files/42,349,605bytes exact Git archive. Both fonts/license,13normal runtime/support files included. Supplied SVGs remain embedded in compiledJS, no external missing SVG; import.meta-relative dependency base intact. No source worktree operation.
