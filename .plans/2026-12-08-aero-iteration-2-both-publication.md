@@ -1,6 +1,12 @@
 # Refresh both Aero iteration2 review pages
 
-## Current delivery: both routes live06:34; five installed QA rows pending
+## Current delivery: published, installed3/5; viewer load defect open
+
+Parent publicationxtjm3, QA childzilb5 and observed viewer bugkanb3 remain in progress. QA6ed native124146 records EXACT5 required installed rows: index-nav and comparison-desktop/mobile PASS; viewer-desktop FAIL after120s “Loading world…” and viewer-mobile PENDING (not blindly retried). Actual comparison30states, all17full-original popups per viewport, JSON link, labels/camera/pruned/history qualifications,44px controls/no overflow/errors pass. Parent opened desktop/mobile west-both captures. Source/HTTP correspondence remains true but is not a working-viewer claim.
+
+Actual viewer diagnostics: __compReady and __aeroViewer absent; modules/engine/sky/Basisglue/WASM/albedoKTX2/blob worker response events200, normal-roughness map never requested. First albedo load/decoder await remains pending. Console(all levels), page errors, CDPLog and added worker error/rejection observations are empty. There is NO demonstrated CSP violation or confirmed root cause. Explicit request-start/inflight/body-finished inventory was not captured; do not equate response200 with complete browser-body download. Actual CSP already allows wasm-unsafe-eval and blob workers but not general JSunsafe-eval. Sourcef68's existing decoder owner4b is doing a read-only source-path diagnosis; do not relax CSP, change art, roll back or patch from a guess.
+
+QA checkpoint7379807 is pushed. All nine PIDs/profilehP673E/rootTMPsockets/37578port+tunnel are gone, unit success/inactive-notfound/MainPID0; all jobs485–489 collected, claim unchanged and no browser held. Next: source provides concrete cause and qualified correction/GO, publisher applies only affected immutable delta, QA reruns ONLY the two affected viewer rows. Keep the three passing index/comparison rows unless a replacement artifact changes those files. No new framework, art critique, GPU/IWER/gameFlow/physicalQuest test or repeated unchanged comparison loop. Final results go sourcef68 and Coordinator434; do not close tasks or report5/5 yet.
 
 - Exact artifact B `71feb9a6474330198b5d6025db82d8682291b42d` is hosted at the existing comparison and VR URLs. This is distinct from qualified world source `3e739dfe2b369b3712f33a4c9ef393134b2db415`.
 - Counted and verified all81tracked files/71,820,380bytes against immutable Git and actual HTTP SHA/bytes/MIME/no-cache:22comparison files/58,247,217bytes and59VR files/13,573,163bytes. The8,110,309-byte VR core metric is source-qualified, not a publisher performance measurement. Both direct indexes and directory aliases return200.
