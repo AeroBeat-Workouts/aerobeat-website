@@ -3,7 +3,7 @@
   "beforeSource": "b3040b241e121b35318d306924c258ef33b029f2",
   "afterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
   "candidate": "iteration-2/corrective-fifth",
-  "publication": "Both existing pages were published from B71feb9a; actual index/comparison desktop/mobile checks passed. The public viewer stalled at Loading world. Source decoder compatibility fix2fc4458 is qualified locally and rebuilt; actual public startup retry under the unchanged policy remains PENDING. Art is frozen pending Derrick's asset-by-asset review. No installed viewer acceptance claim.",
+  "publication": "Decoder-compatible P6a2d379/F2fc4458/worldS3e739df is public via website2823b63. Actual fresh desktop/mobile viewer startup, real pointer/touch look, resize, both compressed-map response bodies finished200, GL0/nonblank scenes and honest unsupportedVR pass under ORIGINAL CSP. All81Pfiles71,822,734B match. Prior3index/comparison passes are explicitly retained after76unchangedcomponent and changedmetadata readback, NOT30freshly rerun states. Source startup incompatibility is resolved without art/policy changes. The separate24panel per-asset reference page has its own publication/QA record; no new art verdict or human approval. Artwork remains frozen.",
   "sourceIdentity": {
     "qualifiedCommit": "3e739df",
     "qualifiedHash": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
@@ -78,7 +78,7 @@
     "preview": { "width": 1280, "height": 720, "bytes": 179338, "status": "Parent actual current preview export complete" },
     "finalPayloadBytes": 13573646,
     "finalPayloadFiles": 59,
-    "payloadStatus": "Normally built viewer after source decoder fix2fc4458:59files/core8110792B/total13573646B including engine, passes8MiB/25MiB. Original-policy public startup retry pending; not installed acceptance.",
+    "payloadStatus": "Normal viewer after decoder source2fc4458:59files/core8110792B/total13573646B including engine, passes8MiB/25MiB. P6a2d379 actual public desktop/mobile startup and controls PASS under ORIGINAL policy; see website decoder-P actual results. This does not restamp the original full-world meter as a new viewer measurement.",
     "finalBundleCorrespondence": {
       "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": false,
       "renderSourcesEngineSkyMapsWasmByteExactImmutableFifth": true,
@@ -138,7 +138,7 @@
     "proxyWarning": "Historical24.38ms GB10 scaled proxy remains history, not a hardware pass or waiver."
   },
   "honestResiduals": [
-    "Local artifact qualified against world source3e739df with final59file viewer counts. READY for parent bsgen BOTH publication, not a current publication/installed-QA pass.",
+    "Existing viewer/comparison PUBLIC and actual installed5rows PASS with P6a2d379/world3e739df:2freshdesktop/mobileviewer cases plus3explicit unchangedcomponent/metadata-qualified carryforwards. Native website135146/b8068ef; archive9458fc3. Separate24literal per-asset photo/render panels in references/ have their own publication/QA receipt. No new art verdict or physicalQuest proof.",
     "Moderate art refinements are optional future.13 work, not a significant normal-standing blocker or proof of photographic equivalence.",
     "Elevated isolated diagnostics can expose intentional outside-standing-envelope omissions. No closed-shell or continuous-standing-volume claim.",
     "No new gameplay-flow join run; later Integration owns real game build/flow checks.",

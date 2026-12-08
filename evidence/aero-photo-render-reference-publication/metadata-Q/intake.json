@@ -1,0 +1,39 @@
+{
+  "sourceQ": "b4f16b9841336e9ce18180c80c162c792339451b",
+  "previousR": "3389f4aab788d6edba923fabf9b029a2de27620d",
+  "checkpointBeforeCode": "9698e02/pushed",
+  "status": "PREP_ONLY_PUBLIC_WRITES_HELD_until_parent_explicit_WRITEGO",
+  "publicWritesPerformed": false,
+  "changed": [
+    {
+      "path": "README.md",
+      "beforeBytes": 8834,
+      "beforeSHA256": "53c27f5fcf406bca65eac325870b02e94324de3af44d56ce996f76c4c0d0b7b2",
+      "afterBytes": 9233,
+      "afterSHA256": "ff9aceedb3571338ee3d7b8e7c08808f012ccff4a833f00213e50bb10451b297"
+    },
+    {
+      "path": "evidence-summary.json",
+      "beforeBytes": 13708,
+      "beforeSHA256": "a40749f6ace25bc91d9a9c99a7e86a5d44cb130292e1fd6a1de21495891c6d50",
+      "afterBytes": 14312,
+      "afterSHA256": "1f21bc7cd579385c6259f04a34c3bf5d6b3a4fefc55f029bf1b54258d65fa1b3"
+    },
+    {
+      "path": "index.html",
+      "beforeBytes": 8810,
+      "beforeSHA256": "36cb281dc1f589563d664c71e12d364aaee3f8569ddacb402e7dc9e9e1b00e60",
+      "afterBytes": 9076,
+      "afterSHA256": "62fd1abd3fa3042c8dcaba4d8d878a0e2c04ad938856d384c7b3495ed6932b0c"
+    }
+  ],
+  "allOther144SourceFilesUnchanged": true,
+  "reference66AndViewer59Unchanged": true,
+  "index28UnchangedNoRewrite": true,
+  "fleetFreeze": "Allcurrenthistoricalacceptancecitedartifactsretained/no cleanup--apply",
+  "schema": "PASS actual4payloadfiles/finalByteSizes/falseWholeRuntimeIdentity",
+  "functionalControlStructureUnchanged": true,
+  "comparisonImageScriptStylesheetRefsUnchanged": true,
+  "readmeMetadataActualP5of5TwoFreshThreeCarryforward": true,
+  "noBrowserNoPublicHTTPNoCloudWrites": true
+}
