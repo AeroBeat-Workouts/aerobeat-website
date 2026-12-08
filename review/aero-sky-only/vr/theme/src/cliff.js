@@ -3,6 +3,9 @@
 // widened/stretched photo crop. Parent removes ALL land from its sky separately.
 import { shoreZ } from './shoreline.js';
 const RAD = Math.PI / 180;
+// Iteration3/N5: a broad channel between planted banks, two upper streams and
+// one continuous lower curtain. No additional maps, materials or render instances.
+export const CLIFF_FALL_PROFILE = Object.freeze({ width:7.8, channelS:0.64, notchDepth:0.85 });
 export const CLIFF_TOPOLOGY = Object.freeze({ columns: 48, slopeColumns: 20, rows: 16,
   rowFractions: Object.freeze([0,1/12,1/6,1/4,1/3,5/12,1/2,7/12,2/3,3/4,5/6,0.89,0.94,0.96,0.98,0.99,1]),
   rearDepth: 14, rearTaper: 0.82, rearSlices: 4 });
@@ -145,9 +148,11 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
         -0.45*Math.exp(-(((s-0.77)/0.075)**2)):0;
       const end=Math.max(0,Math.min(1,(s-0.78)/0.22)),taper=Math.cos(end*Math.PI/2)**2;
       const originalHeight=-0.18+(top[1]+summit+0.18)*taper;
-      // Highest ridge is a shallow broad spill reach, not the old mask's tent.
-      const spill=ease(0.48,0.55,s)*(1-ease(0.73,0.79,s));
-      const height=originalHeight+(12.8-originalHeight)*spill;
+      // The wider level bed sits BELOW its green banks: water exits a natural
+      // notch, no longer the old global-highest plateau/apex requirement.
+      const spill=ease(0.36,0.42,s)*(1-ease(0.86,0.92,s));
+      const notch=ease(0.44,0.47,s)*(1-ease(0.81,0.84,s));
+      const height=originalHeight+(12.8-originalHeight)*spill-CLIFF_FALL_PROFILE.notchDepth*notch;
       let y=-0.18+(height+0.18)*q;
       const lower=4.15+0.35*(s-0.4),upper=8.45-0.6*(s-0.6);
       const bedRows=[-.18,1.0,2.2,lower-0.75,lower,lower+0.40,6.2,upper-0.75,upper,upper+0.40];
@@ -185,13 +190,17 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
         let rockR=toeRadius+.30*q+toeErosion+block*body+offsets[j];
         // Inset the established full-width flow corridor; do not move its
         // accepted lip, feeder or ballistic envelope to accommodate new rock.
-        const channel=ramp(.48,.53,s)*(1-ramp(.76,.81,s));
+        const channel=ramp(.44,.47,s)*(1-ramp(.81,.84,s));
         rockR+=Math.max(0,toeRadius+.15-rockR)*channel;
         r+=(rockR-r)*form;
         y+=(strata[j]-y)*form;
       }
-      // A small real rolled lip, between the level approach and steep face.
-      if(q>=.98&&q<1){const lip=q<.99?.10:.19;r+=(toeRadius+lip-r)*spill;}
+      // Broad planted flanks have real run, not grass painted on the old sheer
+      // wall. The channel stays steep; local outcrop risers remain bare rock.
+      const flank=ease(.025,.12,s)*(1-ease(.87,.99,s))*(1-notch);
+      r+=18.0*flank*q;
+      // Rounded actual spill lip between the channel bed and the free sheet.
+      if(q>=.98&&q<1){const lip=q<.99?.10:.19;r+=(toeRadius+lip-r)*notch;}
       const current=Math.hypot(p[0]-eye.x,p[2]-eye.z),next=current+(r-current)*weight;
       p[0]=eye.x+(p[0]-eye.x)*next/current;
       p[2]=eye.z+(p[2]-eye.z)*next/current;
@@ -223,7 +232,7 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
   ];
   const ramp=(a,b,x)=>Math.max(0,Math.min(1,(x-a)/(b-a)));
   const columns=Array.from({length:nx+1},(_,i)=>Array.from({length:ny+1},(_,j)=>points[j*(nx+1)+i]));
-  const refined=Array(nx+1).fill(false),extraSamples=[],removedCaps=[];
+  const refined=Array(nx+1).fill(false);
   for(let i=slopeColumns+1;i<nx;i++) {
     const s=(panoramaX[i]-cliff.x0)/(cliff.x1-cliff.x0),base=columns[i];
     const strength=(ramp(.045,.075,s)*(1-ramp(.445,.480,s))
@@ -262,10 +271,21 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
       let j=1;while(base[j+1][1]<y)j++;
       const f=(y-base[j][1])/(base[j+1][1]-base[j][1]);
       const p=shape(base[j].map((v,k)=>v+(base[j+1][k]-v)*f));
-      list.push(p);extraSamples.push({p,column:i,row:j,f});
+      list.push(p);
     }
     columns[i]=list.sort((a,b)=>a[1]-b[1]);refined[i]=true;
   }
+  // New notch/green shoulders also change a few ORIGINAL grid face bounds.
+  // Apply the existing strict standing-plane rule to the WHOLE front, while
+  // always accumulating full-reference normals before omitting any indices.
+  const frontTriangle=(ps,tex)=>{
+    const n=cross(sub(ps[1],ps[0]),sub(ps[2],ps[0])),p=ps[0];
+    accumulateNormals(normalSums,...ps);
+    const facing=n[0]*(eye.x-p[0])+n[2]*(eye.z-p[2])+2*Math.hypot(n[0],n[2])
+      +n[1]*((n[1]>=0?2.2:.6)-p[1]);
+    if(facing<=0)return;
+    triangle(front,...ps,...tex,n);
+  };
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
     if(i>=slopeColumns&&(refined[i]||refined[i+1])&&j>=1&&j<11) {
       if(j!==1)continue;
@@ -277,14 +297,7 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
       while(a<endA||b<endB) {
         const nextA=a<endA?A[a+1][1]:Infinity,nextB=b<endB?B[b+1][1]:Infinity;
         const ps=nextA<=nextB?[A[a],B[b],A[++a]]:[A[a],B[b],B[++b]];
-        const n=cross(sub(ps[1],ps[0]),sub(ps[2],ps[0])),p=ps[0];
-        // New internal faces obey the SAME conservative standing-area bound.
-        // Full-reference normals include unseen caps, but their indices do not.
-        accumulateNormals(normalSums,...ps);
-        const facing=n[0]*(eye.x-p[0])+n[2]*(eye.z-p[2])+2*Math.hypot(n[0],n[2])
-          +n[1]*((n[1]>=0?2.2:.6)-p[1]);
-        if(facing<=0){removedCaps.push(ps);continue;}
-        triangle(front,...ps,[0,0],[0,0],[0,0],n);
+        frontTriangle(ps,[[0,0],[0,0],[0,0]]);
       }
       continue;
     }
@@ -296,7 +309,8 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
       // individual buried/concave toe triangle toward the camera: that reverses
       // its shared edges when the terminal profile settles into the ground.
       const ps=ids.map(k=>points[k]), outward=cross(sub(ps[1],ps[0]),sub(ps[2],ps[0]));
-      triangle(i < slopeColumns ? slope : front, ...ps, ...ids.map(k => uv[k]), outward, normalSums);
+      if(i<slopeColumns)triangle(slope,...ps,...ids.map(k=>uv[k]),outward,normalSums);
+      else frontTriangle(ps,ids.map(k=>uv[k]));
     }
   }
   const ring = [];
@@ -315,7 +329,13 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
       // Height-aware depth also applies to the terminal CROWN. The old14m
       // extrusion of a buried tip was the thin unsupported cutaway in side views.
       const depth=2+(rearDepth-2)*h*h*(3-2*h),scale=(r+depth*f)/r;
-      return [eye.x+(p[0]-eye.x)*scale,p[1]*(1-(1-rearTaper)*f*f),eye.z+(p[2]-eye.z)*scale];
+      const s=(panoramaX[k%(nx+1)]-cliff.x0)/(cliff.x1-cliff.x0);
+      const channel=k>=ny*(nx+1)?ease(.44,.47,s)*(1-ease(.81,.84,s)):0;
+      const originalY=p[1]*(1-(1-rearTaper)*f*f);
+      // First rear slice is the REAL shallow river bed under the2m feed.
+      const bed=p[1]+.015*depth*f;
+      const y=originalY+(bed-originalY)*channel*(1-ease(.25,.60,f));
+      return [eye.x+(p[0]-eye.x)*scale,y,eye.z+(p[2]-eye.z)*scale];
     }));
   }
   const back=shellRings[CLIFF_TOPOLOGY.rearSlices];
@@ -363,50 +383,14 @@ export function makeCliffGeometry({ cliff, cut, eye }) {
     const sum = normalSums.get(part.positions.slice(i, i + 3).join(',')), length = Math.hypot(...sum);
     part.normals.splice(i, 3, ...sum.map(v => v / length));
   }
-  // Continuous soil potential belongs to connected terrain vertices, never a
-  // triangle material ID. Only authored cap/ledge/meadow regions can carry soil;
-  // their eligibility is derived from adjacent actual shallow geometric planes.
-  const supports = new Map(), soil = new Map(), meadow = new Map();
-  for (const part of [front,slope]) for (let t=0;t<part.positions.length;t+=9) {
-    const ps=[0,3,6].map(k=>part.positions.slice(t+k,t+k+3));
-    const raw=cross(sub(ps[1],ps[0]),sub(ps[2],ps[0]));
-    const support=Math.max(0,raw[1]/Math.hypot(...raw));
-    for (const p of ps) supports.set(p.join(','),Math.max(supports.get(p.join(','))||0,support));
-  }
-  // Soil, like normals, is evaluated on the same full geometric reference.
-  for(const ps of removedCaps) {
-    const n=cross(sub(ps[1],ps[0]),sub(ps[2],ps[0])),up=Math.max(0,n[1]/Math.hypot(...n));
-    for(const p of ps)supports.set(p.join(','),Math.max(supports.get(p.join(','))||0,up));
-  }
-  for (let j=0;j<=ny;j++) for (let i=0;i<=nx;i++) {
-    const s=(panoramaX[i]-cliff.x0)/(cliff.x1-cliff.x0), q=rowFractions[j];
-    const edge=Math.max(0,Math.min(1,s/0.10,(0.96-s)/0.10));
-    // Root only on actual supported crest/bedding, not the obsolete fall column.
-    const crest=Math.max(0,Math.min(1,(q-0.78)/0.20));
-    const cap=0.72*crest*edge*edge*(3-2*edge);
-    // Meadow rock exposure follows actual steep support, not two Gaussian spots.
-    const seed=i<slopeColumns ? 1 : cap;
-    const p=points[j*(nx+1)+i], k=p.join(',');
-    const support=Math.max(0,Math.min(1,((supports.get(k)||0)-0.62)/0.25));
-    soil.set(k,seed*support*support*(3-2*support));
-    // Authored terrain blend, continuous across vertices, not a per-draw switch.
-    meadow.set(k,i<slopeColumns?1-ease(slopeColumns-3,slopeColumns,i):0);
-  }
-  // Internal corner samples inherit the same continuous authored fields.
-  // Shared world keys, including new strip corners, still have one soil value.
-  for(const {p,column,row,f} of extraSamples) {
-    const a=points[row*(nx+1)+column].join(','),b=points[(row+1)*(nx+1)+column].join(','),key=p.join(',');
-    soil.set(key,(soil.get(a)||0)*(1-f)+(soil.get(b)||0)*f);
-    meadow.set(key,(meadow.get(a)||0)*(1-f)+(meadow.get(b)||0)*f);
-  }
-  for(let layer=0;layer<shellRings.length;layer++)for(let i=0;i<ring.length;i++) {
-    const p=shellRings[layer][i],key=p.join(','),normal=normalSums.get(key);
-    const up=normal?normal[1]/Math.hypot(...normal):0;
-    const support=Math.max(0,Math.min(1,(up-0.35)/0.50));
-    const crown=ring[i]>=ny*(nx+1)?0.72*support*support*(3-2*support):0;
-    const seed=Math.max(soil.get(points[ring[i]].join(','))||0,crown);
-    soil.set(key,seed*(1-0.1*layer/CLIFF_TOPOLOGY.rearSlices));
-    meadow.set(key,meadow.get(points[ring[i]].join(','))||0);
+  // Vegetation follows the FULL reference surface's actual slope everywhere,
+  // including planted flanks/ledge caps, not just a narrow old crown strip.
+  // Sheer risers stay exposed. Full-reference angle-weighted normals were already
+  // accumulated before static pruning, so hidden-face removal cannot change turf.
+  const soil = new Map(), meadow = new Map();
+  for(const [key,normal] of normalSums) {
+    const up=normal[1]/Math.hypot(...normal),rooted=ease(.16,.46,up);
+    soil.set(key,rooted);meadow.set(key,rooted);
   }
   // Reuse the existing vertex attribute as a scalar, not a UV/photo lookup or
   // mesh ID. Shared world vertices get exactly the same value on all3meshes.
@@ -504,7 +488,7 @@ void main() {
   // Rooted, muted soil grades through the scan rather than a hard lime cap.
   float transition=4.0*vUv.x*(1.0-vUv.x);
   float soil=vUv.x+transition*(scan.g-0.5)*0.20;
-  float turf=smoothstep(0.28,0.86,soil);
+  float turf=smoothstep(0.28,0.86,soil)*smoothstep(0.12,0.36,N.y);
   float inletToe=(1.0-smoothstep(-7.0,-4.0,vWorld.z))*(1.0-smoothstep(0.4,1.2,vWorld.y));
   // Same time-parametrized gravity arc as the actual returned flow, not an old
   // panorama column. Only adjacent rock/lip/impact and the real y0 toe get wet.
@@ -517,8 +501,8 @@ void main() {
   float toe=(1.0-smoothstep(0.0,0.65,vWorld.y))*(1.0-smoothstep(0.65,0.95,vUv.x));
   float wet=max(max(beside*0.78,lip),max(impact,toe*0.70));
   turf*=(1.0-inletToe)*(1.0-wet*0.55);
-  vec3 green=mix(vec3(0.24,0.31,0.16),vec3(0.38,0.43,0.24),scan.g);
-  vec3 rooted=mix(scan*vec3(0.80,0.85,0.72),green,0.68);
+  vec3 green=mix(vec3(0.25,0.49,0.10),vec3(0.43,0.65,0.17),scan.g);
+  vec3 rooted=mix(scan*vec3(0.72,0.92,0.58),green,0.88);
   vec3 albedo=pow(mix(scan,rooted,turf),vec3(2.2));
   vec3 surfaceN=normalize(mix(rockN,N,turf*0.65));
   albedo*=1.0-wet*(1.0-turf*0.5)*0.24;
@@ -569,9 +553,9 @@ void main() {
   float broad=texture2D(uNoise,vUv*0.8+drift).r;
   float curl=texture2D(uNoise,vUv*1.35+drift*0.7+0.31).g;
   float radius=dot(q,q)+(broad-0.5)*0.22;
-  float envelope=1.0-smoothstep(0.05,1.0,radius);
+  float envelope=1.0-smoothstep(0.16,1.0,radius);
   float density=smoothstep(0.18,0.78,broad*0.65+curl*0.35);
-  float a=envelope*uAlpha*(0.35+0.65*density);
+  float a=envelope*uAlpha*(0.62+0.38*density);
   gl_FragColor=vec4(vec3(0.89,0.94,0.95)*a,a);
 }`;
 
@@ -598,12 +582,17 @@ void main() {
   vec2 airWave=texture2D(uNoise,airUv).rg;
   float aeration=smoothstep(0.24,0.76,airWave.r*0.57+airWave.g*0.43);
   float core=1.0-smoothstep(0.25,0.90,abs(vUv.x*2.0-1.0));
-  float body=mix(0.46,0.73,core)+aeration*0.12;
-  // Preserve the accepted soft sides, feed and progressive impact breakup.
-  float breakup=1.0-smoothstep(0.84+fine*0.07,1.0,descent);
+  float body=mix(0.62,0.84,core)+aeration*0.10;
+  // Two broad upper streams share the same complete effect surface. Their
+  // irregular central gap closes in the upper/middle fall, not two thin rails.
+  float cleft=smoothstep(0.07,0.19,abs(vUv.x*2.0-1.0)+(broad-0.5)*0.025);
+  float splitMask=mix(cleft,1.0,smoothstep(0.16,0.63,descent));
+  // Never fade the sheet away BEFORE the receiving pool. Turbulence continues
+  // into y0; large depth-tested spray overlaps this real contact.
+  float breakup=mix(1.0,0.72+fine*0.20,smoothstep(0.80,1.0,descent));
   vec3 col=mix(vec3(0.67,0.76,0.78),vec3(0.95,0.97,0.96),0.30+aeration*0.45+broken*0.12);
   float feed=1.0-smoothstep(1.04,1.16,y);
-  float a=edge*body*breakup*feed;
+  float a=edge*body*breakup*feed*splitMask;
   gl_FragColor=vec4(col*a,a);
 }`;
 
@@ -614,12 +603,13 @@ void main() {
 export function makeCliffWaterfall(geometry, cliff, eye) {
   const { columns: nx, frontPoints } = geometry;
   const crest=frontPoints.slice(CLIFF_TOPOLOGY.rows*(nx+1));
-  const highest=Math.max(...crest.map(p=>p[1]));
-  const summits=crest.map((p,i)=>Math.abs(p[1]-highest)<1e-6?i:-1).filter(i=>i>=0);
-  const crestColumn=summits[Math.floor(summits.length/2)];
+  // Approved natural notch, below its banks rather than perched on the summit.
+  const channelX=cliff.x0+(cliff.x1-cliff.x0)*CLIFF_FALL_PROFILE.channelS;
+  const crestColumn=geometry.panoramaX.reduce((best,x,i)=>Math.abs(x-channelX)<Math.abs(geometry.panoramaX[best]-channelX)?i:best,0);
   const top=crest[crestColumn].slice(), radius=Math.hypot(top[0]-eye.x,top[2]-eye.z);
   const forward=[(eye.x-top[0])/radius,0,(eye.z-top[2])/radius];
-  const across=[forward[2],0,-forward[0]], halfWidth=cliff.fallW*0.5;
+  const width=Math.max(cliff.fallW,CLIFF_FALL_PROFILE.width);
+  const across=[forward[2],0,-forward[0]], halfWidth=width*0.5;
   const coordinate=p=>dot(sub(p,top),across);
   const crestSpans=[];
   for(let i=0;i<crest.length-1;i++) {
@@ -636,7 +626,7 @@ export function makeCliffWaterfall(geometry, cliff, eye) {
   };
   // A crest breakpoint is a real source edge, not an interpolated floating lip.
   const widths=[-halfWidth,0,halfWidth];
-  for(let i=1;i<6;i++)widths.push(-halfWidth+i*cliff.fallW/6);
+  for(let i=1;i<6;i++)widths.push(-halfWidth+i*width/6);
   for(const s of crestSpans)for(const x of [s.lo,s.hi])if(x>-halfWidth && x<halfWidth)widths.push(x);
   widths.sort((a,b)=>a-b);
   const columns=widths.filter((x,i)=>!i || x-widths[i-1]>1e-8);
@@ -686,7 +676,7 @@ export function makeCliffWaterfall(geometry, cliff, eye) {
       const time=Math.sqrt(2*sources[i][1]/gravity)*s;
       const normal=[forward[0]*gravity*time,launchSpeed,forward[2]*gravity*time],length=Math.hypot(...normal);
       data.positions.push(...point(sources[i],s));data.normals.push(...normal.map(v=>v/length));
-      data.uvs.push((columns[i]+halfWidth)/cliff.fallW,1-s);
+      data.uvs.push((columns[i]+halfWidth)/width,1-s);
       if(j<segments && i<columns.length-1) {
         const a=j*columns.length+i,b=a+1,c=a+columns.length,d=c+1;
         data.indices.push(a,c,b,b,c,d);
@@ -700,18 +690,18 @@ export function makeCliffWaterfall(geometry, cliff, eye) {
   const approachCenters=[];
   for(const back of [0.35,1.0,2.0]) {
     const start=data.positions.length/3;
-    approachCenters.unshift([top[0]-forward[0]*back,top[1]+0.015*back,top[2]-forward[2]*back]);
+    approachCenters.unshift([top[0]-forward[0]*back,top[1]+0.015*back+0.02*ease(0,.35,back),top[2]-forward[2]*back]);
     for(let i=0;i<columns.length;i++) {
       const p=sources[i];
-      data.positions.push(p[0]-forward[0]*back,p[1]+0.015*back,p[2]-forward[2]*back);
-      data.normals.push(0,1,0);data.uvs.push((columns[i]+halfWidth)/cliff.fallW,1+back/12.8);
+      data.positions.push(p[0]-forward[0]*back,p[1]+0.015*back+0.02*ease(0,.35,back),p[2]-forward[2]*back);
+      data.normals.push(0,1,0);data.uvs.push((columns[i]+halfWidth)/width,1+back/12.8);
       if(i<columns.length-1)data.indices.push(start+i,previous+i,start+i+1,start+i+1,previous+i,previous+i+1);
     }
     previous=start;
   }
   approachCenters.push(top.slice());
   return { data,centers,approachCenters,approachLength:2,top,foot:centers[segments],crestColumn,launchSpeed,requiredLaunchSpeed,
-    clearanceSpeed,segments,width:cliff.fallW };
+    clearanceSpeed,segments,width,columns:columns.length };
 }
 
 /**
@@ -728,7 +718,7 @@ export function buildRockCliff(ctx, { cliff, cut, textures, material, billboard,
   const {top,foot,data}=waterfall;
   const mat = material(ctx, 'rock-cliff', FS_ROCK_CLIFF, { blend: false, depthTest: true, depthWrite: true,
     cull: ctx.pc.CULLFACE_BACK, params: { uRockAlbedo: textures.albedo, uRockNormal: textures.normal,
-      uFallTop:top,uFallFoot:foot,uFallWidth:cliff.fallW } });
+      uFallTop:top,uFallFoot:foot,uFallWidth:waterfall.width } });
   const renderParts = {};
   for (const [name, data] of [['front', geometry.front], ['slope', geometry.slope], ['sides', geometry.sides]]) {
     const entity = ctx.entity('rock-cliff-' + name), mesh = ctx.mesh(data.positions, data.normals, data.uvs, data.indices);
@@ -751,9 +741,9 @@ export function buildRockCliff(ctx, { cliff, cut, textures, material, billboard,
   const dx=ctx.cameraPosition.x-foot[0], dz=ctx.cameraPosition.z-foot[2], r=Math.hypot(dx,dz);
   const tangent=[-dz/r,dx/r];
   for (const [i, puff] of [
-    { w:8.6, h:4.6, y:1.6, across:0, forward:0.8, alpha:0.40 },
-    { w:6.2, h:6.0, y:2.4, across:-0.7, forward:0.55, alpha:0.36 },
-    { w:8.0, h:4.8, y:2.1, across:1.2, forward:1.10, alpha:0.28 },
+    { w:14.0, h:8.2, y:2.5, across:0, forward:0.8, alpha:0.72 },
+    { w:12.5, h:9.0, y:3.5, across:-0.7, forward:0.55, alpha:0.68 },
+    { w:15.0, h:7.0, y:2.6, across:1.2, forward:1.10, alpha:0.58 },
   ].entries()) {
     const { w, h, y, across, forward, alpha } = puff;
     const x=foot[0]+dx/r*forward+tangent[0]*across;

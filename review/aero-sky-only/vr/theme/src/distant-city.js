@@ -4,6 +4,8 @@
 // Only the existing conservative standing-envelope filter removes static faces;
 // actual engine/stereo coverage belongs to integration QA.
 import { photoYawFor } from './sky.js';
+import { cityTerminals, appendCityTerminals } from './city-structures.js';
+export { cityTerminals };
 const skySun={x:Math.sin(120*Math.PI/180)*Math.cos(45.9703*Math.PI/180),
   y:Math.sin(45.9703*Math.PI/180),z:-Math.cos(120*Math.PI/180)*Math.cos(45.9703*Math.PI/180)};
 const photoYaw=photoYawFor(skySun);
@@ -40,10 +42,11 @@ void main(){
   bool concourse=vUv.x < -3.5 && vUv.x > -4.5 && abs(n.y)<0.1;
   if(vUv.x<0.0 && !concourse){
     c=vec3(0.71,0.75,0.71);
-    if(vUv.x < -4.5) c=vec3(0.38,0.41,0.38); // grounded stone plinth
+    if(vUv.x < -5.5) c=vec3(0.23,0.63,0.09); // real planted site apron
+    else if(vUv.x < -4.5) c=vec3(0.38,0.41,0.38); // grounded stone plinth
     else if(vUv.x < -3.5) c=vec3(0.25,0.30,0.29); // recessed structural bays
     else if(vUv.x < -2.5) c=vec3(0.14,0.19,0.20);
-    else if(vUv.x < -1.5) c=vec3(0.16,0.28,0.075);
+    else if(vUv.x < -1.5) c=vec3(0.20,0.56,0.075);
     c*=light;
   }else{
     vec2 paneUv=vUv;
@@ -73,6 +76,12 @@ void main(){
     float pane=hash21(floor(paneUv));
     vec3 interior=vec3(0.025,0.045,0.040)*(0.80+0.20*light)*(0.94+0.06*pane);
     c=mix(interior,coatedSky,reflection);
+    // Derrick's cobalt companion is a deliberate material adaptation of A04,
+    // not a claim that the original pale biome photograph is saturated blue.
+    if(vUv.y < -16.0){
+      vec3 blueBody=vec3(0.018,0.24,0.96)*(0.82+0.18*max(n.y,0.0));
+      c=mix(blueBody,sky*vec3(0.08,0.32,1.0),0.32+0.28*grazing);
+    }
     float frame=1.0-(1.0-gridLine(paneUv.x))*(1.0-gridLine(paneUv.y));
     c=mix(c,vec3(0.68,0.74,0.71)*light,frame*0.80);
     c+=vec3(1.0,0.91,0.72)*pow(max(dot(r,sun),0.0),100.0)*0.30;
@@ -89,16 +98,6 @@ const unit=a=>mul(a,1/Math.hypot(...a));
 const bearing=x=>(x/2048-.5)*2*Math.PI;
 const elevation=y=>(.5-y/1024)*Math.PI;
 
-// Shared fixed API for the guideway owner. E.y never moves rail/platform heights.
-export function cityTerminals(E={x:0,y:1.6,z:0}) {
-  return [
-    {id:'city',centre:[E.x-203.18076242741301,19.3,E.z-627.9471138395455],
-      forward:unit([0.347,0,0.938]),railY:18,platformY:19.3,halfLength:38,halfWidth:14,roofHeight:11},
-    {id:'east',centre:[E.x+412.286617484851,12.641361987427959,E.z-298.0004591251896],
-      forward:unit([0.879264539719867,0,-0.4763337791834736]),railY:11.341361987427959,
-      platformY:12.641361987427959,halfLength:38,halfWidth:14,roofHeight:11}
-  ];
-}
 export function distantCityGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
   const empty=()=>({p:[],n:[],uv:[],idx:[]});
   // Flattened arrays remain available for existing geometry/coverage consumers.
@@ -150,6 +149,28 @@ export function distantCityGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
       opaque([p(a,inner,y1),p(a,outer,y1),p(b,outer,y1),p(b,inner,y1)],[0,1,0],tag);
     }
   }
+  // A real shared apron, not a y=0 label against a sky-coloured far floor.
+  // All feet enter this solid terrace; its upper land surface stays visible in
+  // the same structure batch. The parent's floor still owns the wider landscape.
+  {
+    const first=g.idx.length,steps=24,inner=712,outer=790,top=0.08,bottom=-1.2;
+    const P=(j,d,y)=>{const a=bearing(760+(928-760)*j/steps);return [E.x+d*Math.sin(a),y,E.z-d*Math.cos(a)];};
+    batch=g.batches[1];
+    for(let j=0;j<steps;j++){
+      opaque([P(j,inner,top),P(j,outer,top),P(j+1,outer,top),P(j+1,inner,top)],[0,1,0],-6);
+      opaque([P(j,inner,bottom),P(j+1,inner,bottom),P(j+1,outer,bottom),P(j,outer,bottom)],[0,-1,0],-5);
+      for(const [d,sign] of [[inner,-1],[outer,1]]){
+        const a=bearing(760+(928-760)*(j+0.5)/steps);
+        opaque([P(j,d,bottom),P(j+1,d,bottom),P(j+1,d,top),P(j,d,top)],[Math.sin(a)*sign,0,-Math.cos(a)*sign],-5);
+      }
+    }
+    for(const [j,sign] of [[0,-1],[steps,1]]){
+      const a=bearing(760+(928-760)*j/steps);
+      opaque([P(j,inner,bottom),P(j,outer,bottom),P(j,outer,top),P(j,inner,top)],[Math.cos(a)*sign,0,Math.sin(a)*sign],-5);
+    }
+    g.parts.push({kind:'ground',topY:top,bottomY:bottom,innerRadius:inner,outerRadius:outer,
+      bearingRange:[760,928],firstIndex:first,indexCount:g.idx.length-first});
+  }
   const towers=[[783,451,15,true],[810,427,15,true],[829,456,12,false],[842,448,9,false],
     [855,437,13,false],[869,466,9,false],[879,481,8,false],[887,451,8,false],
     [897,478,10,false],[908,488,8,false],[820,480,9,false],[861,478,9,false]];
@@ -157,41 +178,85 @@ export function distantCityGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
   towers.forEach(([x,row,width,garden],i)=>{
     const [cx,,cz]=place(x),h=E.y+CITY_DISTANCE*Math.tan(elevation(row));
     const r=CITY_DISTANCE*Math.tan(width/2048*Math.PI),aspect=[1,0.88,0.94][i%3];
-    const first=g.idx.length,segments=24,topScale=[0.94,0.98,0.90][i%3];
-    const point=(a,y,rr)=>[cx+Math.cos(a)*rr,y,cz+Math.sin(a)*rr*aspect];
-    batch=g.batches[0];
-    for(let j=0;j<segments;j++){
-      const a=j/segments*2*Math.PI,b=(j+1)/segments*2*Math.PI;
-      const n=q=>unit([Math.cos(q),(r-r*topScale)/(h-4),Math.sin(q)/aspect]);
-      quad([point(a,3,r),point(b,3,r),point(b,h-1,r*topScale),point(a,h-1,r*topScale)],
-        [[j/segments*2*Math.PI*r/2.6,128*(i+1)],[(j+1)/segments*2*Math.PI*r/2.6,128*(i+1)],
-          [(j+1)/segments*2*Math.PI*r/2.6,128*(i+1)+(h-4)/3.8],[j/segments*2*Math.PI*r/2.6,128*(i+1)+(h-4)/3.8]],
-        n((a+b)/2),[n(a),n(b),n(b),n(a)]);
-    }
-    // Definite grounded podium, serviced crown and structural cap (A01).
-    ring(cx,cz,0,3.1,r+0.65,0,segments,-1,aspect);
-    ring(cx,cz,h-1.1,h,r*topScale+0.30,0,segments,-1,aspect);
-    const crownHeight=garden?1.1:[0.9,1.5,2.0][i%3];
-    ring(cx,cz,h,h+crownHeight,r*topScale+0.30,r*topScale-0.35,segments,-1,aspect);
+    const masted=x===855||x===887,family=garden?'planted-terrace':masted?'masted-shoulder':'curved-glass';
+    const first=g.idx.length,front=unit([-cx+E.x,0,-cz+E.z]),right=[front[2],0,-front[0]],up=[0,1,0];
+    const P=(u,y,v)=>add([cx,y,cz],add(mul(right,u),mul(front,v)));
+    const B=(u,y,v,w,dy,d,tag=-1)=>box(P(u,y,v),[right,up,front],[w,dy,d],tag);
+    let outline,levels;
     if(garden){
-      // A02: planting is confined to troughs carried directly by the roof slab.
-      ring(cx,cz,h,h+1.0,r*topScale-0.65,r*topScale-2.8,segments,-1,aspect);
-      ring(cx,cz,h+1.0,h+1.65,r*topScale-0.95,r*topScale-2.5,segments,-2,aspect);
-      // Uneven volumetric shrubs, each rooted within that trough; no green roof disk.
-      for(let j=0;j<10;j++){
-        const a=j/10*2*Math.PI,p=point(a,h+1.5,r*topScale-1.7),rr=0.8+(j%3)*0.17;
-        for(let k=0;k<6;k++){
-          const u=k*Math.PI/3,v=(k+1)*Math.PI/3;
-          triangle([[p[0]+Math.cos(u)*rr,p[1],p[2]+Math.sin(u)*rr],
-            [p[0]+Math.cos(v)*rr,p[1],p[2]+Math.sin(v)*rr],add(p,[0,1.1+(j%2)*0.5,0])],
-            [[-2,0],[-2,0],[-2,0]],[Math.cos((u+v)/2),0.5,Math.sin((u+v)/2)]);
+      // A02: full-height planted rectangular terrace stacks, with two LARGE
+      // setbacks. Not another cylinder with a thin green cap.
+      outline=[[r*1.05,r*0.75],[-r*1.05,r*0.75],[-r*1.05,-r*0.75],[r*1.05,-r*0.75]];
+      levels=[{y:3,s:1},{y:h*0.56,s:1},{y:h*0.56,s:0.82,shift:r*0.16},
+        {y:h*0.81,s:0.82,shift:r*0.16},{y:h*0.81,s:0.62,shift:r*0.32},{y:h-1,s:0.62,shift:r*0.32}];
+    }else if(masted){
+      // A03: rounded RECTANGULAR corners, broad flat glazing, stepped shoulders
+      // and independent vertical blade cores. Only these two carry roof masts.
+      const w=r,d=r*0.63,corner=r*0.26;outline=[];
+      for(let q=0;q<4;q++)for(let j=0;j<=3;j++){
+        const a=(q+j/3)*Math.PI/2,c=[[w-corner,d-corner],[-w+corner,d-corner],[-w+corner,-d+corner],[w-corner,-d+corner]][q];
+        outline.push([c[0]+corner*Math.cos(a),c[1]+corner*Math.sin(a),Math.cos(a),Math.sin(a)]);
+      }
+      levels=[{y:3,s:1},{y:h*0.70,s:1},{y:h*0.70,s:0.73},
+        {y:h*0.92,s:0.73},{y:h*0.92,s:0.48},{y:h-1,s:0.48}];
+    }else{
+      // A01: true smooth curved curtain walls with a broad swelling middle and
+      // narrowed shoulder, unlike the planar terraced and blade-core families.
+      outline=Array.from({length:24},(_,j)=>{const a=j/24*2*Math.PI;
+        return [r*Math.cos(a),r*aspect*Math.sin(a),Math.cos(a),Math.sin(a)/aspect];});
+      levels=[{y:3,s:0.94},{y:h*0.18,s:1.04},{y:h*0.68,s:1.06},{y:h-1,s:0.90}];
+    }
+    const at=(q,l)=>P(q[0]*l.s+(l.shift||0),l.y,q[1]*l.s);
+    const lengths=[0];for(let j=0;j<outline.length;j++)lengths.push(lengths.at(-1)+Math.hypot(...sub(outline[(j+1)%outline.length].slice(0,2),outline[j].slice(0,2))));
+    const glazingFirstIndex=g.idx.length;batch=g.batches[0];
+    for(let k=0;k<levels.length-1;k++)for(let j=0;j<outline.length;j++){
+      const a=outline[j],b=outline[(j+1)%outline.length],lo=levels[k],hi=levels[k+1],dy=hi.y-lo.y;
+      const pts=[at(a,lo),at(b,lo),at(b,hi),at(a,hi)],n=unit(cross(sub(pts[3],pts[0]),sub(pts[1],pts[0])));
+      const smooth=q=>{const ny=((lo.s-hi.s)*(q[0]*q[2]+q[1]*q[3])+((lo.shift||0)-(hi.shift||0))*q[2])/dy;
+        return unit(add(add(mul(right,q[2]),mul(front,q[3])),[0,ny,0]));};
+      const uv=[[lengths[j]/2.6,128*(i+1)+(lo.y-3)/3.8],[lengths[j+1]/2.6,128*(i+1)+(lo.y-3)/3.8],
+        [lengths[j+1]/2.6,128*(i+1)+(hi.y-3)/3.8],[lengths[j]/2.6,128*(i+1)+(hi.y-3)/3.8]];
+      quad(pts,uv,n,!garden&&dy>0?[smooth(a),smooth(b),smooth(b),smooth(a)]:undefined);
+    }
+    const glazingIndexCount=g.idx.length-glazingFirstIndex,terraceLevels=[];
+    batch=g.batches[1];
+    if(garden){
+      B(0,0.95,0,r*1.05+1.5,2.15,r*0.75+1.5); // -1.2 through real apron top
+      const levelAt=y=>y>=h*0.81?levels[4]:y>=h*0.56?levels[2]:levels[0];
+      for(let y=10.6;y<h-4;y+=7.6)terraceLevels.push(y);
+      terraceLevels.push(h-0.7);
+      for(const [level,y] of terraceLevels.entries()){
+        const l=levelAt(y),shift=l.shift||0,w=r*1.05*l.s,d=r*0.75*l.s;
+        B(shift,y-0.24,0,w+2.1,0.24,d+2.1);
+        B(shift,y+0.4,d+0.9,w*0.90,0.4,0.55);
+        for(const sign of [-1,1])B(shift+sign*(w+0.9),y+0.4,0,0.55,0.4,d*0.72);
+        // Solid eight-face foliage clusters root INSIDE supported planter troughs
+        // and droop over the edge. No vegetation billboards or floating disks.
+        for(let clump=0;clump<4;clump++){
+          const u=clump<3?shift+(clump-1)*w*0.58:shift+(level%2?1:-1)*(w+0.9);
+          const v=clump<3?d+0.9:0,p=P(u,y+0.65,v),wide=1.9+(level+clump)%3*0.45;
+          const rim=[P(u-wide,y+0.65,v),P(u,y+0.65,v+0.8),P(u+wide,y+0.65,v),P(u,y+0.65,v-0.8)];
+          const top=add(p,[0,0.8+(level%2)*0.35,0]),bottom=add(add(p,[0,-1.7-(level+clump)%3*0.65,0]),mul(front,0.25));
+          for(let q=0;q<4;q++)for(const tip of [top,bottom]){
+            const a=rim[q],b=rim[(q+1)%4],mid=mul(add(add(a,b),tip),1/3);
+            triangle([a,b,tip],[[-2,0],[-2,0],[-2,0]],sub(mid,mul(add(top,bottom),0.5)));
+          }
         }
       }
+    }else if(masted){
+      B(0,0.95,0,r+1.2,2.15,r*0.63+1.2);
+      for(const [sign,top] of [[-1,h*0.88],[1,h*0.66]])B(sign*r*0.84,(3+top)/2,0,r*0.12,(top-3)/2,r*0.68);
+      B(0,h-0.35,0,r*0.48+0.4,0.65,r*0.63*0.48+0.4);
     }else{
-      box([cx,h+0.8,cz],[[1,0,0],[0,1,0],[0,0,1]],[r*0.32,0.8,r*0.28],-3);
+      ring(cx,cz,-1.2,3.1,r+0.8,0,24);
+      // Ring helper uses world axes; the glass's local ellipse rotates with its
+      // facade, so a circular cap covers both without a visible open crown.
+      ring(cx,cz,h-1.1,h+0.35,r*0.91+0.3,0,24);
+      ring(cx,cz,h+0.35,h+1.1,r*0.91+0.3,r*0.91-0.3,24);
     }
-    const part={kind:'tower',x,height:h,radius:r,aspect,topScale,garden,groundY:0,
-      crownY:h,crownHeight,glazingId:i+1,centre:[cx,h/2,cz],firstIndex:first,indexCount:g.idx.length-first};
+    const part={kind:'tower',family,x,height:h,radius:r,aspect,topScale:levels.at(-1).s,garden,groundY:0,baseY:-1.2,siteY:0.08,
+      crownY:h,crownHeight:1.5,glazingId:i+1,glazingFirstIndex,glazingIndexCount,terraceLevels,
+      centre:[cx,h/2,cz],firstIndex:first,indexCount:g.idx.length-first};
     g.parts.push(part);hosts.set(x,part);
   });
   // A03: both masts start inside their host's service crown, never on the ground.
@@ -205,69 +270,35 @@ export function distantCityGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
   }
   // A04's grounded companion enclosure, A05's actual rib/glass construction.
   {
-    const x=901,radius=25,height=13,[cx,,cz]=place(x,700),first=g.idx.length,segments=32,rings=8;
-    ring(cx,cz,0,1,radius,0,segments);
+    // Approved relocation: gap after the cliff (x685), BEFORE the city (x783).
+    // 144m diameter / 46m high, not the old 50m x 13m companion at x901.
+    const x=728,distance=650,radius=72,height=46,[cx,,cz]=place(x,distance),first=g.idx.length,segments=32,rings=8;
+    ring(cx,cz,-1.2,0.08,radius+6,0,segments,-6);
+    ring(cx,cz,-1.2,1,radius+0.7,0,segments);
     const p=(j,k)=>{const a=j/segments*2*Math.PI,t=k/rings*Math.PI/2;
-      return [cx+radius*Math.cos(t)*Math.cos(a),1+12*Math.sin(t),cz+radius*Math.cos(t)*Math.sin(a)];};
+      return [cx+radius*Math.cos(t)*Math.cos(a),1+(height-1)*Math.sin(t),cz+radius*Math.cos(t)*Math.sin(a)];};
     const normal=(j,k)=>{const a=j/segments*2*Math.PI,t=k/rings*Math.PI/2;
-      return unit([Math.cos(t)*Math.cos(a)/25,Math.sin(t)/12,Math.cos(t)*Math.sin(a)/25]);};
+      return unit([Math.cos(t)*Math.cos(a)/radius,Math.sin(t)/(height-1),Math.cos(t)*Math.sin(a)/radius]);};
     batch=g.batches[0];
     for(let k=0;k<rings;k++)for(let j=0;j<segments;j++){
-      const n=normal(j+0.5,k+0.5),uv=(j,k)=>[j*1.5,k];
-      if(k===rings-1)triangle([p(j,k),p(j+1,k),[cx,13,cz]],[uv(j,k),uv(j+1,k),uv(j+0.5,rings)],n,
+      const n=normal(j+0.5,k+0.5),uv=(j,k)=>[j*1.5,k-64]; // blue glass material type, not a new batch
+      if(k===rings-1)triangle([p(j,k),p(j+1,k),[cx,height,cz]],[uv(j,k),uv(j+1,k),uv(j+0.5,rings)],n,
         [normal(j,k),normal(j+1,k),[0,1,0]]);
       else quad([p(j,k),p(j+1,k),p(j+1,k+1),p(j,k+1)],
         [uv(j,k),uv(j+1,k),uv(j+1,k+1),uv(j,k+1)],n,
         [normal(j,k),normal(j+1,k),normal(j+1,k+1),normal(j,k+1)]);
     }
-    for(let j=0;j<segments;j+=2)for(let k=0;k<rings;k++)beam(p(j,k),p(j,k+1),0.24);
+    for(let j=0;j<segments;j+=2)for(let k=0;k<rings;k++)beam(p(j,k),p(j,k+1),0.60);
     // Horizontal ring beams tie the radial ribs together.
-    for(const k of [2,4,6])for(let j=0;j<segments;j++)beam(p(j,k),p(j+1,k),0.15);
-    g.parts.push({kind:'dome',x,radius,height,groundY:0,centre:[cx,0,cz],
+    for(const k of [2,4,6])for(let j=0;j<segments;j++)beam(p(j,k),p(j+1,k),0.40);
+    g.parts.push({kind:'dome',id:'blue-companion',x,distance,radius,height,groundY:0,baseY:-1.2,siteY:0.08,centre:[cx,0,cz],
       firstIndex:first,indexCount:g.idx.length-first});
   }
-  // Two related short barrel halls. BOTH ends are open: no glass/opaque end cap
-  // can cut the train. Grounded plinths, recessed infill and supported platform
-  // slabs flank the same 4m slot; structure reads at distance, not as a tall box.
-  for(const [i,t] of cityTerminals(E).entries()){
-    const first=g.idx.length,f=t.forward,right=[f[2],0,-f[0]],up=[0,1,0];
-    const P=(u,y,s)=>add(add(t.centre,mul(right,u)),add([0,y,0],mul(f,s)));
-    const plinthHeight=1.2,slabThickness=1.1,bayTop=t.platformY-slabThickness;
-    for(const sign of [-1,1]){
-      // Same y0 footing and platform top, with a readable load-bearing hierarchy.
-      box(P(sign*8,plinthHeight/2-t.platformY,0),[right,up,f],[6,plinthHeight/2,38],-5);
-      // Infill sits 1.6m behind the outer piers, creating actual shaded recesses.
-      box(P(sign*7.2,(plinthHeight+bayTop)/2-t.platformY,0),[right,up,f],
-        [5.2,(bayTop-plinthHeight)/2,38],-4);
-      box(P(sign*8,-slabThickness/2,0),[right,up,f],[6,slabThickness/2,38]);
-      for(const s of [-37.4,-25,-12.5,0,12.5,25,37.4])
-        box(P(sign*13.4,(plinthHeight+bayTop)/2-t.platformY,s),[right,up,f],
-          [0.6,(bayTop-plinthHeight)/2,0.6]);
-      // Raised perimeter curb outside the passenger platforms.
-      box(P(sign*13.8,0.35,0),[right,up,f],[0.2,0.35,38]);
-    }
-    const slices=16,bays=8;
-    const p=(j,s)=>{const a=j/slices*Math.PI;return P(-14*Math.cos(a),11*Math.sin(a),s);};
-    const normal=j=>{const a=j/slices*Math.PI;return unit(add(mul(right,-Math.cos(a)/14),[0,Math.sin(a)/11,0]));};
-    batch=g.batches[0];
-    for(let k=0;k<bays;k++)for(let j=0;j<slices;j++){
-      const s=-38+k*76/bays,b=-38+(k+1)*76/bays;
-      const pts=[p(j,s),p(j+1,s),p(j+1,b),p(j,b)],
-        uv=[[k*3,j],[k*3,j+1],[(k+1)*3,j+1],[(k+1)*3,j]],
-        ns=[normal(j),normal(j+1),normal(j+1),normal(j)];
-      quad(pts,uv,normal(j+0.5),ns);
-      // Open ends expose the INSIDE of the roof from the low standing eye.
-      // Retain only interior triangles that pass the same standing-envelope test;
-      // exterior backs stay pruned and the material stays back-face culled.
-      quad(pts.map(p=>[...p]),uv.map(u=>[...u]),mul(normal(j+0.5),-1),ns.map(n=>mul(n,-1)));
-    }
-    // A05: real structural arches, purlins and edge beams, not shader-only ribs.
-    for(let k=0;k<=bays;k++)for(let j=0;j<slices;j++)beam(p(j,-38+k*76/bays),p(j+1,-38+k*76/bays),0.24);
-    for(const j of [0,4,8,12,16])beam(p(j,-38),p(j,38),j===0||j===16?0.30:0.16);
-    g.parts.push({kind:'dome',x:i===0?922:1332,terminalId:t.id,centre:[...t.centre],
-      height:11,groundY:0,halfLength:38,halfWidth:14,openEnds:true,corridorWidth:4,
-      platformY:t.platformY,railY:t.railY,firstIndex:first,indexCount:g.idx.length-first});
-  }
+  // Share the existing city batches and standing-face filter with both terminals.
+  appendCityTerminals(E, {
+    g, box, beam, quad,
+    setBatch: name => { batch = g.batches.find(b => b.name === name); }
+  });
   return g;
 }
 export function buildDistantCity(ctx,{material,order,prune=true}) {

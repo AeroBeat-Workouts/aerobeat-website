@@ -232,9 +232,11 @@ uniform vec3 view_position; uniform vec3 uWindSun;
 void main(){
   vec3 N=normalize(vNormal),V=normalize(view_position-vWorld),L=normalize(uWindSun);
   float metal=step(0.5,vUv.x);
-  vec3 albedo=mix(vec3(.88,.91,.90),vec3(.39,.46,.47),metal);
-  float diffuse=max(dot(N,L),0.0), sky=.5+.5*N.y;
-  vec3 col=albedo*(.32+.23*sky+.45*diffuse);
+  vec3 albedo=mix(vec3(.94,.97,.96),vec3(.62,.71,.73),metal);
+  // Approved Aero3 art direction: bright on EVERY face, independent of sun.
+  // Gentle view-relative volume retains roundness without a dark rear hemisphere.
+  float volume=.94+.06*abs(dot(N,V));
+  vec3 col=albedo*volume;
   vec3 H=normalize(L+V); col+=vec3(.8,.87,.88)*pow(max(dot(N,H),0.0),mix(44.0,76.0,metal))*.2;
   float haze=smoothstep(180.0,580.0,length(vWorld-view_position));
   gl_FragColor=vec4(mix(col,vec3(.63,.80,.85),haze*.7),1.0);
@@ -251,10 +253,12 @@ export function hillFragment(floorFragment) {
     vec2 cover=texture2D(uNoise,mat2(.91,-.41,.41,.91)*p*.037+vec2(.13,.47)).rg;
     vec2 sward=texture2D(uNoise,p*.21+vec2(.37,.19)).rg;
     float coverMix=clamp(.5+(cover.r-.5)*1.4+(cover.g-.5)*.65,0.0,1.0);
-    vec3 pasture=mix(vec3(.25,.36,.16),vec3(.40,.47,.24),coverMix);
-    pasture*=1.0+(sward.r+sward.g-1.0)*.16;
+    vec3 pasture=mix(vec3(.38,.70,.11),vec3(.55,.83,.18),coverMix);
+    pasture*=1.0+(sward.r+sward.g-1.0)*.10;
     vec3 hillN=normalize(vNormal);
-    float slopeLight=clamp(.35+.65*max(dot(hillN,SUNDIR),0.0)/max(SUNDIR.y,.1),.48,1.20);
+    // Bright saturated slopes even opposite the sun, not a cloud-shadow fix.
+    // Only a gentle geometric roll remains; no solar-facing multiplier.
+    float slopeLight=.95+.05*max(hillN.y,0.0);
     // Exactly original grass at buried perimeter; gradual hill-only transition.
     vec3 col=mix(gr,pasture*slopeLight,smoothstep(0.0,7.0,vWorld.y));`);
 }

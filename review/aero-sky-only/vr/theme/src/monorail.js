@@ -2,9 +2,11 @@
 // grounded shafts and full-bodied cab/intermediate cars. No photo is shipped as artwork.
 // The historical DECK/FEET trace retains the approved middle-route COMPOSITION only;
 // it is generated V4d placement data, not a photographic construction reference.
-// Both terminal approaches now use the actual city-owned anchors/platform levels.
+// Original city/east approaches retain their anchors/levels; a common third
+// arrival serves either approved review landmark via destination-layout.js.
 // Two opaque draws, existing sky/noise samplers only; moving surfaces never pruned.
-import { cityTerminals } from './distant-city.js';
+import { cityTerminals } from './city-structures.js';
+import { destinationLayout } from './destination-layout.js';
 import { photoYawFor } from './sky.js';
 
 const DECK = [[936, 494.2], [944, 490.9], [952, 488.3], [960, 485.9], [968, 483.8], [976, 481.9], [984, 480.2],
@@ -23,8 +25,15 @@ export const WATER_BELOW = 8.4;
 const TRAIN_LEN = 48;              // m (the painted train: 70 px on 2048)
 const BACK = 2;                    // m: centre behind measured near deck edge
 export const TRAIN_HEIGHT = 3.9, TRAIN_WIDTH = 3.2;
-export const TRAVEL = 75;          // s: longer two-terminal route; generic urban-monorail speed, not maglev
-const DWELL = 4;                   // s: the stop at each end
+export const TRAVEL = 75;          // s: original city -> east leg, unchanged
+export const DESTINATION_TRAVEL = 35;
+export const DWELL = 4;            // s: EVERY arrival, including east in both directions
+export const TRAIN_CYCLE = 2*(TRAVEL+DESTINATION_TRAVEL)+4*DWELL;
+// Clock offsets in seconds; deterministic/frozen probes use this same timetable.
+export const TRAIN_TIMETABLE = Object.freeze({eastArrival:TRAVEL,eastDeparture:TRAVEL+DWELL,
+  destinationArrival:TRAVEL+DWELL+DESTINATION_TRAVEL,destinationDeparture:TRAVEL+2*DWELL+DESTINATION_TRAVEL,
+  eastReturnArrival:TRAVEL+2*DWELL+2*DESTINATION_TRAVEL,eastReturnDeparture:TRAVEL+3*DWELL+2*DESTINATION_TRAVEL,
+  cityArrival:2*TRAVEL+3*DWELL+2*DESTINATION_TRAVEL,cycle:TRAIN_CYCLE});
 
 const lon = (x) => (x / PW - 0.5) * 2 * Math.PI, lat = (y) => (0.5 - y / PH) * Math.PI;
 /** Least squares: coefficients c minimising sum (row . c - y)^2. */
@@ -176,11 +185,12 @@ function face(g, points, desired, moving=false, uv=points.map(()=>[0,0])) {
     ids.forEach(j=>{g.p.push(...points[j]);g.n.push(...n);g.uv.push(...uv[j]);});g.idx.push(b,b+1,b+2);
   }
 }
-function box(g, x,y,z, sx,sy,sz) {
+function box(g, x,y,z, sx,sy,sz, yaw=0) {
+  const c=Math.cos(yaw),s=Math.sin(yaw),rotate=p=>[p[0]*c+p[2]*s,p[1],-p[0]*s+p[2]*c];
   const p=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]]
-    .map(p=>[x+p[0]*sx/2,y+p[1]*sy/2,z+p[2]*sz/2]);
+    .map(p=>rotate([p[0]*sx/2,p[1]*sy/2,p[2]*sz/2]).map((v,k)=>v+[x,y,z][k]));
   for(const [ids,n] of [[[0,1,2,3],[0,0,-1]],[[4,7,6,5],[0,0,1]],[[0,4,5,1],[0,-1,0]],
-    [[3,2,6,7],[0,1,0]],[[0,3,7,4],[-1,0,0]],[[1,5,6,2],[1,0,0]]]) face(g,ids.map(i=>p[i]),n);
+    [[3,2,6,7],[0,1,0]],[[0,3,7,4],[-1,0,0]],[[1,5,6,2],[1,0,0]]]) face(g,ids.map(i=>p[i]),rotate(n));
 }
 function frame(path,s) {
   const p=at(path,s,[0,0,0]),a=at(path,s-1,[0,0,0]),b=at(path,s+1,[0,0,0]);
@@ -203,10 +213,10 @@ function route(E) {
     }
     return sum.map(v=>v/weight);
   }));
-  const stations=cityTerminals(E),[city,east]=stations;
+  const stations=[...cityTerminals(E),destinationLayout(E).station],[city,east,destination]=stations;
   const point=(station,s)=>[station.centre[0]+station.forward[0]*s,station.railY,station.centre[2]+station.forward[2]*s];
   const raw=[],appendStraight=(station,a,b)=>{for(let i=0;i<=Math.ceil(b-a);i++)raw.push(point(station,a+(b-a)*i/Math.ceil(b-a)));};
-  const bezier=(a,b,c,d)=>{for(let i=1;i<=120;i++){const t=i/120,u=1-t;raw.push(a.map((v,k)=>u*u*u*v+3*u*u*t*b[k]+3*u*t*t*c[k]+t*t*t*d[k]));}};
+  const bezier=(a,b,c,d,samples=120)=>{for(let i=1;i<=samples;i++){const t=i/samples,u=1-t;raw.push(a.map((v,k)=>u*u*u*v+3*u*u*t*b[k]+3*u*t*t*c[k]+t*t*t*d[k]));}};
   appendStraight(city,-44,44);
   const a=raw.at(-1),b=original.pts[0],f=frame(original,0);
   bezier(a,a.map((v,k)=>v+city.forward[k]*80),b.map((v,k)=>v-f.t[k]*80),b);
@@ -215,9 +225,20 @@ function route(E) {
   const c=raw.at(-1),d=point(east,-44),g=frame(original,original.len-70);
   bezier(c,c.map((v,k)=>v+g.t[k]*8),d.map((v,k)=>v-east.forward[k]*8),d);
   appendStraight(east,-44,44);
-  // Avoid a duplicate endpoint at the joins; all other sampling remains half-metre arc length.
-  const clean=raw.filter((p,i)=>i===0||Math.hypot(...sub(p,raw[i-1]))>1e-7),centre=resample(clean);
-  return {centre,stations:stations.map((q,i)=>({...q,s:i?centre.len-44:44,stop:[q.centre[0],q.railY,q.centre[2]]}))};
+  // Continue past the ORIGINAL east stop/tangent, then turn south onto a full
+  // straight destination throat. Common anchors stay fixed for both variants.
+  const a3=raw.at(-1),d3=point(destination,-44);
+  bezier(a3,a3.map((v,k)=>v+east.forward[k]*110),d3.map((v,k)=>v-destination.forward[k]*120),d3,600);
+  appendStraight(destination,-44,44);
+  // Measure stop distances on the actual source polyline before resampling;
+  // neither the intermediate east stop nor its original anchor is discarded.
+  const clean=raw.filter((p,i)=>i===0||Math.hypot(...sub(p,raw[i-1]))>1e-7),centre=resample(clean),cum=[0];
+  for(let i=1;i<clean.length;i++)cum.push(cum[i-1]+Math.hypot(...sub(clean[i],clean[i-1])));
+  return {centre,stations:stations.map(q=>{
+    const stop=[q.centre[0],q.railY,q.centre[2]];
+    let nearest=0;clean.forEach((p,i)=>{if(Math.hypot(...sub(p,stop))<Math.hypot(...sub(clean[nearest],stop)))nearest=i;});
+    return {...q,s:q.id==='city'?44:cum[nearest],stop};
+  })};
 }
 /** Ear-clipped concave cross-section: the underbody slot is NOT filled by a cap fan. */
 function capTriangles(profile) {
@@ -242,28 +263,53 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
   bridge.prune=prune;
   // T02: 0.85m-wide,1.8m-deep beam. Its top enters the closed car's underside slot.
   const section=[[-.425,.9],[.425,.9],[.425,-.9],[-.425,-.9]],rings=[];
-  const count=Math.ceil(centre.len/5);
+  const sweep=[];
+  for(let s=0;s<centre.len;s+=s<stations[1].s+44?5:2)sweep.push(s);
+  sweep.push(centre.len);
+  const count=sweep.length-1;
   for(let i=0;i<=count;i++) {
-    const f=frame(centre,centre.len*i/count);
+    const f=frame(centre,sweep[i]);
     rings.push(section.map(([w,y])=>transform(f,[0,y,w])));
   }
   for(let i=0;i<count;i++) for(let j=0;j<section.length;j++) {
-    const k=(j+1)%section.length,a=section[j],b=section[k],f=frame(centre,centre.len*(i+.5)/count);
+    const k=(j+1)%section.length,a=section[j],b=section[k],f=frame(centre,(sweep[i]+sweep[i+1])/2);
     const normal=[f.side[0]*-(b[1]-a[1]),b[0]-a[0],f.side[2]*-(b[1]-a[1])];
     face(bridge,[rings[i][j],rings[i+1][j],rings[i+1][k],rings[i][k]],normal);
   }
   face(bridge,rings[0],frame(centre,0).t.map(v=>-v));
   face(bridge,rings[count],frame(centre,centre.len).t);
-  // Existing burial level is unchanged. New supports are required by the extended actual route,
-  // not a fix for contact2 (distant grass aliasing belongs to the parent's ground shader).
-  for(let s=44+42;s<centre.len-44-38;s+=42){
-    if(stations.some(q=>Math.abs(q.s-s)<q.halfLength+3))continue;
+  // T02/T03: continuous beam -> bearing -> cap -> buried shaft. The old
+  // station exclusion left the central guideway unsupported inside BOTH halls.
+  // These extra fixed supports stay below the beam/train, in the same batch.
+  const support=(s,terminalId=null)=>{
     const p=at(centre,s,[0,0,0]),bottom=-WATER_BELOW,shaftTop=p[1]-1.65;
     box(bridge,p[0],(bottom+shaftTop)/2,p[2],1.8,shaftTop-bottom,1.8);
-    box(bridge,p[0],p[1]-1.35,p[2],2.6,.6,2.6); // physical crosshead
-    box(bridge,p[0],p[1]-.975,p[2],.72,.15,.72); // bearing meets beam underside at y-.9
-    supports.push({s,centre:p,bottom,shaftTop,beamBottom:p[1]-.9});
+    box(bridge,p[0],p[1]-1.35,p[2],2.6,.6,2.6);
+    box(bridge,p[0],p[1]-.975,p[2],.72,.15,.72);
+    supports.push({s,centre:p,bottom,shaftTop,beamBottom:p[1]-.9,...(terminalId?{terminalId}:{})});
+  };
+  for(let s=44+42;s<centre.len-44-38;s+=42){
+    if(stations.some(q=>Math.abs(q.s-s)<q.halfLength+3))continue;
+    support(s);
   }
+  for(const q of stations)for(const offset of [-25,0,25])support(q.s+offset,q.id);
+  // Shared open-air reception for BOTH review landmarks. No third barrel hall,
+  // textures or render instances: slabs/concourse/piers use the bridge batch.
+  const layout=destinationLayout(E),q=stations[2],[cx,,cz]=q.centre,top=q.platformY;
+  const arrivalFirst=bridge.idx.length,platforms=[];
+  const pier=(x,z)=>box(bridge,x,(top-1-WATER_BELOW)/2,z,1.8,top-1+WATER_BELOW,1.8);
+  for(const sign of [-1,1]){
+    const x=cx+sign*8;
+    box(bridge,x,top-.5,cz,12,1,76);
+    for(const offset of [-25,0,25])pier(x,cz+offset);
+    platforms.push({centre:[x,top,cz],halfWidth:6,halfLength:38});
+  }
+  const start=[cx+8,top,cz+32],end=[...layout.landing],dx=end[0]-start[0],dz=end[2]-start[2],length=Math.hypot(dx,dz);
+  box(bridge,(start[0]+end[0])/2,top-.5,(start[2]+end[2])/2,6,1,length,Math.atan2(dx,dz));
+  for(let i=0;i<=3;i++)pier(start[0]+dx*i/3,start[2]+dz*i/3);
+  box(bridge,end[0],top-.5,end[2],12,1,12);
+  const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:6},landing:end,
+    firstIndex:arrivalFirst,indexCount:bridge.idx.length-arrivalFirst};
   // T01: broad rounded-rectangle cabs, only at outward ends; full-size intermediate car.
   // The concave lower section wraps a 2.4m bogie/beam slot, clearing the beam on bends.
   const profile=[[-1.4,0],[-1.2,0],[-1.2,1.2],[1.2,1.2],[1.2,0],[1.4,0],[1.6,.45],[1.6,3.15],[1.0,3.9],[-1.0,3.9],[-1.6,3.15],[-1.6,.45]];
@@ -282,7 +328,7 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
     }
     parts.push({offset,role:offset===0?'intermediate':'cab',first,count:train.p.length/3-first});
   }
-  return {bridge,train,parts,centre,deck,stations,supports,beamWidth:.85,beamDepth:1.8,underbodySlotWidth:2.4,underbodySlotHeight:1.2,s0:stations[0].s,s1:stations[1].s};
+  return {bridge,train,parts,centre,deck,stations,supports,arrival,guideway:{rings,samples:sweep},beamWidth:.85,beamDepth:1.8,underbodySlotWidth:2.4,underbodySlotHeight:1.2,s0:stations[0].s,sEast:stations[1].s,s1:stations[2].s};
 }
 
 /** Existing call remains valid, but texFrom/img are no longer needed or allocated. */
@@ -294,19 +340,21 @@ export function buildMonorail(ctx,{material,order,prune=true}) {
   const mesh=ctx.mesh(g.train.p,g.train.n,g.train.uv,g.train.idx);
   const mi=ctx.addRender(e,mesh,material(ctx,'monorail-train',FS_MONORAIL,{...options,params:{uTrain:1}}),order);
   mi.cull=false; // Dynamic world-space vertices: never use the initial mesh's stale AABB.
-  const tr={...g,e,bridgeE,mesh,pos:new Float32Array(g.train.p.length),normals:new Float32Array(g.train.n.length),h:TRAIN_HEIGHT,s:g.s1,
+  const tr={...g,e,bridgeE,mesh,pos:new Float32Array(g.train.p.length),normals:new Float32Array(g.train.n.length),h:TRAIN_HEIGHT,s:g.s0,
     cost:{draws:2,bridgeTriangles:g.bridge.idx.length/3,trainTriangles:g.train.idx.length/3,textureBytes:0}};
   updateMonorail(tr,tr.s);
   return tr;
 }
 
-/** Arc position of the train's centre at time t (s): city end -> station -> back, easing in and out. */
+/** Actual city -> east -> destination -> east -> city service, with every dwell. */
 export function trainAt(tr, t) {
-  const cyc = 2 * (TRAVEL + DWELL), ease = (x) => x * x * (3 - 2 * x);
-  let u = ((t % cyc) + cyc) % cyc;
-  if (u < TRAVEL) return tr.s0 + (tr.s1 - tr.s0) * ease(u / TRAVEL);
-  u -= TRAVEL; if (u < DWELL) return tr.s1;
-  u -= DWELL; if (u < TRAVEL) return tr.s1 - (tr.s1 - tr.s0) * ease(u / TRAVEL);
+  const ease=x=>x*x*(3-2*x);
+  let u=((t%TRAIN_CYCLE)+TRAIN_CYCLE)%TRAIN_CYCLE;
+  for(const [from,to,travel] of [[tr.s0,tr.sEast,TRAVEL],[tr.sEast,tr.s1,DESTINATION_TRAVEL],
+    [tr.s1,tr.sEast,DESTINATION_TRAVEL],[tr.sEast,tr.s0,TRAVEL]]){
+    if(u<travel)return from+(to-from)*ease(u/travel);
+    u-=travel;if(u<DWELL)return to;u-=DWELL;
+  }
   return tr.s0;
 }
 
@@ -333,7 +381,8 @@ export function describeMonorail(tr) {
   const c=f.p,bearing=Math.atan2(c[0],-c[2]);
   let best=null,bd=Infinity;
   for(const q of tr.deck.pts){const d=Math.abs(Math.atan2(q[0],-q[2])-bearing);if(d<bd){bd=d;best=q;}}
-  return {s:tr.s,len:tr.centre.len,s0:tr.s0,s1:tr.s1,centre:c,deck:best,height:tr.h,sink:0,
+  return {s:tr.s,len:tr.centre.len,s0:tr.s0,sEast:tr.sEast,s1:tr.s1,timetable:TRAIN_TIMETABLE,
+    legSeconds:[TRAVEL,DESTINATION_TRAVEL],dwellSeconds:DWELL,arrival:tr.arrival,centre:c,deck:best,height:tr.h,sink:0,
     bottom:c,top:transform(f,[0,tr.h,0]),pixels:{deck:DECK,size:[PW,PH]},
     cars:tr.parts.map(p=>({role:p.role,centre:frame(tr.centre,tr.s+p.offset).p,length:15.6,width:TRAIN_WIDTH,height:tr.h})),
     stations:tr.stations,beam:{width:tr.beamWidth,depth:tr.beamDepth,topAboveCarBottom:.9,slotWidth:tr.underbodySlotWidth,slotHeight:tr.underbodySlotHeight},supportCount:tr.supports.length,cost:tr.cost};

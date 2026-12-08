@@ -19,10 +19,12 @@ import { buildRockCliff, loadRockTextures } from './cliff.js';
 import { buildDistantCity } from './distant-city.js';
 import { buildMeadow } from './meadow.js';
 import { buildWindTurbines } from './wind-turbines.js';
+import { buildBalloons } from './balloons.js';
+import { buildDestination } from './destination.js';
 import { loadSky, photoYawFor } from './sky.js';
 import { makeSkyEnvironment } from './environment-map.js';
 import { makeCanvas, infoCanvas, recCanvas, songCanvas, labelCanvas, actionCanvas, PANEL, probeOn } from './art.js';
-import { reseed, rnd, paintBalloon, placeOf } from './scenery.js';
+import { reseed, rnd } from './scenery.js';
 import { buildMonorail, updateMonorail, trainAt, describeMonorail, TRAVEL } from './monorail.js';
 import { platformMesh, PLATFORM } from './platform.js';
 
@@ -57,7 +59,7 @@ const RIM = 0.62;     // the wrist drop's ink rim, in quad half-size units: the 
 // Theme-wide state, created in load().
 const S = { SH: null, noiseTex: null, cards: {}, uTime: null, uBub: null, FLAT: null, camInv: null, mask: null, blank: null,
   ripples: [], rippleNext: 0, panels: [], bubbles: [], drops: [], rings: [], probe: null, ctx: null,
-  train: null, city: null, wind: null, decor: { balloons: [], mist: [] }, tmp: null, tmpV: null, tmpW: null };
+  train: null, city: null, wind: null, decor: { mist: [] }, tmp: null, tmpV: null, tmpW: null };
 
 let fontsReady = null;
 
@@ -104,17 +106,6 @@ function material(ctx, name, fs, { blend = true, depthTest = true, depthWrite = 
   for (const [k, v] of Object.entries(params)) m.setParameter(k, v);
   m.update();
   return m;
-}
-/** Texture with the comp's trilinear filtering (scenery and terrarium plants). */
-function texFrom(ctx, source) {
-  const { pc } = ctx;
-  const t = new pc.Texture(ctx.device, {
-    format: pc.PIXELFORMAT_RGBA8, mipmaps: true,
-    minFilter: pc.FILTER_LINEAR_MIPMAP_LINEAR, magFilter: pc.FILTER_LINEAR,
-    addressU: pc.ADDRESS_CLAMP_TO_EDGE, addressV: pc.ADDRESS_CLAMP_TO_EDGE,
-  });
-  t.setSource(source);
-  return t;
 }
 function ripple(x, z, r0, r1, life = 1.2, s = 1, w = 0.05) {
   const r = S.ripples[S.rippleNext]; S.rippleNext = (S.rippleNext + 1) % S.ripples.length;
@@ -413,11 +404,13 @@ function installProbe(ctx) {
         const tr = S.train, d = describeMonorail(tr), sp = new pc.Vec3(), at = (p) => { toScreen(new pc.Vec3(p[0], p[1], p[2]), sp); return [sp.x, sp.y, sp.z]; };
         return { ...d, screen: { centre: at(d.centre), deck: at(d.deck), top: at(d.top), cars: d.cars.map(car => at(car.centre)) } };
       },
-      time(t) { P.trainT = t ?? undefined; if (t != null) updateMonorail(S.train, ctx.reduced ? S.train.s1 : trainAt(S.train, t), ctx.headPosition); },
+      time(t) { P.trainT = t ?? undefined; if (t != null) updateMonorail(S.train, ctx.reduced ? S.train.s0 : trainAt(S.train, t), ctx.headPosition); },
       hidden(on) { S.train.e.enabled = !on; },
       /** Hides the menu panels and bubbles (on) so the scenery behind them can be measured; false restores them. */
       clear(on) { P.clear = on; },
     },
+    /** Active review alternative and actual fixed-world site; no second model is allocated. */
+    destination() { return { choice:S.destination.choice, layout:S.destination.layout, cost:S.destination.cost }; },
     /** While frozen: advances the bubbles, pops, droplets and rings by dt seconds (in n steps). */
     step(dt, n = 1) { for (let k = 0; k < n; k++) updateBubbles(ctx, 0, dt / n); },
     /** Turns the panorama (sky, frost, floor) by deg and lowers the sky by tilt deg, so the contrast probe can put any part of the sky behind the panels. */
@@ -619,13 +612,14 @@ function buildCliff(ctx) {
 }
 
 function buildEnvironment(ctx) {
-  const SH = S.SH, d = S.decor, cards = S.cards;
+  const SH = S.SH;
   // Separate opaque land and water meshes share one smooth, real shoreline.
   S.shoreline = buildShoreline(ctx, { material, floorFragment: SH.FS_FLOOR, order: ORDER.ground });
 
   buildCliff(ctx);
   S.city = buildDistantCity(ctx, { material, order: ORDER.train - 2 });
   S.train = buildMonorail(ctx, { material, order: ORDER.train });
+  S.destination = buildDestination(ctx, { material, order: ORDER.train - 2 });
   S.wind = buildWindTurbines(ctx, { material, floorFragment: SH.FS_FLOOR,
     order: ORDER.ground, sun: dirAt(SUN.bearing, SUN.elev) });
   // the athlete's white platform (src/platform.js): one mesh, one draw, fixed in the world. It is in the
@@ -633,13 +627,10 @@ function buildEnvironment(ctx) {
   ctx.addRender(ctx.entity('platform'), platformMesh(ctx),
     material(ctx, 'platform', SH.FS_PLATFORM, { blend: true, depthWrite: true, cull: ctx.pc.CULLFACE_BACK, params: { uLineR: PLATFORM.line[0], uLineW: PLATFORM.line[1] } }), ORDER.platform);
 
-  // hot-air balloons drifting in the sky (bearing, elevation, distance m, height m)
-  for (const [bearing, elev, dist, h, ph] of [[34, 13, 170, 15, 0], [118, 9, 210, 13, 2], [-58, 19, 190, 11, 4]]) {
-    const card = cards[9];
-    const w = card ? h * card.width / card.height * placeOf(9, card).h / 76 : h * 54 / 76;
-    const m = material(ctx, 'tex', SH.FS_TEX, { params: { uTex: texFrom(ctx, card ? card.img : paintBalloon()) } });
-    d.balloons.push({ e: billboard(ctx, 'balloon', m, w, h * (card ? placeOf(9, card).h / 76 : 1), ORDER.balloon), bearing, elev, dist, ph });
-  }
+  // Three complete moving3D balloons share one opaque batch, not facing cards.
+  // Anchor once to the design eye; head movement never repositions their world.
+  const eye = ctx.cameraPosition;
+  S.balloons = buildBalloons(ctx, { origin: [eye.x, eye.y, eye.z], order: ORDER.balloon });
 
   // Preserve existing daisy/buttercup positions; grass-card choices are not rendered:
   // one merged mesh of quads that face the athlete, kept off the water and clear of the targets.
@@ -670,12 +661,9 @@ function updateEnvironment(ctx, dt) {
   // the train: with reduced motion it stands at the station; a frozen probe frame has it mid-bridge
   if (S.train) {
     const T = S.probe?.trainT;
-    updateMonorail(S.train, ctx.reduced ? S.train.s1 : trainAt(S.train, T ?? (S.probe?.frozen ? TRAVEL / 2 : ctx.time)), ctx.headPosition);
+    updateMonorail(S.train, ctx.reduced ? S.train.s0 : trainAt(S.train, T ?? (S.probe?.frozen ? TRAVEL / 2 : ctx.time)), ctx.headPosition);
   }
-  for (const b of d.balloons) {
-    b.e.setPosition(placeAt(ctx, b.bearing + Math.sin(time * 0.02 + b.ph) * 3 * amb, b.elev + Math.sin(time * 0.31 + b.ph) * 0.4 * amb, b.dist));
-    face(ctx, b.e);
-  }
+  S.balloons?.update(time, amb);
   for (const m of d.mist) {
     const k = Math.sin(time * 0.7 + m.ph) * amb;
     m.e.setPosition(m.x, m.y + k * 0.25, m.z);
@@ -714,7 +702,7 @@ export const frutigerAero = {
   async load(ctx) {
     const { pc, device } = ctx;
     // A theme can be loaded again into a new menu (runtime theme switching): start clean.
-    S.decor = { balloons: [], mist: [] };
+    S.decor = { mist: [] };
     S.rippleNext = 0; S.panels = []; S.bubbles = []; S.drops = []; S.rings = []; S.probe = null; S.ctx = ctx;
     const [cards, pano, sky, rockTextures] = await Promise.all([
       loadCards(), ctx.loadImage(asset(PANORAMA)), loadSky(ctx), loadRockTextures(ctx)

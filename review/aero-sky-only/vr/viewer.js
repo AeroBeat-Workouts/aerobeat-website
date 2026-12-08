@@ -3,6 +3,15 @@ import theme from '@aerobeat/theme-frutiger-aero';
 import { createWorld } from './world.js';
 
 const button = document.getElementById('vr');
+const destination = document.getElementById('destination');
+const reviewUrl = new URL(location.href);
+destination.value = reviewUrl.searchParams.get('destination') === 'petal' ? 'petal' : 'grove';
+destination.addEventListener('change', () => {
+  reviewUrl.searchParams.set('destination', destination.value);
+  // Reload destroys the existing world/WebXR session before the alternative loads.
+  // Never retain two models, two worlds or twice the texture allocation.
+  location.assign(reviewUrl.href);
+});
 const status = document.getElementById('status');
 const error = (e) => { status.textContent = e.message || String(e); status.dataset.error = 'true'; };
 addEventListener('error', (e) => error(e.error || e.message));

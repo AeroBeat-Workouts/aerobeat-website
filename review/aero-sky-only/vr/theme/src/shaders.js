@@ -85,18 +85,12 @@ export function makeShaders({ SUNDIR }) {
   }
   `;
 
-  // The 360-degree place. Two surfaces, so that each pixel is shaded once:
-  //  - FS_SKY on the runtime's sky sphere: the panorama, one texture fetch per pixel (beyond the
-  //    near disc, below the horizon, that is the painting's own far ground);
-  //  - FS_FLOOR on the near ground disc (80 m, y = 0): the floor, ray-cast from the eye that renders
-  //    it (the disc's own world position), so it stays put in VR. The floor is only grass and water:
-  //    a procedural meadow and the animated lagoon, split by the water mask (water where the
-  //    panorama shows lagoon, grass everywhere else, so rocks, beaches and the monorail's feet are
-  //    never smeared onto the floor). From 42 m it fades into the panorama's own pixels and is
-  //    exactly the panorama by 78 m, so it meets the sky sphere at the disc's edge without a seam.
-  // Cost (the Quest frame gate): the floor computes grass only where there is grass and water only
-  // where there is water, fetches the mask once, and mirrors the panorama for the water's
-  // reflection by flipping its texture row (no per-pixel atan/acos for the reflected ray).
+  // The real world uses a photographic sky sphere plus complementary800m land/water
+  // meshes at y=0. shorelineShaders specializes FS_FLOOR for each actual surface;
+  // no painted land, bridge, city or cliff supplies a far-floor fallback.
+  // Near meadow detail filters to its mean by80m. Mild sky haze retains real ground
+  // under the city; only the final775–800m rim fades fully into the sky horizon.
+  // World-space water reflects the native sky and keeps its actual moving normals.
   const UNDER = `
     // The head under the floor (VR): the view is underwater (or in the ground): a dim lagoon tint, light above.
     if (uCamPos.y < 0.0) {
@@ -128,7 +122,10 @@ export function makeShaders({ SUNDIR }) {
     // Real land/water reach800m, including the city bases. Haze contains SKY only;
     // no panorama pixels, silhouettes or painted bridge are a far-floor fallback.
     vec3 horizon = skyCol(normalize(vec3(d.x, 0.0, d.z)));
-    float haze = smoothstep(180.0, 580.0, t);
+    // Keep real ground visible under the city (up to766m), not100% sky.
+    // Only the final25m of the800m floor fades fully into the horizon.
+    float haze = 0.42 * smoothstep(180.0, 740.0, t);
+    haze = mix(haze, 1.0, smoothstep(775.0, 800.0, t));
     float wet = max(mk.r, poolAt(P));
     float wm = smoothstep(0.30, 0.60, wet);
     vec2 p = P.xz;

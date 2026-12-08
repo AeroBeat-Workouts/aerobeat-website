@@ -1,0 +1,4627 @@
+{
+  "round": "I3R1",
+  "sourcePin": "11853915666d7d68d6507f4cacff4178ea70abcb",
+  "state": "ALL33 actual final9 PHOTO/RENDER inputs bound at11853915666d7d68d6507f4cacff4178ea70abcb:29logical frame roles,19whole supplied photo/scan roles (N5 explicitly historical authorized crop). Full immutable42normal root frames plus8destination frames received. Existing5partial panels retained unchanged; fresh full I3R1 output is separate. Pixel composition only: NOT a critic/art/golden/functional acceptance or publication claim. Parent diagnosed journey adapter locality bug, corrected capture queued but not yet PASS; source frozen/product unchanged. No older8stage or earlyballoon frames reused.",
+  "frames": {
+    "petal-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/petal-athlete-detail30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "petal",
+      "mode": "normal",
+      "viewType": "actual standing-position normal detail; native30deg, FULL LEFT eye; not native70 athlete-distance comparison or closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "timeSeconds": 114,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/report.json",
+      "sourceFrame": "petal-athlete-detail30",
+      "noObjectsHidden": true,
+      "sourceMode": "normal",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/petal-athlete-detail30.png",
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ]
+    },
+    "grove-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/grove-athlete-detail30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "viewType": "actual standing-position normal detail; native30deg, FULL LEFT eye; not native70 athlete-distance comparison or closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "timeSeconds": 114,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/report.json",
+      "sourceFrame": "grove-athlete-detail30",
+      "noObjectsHidden": true,
+      "sourceMode": "normal",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/grove-athlete-detail30.png",
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ]
+    },
+    "petal-athlete": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/petal-athlete-normal70.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "petal",
+      "mode": "normal",
+      "viewType": "actual athlete-distance native70deg; site622.4m; FULL left eye, not30deg detail or independently zoomed",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "timeSeconds": 114,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/report.json",
+      "sourceFrame": "petal-athlete-normal70",
+      "noObjectsHidden": true,
+      "sourceMode": "normal",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/petal-athlete-normal70.png",
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ]
+    },
+    "grove-athlete": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/grove-athlete-normal70.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "viewType": "actual athlete-distance native70deg; site622.4m; FULL left eye, not30deg detail or independently zoomed",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "timeSeconds": 114,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/report.json",
+      "sourceFrame": "grove-athlete-normal70",
+      "noObjectsHidden": true,
+      "sourceMode": "normal",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/destinations/grove-athlete-normal70.png",
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ]
+    },
+    "sky-context": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -180,
+          9.900973904764996
+        ],
+        "nativeLeftEye": [
+          0.03150000050663948,
+          1.6119999885559082,
+          -3.857637850341075e-18
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.03150000050663948,
+            1.6119999885559082,
+            -3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.03150000050663948,
+            1.6119999885559082,
+            3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "rear-wind-context",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "cliff-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          90,
+          5
+        ],
+        "nativeLeftEye": [
+          7.619001957115401e-11,
+          1.6119999885559082,
+          0.03150000050663948
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            7.619001957115401e-11,
+            1.6119999885559082,
+            0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.619001957115401e-11,
+            1.6119999885559082,
+            -0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "rock-standing-context",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "cliff-material": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -12,
+          6,
+          15,
+          36.384351815835885,
+          0
+        ],
+        "nativeLeftEye": [
+          -12.025359153747559,
+          6.01200008392334,
+          15.018685340881348
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -12.025359153747559,
+            6.01200008392334,
+            15.018685340881348
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -11.974640846252441,
+            6.01200008392334,
+            14.981314659118652
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "rock-side",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "fall-crest": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -7.0702534518531515,
+          19.950000000000003,
+          0.5103082914487116,
+          74.42648474481288,
+          -24.532277344879073
+        ],
+        "nativeLeftEye": [
+          -7.078710556030273,
+          19.961999893188477,
+          0.540651798248291
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.078710556030273,
+            19.961999893188477,
+            0.540651798248291
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.061796188354492,
+            19.961999893188477,
+            0.4799647331237793
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "fall-crest-wide50",
+      "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
+    },
+    "fall-impact": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -4.813411056292399,
+          4,
+          0.9154431938343315,
+          74.42648474481288,
+          -7.645525379156007
+        ],
+        "nativeLeftEye": [
+          -4.821868419647217,
+          4.01200008392334,
+          0.945786714553833
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -4.821868419647217,
+            4.01200008392334,
+            0.945786714553833
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -4.8049540519714355,
+            4.01200008392334,
+            0.8850996494293213
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "fall-pool-spray-wide50",
+      "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
+    },
+    "tower-curved-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native30deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-families-standing30",
+      "captureScope": "Actual standing body-family and grounded site view, not synthetic architecture"
+    },
+    "tower-planted-783-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native30deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-families-standing30",
+      "captureScope": "Actual standing body-family and grounded site view, not synthetic architecture"
+    },
+    "tower-planted-810-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native30deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-families-standing30",
+      "captureScope": "Actual standing body-family and grounded site view, not synthetic architecture"
+    },
+    "tower-masted-855-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native30deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-families-standing30",
+      "captureScope": "Actual standing body-family and grounded site view, not synthetic architecture"
+    },
+    "tower-masted-887-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-families-standing30.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native30deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-families-standing30",
+      "captureScope": "Actual standing body-family and grounded site view, not synthetic architecture"
+    },
+    "city-hall-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-dock-time0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-dock-time0.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -246.79524554421954,
+          27.3,
+          -558.5008982302425,
+          -32.1301579849596,
+          -4.878912749471357
+        ],
+        "nativeLeftEye": [
+          -246.82191467285156,
+          27.31199836730957,
+          -558.5176391601562
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -246.82191467285156,
+            27.31199836730957,
+            -558.5176391601562
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -246.76856994628906,
+            27.31199836730957,
+            -558.4841918945312
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-dock-time0",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "city-hall-standing": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-footings-standing.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/city-footings-standing.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native14deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          20.16260399078604,
+          0.7899111251679835
+        ],
+        "nativeLeftEye": [
+          -0.02956962399184704,
+          1.6119999885559082,
+          0.010857596062123775
+        ]
+      },
+      "projection": [
+        8.53555965423584,
+        0,
+        0,
+        0,
+        0,
+        8.144346237182617,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.02956962399184704,
+            1.6119999885559082,
+            0.010857596062123775
+          ],
+          "projection": [
+            8.53555965423584,
+            0,
+            0,
+            0,
+            0,
+            8.144346237182617,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.02956962399184704,
+            1.6119999885559082,
+            -0.010857596062123775
+          ],
+          "projection": [
+            8.53555965423584,
+            0,
+            0,
+            0,
+            0,
+            8.144346237182617,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 14,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "city-footings-standing",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "east-hall-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/east-dock-time75.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/east-dock-time75.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          487.2115401177701,
+          20.64136198742796,
+          -264.6649530025719,
+          66.01481986152542,
+          -4.878912749471362
+        ],
+        "nativeLeftEye": [
+          487.19873046875,
+          20.65336036682129,
+          -264.63616943359375
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            487.19873046875,
+            20.65336036682129,
+            -264.63616943359375
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            487.224365234375,
+            20.65336036682129,
+            -264.6937255859375
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "east-dock-time75",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "blue-companion-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-pattern2-standing70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-pattern2-standing70.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          60.85480622166854,
+          18.720050124962587
+        ],
+        "nativeLeftEye": [
+          -0.01534126978367567,
+          1.6119999885559082,
+          0.027511732652783394
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.01534126978367567,
+            1.6119999885559082,
+            0.027511732652783394
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.01534126978367567,
+            1.6119999885559082,
+            -0.027511732652783394
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "balloon-pattern2-standing70",
+      "captureScope": "Actual standing balloon/wind/integrated-world context"
+    },
+    "rail-heads": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/contact2-detail20.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/contact2-detail20.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native20deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -48.91992132698073,
+          -0.3046701690630972
+        ],
+        "nativeLeftEye": [
+          -0.020699065178632736,
+          1.6119999885559082,
+          -0.02374444529414177
+        ]
+      },
+      "projection": [
+        5.943701267242432,
+        0,
+        0,
+        0,
+        0,
+        5.671281814575195,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.020699065178632736,
+            1.6119999885559082,
+            -0.02374444529414177
+          ],
+          "projection": [
+            5.943701267242432,
+            0,
+            0,
+            0,
+            0,
+            5.671281814575195,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.020699065178632736,
+            1.6119999885559082,
+            0.02374444529414177
+          ],
+          "projection": [
+            5.943701267242432,
+            0,
+            0,
+            0,
+            0,
+            5.671281814575195,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 20,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "contact2-detail20",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "rail-contacts": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/contact2-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/contact2-normal70.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -48.91992132698073,
+          -0.3046701690630972
+        ],
+        "nativeLeftEye": [
+          -0.020699065178632736,
+          1.6119999885559082,
+          -0.02374444529414177
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.020699065178632736,
+            1.6119999885559082,
+            -0.02374444529414177
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.020699065178632736,
+            1.6119999885559082,
+            0.02374444529414177
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "contact2-normal70",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "train-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-side-time37_5.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -74.82184154758119,
+          24.647376671243332,
+          -138.7112206300873,
+          -57.21382770171582,
+          -2.617413363264433
+        ],
+        "nativeLeftEye": [
+          -74.83889770507812,
+          24.65937614440918,
+          -138.7377166748047
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.83889770507812,
+            24.65937614440918,
+            -138.7377166748047
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.80477905273438,
+            24.65937614440918,
+            -138.6847381591797
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "train-side-time37_5",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "train-body": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-side-time37_5.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -74.82184154758119,
+          24.647376671243332,
+          -138.7112206300873,
+          -57.21382770171582,
+          -2.617413363264433
+        ],
+        "nativeLeftEye": [
+          -74.83889770507812,
+          24.65937614440918,
+          -138.7377166748047
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.83889770507812,
+            24.65937614440918,
+            -138.7377166748047
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.80477905273438,
+            24.65937614440918,
+            -138.6847381591797
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "train-side-time37_5",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "train-plus-cab": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-3q-plus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-3q-plus-time37_5.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -47.46396535695877,
+          25.167215152708234,
+          -114.70463704860504,
+          -26.959737381205738,
+          -3.0654467012498117
+        ],
+        "nativeLeftEye": [
+          -47.492042541503906,
+          25.179214477539062,
+          -114.71891784667969
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -47.492042541503906,
+            25.179214477539062,
+            -114.71891784667969
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -47.435890197753906,
+            25.179214477539062,
+            -114.69035339355469
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "train-3q-plus-time37_5",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "train-minus-cab": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-3q-minus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/train-3q-minus-time37_5.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -85.36577145237871,
+          26.12753818977843,
+          -173.54791087297394,
+          -87.46791802222589,
+          -3.854688290246889
+        ],
+        "nativeLeftEye": [
+          -85.36715698242188,
+          26.139537811279297,
+          -173.57937622070312
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -85.36715698242188,
+            26.139537811279297,
+            -173.57937622070312
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -85.3643798828125,
+            26.139537811279297,
+            -173.51644897460938
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "train-3q-minus-time37_5",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "turbine-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-oblique-normal50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-oblique-normal50.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          155,
+          30,
+          245,
+          25,
+          5
+        ],
+        "nativeLeftEye": [
+          154.97145080566406,
+          30.011999130249023,
+          245.0133056640625
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            154.97145080566406,
+            30.011999130249023,
+            245.0133056640625
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            155.02854919433594,
+            30.011999130249023,
+            244.9866943359375
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "rear-oblique-normal50",
+      "captureScope": "Current FULL9 rear brightness outside-standing diagnostic; not full-static-back proof"
+    },
+    "rear-wind-context": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -180,
+          9.900973904764996
+        ],
+        "nativeLeftEye": [
+          0.03150000050663948,
+          1.6119999885559082,
+          -3.857637850341075e-18
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.03150000050663948,
+            1.6119999885559082,
+            -3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.03150000050663948,
+            1.6119999885559082,
+            3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "rear-wind-context",
+      "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+    },
+    "balloon-gold-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-front-pattern0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-front-pattern0.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          95.41967948239922,
+          39.74558775327212,
+          -160.17525208554576,
+          -180,
+          0
+        ],
+        "nativeLeftEye": [
+          95.45117950439453,
+          39.75758743286133,
+          -160.1752471923828
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            95.45117950439453,
+            39.75758743286133,
+            -160.1752471923828
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            95.38817596435547,
+            39.75758743286133,
+            -160.1752471923828
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "balloon-asset-front-pattern0",
+      "captureScope": "Actual current FULL9 3D production balloon outside-standing diagnostic; no scene/material substitution, static pruned background NOT standing holes"
+    },
+    "balloon-cyan-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-side-pattern1.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-side-pattern1.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          200.83781744996037,
+          35.812722387193666,
+          103.67979830900765,
+          90,
+          0
+        ],
+        "nativeLeftEye": [
+          200.8378143310547,
+          35.82472229003906,
+          103.7113037109375
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            200.8378143310547,
+            35.82472229003906,
+            103.7113037109375
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            200.8378143310547,
+            35.82472229003906,
+            103.64830017089844
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "balloon-asset-side-pattern1",
+      "captureScope": "Actual current FULL9 3D production balloon outside-standing diagnostic; no scene/material substitution, static pruned background NOT standing holes"
+    },
+    "balloon-pink-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-back-pattern2.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/balloon-asset-back-pattern2.png",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "variant": "grove",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+      "pose": {
+        "headPositionYawPitch": [
+          -157.1650304397902,
+          62.579443290661814,
+          -69.4893787222432,
+          0,
+          0
+        ],
+        "nativeLeftEye": [
+          -157.19651794433594,
+          62.59144592285156,
+          -69.4893798828125
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -157.19651794433594,
+            62.59144592285156,
+            -69.4893798828125
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -157.13352966308594,
+            62.59144592285156,
+            -69.4893798828125
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+      "sourceFrame": "balloon-asset-back-pattern2",
+      "captureScope": "Actual current FULL9 3D production balloon outside-standing diagnostic; no scene/material substitution, static pruned background NOT standing holes"
+    }
+  },
+  "nativeReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+  "nativeBindings": {
+    "sky-context": "rear-wind-context",
+    "cliff-whole": "rock-standing-context",
+    "cliff-material": "rock-side",
+    "fall-crest": "fall-crest-wide50",
+    "fall-impact": "fall-pool-spray-wide50",
+    "tower-curved-whole": "city-families-standing30",
+    "tower-planted-783-whole": "city-families-standing30",
+    "tower-planted-810-whole": "city-families-standing30",
+    "tower-masted-855-whole": "city-families-standing30",
+    "tower-masted-887-whole": "city-families-standing30",
+    "city-hall-whole": "city-dock-time0",
+    "city-hall-standing": "city-footings-standing",
+    "east-hall-whole": "east-dock-time75",
+    "blue-companion-whole": "balloon-pattern2-standing70",
+    "rail-heads": "contact2-detail20",
+    "rail-contacts": "contact2-normal70",
+    "train-whole": "train-side-time37_5",
+    "train-body": "train-side-time37_5",
+    "train-plus-cab": "train-3q-plus-time37_5",
+    "train-minus-cab": "train-3q-minus-time37_5",
+    "turbine-whole": "rear-oblique-normal50",
+    "rear-wind-context": "rear-wind-context",
+    "balloon-gold-whole": "balloon-asset-front-pattern0",
+    "balloon-cyan-whole": "balloon-asset-side-pattern1",
+    "balloon-pink-whole": "balloon-asset-back-pattern2"
+  },
+  "referenceGap": "",
+  "skySource": "sky-source/metadata.json: whole official8192x4096 tonemapped photographic JPEG retrieved unchanged. Historical runtime4096x1024 upper crop/downsample, Aqua projection/grade and yaw remain unmodified. S1 bound to actual final9 normal rear-wind-context full LEFT-eye sky/horizon scenery; whole author8K photo unchanged.",
+  "panels": [
+    {
+      "key": "S1",
+      "title": "Whole approved photographic sky and current normal context",
+      "photo": "S1",
+      "frame": "sky-context",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "LEFT is the whole official8192x4096 author-tonemapped photo. Runtime uses historical Aqua upper-hemisphere crop/downsample to4096x1024, matching projection/colour grade and yaw-only sun alignment to120degrees. Composer makes NO new photo crop/tone change; right is actual current normal sky context, not the full panorama reprojected synthetically.",
+      "need": "Actual final9 NORMAL native stereo clear-sky context, with enough horizon/scenery context to identify pose and no HUD obscuring sky. Reuse Native existing clearSky context or a suitable actual athlete frame; no new camera/render required if existing final9 context suffices. Keep whole photo in left fit/letterbox.",
+      "panelId": "I3R1-S1",
+      "pairPath": "pairs/I3R1-S1.png",
+      "nativeCropPath": "renders/I3R1-S1.png",
+      "photoPath": "photos/S1.jpg"
+    },
+    {
+      "key": "CL1",
+      "title": "Green cliff: whole silhouette and exposed geology",
+      "photo": "N4",
+      "frame": "cliff-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Grey Malham geology supplies layering, ledges and light, NOT brown material or an exact silhouette. Current green coverage and natural notch are approved interpretations.",
+      "need": "Whole cliff from grass-covered top to grounded base; include waterfall outlet, banks and receiving pool. Do not reuse old tower-era crop coordinates.",
+      "panelId": "I3R1-CL1",
+      "pairPath": "pairs/I3R1-CL1.png",
+      "nativeCropPath": "renders/I3R1-CL1.png",
+      "photoPath": "photos/N4.jpg"
+    },
+    {
+      "key": "CL2",
+      "title": "Exposed cliff: brown/tan material",
+      "photo": "R1",
+      "frame": "cliff-material",
+      "crop": [
+        180,
+        460,
+        990,
+        1490
+      ],
+      "traits": "Rock Face 03 is a brown/tan CC0 surface scan, NOT the whole-cliff silhouette or grass reference.",
+      "need": "Actual exposed steep rock face and adjacent vegetation transition; honest detail view, not a replacement material swatch.",
+      "panelId": "I3R1-CL2",
+      "pairPath": "pairs/I3R1-CL2.png",
+      "nativeCropPath": "renders/I3R1-CL2.png",
+      "photoPath": "photos/R1.jpg"
+    },
+    {
+      "key": "WF1",
+      "title": "Waterfall: complete notch to pool",
+      "photo": "N5",
+      "frame": "cliff-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Skogafoss supplies green banks, crest, falling sheet, pool and spray vocabulary. The natural notch, upper split and lower rejoining are procedural interpretations, not a photographed pointed-tip match.",
+      "need": "Entire fall outlet through both upper branches, lower rejoin, pool contact and full thick mist footprint in one view.",
+      "panelId": "I3R1-WF1",
+      "pairPath": "pairs/I3R1-WF1.png",
+      "nativeCropPath": "renders/I3R1-WF1.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "WF2",
+      "title": "Waterfall: natural notch and upper split",
+      "photo": "N5",
+      "frame": "fall-crest",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Photo supports crest/sheet continuity; procedural natural notch and split-flow design are interpretations. Photo colour grade is not the target.",
+      "need": "Normal-shaded crest diagnostic with both banks, full notch/outlet, both upper streams and their rejoining location; wider than a water-only patch.",
+      "panelId": "I3R1-WF2",
+      "pairPath": "pairs/I3R1-WF2.png",
+      "nativeCropPath": "renders/I3R1-WF2.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "WF3",
+      "title": "Waterfall: receiving pool and mist",
+      "photo": "N5",
+      "frame": "fall-impact",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Skogafoss supplies pool contact and broad lateral spray; current thick mist is an interpretation, not a long-exposure simulation.",
+      "need": "Lower curtain plus complete spray cloud, both lateral extents, banks and pool contact. Do not crop away the join or apparent gaps.",
+      "panelId": "I3R1-WF3",
+      "pairPath": "pairs/I3R1-WF3.png",
+      "nativeCropPath": "renders/I3R1-WF3.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "TW1",
+      "title": "Curved-glass tower body family",
+      "photo": "A01",
+      "frame": "tower-curved-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Westhafen supplies curved glass, mullion rhythm, crown and grounded base; no landmark replica. Iteration3 body families are distinct, not one common cylinder plus accessories.",
+      "need": "Representative entire curved-glass body, crown and visible foot/ground contact; context sufficient to identify its city location.",
+      "panelId": "I3R1-TW1",
+      "pairPath": "pairs/I3R1-TW1.png",
+      "nativeCropPath": "renders/I3R1-TW1.png",
+      "photoPath": "photos/A01.jpg"
+    },
+    {
+      "key": "TW2",
+      "title": "Planted tower 783: whole terraced body",
+      "photo": "A02",
+      "frame": "tower-planted-783-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "One Central Park supplies planted architectural ledges and substantial vegetated body articulation, not only roof shrubs. No copy of its building plan.",
+      "need": "Whole distinct planted body including planting/terraces, crown and visible feet; NOT the historical crown-only portrait.",
+      "panelId": "I3R1-TW2",
+      "pairPath": "pairs/I3R1-TW2.png",
+      "nativeCropPath": "renders/I3R1-TW2.png",
+      "photoPath": "photos/A02.jpg"
+    },
+    {
+      "key": "TW3",
+      "title": "Planted tower 810: whole terraced body",
+      "photo": "A02",
+      "frame": "tower-planted-810-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Photograph supplies structural planting ledges; approved planted tower family has a distinct body, not the curved-glass body with a shrub accessory.",
+      "need": "Second planted instance complete body/crown/ground contact, preserving relevant surrounding city contacts.",
+      "panelId": "I3R1-TW3",
+      "pairPath": "pairs/I3R1-TW3.png",
+      "nativeCropPath": "renders/I3R1-TW3.png",
+      "photoPath": "photos/A02.jpg"
+    },
+    {
+      "key": "TW4",
+      "title": "Masted tower 855: whole body and mast",
+      "photo": "A03",
+      "frame": "tower-masted-855-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Commerzbank supplies integrated host-building and roof-supported mast language. Iteration3 masted body is a distinct family, not a small mast attached to the common cylinder.",
+      "need": "Whole body, crown attachment, COMPLETE mast tip and grounded feet. Original old mast frames cut off tips and must not be carried forward.",
+      "panelId": "I3R1-TW4",
+      "pairPath": "pairs/I3R1-TW4.png",
+      "nativeCropPath": "renders/I3R1-TW4.png",
+      "photoPath": "photos/A03.jpg"
+    },
+    {
+      "key": "TW5",
+      "title": "Masted tower 887: whole body and mast",
+      "photo": "A03",
+      "frame": "tower-masted-887-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Photo supports slender roof/service mast integrated with a real building; generic distinct masted body adaptation, not the source building plan.",
+      "need": "Second masted instance from complete tip through host body to visible ground contact; include attachment silhouette.",
+      "panelId": "I3R1-TW5",
+      "pairPath": "pairs/I3R1-TW5.png",
+      "nativeCropPath": "renders/I3R1-TW5.png",
+      "photoPath": "photos/A03.jpg"
+    },
+    {
+      "key": "EN1",
+      "title": "City terminal 922: complete curved roof",
+      "photo": "A05",
+      "frame": "city-hall-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Kew supplies grounded glass/rib vault construction. Terminal922 is not companion dome. Current roof must be shown whole; not a photographic architectural replica.",
+      "need": "Actual normal exterior view of entire hall/complete curved roof, both eaves and base/contact. Elevated normal diagnostic allowed if labelled outside standing volume.",
+      "panelId": "I3R1-EN1",
+      "pairPath": "pairs/I3R1-EN1.png",
+      "nativeCropPath": "renders/I3R1-EN1.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN2",
+      "title": "City terminal 922: standing open entry",
+      "photo": "A05",
+      "frame": "city-hall-standing",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Kew supplies structural bays and grounded entrance construction. Train corridor is a generic adaptation, not in the photo.",
+      "need": "Actual standing-volume view preserving complete visible arch/roof, entry and feet. Do not frame away roof holes or ground separation.",
+      "panelId": "I3R1-EN2",
+      "pairPath": "pairs/I3R1-EN2.png",
+      "nativeCropPath": "renders/I3R1-EN2.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN3",
+      "title": "East terminal 1332: complete hall and contact",
+      "photo": "A05",
+      "frame": "east-hall-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Kew supplies ribbed glazing, vault and grounded bays; east1332 is distinct from city922 and the left cobalt companion.",
+      "need": "Whole east hall, full roof, eaves and foundation/terrain contact; station passage and beam join visible.",
+      "panelId": "I3R1-EN3",
+      "pairPath": "pairs/I3R1-EN3.png",
+      "nativeCropPath": "renders/I3R1-EN3.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN4",
+      "title": "Large LEFT companion: low enclosure silhouette",
+      "photo": "A04",
+      "frame": "blue-companion-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Eden supports low grounded enclosure shape and uses ETFE, not glass. Large cobalt colour and LEFT relocation are approved adaptations, NOT a pale-biome colour match.",
+      "need": "Whole relocated blue companion at x728/r72/h46, from crown to every visible ground contact; enough context to see LEFT gap between city and cliff.",
+      "panelId": "I3R1-EN4",
+      "pairPath": "pairs/I3R1-EN4.png",
+      "nativeCropPath": "renders/I3R1-EN4.png",
+      "photoPath": "photos/A04.jpg"
+    },
+    {
+      "key": "EN5",
+      "title": "Large LEFT companion: ribs and glass",
+      "photo": "A05",
+      "frame": "blue-companion-whole",
+      "crop": [
+        940,
+        1250,
+        1370,
+        1480
+      ],
+      "traits": "Native LEFT-eye detail crop from the SAME actual70degree gap context used by EN4, retaining the entire dome/crown/visible contact. This is a pixel crop, not a closer camera or standalone closed-back proof. Kew supports glass/rib construction; current large cobalt enclosure is approved adaptation, not Kew or Eden colour matching.",
+      "need": "Retain complete enlarged silhouette/feet and meaningful rib/panel detail; request additional actual normal close view only if whole capture cannot resolve ribs.",
+      "panelId": "I3R1-EN5",
+      "pairPath": "pairs/I3R1-EN5.png",
+      "nativeCropPath": "renders/I3R1-EN5.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "RL1",
+      "title": "Guideway: rail, bearing and crosshead",
+      "photo": "T02",
+      "frame": "rail-heads",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Tama photo supports deep narrow guide beam, bearing/cap and shaft relationships. Current single guideway is a simplification, not a copied double-track layout.",
+      "need": "Normal structural view that resolves rail/head/bearing junctions and includes supports/contacts; no deliberately hidden underside or critical junction.",
+      "panelId": "I3R1-RL1",
+      "pairPath": "pairs/I3R1-RL1.png",
+      "nativeCropPath": "renders/I3R1-RL1.png",
+      "photoPath": "photos/T02.jpg"
+    },
+    {
+      "key": "RL2",
+      "title": "Guideway: grounded supports and route extension",
+      "photo": "T03",
+      "frame": "rail-contacts",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Street photo supports unbroken support shafts meeting visible surfaces; not buried or underwater foundation engineering.",
+      "need": "Shafts complete from heads to visible surface, including new shared destination station/approach at [600,12.64136,-180]; contact must not be cropped out.",
+      "panelId": "I3R1-RL2",
+      "pairPath": "pairs/I3R1-RL2.png",
+      "nativeCropPath": "renders/I3R1-RL2.png",
+      "photoPath": "photos/T03.jpg"
+    },
+    {
+      "key": "TR1",
+      "title": "Train: whole three-car consist",
+      "photo": "T01",
+      "frame": "train-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Tama supplies framed windows/doors, rigid separate cars and dark joints. Reference has FOUR cars; current approved consist has THREE.",
+      "need": "Whole actual current three-car train, both outward ends and guide-beam relationship; native normal frame at documented time and arrival state.",
+      "panelId": "I3R1-TR1",
+      "pairPath": "pairs/I3R1-TR1.png",
+      "nativeCropPath": "renders/I3R1-TR1.png",
+      "photoPath": "photos/T01.jpg"
+    },
+    {
+      "key": "TR2",
+      "title": "Train: intermediate body and joints",
+      "photo": "T01",
+      "frame": "train-body",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Photo supplies body panel/window/door rhythm and inter-car separation; intermediate car has no outward cab.",
+      "need": "Complete intermediate car and both adjoining joints, with skirt/beam visible; can reuse whole frame if native pixels resolve details.",
+      "panelId": "I3R1-TR2",
+      "pairPath": "pairs/I3R1-TR2.png",
+      "nativeCropPath": "renders/I3R1-TR2.png",
+      "photoPath": "photos/T01.jpg"
+    },
+    {
+      "key": "TR3",
+      "title": "Train: plus-end cab car",
+      "photo": "CAB",
+      "frame": "train-plus-cab",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Supplemental Tama cab supports blunt framed dark windscreen, pale body and skirt around beam; not operator branding/livery.",
+      "need": "Actual normal three-quarter or front/side frame showing outward plus cab, entire body and beam contact; not an old mostly-side-on cab frame.",
+      "panelId": "I3R1-TR3",
+      "pairPath": "pairs/I3R1-TR3.png",
+      "nativeCropPath": "renders/I3R1-TR3.png",
+      "photoPath": "photos/CAB.jpg"
+    },
+    {
+      "key": "TR4",
+      "title": "Train: minus-end cab car",
+      "photo": "CAB",
+      "frame": "train-minus-cab",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Same supplemental photo supplies opposite outward cab language. No copied operator colours or logos.",
+      "need": "Actual normal opposite three-quarter frame of minus cab and entire car/beam relationship; preserve actual direction and time metadata.",
+      "panelId": "I3R1-TR4",
+      "pairPath": "pairs/I3R1-TR4.png",
+      "nativeCropPath": "renders/I3R1-TR4.png",
+      "photoPath": "photos/CAB.jpg"
+    },
+    {
+      "key": "WI1",
+      "title": "Turbine: complete rotor, nacelle and tower",
+      "photo": "N2",
+      "frame": "turbine-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Enercon photo supplies rounded hub/nacelle, three tapered blades and neck. Moving faces remain complete; still image is not continuous-motion proof.",
+      "need": "All three complete blade tips, nacelle, entire tower and terrain foot; source normal frame with documented time. Detail only as supplement, not cropped foot substitute.",
+      "panelId": "I3R1-WI1",
+      "pairPath": "pairs/I3R1-WI1.png",
+      "nativeCropPath": "renders/I3R1-WI1.png",
+      "photoPath": "photos/N2.jpg"
+    },
+    {
+      "key": "WI2",
+      "title": "Bright windfarm across connected ridges",
+      "photo": "N1",
+      "frame": "rear-wind-context",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Te Apiti supports turbine spacing over varied connected ridge elevations, not evening lighting or exact site replication. N1 is PD-self, not CC0.",
+      "need": "Actual rear standing-volume normal view of windfarm and bright slopes including turbine feet; don't crop away shadowed hill faces.",
+      "panelId": "I3R1-WI2",
+      "pairPath": "pairs/I3R1-WI2.png",
+      "nativeCropPath": "renders/I3R1-WI2.png",
+      "photoPath": "photos/N1.jpg"
+    },
+    {
+      "key": "HI1",
+      "title": "Rolling hills: full slope and terrain contacts",
+      "photo": "N3",
+      "frame": "rear-wind-context",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "N3 supplies connected saddles, rolling green ridges and towers meeting terrain. Grass obscures real footings; not a buried foundation reference.",
+      "need": "Broad connected slopes including bright rear faces/saddles and turbine feet; can share windfarm source with distinct documented crop.",
+      "panelId": "I3R1-HI1",
+      "pairPath": "pairs/I3R1-HI1.png",
+      "nativeCropPath": "renders/I3R1-HI1.png",
+      "photoPath": "photos/N3.jpg"
+    },
+    {
+      "key": "B1-GOLD",
+      "title": "3D balloon: gold/red/blue pattern",
+      "photo": "B1",
+      "frame": "balloon-gold-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Kupono Kuwamura photo supplies rounded envelope, narrowing skirt, fabric gores, blocks, basket and suspension. Gold/red/blue is one approved interpretation; distant photo does not resolve hidden burner construction.",
+      "need": "Entire actual moving balloon including all envelope edges/throat/basket/suspension, against real current sky. Actual normal diagnostic may be closer than athlete distance, labelled honestly.",
+      "panelId": "I3R1-B1-GOLD",
+      "pairPath": "pairs/I3R1-B1-GOLD.png",
+      "nativeCropPath": "renders/I3R1-B1-GOLD.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "B1-CYAN",
+      "title": "3D balloon: cyan/white pattern",
+      "photo": "B1",
+      "frame": "balloon-cyan-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Same whole B1 photo supplies construction. Cyan/white gores are approved palette adaptation, not a second photographed balloon or colour match.",
+      "need": "Entire second 3D balloon including throat/basket/suspension; do not crop away missing lower geometry or use a sprite/historical still.",
+      "panelId": "I3R1-B1-CYAN",
+      "pairPath": "pairs/I3R1-B1-CYAN.png",
+      "nativeCropPath": "renders/I3R1-B1-CYAN.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "B1-PINK",
+      "title": "3D balloon: pink/orange pattern",
+      "photo": "B1",
+      "frame": "balloon-pink-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Same whole B1 photo supplies construction. Pink/orange blocks are an approved palette adaptation, not a third source photo or colour match.",
+      "need": "Entire third 3D balloon including throat/basket/supports; all visible moving parts retained, current normal frame and time.",
+      "panelId": "I3R1-B1-PINK",
+      "pairPath": "pairs/I3R1-B1-PINK.png",
+      "nativeCropPath": "renders/I3R1-B1-PINK.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "D1",
+      "title": "Petal Pavilion: complete standalone building",
+      "photo": "D1",
+      "frame": "petal-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Jorge Lascar photo supplies shell curvature and landscaping. CURRENT technical LARGE72m (not human-approved) standalone asymmetric THREE-petal building is generic adaptation, NOT a temple/landmark copy, radial plan or dusk lighting match.",
+      "need": "Selected Petal load only: complete72m building including three petals, glass/body, base, site[620,0,-55] and shared station/approach; honest outside-standing normal view allowed.",
+      "panelId": "I3R1-D1",
+      "pairPath": "pairs/I3R1-D1.png",
+      "nativeCropPath": "renders/I3R1-D1.png",
+      "photoPath": "photos/D1.jpg"
+    },
+    {
+      "key": "D3",
+      "title": "Solar Grove: canopies, collectors and planted base",
+      "photo": "D3",
+      "frame": "grove-whole",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Shiny Things photo supplies flared canopy/branch and planting language. Current technical cobalt collector caps are NOT photographed solar panels; three shallow canopies are an interpretation, not landmark lattice/skywalk.",
+      "need": "Selected Grove load only: all3 complete canopy silhouettes/caps, branches, trunks/contacts, full planted base and actual shared arrival approach.",
+      "panelId": "I3R1-D3",
+      "pairPath": "pairs/I3R1-D3.png",
+      "nativeCropPath": "renders/I3R1-D3.png",
+      "photoPath": "photos/D3.jpg"
+    },
+    {
+      "key": "D3-FOREST",
+      "title": "Solar Grove: substantial forest at athlete distance",
+      "photo": "D3",
+      "frame": "grove-athlete",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Photo supplies integrated planted landscape, not a requirement to copy tropical species or dense landmark lattice. Current55trees/14shrubs/3canopies are the current technical procedural forest adaptation (not human-approved counts); source counts alone do not prove it reads.",
+      "need": "Mandatory ACTUAL athlete-distance normal stereo at real eye position/projection, showing full forest, ground contacts, station and destination. Full left-eye image or broad context crop only; no telephoto/close-up substituted for this view.",
+      "panelId": "I3R1-D3-FOREST",
+      "pairPath": "pairs/I3R1-D3-FOREST.png",
+      "nativeCropPath": "renders/I3R1-D3-FOREST.png",
+      "photoPath": "photos/D3.jpg"
+    },
+    {
+      "key": "P1",
+      "title": "Petal Pavilion: actual athlete-distance arrival",
+      "photo": "D1",
+      "frame": "petal-athlete",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Whole shell/landscape source photo versus actual athlete-distance Petal world. Generic asymmetric THREE-petal building, not temple replica. Fair counterpart is identical Grove pose/time/train arrival.",
+      "need": "Mandatory actual athlete eye/projection/normal stereo with selected Petal only; include whole destination and same real shared train arrival as Grove. No independently zoomed camera.",
+      "panelId": "I3R1-P1",
+      "pairPath": "pairs/I3R1-P1.png",
+      "nativeCropPath": "renders/I3R1-P1.png",
+      "photoPath": "photos/D1.jpg"
+    },
+    {
+      "key": "P3",
+      "title": "Solar Grove: actual athlete-distance arrival",
+      "photo": "D3",
+      "frame": "grove-athlete",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "traits": "Whole canopy/landscape photo versus actual athlete-distance Grove world. Blue collector caps are approved interpretation, not photographed solar panels; keep forest visible. Fair counterpart is identical Petal pose/time/train arrival.",
+      "need": "Mandatory actual athlete eye/projection/normal stereo with selected Grove only, full destination/forest/shared arrival. Same pose, projection and time as Petal. No telephoto framing.",
+      "panelId": "I3R1-P3",
+      "pairPath": "pairs/I3R1-P3.png",
+      "nativeCropPath": "renders/I3R1-P3.png",
+      "photoPath": "photos/D3.jpg"
+    }
+  ],
+  "references": {
+    "A01": {
+      "id": "A01",
+      "title": "Frankfurt Westhafen Tower 2011a.jpg",
+      "localimage": "westhafen.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Frankfurt_Westhafen_Tower_2011a.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Frankfurt_Westhafen_Tower_2011a.jpg/1280px-Frankfurt_Westhafen_Tower_2011a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceMetadata": "A01-source-metadata.json",
+      "use": "reference/inspiration only—not shipped artwork",
+      "sceneElements": [
+        "tower-01-x783",
+        "tower-02-x810",
+        "tower-03-x829",
+        "tower-04-x842",
+        "tower-05-x855",
+        "tower-06-x869",
+        "tower-07-x879",
+        "tower-08-x887",
+        "tower-09-x897",
+        "tower-10-x908",
+        "tower-11-x820",
+        "tower-12-x861"
+      ],
+      "realisticfeatures": {
+        "shape": "One repeated circular/softly faceted tower family; vertical walls and a flat serviced crown, not twelve unrelated sculptures. The existing slight taper may remain generic, not a copy of this building.",
+        "material": "Blue-green reflective glazing has dark and bright panes; thin pale mullions are separate from the much darker interior.",
+        "scale": "Real multistorey office-tower proportion; do not infer measurements from this photograph. Preserve intended scene bearings and review current tower heights against floor spacing.",
+        "join": "Curtain wall ends at a definite base/crown. Generic podiums must meet ground; no floating cylinders."
+      },
+      "caption": "CURVED GLASS FAMILY | 12 towers",
+      "boardTitle": "Westhafen Tower, Frankfurt",
+      "inspection": "Actual downloaded photograph opened with read_image; reference-only. Incidental people/signs in source are not game content.",
+      "imageDimensions": [
+        1280,
+        1425
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/westhafen.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        1425
+      ]
+    },
+    "A02": {
+      "id": "A02",
+      "title": "One Central Park, Chippendale, Sydney 01.jpg",
+      "localimage": "planted-tower.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/One_Central_Park%2C_Chippendale%2C_Sydney_01.jpg/1280px-One_Central_Park%2C_Chippendale%2C_Sydney_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceMetadata": "A02-source-metadata.json",
+      "use": "reference/inspiration only—not shipped artwork",
+      "sceneElements": [
+        "tower-01-x783",
+        "tower-02-x810",
+        "proposed-planted-crown-type"
+      ],
+      "realisticfeatures": {
+        "shape": "A planted variant of the SAME tower family, with restrained recessed terraces and planted crown; do not copy the rectangular building or its distinctive cantilever.",
+        "material": "Vegetation sits in real planter troughs on structural ledges. Glass remains glass, not an all-green roof disk.",
+        "scale": "Planter depth, railing and repeated floor bands establish believable human building scale without adding people.",
+        "join": "Planting grows from supported balconies/roof troughs, with a cap/parapet separating soil from glazing."
+      },
+      "caption": "PLANTED VARIANT | towers 01–02",
+      "boardTitle": "One Central Park, Sydney",
+      "inspection": "Actual downloaded photograph opened with read_image; reference-only. Incidental people/signs in source are not game content.",
+      "imageDimensions": [
+        1280,
+        1707
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/planted-tower.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        1707
+      ]
+    },
+    "A03": {
+      "id": "A03",
+      "title": "Frankfurt Commerzbank Tower (Kaiserplatz).jpg",
+      "localimage": "tower-mast.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg",
+      "author": "Tilman AB",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Frankfurt_Commerzbank_Tower_%28Kaiserplatz%29.jpg/1280px-Frankfurt_Commerzbank_Tower_%28Kaiserplatz%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceMetadata": "A03-source-metadata.json",
+      "use": "reference/inspiration only—not shipped artwork",
+      "sceneElements": [
+        "spire-01-x855",
+        "spire-02-x887",
+        "tower-05-x855",
+        "tower-08-x887"
+      ],
+      "realisticfeatures": {
+        "shape": "Slim service mast rises from a substantial structural crown. Replace the current ground-to-tip needle impression with an attached roof mast, subject to approval.",
+        "material": "Pale metal mast and opaque mechanical crown contrast with a dark-windowed glazed facade.",
+        "scale": "The mast is subordinate to its host tower, not a second building starting at ground level.",
+        "join": "Load path enters a solid roof/service core; no detached spire or mast apparently balancing on glass."
+      },
+      "caption": "ROOF + MAST | both existing spires",
+      "boardTitle": "Commerzbank Tower, Frankfurt",
+      "inspection": "Actual downloaded photograph opened with read_image; reference-only. Incidental people/signs in source are not game content.",
+      "imageDimensions": [
+        1280,
+        1707
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/tower-mast.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        1707
+      ]
+    },
+    "A04": {
+      "id": "A04",
+      "title": "Eden Project Temperate Biome, Cornwall.jpg",
+      "localimage": "eden-domes.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Eden_Project_Temperate_Biome,_Cornwall.jpg",
+      "author": "tomyst",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Eden_Project_Temperate_Biome%2C_Cornwall.jpg/1280px-Eden_Project_Temperate_Biome%2C_Cornwall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceMetadata": "A04-source-metadata.json",
+      "use": "reference/inspiration only—not shipped artwork",
+      "sceneElements": [
+        "dome-01-x901",
+        "dome-02-x922",
+        "proposed-clustered-conservatory-type"
+      ],
+      "realisticfeatures": {
+        "shape": "Low, grounded clustered enclosures with structural edge arches and service openings. Shape/cluster study, not an exact Eden replica.",
+        "material": "IMPORTANT: Eden uses ETFE cushions, NOT ordinary glass. Use this only for supported envelope/cluster logic; A05 supplies glass and rib details for the proposed glass family.",
+        "scale": "Large structural panels and base service doors make dome scale legible. Current city radii25/23m and heights13/12m are scene dimensions, not measurements of Eden.",
+        "join": "Shell descends to a firm perimeter curb/ground line, with service equipment and opaque base pieces, not an uninterrupted transparent hemisphere."
+      },
+      "caption": "GROUNDED DOME CLUSTER | shape only",
+      "boardTitle": "Eden Project, Cornwall (ETFE)",
+      "inspection": "Actual downloaded photograph opened with read_image; reference-only. Incidental people/signs in source are not game content.",
+      "imageDimensions": [
+        1280,
+        960
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/eden-domes.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "A05": {
+      "id": "A05",
+      "title": "Kew Gardens Palm House (view from south-west) 2025-05-14.jpg",
+      "localimage": "kew-palm-house.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kew_Gardens_Palm_House_%28view_from_south-west%29_2025-05-14.jpg/1280px-Kew_Gardens_Palm_House_%28view_from_south-west%29_2025-05-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceMetadata": "A05-source-metadata.json",
+      "use": "reference/inspiration only—not shipped artwork",
+      "sceneElements": [
+        "dome-01-x901",
+        "dome-02-x922",
+        "dome-03-x1332",
+        "proposed-city-terminal",
+        "proposed-east-terminal",
+        "proposed-ribbed-glass-terminal-type"
+      ],
+      "realisticfeatures": {
+        "shape": "Related low ribbed glass vaults/domes: repeat a family of major white arches and smaller glazing ribs. Generic railway halls may stretch into short vaults to cover a platform; no Victorian ornament copied.",
+        "material": "Real glass reflects sky but also reveals dark interior structure; pale iron/steel ribs and opaque low curb remain distinct.",
+        "scale": "Ribs and door bays give the enclosure readable scale. A platform must be long enough for the existing48m train plus stopping clearance; photograph is not an engineering dimension source.",
+        "join": "Each rib lands on a visible curb/foundation; door openings and approach apron connect the shell to ground. Elevated track needs a supported platform/plinth, not a dome hovering at track height."
+      },
+      "caption": "RIBBED GLASS FAMILY | 3 domes + terminals",
+      "boardTitle": "Palm House, Kew Gardens",
+      "boardCrop": [
+        0,
+        350,
+        1280,
+        680
+      ],
+      "inspection": "Actual downloaded photograph opened with read_image; reference-only. Incidental people/signs in source are not game content.",
+      "imageDimensions": [
+        1280,
+        964
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/kew-palm-house.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        964
+      ]
+    },
+    "T02": {
+      "id": "T02",
+      "title": "Tama Monorail tracks near Takamatsu — concrete beam, bearing and pier cap",
+      "sceneElements": [
+        "guideway-whole-route",
+        "pylon-x941-head",
+        "pylon-x952-head",
+        "pylon-x964-head",
+        "pylon-x980-head",
+        "pylon-x994-head",
+        "pylon-x1007-head",
+        "pylon-x1067-head",
+        "pylon-x1122-head",
+        "pylon-x1168-head",
+        "pylon-x1206-head",
+        "pylon-x1238-head",
+        "pylon-x1264-head",
+        "pylon-x1280-head",
+        "pylon-x1293-head",
+        "pylon-x1302-head"
+      ],
+      "localimage": "transport/tama-guideway-pylons.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama_Monorail_tracks.jpg",
+      "author": "Haruhiko Okumura from Tsu, Japan",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "realisticfeatures": [
+        "Shape: two separate deep narrow concrete guideway beams on a broad rounded rectangular crosshead; substantial vertical shaft beneath, not a generic thin highway slab.",
+        "Material: rough weathered pale concrete, darker runoff streaks and distinct metal cable trays, brackets and side rails.",
+        "Scale: crosshead spans both tracks; beam depth and bearing assembly visibly carry structural load. Do not infer absolute dimensions from perspective.",
+        "Join: visible bearings sit between the beam underside and cap; expansion/segment joints and metal joint hardware interrupt the beam periodically.",
+        "Use at ALL pylon heads to maintain an unbroken load path. Lower shaft/base is cropped here; use transport-tama-grounded-supports for ground contact."
+      ],
+      "sourceMetadata": "transport/tama-guideway-pylons.commons.json",
+      "inspection": "Actual downloaded photo opened with read_image; underside, bearing, crosshead and partial shaft visible; ground absent.",
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "transportSourceID": "transport-tama-guideway-pylons",
+      "boardTitle": "Tama Monorail guideway detail",
+      "caption": "BEAM + BEARINGS | every pylon head",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-guideway-pylons.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "T01": {
+      "id": "T01",
+      "title": "Tama 1000 series set 1110 approaching Tama-Dobutsukoen — complete cab and intermediate sides",
+      "sceneElements": [
+        "train-leading-cab-offset-minus16.2",
+        "train-intermediate-offset0",
+        "train-trailing-cab-offset-plus16.2",
+        "train-to-guideway-contact",
+        "proposed-terminal-approach"
+      ],
+      "localimage": "transport/tama-station-approach.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg",
+      "author": "LERK",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "realisticfeatures": [
+        "Shape: nearly broadside four-car real train, clear cab front at left and complete intermediate car sides; low rounded roof equipment, paired passenger doors and repeated rectangular window bays.",
+        "Material: silver panelled body, dark windows with visible framing, restrained lower body vents and service seams; no glowing solid-blue window strip.",
+        "Scale: photographed train has FOUR cars; the approved Aero train has THREE. Reuse the car vocabulary, not the photographed consist count or unmeasured car lengths.",
+        "Join: dark recessed flexible inter-car connections separate independently rigid bodies; skirt notches expose the continuous narrow guide beam. Beam turns smoothly while cars remain straight.",
+        "Map front/rear outward cabs to -16.2/+16.2 and one non-cab intermediate body to 0; preserve project car gap and tangent alignment. Exact offsets are project placement constraints only.",
+        "Approach is identified by Commons caption; station building/platform and terminal roof are NOT shown in this crop. Do not use it as evidence for a dome terminal design."
+      ],
+      "sourceMetadata": "transport/tama-station-approach.commons.json",
+      "inspection": "Actual downloaded photo opened with read_image; best side/consist view of this set, train on curving supported beam.",
+      "imageWidth": 1280,
+      "imageHeight": 720,
+      "transportSourceID": "transport-tama-station-approach",
+      "boardTitle": "Tama Toshi Monorail 1000 series",
+      "caption": "CAB + INTERMEDIATE | 3-car vocabulary",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-station-approach.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "T03": {
+      "id": "T03",
+      "title": "Tama Monorail near Tachikawa — full-height grounded pier sequence",
+      "sceneElements": [
+        "guideway-whole-route",
+        "pylon-x941-base",
+        "pylon-x952-base",
+        "pylon-x964-base",
+        "pylon-x980-base",
+        "pylon-x994-base",
+        "pylon-x1007-base",
+        "pylon-x1067-base",
+        "pylon-x1122-base",
+        "pylon-x1168-base",
+        "pylon-x1206-base",
+        "pylon-x1238-base",
+        "pylon-x1264-base",
+        "pylon-x1280-base",
+        "pylon-x1293-base",
+        "pylon-x1302-base",
+        "proposed-city-terminal-foundation",
+        "proposed-east-terminal-foundation"
+      ],
+      "localimage": "transport/tama-grounded-supports.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama_Toshi_Monorail_near_Tachikawa_station_-_march7-2016.jpg",
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "realisticfeatures": [
+        "Shape: repeated tall concrete rectangular shafts carry broad crossheads and paired narrow beams. Shaft seams and slight edge shaping prevent an extruded toy-cylinder reading.",
+        "Material: pale concrete with darker cap/underside weathering; ground is paved pedestrian space, not water.",
+        "Scale: pedestrians and multi-storey buildings give useful contextual height cues, but must NOT be copied into the no-human theme. Perspective shortens distant spans; no surveyed spacing is claimed.",
+        "Join: pier shafts visibly continue down to pavement/ground, enclosed by protective street guards; they do not terminate in open air. Actual buried footings are not exposed.",
+        "Apply grounded termination to EVERY project pylon. For lagoon supports, continue geometry below the actual water surface; the photo does not establish an underwater footing design. Avoid coplanar decorative base faces on land/water.",
+        "Guideway remains continuous across repeated crossheads; no detached pillar or beam endpoint is justified by the reference."
+      ],
+      "sourceMetadata": "transport/tama-grounded-supports.commons.json",
+      "inspection": "Actual downloaded photo opened with read_image; several full-height grounded shafts visible, foreground base partly guarded. Contains incidental people/signs for reference only.",
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "transportSourceID": "transport-tama-grounded-supports",
+      "boardTitle": "Tama Monorail, Tachikawa",
+      "caption": "GROUNDED SHAFTS | every base",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-grounded-supports.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "N1": {
+      "id": "N1",
+      "title": "Te Āpiti: modern three-blade turbines across rolling green hills",
+      "sceneElements": [
+        "wind turbines",
+        "rolling hills",
+        "turbine spacing",
+        "hill/base contacts"
+      ],
+      "image": "N1.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Te_Apiti_wind_farm_in_early_evening_sunlight.jpg",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain (author dedication, PD-self; not CC0)",
+      "licenseURL": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "use": "reference/inspiration only—not shipped artwork",
+      "features": [
+        "Modern white three-blade horizontal-axis machines, not fantasy pinwheels",
+        "Broad overlapping convex green ridges with shallow saddles and valleys",
+        "Vertical towers planted at different terrain elevations; ridgeline spacing and depth",
+        "Clean engineering against natural green terrain; do not copy this site's layout, mast or distant infrastructure"
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N1.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        753
+      ]
+    },
+    "N2": {
+      "id": "N2",
+      "title": "Operating turbine detail: rounded hub/nacelle, tapered blades and tower",
+      "sceneElements": [
+        "wind turbine body",
+        "rotor",
+        "hub",
+        "nacelle",
+        "tower"
+      ],
+      "image": "N2.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Enercon_E-53_Ebersheim.jpg",
+      "author": "Adl252",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "features": [
+        "Three swept/tapered blades join a rounded central hub at equal angular spacing",
+        "Thick blade roots narrow into thin tips; preserve blade volume rather than flat cards",
+        "Smooth ovoid nacelle behind rotor, with a distinct neck/yaw join to the tower",
+        "Long tapered cylindrical tower; soft off-white highlights and shaded underside",
+        "Generic clean futuristic engineering inspiration only: no manufacturer name, logo or exact branded product replica"
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N2.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "N3": {
+      "id": "N3",
+      "title": "Te Āpiti near view: rolling green slopes and planted turbine feet",
+      "sceneElements": [
+        "rolling hills terrain",
+        "wind turbine base contacts",
+        "wind turbine scale"
+      ],
+      "image": "N3.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Te_Apiti_Wind_Farm,_New_Zealand_02.JPG",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "features": [
+        "Central tower terminates into a green ridge, without a visible air gap or floating pad",
+        "Continuous rolling slopes descend into the road cut and rise behind the turbine",
+        "Different base elevations make the farm follow terrain rather than one flat plane",
+        "Ground/contact appearance reference only: foundation construction is obscured by grass and fence and must not be inferred",
+        "Roads, fences, power lines and signs are incidental and not requested final-world additions"
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N3.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "N4": {
+      "id": "N4",
+      "title": "Weathered grey limestone cliff beneath blue photographic sky",
+      "sceneElements": [
+        "rock cliff geology",
+        "rock lighting",
+        "rock/sky fit",
+        "weathered crest"
+      ],
+      "image": "N4.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Malham_-_geograph.org.uk_-_4525709.jpg",
+      "author": "Carroll Pierce",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "features": [
+        "Cool-grey weathered rock reads as real geology beside blue sky and white cloud",
+        "Large horizontal beds intersect finer vertical fractures; detail has several scales",
+        "Irregular broken crest and ledges, not uniformly triangulated facets",
+        "Sunlit pale faces contrast with darker recesses and vertical water stains",
+        "Sparse vegetation occupies supported cracks and ledges; reference natural principles, not this recognizable cliff's exact silhouette"
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N4.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "N5": {
+      "id": "N5",
+      "title": "Waterfall crest continuity, vertical water sheet and soft impact mist",
+      "sceneElements": [
+        "waterfall top origin",
+        "waterfall body",
+        "pool contact",
+        "impact mist",
+        "wet rock"
+      ],
+      "image": "N5.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg",
+      "author": "Giuseppe Milo",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "use": "reference/inspiration only—not shipped artwork",
+      "features": [
+        "Water passes over the actual skyline lip without a gap below the crest",
+        "Heavy vertical water body separates into finer strands toward the foot",
+        "Broad low-opacity impact spray spreads laterally from the actual receiving water",
+        "Dark wet rock and brighter water remain readable through the diffuse mist",
+        "Rightmost 200 pixels of the 1280x720 Commons thumbnail cropped away to exclude visitors on the viewing platform; delivered crop 1080x720",
+        "Long-exposure, warm/magenta photo: use flow/contact shapes only, not its color grade, exact landmark silhouette or final-world lighting"
+      ],
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N5.jpg",
+      "note": "Historical authorized supplied N5 input: left1080x720 of1280x720, right200px visitors removed and previously JPEG-reencoded. NOT untouched download. No further photo crop.",
+      "dimensions": [
+        1080,
+        720
+      ]
+    },
+    "CAB": {
+      "id": "transport-tama-train-exterior",
+      "title": "Tama Toshi Monorail 1000 series — cab, side doors and straddle-beam clearance",
+      "sceneElements": [
+        "lead car at route offset -16.2 m",
+        "intermediate car at route offset 0 m",
+        "trailing cab at route offset +16.2 m",
+        "train-to-guideway contact"
+      ],
+      "localimage": "transport/tama-train-exterior.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG",
+      "author": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "use": "reference/inspiration only—not shipped artwork",
+      "realisticfeatures": [
+        "Shape: tall near-flat dark cab face with rounded upper corners; narrow central front door, glazing divisions and windshield wipers; rounded roof-to-side transition, not a pointed maglev nose.",
+        "Material: pale metallic body panels, dark reflective glazing, recessed seams, lower service hatches and vents. Orange/yellow operator graphics are reference context, not an instruction to reproduce branding.",
+        "Scale: passenger door/window repetition establishes human-scale carriage proportions; image is not a dimensional drawing.",
+        "Join: lower skirts descend on BOTH sides of the concrete beam; a real central cutout surrounds the guideway instead of a solid flat-bottom train floating above a broad road deck.",
+        "Apply cab form to both outward ends at -16.2/+16.2, reversing the trailing cab; use repeated side/door rhythm without a cab at offset 0. Offsets are project targets, not measurements of the photographed system."
+      ],
+      "sourceMetadata": "transport/tama-train-exterior.commons.json",
+      "inspection": "Actual downloaded photo opened with read_image; cab three-quarter and receding intermediate sides visible.",
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-train-exterior.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        1280,
+        960
+      ]
+    },
+    "R1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/assets/rock/rock_face_03_diff_2k.jpg",
+      "author": "Dario Barresi; processing Rico Cilliers",
+      "license": "CC0",
+      "licenseURL": "https://polyhaven.com/license",
+      "sourceURL": "https://polyhaven.com/a/rock_face_03",
+      "title": "Rock Face 03 diffuse photographic scan",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        2048,
+        2048
+      ]
+    },
+    "B1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/nature/hot-air-balloon-blue-sky-original.jpg",
+      "author": "Kupono Kuwamura / Unsplash via Wikimedia Commons",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_in_blue_sky_(Unsplash).jpg",
+      "directURL": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hot_air_balloon_in_blue_sky_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Hot air balloon in blue sky (Unsplash).jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        5760,
+        3840
+      ]
+    },
+    "D1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/destination/01-petal-pavilion.jpg",
+      "author": "Jorge Láscar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Bahai_Lotus_Temple_in_Delhi.jpg",
+      "directURL": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bahai_Lotus_Temple_in_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bahai Lotus Temple in Delhi.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        2539,
+        1904
+      ]
+    },
+    "D3": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/destination/03-solar-grove.jpg",
+      "author": "Shiny Things",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+      "directURL": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Supertree Grove, Gardens by the Bay, Singapore - 20120712-02.jpg",
+      "note": "Whole supplied photograph/scan; scaled and letterboxed only, no new photo crop.",
+      "dimensions": [
+        5760,
+        3840
+      ]
+    },
+    "S1": {
+      "id": "S1",
+      "title": "Kloofendal 48d Partly Cloudy (Pure Sky) — official whole tonemapped photograph",
+      "image": "kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg",
+      "author": "Greg Zaal; edited by Jarod Guest",
+      "license": "CC0",
+      "licenseURL": "https://polyhaven.com/license",
+      "sourceURL": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "filesAPI": "https://api.polyhaven.com/files/kloofendal_48d_partly_cloudy_puresky",
+      "apiSelection": "tonemapped.url (official author whole tonemapped JPG; not HDR/EXR, preview sphere or generated render)",
+      "directURL": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_48d_partly_cloudy_puresky.jpg",
+      "downloadedDate": "2026-12-08",
+      "dimensions": [
+        8192,
+        4096
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 22162150,
+      "officialAPIMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
+      "actualMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
+      "actualSHA256": "2bdd7abe32f1d2f7a626e0a6e45bb808313f29bd41d758eacbdba91560e93f04",
+      "note": "Whole official8192x4096 tonemapped JPEG downloaded unchanged. No local photo crop, resizing, tone adjustment, retouch or reencoding. Pair display fit/letterbox only. This is an author-tonemapped photographic panorama, not an untouched RAW or HDR file.",
+      "runtimeHistoricalProcessing": "Existing approved runtime input is assets/sky/aero-kloofendal48-upper.jpg, historical Aqua upper-hemisphere crop/downsample of this8Ktonemapped source to4096x1024; Aero keeps those JPEG bytes unchanged. Existing sky shader matches Aqua projection/colour grade and yaw-only lookup aligns sun bearing120degrees at45.9703degree elevation. These are historical/runtime transformations, NOT changes made by the panel compositor. Runtime sky/input/shader/colour are not modified by this retrieval.",
+      "currentSourcePin": "11853915666d7d68d6507f4cacff4178ea70abcb",
+      "renderState": "DELIVERED: actual current normal rear-wind-context frame and I3R1-S1 pair, source11853915666d7d68d6507f4cacff4178ea70abcb. Not artistic, installed or human approval.",
+      "path": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/sky-source/kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg"
+    }
+  },
+  "publicationNote": "Both options are reviewer-qualified, not a winner or final human approval. Counts and dimensions are CURRENT technical choices. Composite images are preserved unchanged; readable HTML corrections govern stale footer wording."
+}
