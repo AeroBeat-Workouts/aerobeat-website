@@ -1,0 +1,3 @@
+# Iteration2 board phone QA
+
+Prepared once pending actualpublicmanifest/GO; no browser/unit/tunnel/cases/newacceptance. Source61ae385b/SOURCES.md+SCENE-MAP.md/mainplan2429adf read. Onebrief390x844 actualphonecase/indexnavigation/imagefulloriginal-nativezoom/rawMD/renderedlicensecredits-table/noerrors/screens only; nativeEXACT2requiredINSTALLEDboard-index/board-phone/currentbuild. Noartapproval/customzoomUI/framework/VR/perfloop/extraassets. Uniqueaero-board-qa-6364rootunit/37576/freshassignedhardware+firstRAWALLthreadproof/gracefulphysicalcleanup. Publisherprotected/ledgerREADONLY; earlyactualscreen/results beforepaperwork. Results/cleanup/screens retained here onGO.
