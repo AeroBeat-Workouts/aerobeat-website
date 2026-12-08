@@ -1,4 +1,19 @@
-# Prepare the Aero iteration3 four-page review publication
+# Publish the Aero iteration3 four-page review
+
+## Delivery complete12:01 — HTTP/package correspondence, source SparkD QA separate
+
+All four existing/new surfaces are live: comparison `/review/aero-sky-only/`, selected viewer `/vr/?destination=petal` or `?destination=grove`, literal references `/references/`, and static BOTH `/destinations/`. Each direct entry and directory alias returns200 with committed bytes/MIME/no-cache. Early actual four URLs and pins were sent before index/CF/paperwork for sourcef68/C4/SparkDQA.29. No publisher browser or installed claim.
+
+- Exact65-file viewer copied AS-IS from qualified integrated-nine pointer:13,616,587bytes; engine SHA9e67185… verified. No build, tracked-old-VR extraction, source override or extra65-file provenance layer. Selector reloads one selected world/model; Grove fallback is technical, not a winner. Viewer has working `/review/` return.
+- Preserved final standing-main-1 packet copied with all33paired2200×1900PNGs/33nativecrops/19wholephotos and BOTH sheet image bytes unchanged. Private89file source and every older cited set remain untouched. Public input-map/HTML carry only authorized CURRENT technical D1/D3-count and S1DELIVERED corrections, with clear adjacent notices for unchanged footer words. S1original22,162,150B stays outside viewer65; no oversized read_image opening is claimed.
+- D1/D3 main images are valid standing30° FULL LEFT details, not distance proof; P1/P3/FOREST retain actual70°/622.4m/time114 and natural occlusions. Static BOTH uses exact supplied PetalLEFT/GroveRIGHT sheet, links to selected viewer loads and no iframe/dualworld/new zoom UI. No winner or final human approval.
+- Before/current retains five originalb304 BEFOREs and earlier fifth/I2 images explicitly historical. Five available current frozen native frames (cliff standing, rock-side, crest, pool, rear-sky) are copied untouched; selector labels identify independent historical/current framing. No invented front/TOP, pose-match or pixel-golden assertion, new crop/render or art generation. Full declared current pose/FOV/time metadata and old I2 summary remain available.
+- Source checkpoint3bf5047 was pushed before copying/code; coherent website6d818c6 was pushed before public writes. Only98changed/new review files were PUT, assets before entries. Then only missing ready fourth index card was added: “AeroBeat — destination options (Petal / Grove)”. Index29/4555B/SHAa77c787e7ab26aacce1773a88d0dcf51cf1e111670114fe48d4368d77e0efafd; removing this card restores all prior28cards/order/styles/restbytes. Existing three buttons are reused; all four surfaces return to review index.
+- All233tracked review files/316,169,000bytes (includes retained history) plus four directory aliases and both selector query shells were actualHTTP200/source-exact SHA/bytes/MIME/no-cache. No deletion was performed. CF I5NXRPO8HI0I7N1SKX1G1DJPF0 completed only for aero-sky-only/* and index aliases. Home/R7/board+PNG and original CSP stayed exact before/after; no root/private/API/default/game/release writes.
+
+Actual public desktop/mobile/selector/original-CSP and current118balloon drift/frozen/reduced/head criterion are source-parent SparkDQA.29's stage after URLs, not publisher acceptance or an inferred old8 pass. K/L GO8.3/8.5/caps/432/model metrics remain attributed source evidence only. No Pico/SparkC browser, duplicate6ed matrix, new QA team, art critique, cost suite or performance/IWER rerun was launched.
+
+Evidence: evidence/aero-iteration3-four-page-publication/. Initial local prep helper used a wrong `photos` key; corrected to actual `references` schema before source commit/public writes, without source/private image changes. The completed helper is removed only as own ephemeral scratch; all source/public/acceptance artifacts and foreign.tmp remain. Jobs628/633/634/635 collected. Parent1i7na ledger remains read-only here; rt35s is already closed and was not repeated.
 
 ## FINALGO11:47 — publish the available qualified packet for actual QA
 
