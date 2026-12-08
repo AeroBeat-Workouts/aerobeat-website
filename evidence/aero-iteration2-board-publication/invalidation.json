@@ -1,0 +1,16 @@
+{
+    "Id": "I2AV05C5NGKCR1OIL1N6SCSHPM",
+    "Status": "Completed",
+    "CreateTime": "2026-12-08T04:04:33.445000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 3,
+            "Items": [
+                "/review/aero-iteration-2-board/*",
+                "/review/index.html",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796702673-476600"
+    }
+}

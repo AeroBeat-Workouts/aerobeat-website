@@ -1,0 +1,41 @@
+{
+  "sourcePin": "61ae385b228bd0408a276a08ff32b986dd6000a8",
+  "checkpointBeforeCode": "2429adf/pushed",
+  "websiteSourceCommit": "a8b6659/pushedbeforePUT",
+  "onlyThreeSourceFilesCopied": true,
+  "rawMarkdownGitExact": true,
+  "allSourceAuthorLicenseURLsPreserved": true,
+  "render": "Plain static conversion/headings/lists/links/code/scrollableHTMLtable/noJSframework",
+  "phone": "viewportinitial1/unrestrictedbrowserzoom/fitimage/originalPNGanchor/localtablescroll",
+  "approval": "DirectioncandidateawaitingDerrick/notartheadsetacceptance/citytrainrailwindheld",
+  "files": [
+    {
+      "path": "reference-board.png",
+      "bytes": 5580134,
+      "sha256": "61751818b5f07ecafcb5e7b5ca74a987f78b36a85ff046d24847b7d678acc2e8",
+      "mime": "image/png",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 9457,
+      "sha256": "fd0929189273855436822f7f2a5910cda87763a21186b50ef42eea3e2c21cf05",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "SCENE-MAP.md",
+      "bytes": 3086,
+      "sha256": "60a0b19422034baf84a7012941e74d1160dc2e58dcde9067e61b474c6bb3ed61",
+      "mime": "text/markdown; charset=utf-8",
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "index.html",
+      "bytes": 18512,
+      "sha256": "7344cc73fb4e5b09109578a0d448d5cd8d8aa0f3e07fcfdf3f5e8a5d5ad5adb0",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache"
+    }
+  ]
+}
