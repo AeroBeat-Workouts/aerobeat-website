@@ -1,11 +1,19 @@
-# Iteration2 BOTH actual public QA checkpoint
+# Iteration2 BOTH actual public QA — complete on decoder P
 
-Native124146/current aero-iter2-B71feb9a-C8640b851:3/5requiredINSTALLEDfunctionalrows PASS(index-nav/comparison-desktop/mobile), viewer-desktop FAIL loading120s, viewer-mobile PENDING/not attempted. NOT full BOTH acceptance. Parent owns xtjm3/QA zilb5; ledgerREADONLY.
+Native135146: EXACT5 REQUIRED INSTALLED functional rows PASS5/5 on aero-iter2-P6a2d379-C36cb281d/refb36eb28/0112f00/P6a2d379/zilb5. Viewer desktop/mobile FRESH; index/comparison3 explicitly CARRIED FORWARD from actualB71 tests after currentP unchanged-component hashes + metadata readback. No fresh30state/popup retest for P. Parent owns xtjm3/QA zilb5; child ledgerREADONLY.
 
-Actual81files71,820,380B match immutable71feb9a6 GitSHA/bytes/MIME/no-cache/status200. Index27/4028B265421e6 unchanged/both existing cards navigate correct entries. Comparison30states=5views×3modes×2viewports passed; EACHviewport17actualfulloriginalpopupsdecoded3664×1920+JSONlinkclicked,44pxcontrols/nooverflow/noncroppedaspect/desktopsiderow/mobilestack/new3e739metadata/camera/historytruth/errors[]/contextsClosed. Sourceart/perf/stereo/coverage proof stays source-only. Desktop/mobilewest-both screenshots personallyopened and earlyforwarded.
+## Current evidence
 
-Fullrun bash-486 exit1 at readiness120000ms; attempt1 preserved. Actualviewer black/loading, no worldhandle; GL/interaction/resize not reached. Read-onlydiagnostics487/488: engine/modules/sky/BasisglueWASM/albedoKTX2/blobworker200 but no normalmaprequest; console/errors/CDPLog/workererrors empty. RootcauseUNKNOWN decoder/firstasset boundary, no demonstratedCSPviolation/speculativepolicy-sourcechange. See viewer-diagnosis.md and viewer-loading/worker-diagnostic.json/png. Comparison-only bash-489 exit0/comparisonOnlyPass=true/overallpass=false intentionally keeps known viewer failure; do NOT misread HTTP200 as worldready.
+`decoder-P/result.json`: first affectedP run bash-508 exit0/pass=true/contextsClosed. All81trackedPfiles71,822,734BHTTPGitSHAbytesMIME/no-cache200 exact;5deltas qualified,76functionalcomponents unchanged from B; currentcomparisonHTML36cb281d/JSONworld3e739metadata readback and index27/4028B265421e6 unchanged. P6a2d379 includes decoderF2fc44588; frozenworldS3e739 unchanged. UntrackedPARTIALreferences/newcard excluded.
 
-FreshassignedSparkCgpufalse/exactARM/no competingbrowser/firstRAWunitREADY/all9PIDs70threads8–15/8GiBswap0 proved beforecases. GracefulhandlerResultsuccess awaited; cleanup-final.json proves9originalfinalPIDs/profilehP673E/rootTMPsockets absent/unitMainPID0Successinactive-notfound/remote37578empty; tunnel485killedcollected/localportempty/alljobscollected/noheldresources. No install/claimmutation/release/otherhardware.
+`decoder-P/viewer-desktop.json` / `viewer-mobile.json`: actualreadyhandles/BOTHKTX2mapresponseBODIESfinished200/nonuniformWebGLGL0/realdesktopdrag-mobiletouchcameraeffect/resize/44pxhonestunsupportedVR/nooverflow. ConsoleERROR+WARN/pageerrors/failed/pendingrequests/workererrors allEMPTY. OriginalactualCSPheaders retained/no unsafe-eval broadening/bypassflags/sourcechanges. Actual scene/drag/resize screenshots; desktop/mobile scenes personallyopened and earlyforwarded. Sourceonly#vr/status/canvas/no inventedresetbutton. Not physicalQuest/art/performance approval.
 
-Owncheckpointdocs/evidence only; publisher/source/foreign.tmpprotected. Next sourcefix + actualchangedpublicGO, affected viewer2rows only unless comparison artifact changes. No new browserloop/customUI/framework/artcritic/IWER/perfgate/gameFlow/physicalQuestRootdefaultclaim. Do not close child as5/5 yet.
+Prior `result.json` and comparison/indexscreens are actualB71 installed index+30states,17fulloriginalpopups+JSON EACHviewport/44px/noncrop/camera-historytruth/noerrors. These3 functionalpasses are CARRIED FORWARD only after actualP componentreadback, not newP matrix execution. Source26stereo/432coverage/critic/perf/60mips proof remains source-only.
+
+## Failure history and cleanup
+
+B first readiness120sFAIL preserved under attempt1+loading/worker diagnostics; no normalmap/nohandles,rootunknown at time, not misreported CSP violation. P's qualified decoder fixes actualpublicload under originalpolicy. No B failure silently relabeled PASS; firstdiagnostic pending-body inventory gap remains historical.
+
+P freshregistryC4SparkCgpufalse/exactARM/no competitors; firstRAW9PIDs71threads8–15/8GiBswap0 beforecases. `decoder-P/cleanup-final.json`:9original/finalPIDs/profilePxe5oN/rootTMPsockets gone/unitMainPID0Successinactive-notfound/remote37578empty/tunnel507killedcollected/localportempty/endpointscratchremoved/alljobs507508collected/noheldresources. EarlierBcleanup preserved. No install/claimmutation/release/GPU/localPicoChrome/newgate.
+
+Ownplan/evidence only; source/publisher/foreign.tmpprotected. Finalownpush/upstreamverify then STOP; parenthandlesledger/archive. References/newcard work is separate and not tested here.
