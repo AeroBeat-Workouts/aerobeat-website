@@ -1,0 +1,169 @@
+{
+  "schema": "aerobeat-theme-frutiger-aero/cards",
+  "version": 1,
+  "provisional": true,
+  "note": "PROVISIONAL placeholder set: variant a of each item, NOT Derrick's picks. The theme ignores it unless the page asks for provisional cards (?cards=provisional). Replace with: npm run cards -- <approved labels>.",
+  "generatedBy": "tools/make-cards.mjs --provisional 3a 4a 5a 6a 7a 9a 10a 11a 12a 18a",
+  "cutout": "BiRefNet lite (MIT), ONNX on CPU; \"union\" adds a white key for white-on-white subjects",
+  "cards": {
+    "3": {
+      "item": 3,
+      "name": "Far mountains",
+      "kind": "horizon",
+      "variant": "3a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/3a.png",
+      "file": "3-mountains.webp",
+      "width": 1024,
+      "height": 241,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "4": {
+      "item": 4,
+      "name": "Glass city towers with ring decks",
+      "kind": "horizon",
+      "variant": "4a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/4a.png",
+      "file": "4-city.webp",
+      "width": 1024,
+      "height": 387,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "5": {
+      "item": 5,
+      "name": "Ribbed greenhouse dome + sister dome",
+      "kind": "horizon",
+      "variant": "5a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/5a.png",
+      "file": "5-domes.webp",
+      "width": 768,
+      "height": 463,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "6": {
+      "item": 6,
+      "name": "Monorail bridge + train",
+      "kind": "sprite",
+      "variant": "6a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/6a.png",
+      "file": "6-monorail.webp",
+      "width": 1024,
+      "height": 305,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "union",
+      "crop": [
+        0,
+        0,
+        1536,
+        632
+      ],
+      "provisional": true
+    },
+    "7": {
+      "item": 7,
+      "name": "Mossy cliff + waterfall",
+      "kind": "sprite",
+      "variant": "7a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/7a.png",
+      "file": "7-cliff.webp",
+      "width": 747,
+      "height": 768,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "9": {
+      "item": 9,
+      "name": "Hot-air balloons",
+      "kind": "sprite",
+      "variant": "9a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch2/9a.png",
+      "file": "9-balloon.webp",
+      "width": 274,
+      "height": 384,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorMode": "center",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "10": {
+      "item": 10,
+      "name": "Foreground leaves",
+      "kind": "sprite",
+      "variant": "10a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch2/10a.png",
+      "file": "10-leaves.webp",
+      "width": 614,
+      "height": 956,
+      "anchor": [
+        0.283,
+        0
+      ],
+      "anchorMode": "top",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "11": {
+      "item": 11,
+      "name": "Meadow grass / daisy clump",
+      "kind": "sprite",
+      "variant": "11a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch2/11a.png",
+      "file": "11-grass.webp",
+      "width": 510,
+      "height": 512,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    },
+    "12": {
+      "item": 12,
+      "name": "Terrarium contents (hero)",
+      "kind": "sprite",
+      "variant": "12a",
+      "source": "aerobeat-web-assembly/design/theme-concepts/frutiger-aero/batch1/12a.png",
+      "file": "12-terrarium.webp",
+      "width": 406,
+      "height": 580,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "anchorMode": "bottom",
+      "method": "birefnet",
+      "provisional": true
+    }
+  }
+}
