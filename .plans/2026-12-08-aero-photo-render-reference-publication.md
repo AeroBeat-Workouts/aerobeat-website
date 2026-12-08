@@ -17,7 +17,11 @@ Inventory:24photo-LEFT/render-RIGHT paired PNGs2200×1560;24exact native LEFT-ey
 
 Derrick approved this separate page through source owner f68; C4 confirmed the standing review-artifact button approval. Publish it at /review/aero-sky-only/references/ and add one working review-index card. This must not delay the qualified decoder correction or its two installed viewer checks. The source owner retains art acceptance.
 
-## Q preparation complete08:03 — PUBLIC WRITES HELD until explicit parent WRITEGO
+## Explicit Q WRITEGO received08:06 — serialization hold cleared
+
+Parent authorizes ONLY the three prepared Q root metadata PUTs after Rdriver527 EXIT0/pass=true, all66R/all81P component readback complete, errors[] and contexts closed. The existing index28/desktop/mobile cases passed; no in-flight old-P body checks remain. Source81f4565 is already pushed. Checkpoint this write authorization before public writes; use exact Q bytes, original policy/MIME/no-cache and exact three paths plus comparison alias for CF. Verify only affected HTTP metadata and limited current index28/Rpage-WF01/viewer/Home/CSP protection. No full147-file GET, browser, viewer/comparison/performance rerun or source change. Parentcbgkk/4sjdm ledger remains read-only here. Preserve every evidence/cited artifact under fleet freeze; no cleanup --apply.
+
+## Q preparation complete08:03 — hold was respected until explicit parent WRITEGO
 
 Exact three-file Q source81f4565a24abc172a8d2cf42c58e0a04118cb6fe is committed/pushed and remote-aligned after checkpoint9698e02. All147source files correspond to Q; other144files including R66 and viewer59 are unchanged, as is index28. JSON checks confirm all four actual payload paths/sizes, decoder SHA and false whole-runtime/bundle-byte-identity flags. HTML control/image/script/style structure is unchanged. Source notes preserve actual P5/5 attribution as two fresh viewer checks plus three explicit component-qualified carryforwards, with prospective every-asset/every-round panel IDs and no false historical I/J claim.
 
