@@ -1,0 +1,132 @@
+{
+  "console": [],
+  "pageerrors": [],
+  "logs": [],
+  "workers": [
+    "blob:https://www.aerobeat-workouts.com/a93a0326-e09a-44d1-8f86-0506d7ff5d86"
+  ],
+  "requests": [
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/viewer.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/index.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/world.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/kit-parts.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/cliff.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/shoreline.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/geometry.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/palette.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/sky.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/platform.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/scenery.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/environment-map.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/wind-turbines.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/meadow.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/art.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/distant-city.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/monorail.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/shaders.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/lib/playcanvas.min.mjs",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/src/parts.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/rock/basis/basis.wasm.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/cards/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/sky/frutiger-aero-360-V4d.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/rock/basis/basis.wasm.wasm",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/rock/rock_face_03_albedo_2k.ktx2",
+      "status": 200
+    },
+    {
+      "url": "https://www.aerobeat-workouts.com/review/aero-sky-only/vr/theme/assets/sky/aero-kloofendal48-upper.jpg",
+      "status": 200
+    },
+    {
+      "url": "blob:https://www.aerobeat-workouts.com/a93a0326-e09a-44d1-8f86-0506d7ff5d86",
+      "status": 200
+    }
+  ],
+  "wait": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+  "state": {
+    "status": "Loading world…",
+    "ready": false,
+    "viewer": false,
+    "canvas": [
+      1440,
+      1100
+    ]
+  }
+}
