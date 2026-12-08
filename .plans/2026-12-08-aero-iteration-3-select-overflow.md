@@ -1,5 +1,15 @@
 # Fix the iteration3 mobile view selector
 
+## CSS delivered12:26 — actual source SparkD recheck pending
+
+Checkpoint5b82e6c was committed/pushed before code. Exact requested mobile-only constraints are implemented in @media(max-width:700px): direct controls label and select each get min-width0/max-width100%. Removing these87added bytes restores the prior CSS exactly; global border-box,44px targets, desktop rules and natural inline wrapping are unchanged. No overflow-x:hidden or other symptom masking was added.
+
+Source3d20b6e was committed/pushed before the single review.css PUT. Actual CSS URL returns200/1776bytes/SHAec7a892e82b0dfb2e60b20c755e1d13fe0cc818fd351cc53d6b6a3f2e9be4e4e/textCSSUTF8/no-cache. Early pins and CSS-only purge receipt were sent immediately for existing QA to continue. CF I9K1SQYQBFS0F8DHOK1B5U6PC3 completed for ONLY /review/aero-sky-only/review.css. Main HTML remains3420bytes/900097d0…; all four entry/index hashes and CSP are unchanged. Scoped Git diff confirms no other product file changed; no full233inventory/browser/renderer was run.
+
+Preserve attempt1215's actual375/396overflow failure. This delivery proves source/HTTP correspondence, not corrected installed width. Sourcef68's existing SparkD QA.29 must remeasure375px control/document bounds, longest option selection/navigation and desktop spot-check. Its unaffected viewer/BALLOON cases continue against unchanged65/viewer/packet. No optional precision images, JSON, source/caption/art/policy/private/default changes. Bug1i7na.1 remains parent-owned/read-only; do not close or claim PASS until the actual result.
+
+Evidence: evidence/aero-iteration3-four-page-publication/mobile-select-fix/{before,early-live,invalidation,public-results}.json. All current/historical/cited artifacts and private packets remain intact. No owned browser/scratch resources were created.
+
 Owner6364; bug1i7na.1 under publication1i7na. Sourcef68 requests the smallest main-page CSS fix. Actual public recheck stays with source's SparkD QA.29; do not start another browser. Checkpoint this plan before editing code. Commit/push the CSS before publishing only that affected file. Record its actual URL/SHA and scoped purge for focused375px selector/navigation and desktop spot-check, then close/archive after the real result.
 
 ## Exact observed failure

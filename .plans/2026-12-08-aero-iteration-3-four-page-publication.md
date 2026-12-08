@@ -15,6 +15,10 @@ Actual public desktop/mobile/selector/original-CSP and current118balloon drift/f
 
 Evidence: evidence/aero-iteration3-four-page-publication/. Initial local prep helper used a wrong `photos` key; corrected to actual `references` schema before source commit/public writes, without source/private image changes. The completed helper is removed only as own ephemeral scratch; all source/public/acceptance artifacts and foreign.tmp remain. Jobs628/633/634/635 collected. Parent1i7na ledger remains read-only here; rt35s is already closed and was not repeated.
 
+## Observed mobile selector bug — bounded CSS delivery12:26
+
+Source SparkD attempt1215 observed375px viewport/396px document width; the long native View select escaped the343px content area. Bug1i7na.1 diagnosis and first failure are preserved in .plans/2026-12-08-aero-iteration-3-select-overflow.md. CSS source3d20b6e adds only mobile direct-label/select min-width0/max-width100% bounds, preserving44px/globalborderbox/desktop and natural wrapping; no overflow hiding. Only review.css was PUT (1776B/ec7a892e…), CF I9K1SQYQBFS0F8DHOK1B5U6PC3 completed CSS-only; mainHTML900097d0 and other entries/CSP are unchanged. Early live pins went to the parent for sourcef68 immediately. Actual375navigation/desktop spot-check remains source SparkD's existing stage, not publisher PASS. No new browser/full inventory/art/world/optional caption change or extra QA team. Correction receipt: evidence/aero-iteration3-four-page-publication/mobile-select-fix/.
+
 ## Optional caption-precision packet received after publication — not applied
 
 At12:05, source's caption-precision-1 pointer arrived after coherent6d818c6/source upload and completed8ba4b72 delivery. Per explicit optional/no-delay instruction, do not restart, replace images or impose another gate. Standing-main-1 image bytes plus approved adjacent readable HTML corrections remain the published basis. Private precision and prior sets stay untouched. Source reports only D1/D3/D3-FOREST footer precision changes; this is optional, not a new art verdict or requirement.
