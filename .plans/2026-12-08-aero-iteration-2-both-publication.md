@@ -1,5 +1,17 @@
 # Refresh both Aero iteration2 review pages
 
+## Current delivery: both routes live06:34; five installed QA rows pending
+
+- Exact artifact B `71feb9a6474330198b5d6025db82d8682291b42d` is hosted at the existing comparison and VR URLs. This is distinct from qualified world source `3e739dfe2b369b3712f33a4c9ef393134b2db415`.
+- Counted and verified all81tracked files/71,820,380bytes against immutable Git and actual HTTP SHA/bytes/MIME/no-cache:22comparison files/58,247,217bytes and59VR files/13,573,163bytes. The8,110,309-byte VR core metric is source-qualified, not a publisher performance measurement. Both direct indexes and directory aliases return200.
+- Comparison HTML:8491bytes/SHA8640b851cd6b6a93373de81e8cca09c362a32661572aac1bdad5e9fe59ac2bd7. Viewer entry remains1215bytes/SHA5828d8528497e1e69f57f3a39983b0e9d7181e7ecb68b81be95c7ee073bb7f30; its runtime world/modules/assets are updated to B.
+- Original five b304 BEFOREs, all seven historical gallery images and CSS/global44px controls remain exact. Five current AFTERs match job471 native source hashes. Camera/time18vs20 and independently-fitted standing-pruned/notFULL/pixel-aligned qualifications remain explicit. Source built IWER, critics, resource and coverage results are attributed only; no new game-flow, physical Quest, human, Root or default approval is claimed.
+- Checkpointb36eb28 was pushed before code; exact sourcec322acf was pushed before public writes. Only25changed/new subtree files were uploaded, assets before entry. No deletes, capture helpers, scratch or untracked source-photo copies. There are no obsolete unreferenced retained files in this intake ([]).
+- Fresh index27 remains4028bytes/SHA265421e6874740d2259c7680f427844ebe6e8be08d7c53ce81a96b6bcac942d5, all bytes/cards/navigation unchanged; no index PUT. Existing links were healthy. Six focused outside-prefix routes—index aliases, reference board/PNG, Home and R7—remain exact before/after including CSP.
+- Early both URLs, HTML pins and full manifest went to the parent for QA/C4/source before final paperwork. ScopedCF IDLMQ2LWA1W76QG51LQLI3IJVU completed only for /review/aero-sky-only/*, covering VR. No root/index invalidation or private/API/CSP/default/maintenance writes occurred. No publisher browser or art/render/source generation was run.
+
+Evidence: evidence/aero-iteration2-both-publication/. Parent owns ledger and separate6ed current-build five required installed rows; HTTP/source checks are not installed acceptance. Own source-README scratch is cleaned after delivery; foreign.tmp/QA work stays protected. Morning rt35s remains the parent's separate task.
+
 Approved standing BOTH review handoff from source ownerf68 at06:29ET; parent6364 informed Coordinator434. Exact immutable bundle71feb9a6474330198b5d6025db82d8682291b42d at theme repo docs/sky-only-review/, including vr/. World source3e739dfe2b369b3712f33a4c9ef393134b2db415 is distinct. Source and website scoped status read clean except protected website.tmp. Publisher210; focused installed QA6ed; parent owns Beads. No Root/default/game/release promotion or source-art change.
 
 ## Next executable step
