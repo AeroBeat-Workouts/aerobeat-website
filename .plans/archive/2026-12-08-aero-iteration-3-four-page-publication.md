@@ -1,5 +1,15 @@
 # Publish the Aero iteration3 four-page review
 
+## Complete — actual public QA accepted December8,12:54ET
+
+All four pages, their index buttons and the selected viewer passed source-owned SparkD QA.29 at desktop1440 and mobile375 under the original public security policy. Main Before/After/Side-by-side modes and all five views worked; both destination links and Grove→Petal→Grove reloads kept one canvas and only the selected model. All65 public viewer responses matched qualified runtime118. Actual Enter VR followed by the original Exit handler/session-end and next-update2D Ready restoration passed in Chromium/IWER; Exit used DOM button.click because the emulated immersive overlay intercepts ordinary pointer hits. This is not physical headset proof.
+
+The observed21px mobile selector overflow is resolved by the one-file CSS overlay3d20b6e/ec7a892e. Actual browser-fetched CSS and precise bounds are in attempt1247:375→375 document, label/select16…359/343px,44px select height, visible page overflow; desktop1440→1440. Existing source QA's current balloon controls passed20/20 with errors[] and restored=true. These are finite actual shader-uniform-tied CPU counterpart checks, not transform-feedback, isolated-pixel, continuous/performance or physical claims. Failed attempts remain preserved, not relabeled.
+
+Authoritative evidence: `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/published-1185391/result.md` and its exact map of attempts1215/1219/1228/1233/1236/1247. Parent read the accepted result, focused CSS report, raw20-pass/restored/error fields and all8inactive/not-found/dead cleanup entries; opened real corrected375 main and after-real-Exit screenshots. All browsers/jobs are settled and C4's claim is unchanged. No further verification is needed. Source leaf y4t1h.29 closed normally; close owned bug1i7na.1 before publication1i7na and archive both plans.
+
+The source owner's broader theme matrix remains separate: reported revision612571 has14/45 current required passes (12local-built and2installed),35ever-proven. Native caps and K/L criticism are local-built evidence, not merely source-only and not blanket installed acceptance. This completed four-page delivery does not complete all45, game/Root/default/release, human-winner or physical Quest approval. Publication-time pending captions in the preserved payload are not a new test gate; this dated accepted record supersedes that earlier status without changing tested image/code bytes.
+
 ## Delivery complete12:01 — HTTP/package correspondence, source SparkD QA separate
 
 All four existing/new surfaces are live: comparison `/review/aero-sky-only/`, selected viewer `/vr/?destination=petal` or `?destination=grove`, literal references `/references/`, and static BOTH `/destinations/`. Each direct entry and directory alias returns200 with committed bytes/MIME/no-cache. Early actual four URLs and pins were sent before index/CF/paperwork for sourcef68/C4/SparkDQA.29. No publisher browser or installed claim.

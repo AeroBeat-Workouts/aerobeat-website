@@ -1,5 +1,11 @@
 # Fix the iteration3 mobile view selector
 
+## Complete — actual browser fix accepted December8,12:54ET
+
+Source-owned SparkD QA.29 confirms the real375px document now stays375px rather than396px. Precise focused proof is `published-1185391/attempt-1247/report.json` under the Aero `.review/aero-iteration-3/` evidence root: the browser fetched1776B CSS/SHAec7a892e82b0dfb2e60b20c755e1d13fe0cc818fd351cc53d6b6a3f2e9be4e4e on both navigations; mobile controls/label/select16…359/343px, select44px high, border-box and visible page/root overflow. West/front/top selections, loaded images, all three mode buttons and index navigation passed. Desktop1440→1440/select44px also passed. Attempt1228 independently captured the corrected main and all five views/six mode states; its later unrelated helper failure does not erase those results.
+
+Original attempt1215's396px failure is retained. Parent read focused1247 and accepted result.md, and opened the real corrected1228 mobile image beside the original failure. The source owner opened both precise1247 screenshots. All8QA units are inactive/not-found/dead, browsers closed/jobs collected. No new tests, art, images, source/renderer/CSP or other product changes are required. Close bug1i7na.1 normally before publication1i7na; archive this completed plan. Public CSS remains the same87-byte mobile-only correction, with44px targets and desktop layout preserved.
+
 ## CSS delivered12:26 — actual source SparkD recheck pending
 
 Checkpoint5b82e6c was committed/pushed before code. Exact requested mobile-only constraints are implemented in @media(max-width:700px): direct controls label and select each get min-width0/max-width100%. Removing these87added bytes restores the prior CSS exactly; global border-box,44px targets, desktop rules and natural inline wrapping are unchanged. No overflow-x:hidden or other symptom masking was added.
