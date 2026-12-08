@@ -38,9 +38,9 @@ Copy exactly these four binary/code files, preserving paths, plus the decoder li
 |---|---|---:|---:|
 | `rock_face_03_albedo_2k.ktx2` | ETC1S+BasisLZ, RGB2048²,12mips | 847,653 | 2,796,216 at4bpp |
 | `rock_face_03_normal_rough_2k.ktx2` | UASTC RDO+Zstd, RGBA2048²,12mips | 4,480,325 | 5,592,432 at8bpp |
-| `basis/basis.wasm.js` | Basis WASM glue | 60,106 | CPU code, not GPU texture |
+| `basis/basis.wasm.js` | CSP-safe Basis WASM glue | 58,657 | CPU code, not GPU texture |
 | `basis/basis.wasm.wasm` | Basis transcoder WASM | 611,602 | CPU code, not GPU texture |
-| **Runtime total** | | **5,999,686** | **8,388,648** |
+| **Runtime total** | | **5,998,237** | **8,388,648** |
 
 Mip counts include minimum4×4 blocks at1×1 and2×2, not a rounded4/3 estimate. Albedo transcodes to ETC2_RGB/ETC1 or BC1/DXT1. Normal+roughness transcodes to ASTC4×4, ETC2_RGBA or BC3/DXT5. All supported combinations have the table's memory total. Temporary decoder CPU heaps are not GPU textures; actual runtime still needs the engine meter.
 
@@ -54,7 +54,7 @@ Albedo packing/mips use sRGB metrics/filtering. Normal/roughness use `-linear -n
 
 Await once in theme loading; pass returned `{albedo,normal,roughness}` as `textures` to `buildRockCliff`. **`roughness === normal`**: two channels share one allocation. Caller owns disposal; destroy only unique textures: `new Set(Object.values(textures)).forEach(t => t.destroy())`. Loader Asset entries are removed after loading; lifetime transfers to the theme. Three rock parts share one material/two unique textures.
 
-**8MiB core,25MiB viewer total and96MiB GPU caps remain hard.** Rate-distortion optimization (RDO) plus stronger lossless Zstd reduces the normal package by **808,750B**, from5,289,075B to4,480,325B, without removing channels, dimensions or mips. The four runtime data/code files total5,999,686B; this README and decoder license are also counted. The immutable fifth review build has59files/core8,089,187B/total13,550,800B before final documentation/preview refresh. The normal builder must recount the final payload. Reference JPEGs never enter runtime downloads.
+**8MiB core,25MiB viewer total and96MiB GPU caps remain hard.** Rate-distortion optimization (RDO) plus stronger lossless Zstd reduces the normal package by **808,750B**, from5,289,075B to4,480,325B, without removing channels, dimensions or mips. The four runtime data/code files total5,998,237B; this README and decoder license are also counted. The immutable fifth review build has59files/core8,089,187B/total13,550,800B before final documentation/preview refresh. The normal builder must recount the final payload. Reference JPEGs never enter runtime downloads.
 
 RDO reduces download bytes, **not GPU allocation**. The actual fifth full-menu8.270second resource check passes:63,559triangles,76canonical enabled-visible mesh instances and99,292,596allocated texture bytes (94.692799MiB), with errors[]/GL0 and two actual nonblank eyes.36samples is the observed count, not a required minimum. All63allocated GL textures sum exactly to the engine counter. Rock maps use native2k/DXT1+DXT5,12mips each:2,796,216+5,592,432=8,388,648B. Total texture headroom is1,370,700B after the existing RGBA8-to-R8 mask optimization. C4 clarified that these shared terrain maps bind the96MiB total cap, not the8MiB standalone-hero-prop cap; no bytes are rounded away and no mip tail is removed. This resource check is IWER/software Vulkan, not physical-headset timing or final coverage/publication acceptance.
 
@@ -62,12 +62,17 @@ RDO reduces download bytes, **not GPU allocation**. The actual fifth full-menu8.
 
 Run `python3 tools/pack-rock.py /absolute/path/to/basisu`. Requires Pillow and **Basis Universal1.16.3**. Used the Linux x64 SSE binary from [@gpu-tex-enc/basis1.16.4](https://registry.npmjs.org/@gpu-tex-enc/basis/-/basis-1.16.4.tgz), Apache2.0; no encoder/package dependency at runtime. The tool records flags, combines normalRGB+roughnessA and checks2k/12mip KTX2 headers. No source JPEG is resized down. Final normal flags add `-uastc_rdo_l 4.0 -uastc_rdo_d 8192 -uastc_rdo_b 20 -uastc_rdo_m -ktx2_zstandard_level 19`. The larger smooth-block error scale protects low-frequency regions; single-thread RDO is deterministic. Zstd itself adds no pixel loss. Bounded trials at lambda0.5 and2.0 saved198,637B and480,207B respectively, insufficient for requested payload headroom; lambda4.0 met the target. RDO is lossy: the measured precision below is the tradeoff, not a claim of identical pixels.
 
-Vendored decoder reuses the project's earlier `.review/qa6qe-basis` files and is **byte-identical** to PlayCanvas2.21.4 engine [glue](https://raw.githubusercontent.com/playcanvas/engine/v2.21.4/examples/assets/wasm/basis/basis.wasm.js) and [WASM](https://raw.githubusercontent.com/playcanvas/engine/v2.21.4/examples/assets/wasm/basis/basis.wasm.wasm). Basis Universal, Copyright2019–2022 Binomial LLC, **Apache License2.0**; full license in `basis/LICENSE`. [Upstream source](https://github.com/BinomialLLC/basis_universal).
+The original decoder came from the project's retained `.review/qa6qe-basis` pair, matching PlayCanvas2.21.4 engine [glue](https://raw.githubusercontent.com/playcanvas/engine/v2.21.4/examples/assets/wasm/basis/basis.wasm.js) and [WASM](https://raw.githubusercontent.com/playcanvas/engine/v2.21.4/examples/assets/wasm/basis/basis.wasm.wasm). Basis Universal, Copyright2019–2022 Binomial LLC, **Apache License2.0**; full license remains in `basis/LICENSE`. [Upstream source](https://github.com/BinomialLLC/basis_universal).
+
+**Modified file notice, December8,2026:** AeroBeat locally modified `basis.wasm.js` to support the existing strict Content Security Policy. Three Embind/Emval string-generated binding functions now use ordinary closures, retaining argument checks, receivers, conversions, return values, cleanup and constructor semantics. Global lookup uses existing global objects instead of compiling a function; the obsolete construction helper was removed. The modified file carries its own prominent notice. This is a local glue patch, not a claim of byte identity with upstream or a new upstream build. WASM, maps, loader, formats, all12mips, materials, geometry and policy remain unchanged. `tools/pack-rock.py` writes only maps and does not overwrite this decoder.
 
 Verified decoder SHA256:
 
-- Glue `82143c2193310331a3186530cc1615950f5ddd4d308aa6a25d82ad1d5933c624`.
-- WASM `70ed1e72dea7132706ee4e8637d9fc1e348ea03bb3a46644372f309067c47eef`.
+- Original retained/upstream glue(60,106B): `82143c2193310331a3186530cc1615950f5ddd4d308aa6a25d82ad1d5933c624`.
+- Modified CSP-safe glue(58,657B): `c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422`.
+- Unchanged WASM(611,602B): `70ed1e72dea7132706ee4e8637d9fc1e348ea03bb3a46644372f309067c47eef`.
+
+Focused source regression: original retained glue with JS string compilation allowed initializes; patched glue with string compilation disabled and WASM allowed initializes AND transcodes all12mips of both existing2048² maps. Every compressed mip is byte-identical to the original for albedo DXT1/ETC1-compatible ETC2_RGB and normal/roughness DXT5/ETC2_RGBA/ASTC4×4:60exact mip comparisons, preserving2,796,216/5,592,432B per-map allocations. Additional old/new closure comparisons cover16invoker cases (arity/name/receiver/returns/conversions/direct+stack cleanup and exceptions), method caller/cache/packed offsets, and4constructor cases (zero/multiple arguments, class prototype and returned-object behavior). Syntax and scoped whitespace checks pass. This proves decoder source compatibility/output equality, **not successful public startup**; parent must still rebuild and verify desktop/mobile viewers under the unchanged production policy. No new regression framework or decoder download was added.
 
 A second full packing run produced byte-identical SHA256 for both files (albedo `959542f0c4749ad22c38d0743fdc476cf947311cb210260c2aee598e545b46ca`, normal/roughness `dc1c21552fa399ccc335383b97a2a863e233f45977c5c3065c95db83e5632dec`).
 

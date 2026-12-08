@@ -3,7 +3,7 @@
   "beforeSource": "b3040b241e121b35318d306924c258ef33b029f2",
   "afterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
   "candidate": "iteration-2/corrective-fifth",
-  "publication": "Locally qualified, all required LOCAL iteration2 gates pass; READY for bsgen. Parent commits/pushes comparison artifact, publishes BOTH viewer and comparison page, then performs installed QA. PUBLICATION and installed QA PENDING; no current installed acceptance claim.",
+  "publication": "Both existing pages were published from B71feb9a; actual index/comparison desktop/mobile checks passed. The public viewer stalled at Loading world. Source decoder compatibility fix2fc4458 is qualified locally and rebuilt; actual public startup retry under the unchanged policy remains PENDING. Art is frozen pending Derrick's asset-by-asset review. No installed viewer acceptance claim.",
   "sourceIdentity": {
     "qualifiedCommit": "3e739df",
     "qualifiedHash": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
@@ -73,19 +73,24 @@
     "separateRawStereoDrawDiagnostic": 108,
     "allocatedTextureObjects": 63,
     "allocatedTextureObjectByteSum": 99292596,
-    "coreAssetBytes": 8110309,
-    "coreAndLazyAssetBytes": 8132761,
+    "coreAssetBytes": 8110792,
+    "coreAndLazyAssetBytes": 8133244,
     "preview": { "width": 1280, "height": 720, "bytes": 179338, "status": "Parent actual current preview export complete" },
-    "finalPayloadBytes": 13573163,
+    "finalPayloadBytes": 13573646,
     "finalPayloadFiles": 59,
-    "payloadStatus": "Parent final normally built VIEWER59files/core8110309B/total13573163B including engine, passes8MiB/25MiB. Distinct from manifest core+lazy8132761B.",
+    "payloadStatus": "Normally built viewer after source decoder fix2fc4458:59files/core8110792B/total13573646B including engine, passes8MiB/25MiB. Original-policy public startup retry pending; not installed acceptance.",
     "finalBundleCorrespondence": {
-      "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": true,
+      "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": false,
+      "renderSourcesEngineSkyMapsWasmByteExactImmutableFifth": true,
+      "decoderJsCompatibilityCommit": "2fc44588c4255dcc4e510abc554fc176ee2585c3",
+      "decoderJsSha256": "c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422",
+      "decoderValidation": "Strict JS-string-codegen-disabled/WASM-enabled initialization and actual decoding PASS; all60native compressed mip buffers byte-identical to original across DXT1,ETC1RGB,DXT5,ETC2RGBA,ASTC. WASM/maps/formats/12levels and art unchanged. This is source compatibility proof, not actual public startup proof.",
       "wholeBundleByteIdentical": false,
       "onlyDifferences": [
         { "file": "theme/LICENSE.md", "fifthBytes": 3015, "finalBytes": 4256 },
         { "file": "theme/assets/preview.jpg", "fifthBytes": 158774, "finalBytes": 179338, "dimensionsUnchanged": [1280, 720] },
-        { "file": "theme/assets/rock/README.md", "fifthBytes": 16827, "finalBytes": 17385 }
+        { "file": "theme/assets/rock/README.md", "fifthBytes": 16827, "finalBytes": 19317 },
+        { "file": "theme/assets/rock/basis/basis.wasm.js", "fifthBytes": 60106, "finalBytes": 58657 }
       ]
     },
     "important": "36 is observed, not a minimum. Raw stereo draw108 is distinct from76 canonical mesh instances and is NOT claimed <=80. No physical Quest or frame-time pass."
