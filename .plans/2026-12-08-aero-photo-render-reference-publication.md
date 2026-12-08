@@ -17,6 +17,14 @@ Inventory:24photo-LEFT/render-RIGHT paired PNGs2200×1560;24exact native LEFT-ey
 
 Derrick approved this separate page through source owner f68; C4 confirmed the standing review-artifact button approval. Publish it at /review/aero-sky-only/references/ and add one working review-index card. This must not delay the qualified decoder correction or its two installed viewer checks. The source owner retains art acceptance.
 
+## Separate metadata correction received07:57 — PREP ONLY, PUBLIC WRITES HELD
+
+Checkpoint before intake: prepare/source-commit the exact three-file Q delta, then END TURN and wait for the parent's explicit WRITEGO after the running R QA driver finishes its P-component readback. Do not infer write authority from source readiness, elapsed time or a QA artifact appearing. No S3 PUT or CF action during preparation. Preserve every current/historical evidence or acceptance-cited artifact under the fleet freeze; never run cleanup --apply on these paths. This does not delay or change the already-live R page/index28.
+
+Qualified Qb4f16b9841336e9ce18180c80c162c792339451b changes only docs/sky-only-review/{index.html,README.md,evidence-summary.json}. It replaces stale startup-retry/publication text with the actual original5/5 result, including two fresh viewer checks and three explicitly carried-forward checks. It also describes the new24-pair presentation without claiming earlier critics used it. Controls, CSS, JavaScript, all images, world/VR/engine/maps/WASM/decoder and all66reference files are unchanged. Source JSON/schema and targeted diff checks passed.
+
+The existing publisher may prepare this three-file delta now. Serialize its public writes after the current reference QA driver finishes its component readback, so the in-flight old-body hash check is not disrupted. Then verify the actual three HTTP bodies and unchanged functional components; no new browser/world/comparison run is needed for text-only changes. This does not block the already-live reference page or its current QA.
+
 ## Next step
 
 Read the qualified sourceR README and tracked inventory, the existing publication procedure and fresh website status. Use the exact source and approved card recorded above. Checkpoint the plan before copying or public writes. Use the existing publisher and focused QA lanes; do not create a new framework or art-review team.
