@@ -15,6 +15,12 @@ Actual public desktop/mobile/selector/original-CSP and current118balloon drift/f
 
 Evidence: evidence/aero-iteration3-four-page-publication/. Initial local prep helper used a wrong `photos` key; corrected to actual `references` schema before source commit/public writes, without source/private image changes. The completed helper is removed only as own ephemeral scratch; all source/public/acceptance artifacts and foreign.tmp remain. Jobs628/633/634/635 collected. Parent1i7na ledger remains read-only here; rt35s is already closed and was not repeated.
 
+## Optional caption-precision packet received after publication — not applied
+
+At12:05, source's caption-precision-1 pointer arrived after coherent6d818c6/source upload and completed8ba4b72 delivery. Per explicit optional/no-delay instruction, do not restart, replace images or impose another gate. Standing-main-1 image bytes plus approved adjacent readable HTML corrections remain the published basis. Private precision and prior sets stay untouched. Source reports only D1/D3/D3-FOREST footer precision changes; this is optional, not a new art verdict or requirement.
+
+Critical S1 public correction is already present regardless of optional packet: bounded actual input-map GET12:05 returned200/141686bytes/SHAdaa9f563887dd37b6b541a59e62cff57e70dad52ab63feccd81d6f970694d835, with renderState starting DELIVERED and naming the actual current normal rear-wind-context/I3R1-S1 pair. No public writes or browser/33-image revalidation occurred for this optional update. Viewer65ASIS, neutral options and pending source SparkD balloon/public-QA boundary remain unchanged.
+
 ## FINALGO11:47 — publish the available qualified packet for actual QA
 
 Sourcef68 technically accepted `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/I3R1/standing-main-1/` as the final available page packet. Its89files include33combined2200×1900panels,33native crops,19whole photos, index/input-map/crop-table and separate I3R1-DESTINATIONS.png. Parent read the composer README at the photo-render-panels parent and final crop-table; D1/D3 are full nativeLEFT standing30 detail, while P1/P3/FOREST retain true70/time114/622m distance views. Use this preserved packet and the exact65-file AS-IS viewer pointer below. No rebuild or another private packet revision is required.
