@@ -1,5 +1,30 @@
 # Prepare the Aero iteration3 four-page review publication
 
+## Preparation complete11:30 — no payload intake or public writes
+
+Scope checkpoint1987b00 was committed/pushed before implementation. Read website README, active plan, branch/status and current index. No product files changed. One bounded read-only HTTP check observed index28/4430bytes/SHA09fd2f9c8e997f70cd67f6e63a0913adf0264e82f5c8a707f79b286dd4544c58 and these existing cards/routes, all200:
+
+| Surface | Existing route | Existing card to reuse |
+|---|---|---|
+| Before/after | /review/aero-sky-only/ | Aero sky-only theme (before/after) |
+| Single selected athlete/world viewer | /review/aero-sky-only/vr/ | Aero sky-only — VR viewer |
+| Literal all-asset references | /review/aero-sky-only/references/ | AeroBeat — photo references vs current assets |
+| Static BOTH same-pose athlete comparison | Await final packet's exact route | Final route/title not supplied; no placeholder or guessed card |
+
+This is a current mapping observation, NOT an index snapshot to restore later or I3 acceptance. Re-fetch actual live index immediately before future index edits/PUTs; preserve every foreign card/order/style/rest byte. Reuse the three existing buttons when their final routes remain correct. Add only the fourth missing ready route/card, using the final supplied title/style; confirm all four links after upload.
+
+### Material handoff gaps; wait without polling
+
+1. Final preserved publication revision containing the two current-count/S1-delivered-state text fixes and valid-standing D1/D3 main images. Preliminary runtime11853915/docs3535e761 and private I3R1/caption-fix-1 inputs are not a publication substitute.
+2. Exact qualified65-file viewer package pointer/location and authoritative path inventory/count/bytes. Use that frozen package byte-for-byte, even if separate from tracked wrapper documents. Do not copy the historical tracked vr tree, rebuild over proof, or force a runtime commit into a package.
+3. Final four-surface package/route mapping, especially the static BOTH route/title and actual selector query key/values/default/reload links for3Grove versus1Petal. Do not guess these details or load two worlds/iframes. Literal references must be the final33pairs/19wholephotos; largeS1 remains outside the viewer.
+
+The existing bounded procedure is ready: read final READMEs/manifests; checkpoint exact supplied mapping; copy only qualified payload dependencies without source-WIP overlay; verify source/package bytes and closure; commit/push before public writes; upload changed assets before entries and entries before any missing ready index card; immediately send actual200URLs/file pins; then scoped affected-prefix/index invalidation, correspondence checks, narrow outside preservation and safe proof. Retain old evidence/unreferenced history rather than deleting it. No new framework, artifact build, receipt layer, art gate or cost suite is needed.
+
+Preserve P1/P3/FOREST actual70°/622m/time114 labels. D1/D3 final standing main images and30° diagnostics must retain their distinct meaning, not imply distance proof. Do not infer a winner/human approval from source K/L GO8.3/8.5, caps/432coverage or model metrics. Publisher acceptance is HTTP/package correspondence only. Sourcef68 owns subsequent actual desktop/mobile/selector/original-CSP QA on assignedSparkD after URLs; no Pico/SparkC browser, duplicate6ed matrix, new QA team or invented row count.
+
+STOP after this prep turn, awaiting parent FINALGO with the missing exact pointers/revision. No source inspection of private inputs, payload copy/rebuild, S3 PUT, CF action, browser, capture or art change occurred. No cleanup/deletion was run; all cited artifacts/history/foreign.tmp remain intact. Cleanup-freeze lift does not authorize an unsolicited cleanup. Bead1i7na remains parent-owned/read-only here; Dec8rt35s is closed and not repeated.
+
 Status: approved preparation; owning Bead1i7na is in progress under6364. Existing publisher210c3543-0ef1-4250-8269-978cafd9264b is the scoped coder/preparation lane; its successful direct message is the authoritative continuation check. Waiting for the final publication revision and the exact qualified65-file viewer package pointer. NO public writes, artifact rebuild or historical tracked-viewer copy is authorized from the preliminary status alone. Owner6364 remains in C4's publication lane. Source ownerf68 retains art/qualification and coordinates installed QA on assigned SparkD only after actual URLs are available.
 
 ## Current decision and next executable step
