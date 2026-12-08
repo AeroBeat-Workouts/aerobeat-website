@@ -1,6 +1,10 @@
 # Publish the Aero iteration2 reference board for phone review
 
-## Live delivery23:03 — focused phone QA pending
+## Complete — live23:03, focused website QA2/2
+
+Parent6364 accepted the original website requirement: phone-readable notes/table/index, working full-resolution native image access and no viewport zoom restrictions. QA6ed native107017 has exactly2 required installed rows board-index/board-phone passing on board-7344cc73-61ae385b. Parent opened the valid phone board/original/sources/table screenshots. **Physical pinch and visible zoom were not verified or claimed**: headless synthetic pinch/click was ineffective and a forced-compositor2x capture was black; those raw attempts are preserved as invalid runner proof, excluded from passing evidence. No source/product workaround or custom zoom UI was added.
+
+All nine browser PIDs, profileI5aNV3, root temporary sockets,37576tunnel/port and owned scratch are gone; unit success/inactive-notfound/MainPID0. Parent read cleanup-final.json. Claim unchanged, all jobs collected, workers stopped. Producta8b6659, publicationproof17c4e8d and finalQA7466175 are pushed/upstream aligned. C4 received the actual URL23:04; user23:05, before full QA/bookkeeping. Index27 has the working approval card; no art/model/headset approval is implied. Parent closes QA rr26v before publication2zj66 and archives both plans.
 
 - Sent the actual board URL to the parent immediately after directory/directHTML and originalPNG returned200, BEFORE index publication, CF wait or paperwork. No broad route scan delayed the bedtime link.
 - Source pin61ae385b228bd0408a276a08ff32b986dd6000a8 supplied only reference-board.png, SOURCES.md and SCENE-MAP.md. Those three files are byte-exact. Board:5,580,134bytes/SHA61751818b5f07ecafcb5e7b5ca74a987f78b36a85ff046d24847b7d678acc2e8.
