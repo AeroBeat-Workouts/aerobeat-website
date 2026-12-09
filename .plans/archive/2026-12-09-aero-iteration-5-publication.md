@@ -1,5 +1,13 @@
 # Publish iteration5 — selected Petal
 
+## Complete — actual public and focused copy QA accepted02:45ET
+
+Sourcef68 accepted whole1233 and independent1234 public checks plus focused1245 copy correction. All four pages at1440/375, main30view-mode states, six default/legacy query cases (Petal only/one canvas/three batches/no selector),64exactfd runtime responses and96page/image comparisons passed. Original CSP EnterXR produced nonblank native stereo/GL0; original DOM Exit ended session and restored Ready/one2Dcanvas. IWER overlay prevents immersive-pointer proof; no physical headset/FPS/game/default/release or candidate human visual approval is claimed. Derrick's Petal selection remains distinct from those approvals.
+
+Copy1245 passed6/6 actual direct/alias HTML responses and actual375px captions/links without overflow. Current30/18, bounded public PASS+limitations and CURRENT I5 NEW1137 journey are clearly separate from original0cd/6c historical gallery carry. No runtime/images/CSP/style/nav changes or full test rerun. Source owner opened all five screenshots; publication parent read the10line focused result and36line whole result. Exact records: `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/published-fd992839/result.md` and `copy-correction/result.md`. All QA/publisher jobs and browser units settled; claim stays with its owner, no release by this lane.
+
+Normally close owned v4igr and archive this plan. Sourcef68 owns .47 and copyissue2060v closure; do not close foreign tasks. Homeoz9k6 already closed, corrected46b1c976/129states230JPG delivery archived709d1ce. Final I5 copy proofd01b7ee is pushed; tested pixels/runtime remain unchanged. No more publication or testing. Existing kff9i P3 remains separately reviewed/file-only; no new implementation or proof gate is introduced.
+
 ## Copy-only correction delivered02:40 — focused source check separate
 
 Checkpoint11cd02a pushed before edits; coherent3HTMLcopy4e37b6934f155d9e0e646e0a6507c5a32cfc1615 pushed before ONLY main/references/destinations HTML PUT. Main now says current30/18. Readable current-page statuses report accepted Native.47 desktop/mobile/runtime/assets/CSP+original DOM ExitReady PASS with explicit IWER immersive-pointer/physical-headset/FPS/humanvisual/game-default-release exclusions. Historical gallery0cd6c carry is explicitly gallery-only; CURRENT I5 NEW1137fd48m/fourdwells/reversal PASS is separate, without changing original6c image/camera labels.
