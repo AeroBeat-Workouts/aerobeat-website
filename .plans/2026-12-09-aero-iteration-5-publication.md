@@ -1,5 +1,13 @@
 # Publish iteration5 — selected Petal
 
+## Copy-only correction delivered02:40 — focused source check separate
+
+Checkpoint11cd02a pushed before edits; coherent3HTMLcopy4e37b6934f155d9e0e646e0a6507c5a32cfc1615 pushed before ONLY main/references/destinations HTML PUT. Main now says current30/18. Readable current-page statuses report accepted Native.47 desktop/mobile/runtime/assets/CSP+original DOM ExitReady PASS with explicit IWER immersive-pointer/physical-headset/FPS/humanvisual/game-default-release exclusions. Historical gallery0cd6c carry is explicitly gallery-only; CURRENT I5 NEW1137fd48m/fourdwells/reversal PASS is separate, without changing original6c image/camera labels.
+
+Actual main4346B/ed9cd4adfecb29abf6b4138768c3ecc4fdab68ba610b65d974ff0a97f93b9fb1, refs14298B/d8144e4b699d2f4ae000aeef60c1fcd787b3a470226d5b2a17eb2ff22d741c67, destinations4995B/e88ba044bde5d768b765fdda6a38ede28b6450b77c36328cad7b68e69ea2c04e: each direct/alias200/source-exact/textHTMLUTF8/no-cache. Early pins sent02:40report3762bd7e immediately for source focused375copy+HTTP check. CF IBQZAUU7O0JAW2KD6W2VD5XR3R completed ONLY these3entries+3aliases. NEW Home46b1c976/gallery/index/CSSec7/viewer/CSP remain exact before/after. Source tags/attributes/links/styles are unchanged; runtime64/allpixels/BEFORE/original6cAFTER/controls/navigation unchanged, no docs/metadata rewrites needed. No whole388/browser/native/art/meter rerun.
+
+Evidence: evidence/aero-iteration5-publication/copy-correction/{protected-before,early-live,invalidation,public-results}.json. WholeCLI1233+supp1234 acceptance stays intact; source focused375copy recheck still separate. Jobs1240/1242/1243 collected; no scratch/browser resources created. Finalproofpush then STOP/Gitwrite-laneFREE; no further live writes queued.
+
 ## Approved copy-only correction02:36 — checkpoint before edits
 
 Read actual published-fd992839/result.md36lines: source Native.47 wholeCLI1233 and supplement1234 functional PASS accepted by parent. Eight desktop/mobile layouts,30main states,sixdefault/legacyqueries,64runtime responses,96page/image comparisons, original-CSP EnterXR and original DOM Exit→Ready passed. IWER overlay still limits immersive pointer; no physical-headset/FPS/human-visual/game/default/release approval or all45 claim.

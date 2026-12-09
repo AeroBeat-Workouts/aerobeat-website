@@ -1,0 +1,19 @@
+{
+    "Id": "IBQZAUU7O0JAW2KD6W2VD5XR3R",
+    "Status": "Completed",
+    "CreateTime": "2026-12-09T07:40:08.777000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 6,
+            "Items": [
+                "/review/aero-sky-only/index.html",
+                "/review/aero-sky-only/references/index.html",
+                "/review/aero-sky-only/destinations/index.html",
+                "/review/aero-sky-only/destinations/",
+                "/review/aero-sky-only/references/",
+                "/review/aero-sky-only/"
+            ]
+        },
+        "CallerReference": "cli-1796802008-388104"
+    }
+}
