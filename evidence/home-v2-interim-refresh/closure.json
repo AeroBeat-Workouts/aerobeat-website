@@ -1,0 +1,22 @@
+{
+  "sourcePin": "46b1c976681dde74e2839644c148376c19459537",
+  "all247MatchGitObjects": true,
+  "galleryStates": 129,
+  "galleryJPGs": 230,
+  "runtimeReferences": "entryJS; import.meta-relative fonts/sky/fourpreviews; same-assets BeatSaverPNG; local report/copyright HTML/CSS/JS; all247actualHTTPsource-exact",
+  "suppliedSVGs": "Embedded markup in exactcompiledJS, not externaldependency",
+  "fonts": [
+    "fonts/aqua-sans-regular.otf",
+    "fonts/aqua-sans-bold.otf",
+    "fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "initialMismatch": "50a2abfd129/230gallery missing8JPGs; stopped beforewrites; owner corrected46b1c976 with same-runtime8captures",
+  "sourceOwnerProof": "Spark7600/0 runtime72dd82e2;230shots recapturedsamebuild perowner; attributed only",
+  "browserAcceptance": "Not rerun; originalowner owns native/visual acceptance",
+  "checkpointBeforeCopyAndWrites": "5589e231f376a8a01866fe54969c4bae11508e20",
+  "ownScratchRemoved": true,
+  "jobsCollected": [
+    "bash-1235 exit0",
+    "bash-1236 exit0"
+  ]
+}
