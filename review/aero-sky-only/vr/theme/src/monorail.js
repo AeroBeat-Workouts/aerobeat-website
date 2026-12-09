@@ -129,6 +129,10 @@ export const FS_MONORAIL = `
     float ndl=max(dot(n,sun),0.0),light=.53+.47*ndl;
     float grain=texture2D(uNoise,vWorld.xz*.035+vWorld.y*.011).r-.5;
     vec3 c=vec3(.64,.66,.63)*(light+grain*.045);
+    // Only the plaza/stairs and buffer use these bridge surface tags. The
+    // moved lake hall retains its ORIGINAL city glass/white-frame material.
+    if(uTrain<.5&&vUv.x<-.5)
+      c=(vUv.x> -1.5?vec3(.91,.95,.94):vec3(.12,.19,.21))*light;
     if(uTrain>.5){
       float y=vUv.y,x=vUv.x,glass=0.0,cab=0.0;
       c=vec3(.76,.79,.78)*light;
@@ -173,7 +177,7 @@ const sub = (a,b) => a.map((v,i)=>v-b[i]);
 const unit = a => { const l=Math.hypot(...a); return a.map(v=>v/l); };
 const batch = () => ({p:[],n:[],uv:[],idx:[]});
 // A face can be removed only if it cannot face any eye in the full standing envelope.
-function face(g, points, desired, moving=false, uv=points.map(()=>[0,0])) {
+function face(g, points, desired, moving=false, uv=points.map(()=>[g.surface||0,0])) {
   // Test each triangle separately: a swept quad need not be perfectly planar.
   for(let i=1;i<points.length-1;i++) {
     const ids=[0,i,i+1];
@@ -311,15 +315,15 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
     support(s);
   }
   for(const q of stations)for(const offset of [-25,0,25])support(q.s+offset,q.id);
-  // Open-air reception beside Petal. Existing slabs/piers share the bridge
-  // batch: no third barrel hall, new canopy, texture or render instance.
+  // Terminus beside the immutable Petal entry. The original lake hall is
+  // rendered by city-structures; stairs/plaza/buffer share the bridge batch.
   const layout=destinationLayout(E),q=stations[2],[cx,,cz]=q.centre,top=q.platformY;
   const arrivalFirst=bridge.idx.length,platforms=[],right=[q.forward[2],0,-q.forward[0]];
-  const yaw=Math.atan2(q.forward[0],q.forward[2]);
   const pier=(x,z)=>box(bridge,x,(top-1-WATER_BELOW)/2,z,1.8,top-1+WATER_BELOW,1.8);
   for(const sign of [-1,1]){
     const x=cx+right[0]*sign*8,z=cz+right[2]*sign*8;
-    box(bridge,x,top-.5,z,12,1,76,yaw);
+    // The relocated lake hall supplies its ORIGINAL platform slabs. Keep only
+    // buried reinforcement here; no duplicate coplanar floor over the asset.
     for(const offset of [-25,0,25])pier(x+q.forward[0]*offset,z+q.forward[2]*offset);
     platforms.push({centre:[x,top,z],forward:q.forward.slice(),halfWidth:6,halfLength:38});
   }
@@ -327,9 +331,40 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
   // Its last4m across the platform IS the boarding path. Keep the actual slabs
   // edge-to-edge: no coplanar overlay and no beam driven through the podium.
   const end=[...layout.landing],start=[end[0],top,end[2]-4];
+  const platformIndexCount=bridge.idx.length-arrivalFirst,stationParts=[];
+  // Coordinates are relative to the fixed stop, not a second placement system.
+  // Each part records the triangles actually emitted for focused source checks.
+  const part=(kind,surface,make,meta={})=>{
+    const firstIndex=bridge.idx.length;bridge.surface=surface;make();
+    stationParts.push({kind,firstIndex,indexCount:bridge.idx.length-firstIndex,...meta});
+    bridge.surface=0;
+  };
+  const B=(x,y,z,sx,sy,sz)=>box(bridge,cx+x,y,cz+z,sx,sy,sz);
+  // The ORIGINAL lake barrel hall is moved here by city-structures.js, using
+  // its existing city glass/white-frame batches. No new hall or flat canopy.
+  const ground=.16;
+  // Ground plaza ->64 supported treads -> south platform -> fixed Petal entry.
+  // Stair rises EAST from x532 to558; no floating ramp or podium modification.
+  part('plaza',-1,()=>B(-58,ground-.35,21,24,.7,40),
+    {topY:ground,bounds:[[cx-70,cx-46],[ground-.7,ground],[cz+1,cz+41]]});
+  const steps=64,stairStart=cx-64,stairEnd=cx-38,stairZ=cz+8,stairWidth=6;
+  part('stairs',-1,()=>{
+    for(let i=0;i<steps;i++){
+      const y=ground+(top-ground)*(i+1)/steps,run=(stairEnd-stairStart)/steps;
+      box(bridge,stairStart+run*(i+.5),(y-.3)/2,stairZ,run,y+.3,stairWidth);
+    }
+    // Top landing meets the slab at x558, with no gap or vertical step.
+  },{steps,start:[stairStart,ground,stairZ],end:[stairEnd,top,stairZ],width:stairWidth});
+  // Closed, dark buffer crossbar with a base seated on the beam top. Nearest
+  // face x625 leaves5m beyond the stopped cab; the rail still ends at628.
+  part('buffer',-3,()=>{
+    B(30,q.railY+1.9,0,2,1.8,5);
+    B(30,q.railY+1.05,0,2,.3,5);
+    for(const z of [-1.8,1.8])B(30,q.railY+1.85,z,2,1.9,.65);
+  },{bounds:[[cx+29,cx+31],[q.railY+.9,q.railY+2.8],[cz-2.5,cz+2.5]],cabClearance:5});
   const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:8,integrated:true},landing:end,
-    boardingJoin:{centre:end,width:8,platformEdgeZ:cz+14,gap:0},
-    firstIndex:arrivalFirst,indexCount:bridge.idx.length-arrivalFirst};
+    boardingJoin:{centre:end,width:8,platformEdgeZ:cz+14,gap:0},stationParts,
+    firstIndex:arrivalFirst,platformIndexCount,indexCount:bridge.idx.length-arrivalFirst};
   // T01: broad rounded-rectangle cabs, only at outward ends; full-size intermediate car.
   // The concave lower section wraps a 2.4m bogie/beam slot, clearing the beam on bends.
   const profile=[[-1.4,0],[-1.2,0],[-1.2,1.2],[1.2,1.2],[1.2,0],[1.4,0],[1.6,.45],[1.6,3.15],[1.0,3.9],[-1.0,3.9],[-1.6,3.15],[-1.6,.45]];

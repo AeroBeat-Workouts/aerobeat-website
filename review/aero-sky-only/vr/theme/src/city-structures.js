@@ -2,6 +2,7 @@
 // NOT ETFE glazing. T02/T03 supply the raised-platform load path. These are
 // generic halls, not copies of photographed landmarks or surveyed stations.
 // Reference originals/credits: docs/iteration-2-reference/architecture/SOURCES.md.
+import { destinationLayout } from './destination-layout.js';
 const add=(a,b)=>a.map((v,i)=>v+b[i]);
 const mul=(a,s)=>a.map(v=>v*s);
 const unit=a=>mul(a,1/Math.hypot(...a));
@@ -17,13 +18,21 @@ export function cityTerminals(E={x:0,y:1.6,z:0}) {
   ];
 }
 
+// Move the existing lake/east hall, do not duplicate it. The old east rail
+// anchor above remains a service stop/pass-through, with no building there.
+export function cityStationBuildings(E={x:0,y:1.6,z:0}) {
+  const [city,lake]=cityTerminals(E),destination=destinationLayout(E).station;
+  return [city,{...lake,...destination,relocatedFrom:'east',boardingExit:{start:19.5,end:28.5,height:3},stairExit:{lo:-12,hi:-4,height:3}}];
+}
+
 // Append to the city's EXISTING glass/structure batches and standing-envelope
 // triangle filter. No new material, render instance, texture or world entity.
 export function appendCityTerminals(E,{g,box,beam,quad,setBatch}) {
-  for(const [i,t] of cityTerminals(E).entries()){
+  for(const [i,t] of cityStationBuildings(E).entries()){
     const first=g.idx.length,f=t.forward,right=[f[2],0,-f[0]],up=[0,1,0];
     const P=(u,y,s)=>add(add(t.centre,mul(right,u)),add([0,y,0],mul(f,s)));
     const footingBottom=-0.8,plinthHeight=1.2,slabThickness=1.1,bayTop=t.platformY-slabThickness;
+    const exit=t.boardingExit,sideRuns=exit?[[-38,exit.start],[exit.end,38]]:[[-38,38]];
     for(const sign of [-1,1]){
       // Footings overlap the actual y0 surface rather than ending coplanar with
       // it. A wider exposed stone step gives the facade a visible seated base.
@@ -35,7 +44,8 @@ export function appendCityTerminals(E,{g,box,beam,quad,setBatch}) {
       for(const s of [-37.4,-25,-12.5,0,12.5,25,37.4])
         box(P(sign*13.4,(plinthHeight+bayTop)/2-t.platformY,s),[right,up,f],
           [0.6,(bayTop-plinthHeight)/2,0.6]);
-      box(P(sign*13.8,0.35,0),[right,up,f],[0.2,0.35,38]);
+      for(const [a,b] of sign===-1?sideRuns:[[-38,38]])
+        box(P(sign*13.8,0.35,(a+b)/2),[right,up,f],[0.2,0.35,(b-a)/2]);
     }
     const slices=16,bays=8;
     const p=(j,s)=>{const a=j/slices*Math.PI;return P(-14*Math.cos(a),11*Math.sin(a),s);};
@@ -43,13 +53,25 @@ export function appendCityTerminals(E,{g,box,beam,quad,setBatch}) {
     setBatch('glass');
     for(let k=0;k<bays;k++)for(let j=0;j<slices;j++){
       const s=-38+k*76/bays,b=-38+(k+1)*76/bays;
-      const pts=[p(j,s),p(j+1,s),p(j+1,b),p(j,b)],
-        uv=[[k*3,j],[k*3,j+1],[(k+1)*3,j+1],[(k+1)*3,j]],
-        ns=[normal(j),normal(j+1),normal(j+1),normal(j)];
-      quad(pts,uv,normal(j+0.5),ns);
-      // Low standing eyes can see the inside through the train portals. Keep
-      // inward normals/winding as well; only truly unseen static faces prune.
-      quad(pts.map(p=>[...p]),uv.map(u=>[...u]),mul(normal(j+0.5),-1),ns.map(n=>mul(n,-1)));
+      const cuts=[s,...(exit?[exit.start,exit.end].filter(v=>v>s&&v<b):[]),b];
+      for(let c=0;c<cuts.length-1;c++){
+        const a=cuts[c],d=cuts[c+1];let lo=0;
+        // Only a pedestrian opening in the moved hall's south wall. Preserve
+        // its exact barrel/chord profile, ribs, size and existing glass recipe.
+        if(exit&&j<slices/2&&(a+d)/2>exit.start&&(a+d)/2<exit.end){
+          const y0=11*Math.sin(j/slices*Math.PI),y1=11*Math.sin((j+1)/slices*Math.PI);
+          if(y1<=exit.height)continue;
+          lo=Math.max(0,(exit.height-y0)/(y1-y0));
+        }
+        const lower=s=>add(mul(p(j,s),1-lo),mul(p(j+1,s),lo));
+        const pts=[lower(a),p(j+1,a),p(j+1,d),lower(d)],
+          u=s=>(s+38)/76*bays*3,
+          uv=[[u(a),j+lo],[u(a),j+1],[u(d),j+1],[u(d),j+lo]],
+          ns=[normal(j+lo),normal(j+1),normal(j+1),normal(j+lo)];
+        quad(pts,uv,normal(j+0.5),ns);
+        // Retain inward surfaces through train portals and pedestrian exit.
+        quad(pts.map(p=>[...p]),uv.map(u=>[...u]),mul(normal(j+0.5),-1),ns.map(n=>mul(n,-1)));
+      }
     }
     // The previous complete barrel skin ended at an entirely open arch. Close
     // BOTH ends with actual glazing, leaving only a deliberate train portal.
@@ -61,9 +83,11 @@ export function appendCityTerminals(E,{g,box,beam,quad,setBatch}) {
       for(let j=0;j<slices;j++){
         const a=j/slices*Math.PI,b=(j+1)/slices*Math.PI;
         const u0=-14*Math.cos(a),u1=-14*Math.cos(b),y0=11*Math.sin(a),y1=11*Math.sin(b);
-        const cuts=[u0,...[-portalHalfWidth,portalHalfWidth].filter(u=>u>u0&&u<u1),u1];
+        const stair=end===-1?t.stairExit:null;
+        const cuts=[u0,...[-portalHalfWidth,portalHalfWidth,...(stair?[stair.lo,stair.hi]:[])].filter(u=>u>u0&&u<u1).sort((a,b)=>a-b),u1];
         for(let k=0;k<cuts.length-1;k++){
-          const lo=cuts[k],hi=cuts[k+1],bottom=Math.abs((lo+hi)/2)<portalHalfWidth?portalHeight:0;
+          const lo=cuts[k],hi=cuts[k+1],mid=(lo+hi)/2;
+          const bottom=Math.abs(mid)<portalHalfWidth?portalHeight:stair&&mid>stair.lo&&mid<stair.hi?stair.height:0;
           const top=u=>y0+(y1-y0)*(u-u0)/(u1-u0);
           const pts=[P(lo,bottom,s),P(hi,bottom,s),P(hi,top(hi),s),P(lo,top(lo),s)];
           // UV.x<0 selects STRUCTURE in the city shader. Derive glass UVs
@@ -81,8 +105,9 @@ export function appendCityTerminals(E,{g,box,beam,quad,setBatch}) {
       beam(P(-portalHalfWidth,portalHeight,s),P(portalHalfWidth,portalHeight,s),0.24);
     }
     for(let k=0;k<=bays;k++)for(let j=0;j<slices;j++)beam(p(j,-38+k*76/bays),p(j+1,-38+k*76/bays),0.24);
-    for(const j of [0,4,8,12,16])beam(p(j,-38),p(j,38),j===0||j===16?0.30:0.16);
-    g.parts.push({kind:'dome',x:i===0?922:1332,terminalId:t.id,centre:[...t.centre],
+    for(const j of [0,4,8,12,16])for(const [a,b] of j===0?sideRuns:[[-38,38]])
+      beam(p(j,a),p(j,b),j===0||j===16?0.30:0.16);
+    g.parts.push({kind:'dome',x:i===0?922:1332,terminalId:t.id,centre:[...t.centre],relocatedFrom:t.relocatedFrom,boardingExit:exit,stairExit:t.stairExit,
       height:11,groundY:0,footingBottom,halfLength:38,halfWidth:14,openEnds:false,
       trainPortals:true,portalHalfWidth,portalHeight,corridorWidth:4,
       platformY:t.platformY,railY:t.railY,firstIndex:first,indexCount:g.idx.length-first});
