@@ -1,0 +1,218 @@
+[
+  {
+    "view": "front50",
+    "label": "Upper ten terrace/riser levels and deck immediately under shell feet",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      170,
+      1020,
+      1660,
+      1360
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-terraces-root-deck-LEFT.png",
+    "size": [
+      1490,
+      340
+    ]
+  },
+  {
+    "view": "front50",
+    "label": "Upper ten terrace/riser levels and deck immediately under shell feet",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      2002,
+      1020,
+      3492,
+      1360
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-terraces-root-deck-RIGHT.png",
+    "size": [
+      1490,
+      340
+    ]
+  },
+  {
+    "view": "front50",
+    "label": "Visible front hall roof/glazing beneath broad seated leaf arches",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      480,
+      980,
+      1400,
+      1160
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-roof-glazing-LEFT.png",
+    "size": [
+      920,
+      180
+    ]
+  },
+  {
+    "view": "front50",
+    "label": "Visible front hall roof/glazing beneath broad seated leaf arches",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      2312,
+      980,
+      3232,
+      1160
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-roof-glazing-RIGHT.png",
+    "size": [
+      920,
+      180
+    ]
+  },
+  {
+    "view": "front50",
+    "label": "Front base curb, arrival-slab connection and adjoining pool edge",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      0,
+      1110,
+      650,
+      1430
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-curb-arrival-LEFT.png",
+    "size": [
+      650,
+      320
+    ]
+  },
+  {
+    "view": "front50",
+    "label": "Front base curb, arrival-slab connection and adjoining pool edge",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+    "sourceRectangle": [
+      1832,
+      1110,
+      2482,
+      1430
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-curb-arrival-RIGHT.png",
+    "size": [
+      650,
+      320
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Terrace/riser stack and supporting deck below front/three-quarter shell feet",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      425,
+      980,
+      1400,
+      1245
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-terraces-root-deck-LEFT.png",
+    "size": [
+      975,
+      265
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Terrace/riser stack and supporting deck below front/three-quarter shell feet",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      2257,
+      980,
+      3232,
+      1245
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-terraces-root-deck-RIGHT.png",
+    "size": [
+      975,
+      265
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Visible front roof/glazing and root-foot junctions; broad arches remain intentional",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      570,
+      975,
+      1260,
+      1100
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-roof-glazing-LEFT.png",
+    "size": [
+      690,
+      125
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Visible front roof/glazing and root-foot junctions; broad arches remain intentional",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      2402,
+      975,
+      3092,
+      1100
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-roof-glazing-RIGHT.png",
+    "size": [
+      690,
+      125
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Front arrival slab/base curb and adjoining pool edge",
+    "eye": "LEFT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      300,
+      1030,
+      830,
+      1290
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-curb-arrival-LEFT.png",
+    "size": [
+      530,
+      260
+    ]
+  },
+  {
+    "view": "closer-three-quarter70",
+    "label": "Front arrival slab/base curb and adjoining pool edge",
+    "eye": "RIGHT",
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+    "sourceRectangle": [
+      2132,
+      1030,
+      2662,
+      1290
+    ],
+    "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+    "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-curb-arrival-RIGHT.png",
+    "size": [
+      530,
+      260
+    ]
+  }
+]

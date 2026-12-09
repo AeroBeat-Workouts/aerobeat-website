@@ -1,0 +1,5013 @@
+{
+  "round": "I7R1",
+  "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+  "expectedSourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+  "candidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35",
+  "expectedRoleMap": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/role-to-frame-map.json",
+  "state": "Iteration7 selected Petal: station AND finite end shifted40m screen-LEFT; external64station and24Petal stairs removed,12terraces/pools/shells retained. Fresh split reviews COMPLETED: A GO; B GO WITH FOLLOWUPS, each15boards plus SAME5station stereos/BOTH eyes, no product blocker. C4 explicitly accepted BOTH reviews WITH caveat: B saw incidental history in expanded Beads dependency notes and reported not using prior review files/reports. Perfect history isolation is NOT claimed. Source/native59/composition60 are complete. Actual I7 public63 QA is PENDING, not older I5/I6 public acceptance or final human visual/headset/FPS/game/default/release approval.",
+  "inputState": "Bound to actual current reports after parent GO",
+  "physical": false,
+  "performanceClaim": false,
+  "photoPolicy": "Reuse only the 18 used supplied photo paths with unchanged bytes, full metadata, credits and dimensions. Whole photos fit/letterbox only. N5 retains its historical authorized crop with no further crop. S1 is the whole official author-tonemapped JPEG, not RAW/HDR. No new photographs or media.",
+  "petalSourceFacts": "Whole D1 broad pointed curved nested shells. 27 petals in 3 ninefold rings, 12 radial terraces and 9 SCHEMATIC pools are declared source facts, not photograph counts or measurements; unseen plan is not exact. Generic, unbranded architecture, not a religious replica; dusk and people are not required.",
+  "cameraLimits": "Both original exterior50 and approved front50/inside-platform buffer are NORMAL-pruned site diagnostics, not full backs/tops/physical walking or normal-standing hole proof. Buffer image visibly exposes dark stop/cab/short grey guideway ending before far portal, with no continued rail visible; mapped645..647/end648/frontcab640 are source facts, not photo clearance measurement. Only unchanged original standing70 establishes accepted visible gap at athlete distance.",
+  "requirements": "Same station AND finite end shifted40m screenLEFT for clear gap from unchanged athlete viewpoint. BOTH64station+24Petal external stairs removed;12terraces/pools/shells retained. Source requirements are not visual acceptance.",
+  "clockPolicy": "Preserve exact per-frame controlledReferenceTime/actualClock/actualTrainTime; controlled ART20/rotor22 distinct from FIRST/buffer/Petal30 train114-only live world. Null/absent fields remain unknown; no global packet clock or motion claim.",
+  "frames": {
+    "sky-context": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "rear-wind-context",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -180,
+          9.900973904764996
+        ],
+        "nativeLeftEye": [
+          0.03150000050663948,
+          1.6119999885559082,
+          -3.857637850341075e-18
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.03150000050663948,
+            1.6119999885559082,
+            -3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.03150000050663948,
+            1.6119999885559082,
+            3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "cliff-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-standing-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-standing-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "rock-standing-context",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          90,
+          5
+        ],
+        "nativeLeftEye": [
+          7.619001957115401e-11,
+          1.6119999885559082,
+          0.03150000050663948
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            7.619001957115401e-11,
+            1.6119999885559082,
+            0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.619001957115401e-11,
+            1.6119999885559082,
+            -0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "cliff-material": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-side.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-side.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "rock-side",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -12,
+          6,
+          15,
+          36.384351815835885,
+          0
+        ],
+        "nativeLeftEye": [
+          -12.025359153747559,
+          6.01200008392334,
+          15.018685340881348
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -12.025359153747559,
+            6.01200008392334,
+            15.018685340881348
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -11.974640846252441,
+            6.01200008392334,
+            14.981314659118652
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "fall-crest": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-crest-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-crest-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "fall-crest-wide50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -7.0702534518531515,
+          19.950000000000003,
+          0.5103082914487116,
+          74.42648474481288,
+          -24.532277344879073
+        ],
+        "nativeLeftEye": [
+          -7.078710556030273,
+          19.961999893188477,
+          0.540651798248291
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.078710556030273,
+            19.961999893188477,
+            0.540651798248291
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.061796188354492,
+            19.961999893188477,
+            0.4799647331237793
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "fall-impact": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-pool-spray-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-pool-spray-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "fall-pool-spray-wide50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -4.813411056292399,
+          4,
+          0.9154431938343315,
+          74.42648474481288,
+          -7.645525379156007
+        ],
+        "nativeLeftEye": [
+          -4.821868419647217,
+          4.01200008392334,
+          0.945786714553833
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -4.821868419647217,
+            4.01200008392334,
+            0.945786714553833
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -4.8049540519714355,
+            4.01200008392334,
+            0.8850996494293213
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "tower-curved-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-families-standing30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 30
+    },
+    "tower-planted-783-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-families-standing30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 30
+    },
+    "tower-planted-810-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-families-standing30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 30
+    },
+    "tower-masted-855-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-families-standing30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 30
+    },
+    "tower-masted-887-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-families-standing30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          33.25436657471205,
+          7.296527324195094
+        ],
+        "nativeLeftEye": [
+          -0.026341699063777924,
+          1.6119999885559082,
+          0.01727324351668358
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.026341699063777924,
+            1.6119999885559082,
+            0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.026341699063777924,
+            1.6119999885559082,
+            -0.01727324351668358
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 30,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 30
+    },
+    "city-hall-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-dock-time0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-dock-time0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-dock-time0",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -246.79524554421954,
+          27.3,
+          -558.5008982302425,
+          -32.1301579849596,
+          -4.878912749471357
+        ],
+        "nativeLeftEye": [
+          -246.82191467285156,
+          27.31199836730957,
+          -558.5176391601562
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -246.82191467285156,
+            27.31199836730957,
+            -558.5176391601562
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -246.76856994628906,
+            27.31199836730957,
+            -558.4841918945312
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": 0,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "city-hall-standing": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-footings-standing.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-footings-standing.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "city-footings-standing",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          20.16260399078604,
+          0.7899111251679835
+        ],
+        "nativeLeftEye": [
+          -0.02956962399184704,
+          1.6119999885559082,
+          0.010857596062123775
+        ]
+      },
+      "projection": [
+        8.53555965423584,
+        0,
+        0,
+        0,
+        0,
+        8.144346237182617,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.02956962399184704,
+            1.6119999885559082,
+            0.010857596062123775
+          ],
+          "projection": [
+            8.53555965423584,
+            0,
+            0,
+            0,
+            0,
+            8.144346237182617,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.02956962399184704,
+            1.6119999885559082,
+            -0.010857596062123775
+          ],
+          "projection": [
+            8.53555965423584,
+            0,
+            0,
+            0,
+            0,
+            8.144346237182617,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 14,
+      "actualTrainTime": 75,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native14deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 14
+    },
+    "east-hall-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/petal-east-dock-time75.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/petal-east-dock-time75.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/report.json",
+      "sourceFrame": "petal-east-dock-time75",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          535,
+          21.64136198742796,
+          -126.64101615137753,
+          -69.67686317033706,
+          -3.3129108393213555
+        ],
+        "nativeLeftEye": [
+          534.9890747070312,
+          21.65336036682129,
+          -126.6705551147461
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            534.9890747070312,
+            21.65336036682129,
+            -126.6705551147461
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            535.0109252929688,
+            21.65336036682129,
+            -126.6114730834961
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": 114,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING ART-ONLY app.timeScale0/ctx.time20",
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "hall-correction",
+      "requestedFovDegrees": 70
+    },
+    "blue-companion-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-pattern2-standing70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-pattern2-standing70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "balloon-pattern2-standing70",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          60.85480622166854,
+          18.720050124962587
+        ],
+        "nativeLeftEye": [
+          -0.01534126978367567,
+          1.6119999885559082,
+          0.027511732652783394
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.01534126978367567,
+            1.6119999885559082,
+            0.027511732652783394
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.01534126978367567,
+            1.6119999885559082,
+            -0.027511732652783394
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "rail-heads": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-detail20.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-detail20.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "contact2-detail20",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -48.91992132698073,
+          -0.3046701690630972
+        ],
+        "nativeLeftEye": [
+          -0.020699065178632736,
+          1.6119999885559082,
+          -0.02374444529414177
+        ]
+      },
+      "projection": [
+        5.943701267242432,
+        0,
+        0,
+        0,
+        0,
+        5.671281814575195,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.020699065178632736,
+            1.6119999885559082,
+            -0.02374444529414177
+          ],
+          "projection": [
+            5.943701267242432,
+            0,
+            0,
+            0,
+            0,
+            5.671281814575195,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.020699065178632736,
+            1.6119999885559082,
+            0.02374444529414177
+          ],
+          "projection": [
+            5.943701267242432,
+            0,
+            0,
+            0,
+            0,
+            5.671281814575195,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 20,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native20deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 20
+    },
+    "rail-contacts": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "contact2-normal70",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -48.91992132698073,
+          -0.3046701690630972
+        ],
+        "nativeLeftEye": [
+          -0.020699065178632736,
+          1.6119999885559082,
+          -0.02374444529414177
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.020699065178632736,
+            1.6119999885559082,
+            -0.02374444529414177
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.020699065178632736,
+            1.6119999885559082,
+            0.02374444529414177
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "train-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "train-side-time37_5",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -74.82184154758119,
+          24.647376671243332,
+          -138.7112206300873,
+          -57.21382770171582,
+          -2.617413363264433
+        ],
+        "nativeLeftEye": [
+          -74.83889770507812,
+          24.65937614440918,
+          -138.7377166748047
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.83889770507812,
+            24.65937614440918,
+            -138.7377166748047
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.80477905273438,
+            24.65937614440918,
+            -138.6847381591797
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": 37.5,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "train-body": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "train-side-time37_5",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -74.82184154758119,
+          24.647376671243332,
+          -138.7112206300873,
+          -57.21382770171582,
+          -2.617413363264433
+        ],
+        "nativeLeftEye": [
+          -74.83889770507812,
+          24.65937614440918,
+          -138.7377166748047
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.83889770507812,
+            24.65937614440918,
+            -138.7377166748047
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -74.80477905273438,
+            24.65937614440918,
+            -138.6847381591797
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": 37.5,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "train-plus-cab": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-plus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-plus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "train-3q-plus-time37_5",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -47.46396535695877,
+          25.167215152708234,
+          -114.70463704860504,
+          -26.959737381205738,
+          -3.0654467012498117
+        ],
+        "nativeLeftEye": [
+          -47.492042541503906,
+          25.179214477539062,
+          -114.71891784667969
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -47.492042541503906,
+            25.179214477539062,
+            -114.71891784667969
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -47.435890197753906,
+            25.179214477539062,
+            -114.69035339355469
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": 37.5,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "train-minus-cab": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-minus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-minus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "train-3q-minus-time37_5",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -85.36577145237871,
+          26.12753818977843,
+          -173.54791087297394,
+          -87.46791802222589,
+          -3.854688290246889
+        ],
+        "nativeLeftEye": [
+          -85.36715698242188,
+          26.139537811279297,
+          -173.57937622070312
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -85.36715698242188,
+            26.139537811279297,
+            -173.57937622070312
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -85.3643798828125,
+            26.139537811279297,
+            -173.51644897460938
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": 37.5,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "turbine-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-oblique-normal50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-oblique-normal50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "rear-oblique-normal50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          155,
+          30,
+          245,
+          25,
+          5
+        ],
+        "nativeLeftEye": [
+          154.97145080566406,
+          30.011999130249023,
+          245.0133056640625
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            154.97145080566406,
+            30.011999130249023,
+            245.0133056640625
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            155.02854919433594,
+            30.011999130249023,
+            244.9866943359375
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "rear-wind-context": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "rear-wind-context",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -180,
+          9.900973904764996
+        ],
+        "nativeLeftEye": [
+          0.03150000050663948,
+          1.6119999885559082,
+          -3.857637850341075e-18
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.03150000050663948,
+            1.6119999885559082,
+            -3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.03150000050663948,
+            1.6119999885559082,
+            3.857637850341075e-18
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 70,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 70
+    },
+    "balloon-gold-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-front-pattern0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-front-pattern0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "balloon-asset-front-pattern0",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          95.41967948239922,
+          39.74558775327212,
+          -160.17525208554576,
+          -180,
+          0
+        ],
+        "nativeLeftEye": [
+          95.45117950439453,
+          39.75758743286133,
+          -160.1752471923828
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            95.45117950439453,
+            39.75758743286133,
+            -160.1752471923828
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            95.38817596435547,
+            39.75758743286133,
+            -160.1752471923828
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "balloon-cyan-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-side-pattern1.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-side-pattern1.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "balloon-asset-side-pattern1",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          200.83781744996037,
+          35.812722387193666,
+          103.67979830900765,
+          90,
+          0
+        ],
+        "nativeLeftEye": [
+          200.8378143310547,
+          35.82472229003906,
+          103.7113037109375
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            200.8378143310547,
+            35.82472229003906,
+            103.7113037109375
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            200.8378143310547,
+            35.82472229003906,
+            103.64830017089844
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "balloon-pink-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-back-pattern2.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-back-pattern2.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
+      "sourceFrame": "balloon-asset-back-pattern2",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          -157.1650304397902,
+          62.579443290661814,
+          -69.4893787222432,
+          0,
+          0
+        ],
+        "nativeLeftEye": [
+          -157.19651794433594,
+          62.59144592285156,
+          -69.4893798828125
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -157.19651794433594,
+            62.59144592285156,
+            -69.4893798828125
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -157.13352966308594,
+            62.59144592285156,
+            -69.4893798828125
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 20,
+      "fovDegrees": 50,
+      "actualTrainTime": null,
+      "controlledReferenceTime": 20,
+      "actualClock": {
+        "time": 20,
+        "timeScale": 0
+      },
+      "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
+      "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "captureSet": "assets",
+      "requestedFovDegrees": 50
+    },
+    "petal-whole": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/petal-athlete-detail30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/petal-athlete-detail30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/report.json",
+      "sourceFrame": "petal-athlete-detail30",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.9132999996185307,
+      "fovDegrees": 30,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "actual original athlete position; MAGNIFIED native30deg; FULL LEFT eye; NOT closer body/native70 readability or second crop/zoom",
+      "captureSet": "supplements",
+      "requestedFovDegrees": 30
+    },
+    "petal-athlete": {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
+      "sourceFrame": "petal-athlete-normal70",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8485999999999996,
+      "fovDegrees": 70,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "actual athlete-distance native70deg; FULL LEFT eye; no magnified30 substitution",
+      "captureSet": "destinations",
+      "requestedFovDegrees": 70
+    }
+  },
+  "panels": [
+    {
+      "key": "S1",
+      "title": "Whole official photographic sky and intended normal context",
+      "photo": "S1",
+      "traits": "Whole official author-tonemapped JPEG, not RAW/HDR. Source resolution does not establish runtime or headset quality.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "sky-context",
+      "panelId": "I7R1-S1",
+      "pairPath": "pairs/I7R1-S1.png",
+      "nativeCropPath": "renders/I7R1-S1.png",
+      "photoPath": "photos/S1.jpg"
+    },
+    {
+      "key": "CL1",
+      "title": "Green cliff: silhouette and geology",
+      "photo": "N4",
+      "traits": "Grey limestone layering, ledges and light; not an exact silhouette or brown material reference.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "cliff-whole",
+      "panelId": "I7R1-CL1",
+      "pairPath": "pairs/I7R1-CL1.png",
+      "nativeCropPath": "renders/I7R1-CL1.png",
+      "photoPath": "photos/N4.jpg"
+    },
+    {
+      "key": "CL2",
+      "title": "Exposed cliff: brown/tan material",
+      "photo": "R1",
+      "traits": "Brown/tan CC0 photographic surface scan; material reference, not whole-cliff shape.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "cliff-material",
+      "panelId": "I7R1-CL2",
+      "pairPath": "pairs/I7R1-CL2.png",
+      "nativeCropPath": "renders/I7R1-CL2.png",
+      "photoPath": "photos/R1.jpg"
+    },
+    {
+      "key": "WF1",
+      "title": "Waterfall: notch to receiving pool",
+      "photo": "N5",
+      "traits": "Green banks, crest, falling sheet, pool and spray. N5 historical authorized crop retained; notch and split-flow are adaptations.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "cliff-whole",
+      "panelId": "I7R1-WF1",
+      "pairPath": "pairs/I7R1-WF1.png",
+      "nativeCropPath": "renders/I7R1-WF1.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "WF2",
+      "title": "Waterfall: notch and upper split",
+      "photo": "N5",
+      "traits": "Crest/sheet continuity; split-flow is an adaptation, not exact landmark reproduction. No further N5 crop.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "fall-crest",
+      "panelId": "I7R1-WF2",
+      "pairPath": "pairs/I7R1-WF2.png",
+      "nativeCropPath": "renders/I7R1-WF2.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "WF3",
+      "title": "Waterfall: receiving pool and mist",
+      "photo": "N5",
+      "traits": "Pool contact and lateral spray; photo colour grade is not the target.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "fall-impact",
+      "panelId": "I7R1-WF3",
+      "pairPath": "pairs/I7R1-WF3.png",
+      "nativeCropPath": "renders/I7R1-WF3.png",
+      "photoPath": "photos/N5.jpg"
+    },
+    {
+      "key": "TW1",
+      "title": "Curved-glass tower body family",
+      "photo": "A01",
+      "traits": "Curved glass, mullions, crown and base; generic unbranded architecture.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "tower-curved-whole",
+      "panelId": "I7R1-TW1",
+      "pairPath": "pairs/I7R1-TW1.png",
+      "nativeCropPath": "renders/I7R1-TW1.png",
+      "photoPath": "photos/A01.jpg"
+    },
+    {
+      "key": "TW2",
+      "title": "Planted tower783: terraced body",
+      "photo": "A02",
+      "traits": "Supported planting ledges and vegetated architectural articulation; no source-plan copy.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "tower-planted-783-whole",
+      "panelId": "I7R1-TW2",
+      "pairPath": "pairs/I7R1-TW2.png",
+      "nativeCropPath": "renders/I7R1-TW2.png",
+      "photoPath": "photos/A02.jpg"
+    },
+    {
+      "key": "TW3",
+      "title": "Planted tower810: terraced body",
+      "photo": "A02",
+      "traits": "Supported planting ledges and vegetated architectural articulation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "tower-planted-810-whole",
+      "panelId": "I7R1-TW3",
+      "pairPath": "pairs/I7R1-TW3.png",
+      "nativeCropPath": "renders/I7R1-TW3.png",
+      "photoPath": "photos/A02.jpg"
+    },
+    {
+      "key": "TW4",
+      "title": "Masted tower855: body and mast",
+      "photo": "A03",
+      "traits": "Roof-supported service mast integrated with its host building.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "tower-masted-855-whole",
+      "panelId": "I7R1-TW4",
+      "pairPath": "pairs/I7R1-TW4.png",
+      "nativeCropPath": "renders/I7R1-TW4.png",
+      "photoPath": "photos/A03.jpg"
+    },
+    {
+      "key": "TW5",
+      "title": "Masted tower887: body and mast",
+      "photo": "A03",
+      "traits": "Slender roof/service mast and host-building proportions; generic adaptation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "tower-masted-887-whole",
+      "panelId": "I7R1-TW5",
+      "pairPath": "pairs/I7R1-TW5.png",
+      "nativeCropPath": "renders/I7R1-TW5.png",
+      "photoPath": "photos/A03.jpg"
+    },
+    {
+      "key": "EN1",
+      "title": "City terminal922: curved roof",
+      "photo": "A05",
+      "traits": "Ribbed glazing and vault construction; generic station architecture.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "city-hall-whole",
+      "panelId": "I7R1-EN1",
+      "pairPath": "pairs/I7R1-EN1.png",
+      "nativeCropPath": "renders/I7R1-EN1.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN2",
+      "title": "City terminal922: standing entry",
+      "photo": "A05",
+      "traits": "Structural bays, ribs and grounded entrance construction.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "city-hall-standing",
+      "panelId": "I7R1-EN2",
+      "pairPath": "pairs/I7R1-EN2.png",
+      "nativeCropPath": "renders/I7R1-EN2.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN3",
+      "title": "Existing lake hall shifted screen-left of Petal: native70",
+      "photo": "A05",
+      "traits": "Curved cyan glazing and white ribs of the reused hall; clear standing separation and flat access without external station or Petal arrival stairs. Generic adaptation; not an invented replacement.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "east-hall-whole",
+      "panelId": "I7R1-EN3",
+      "pairPath": "pairs/I7R1-EN3.png",
+      "nativeCropPath": "renders/I7R1-EN3.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "EN4",
+      "title": "LEFT companion: enclosure silhouette",
+      "photo": "A04",
+      "traits": "Low grounded enclosure shape. Eden uses ETFE, not glass; cobalt colour is an adaptation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "blue-companion-whole",
+      "panelId": "I7R1-EN4",
+      "pairPath": "pairs/I7R1-EN4.png",
+      "nativeCropPath": "renders/I7R1-EN4.png",
+      "photoPath": "photos/A04.jpg"
+    },
+    {
+      "key": "EN5",
+      "title": "LEFT companion: ribs and glass",
+      "photo": "A05",
+      "traits": "Glass and structural rib construction; cobalt colour is an adaptation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "blue-companion-whole",
+      "panelId": "I7R1-EN5",
+      "pairPath": "pairs/I7R1-EN5.png",
+      "nativeCropPath": "renders/I7R1-EN5.png",
+      "photoPath": "photos/A05.jpg"
+    },
+    {
+      "key": "RL1",
+      "title": "Guideway: beam, bearing and crosshead",
+      "photo": "T02",
+      "traits": "Deep narrow beam, bearing/cap and shaft relationships; generic guideway.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "rail-heads",
+      "panelId": "I7R1-RL1",
+      "pairPath": "pairs/I7R1-RL1.png",
+      "nativeCropPath": "renders/I7R1-RL1.png",
+      "photoPath": "photos/T02.jpg"
+    },
+    {
+      "key": "RL2",
+      "title": "Guideway: supports and station approach",
+      "photo": "T03",
+      "traits": "Shafts meeting visible surfaces; photo does not specify underwater engineering.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "rail-contacts",
+      "panelId": "I7R1-RL2",
+      "pairPath": "pairs/I7R1-RL2.png",
+      "nativeCropPath": "renders/I7R1-RL2.png",
+      "photoPath": "photos/T03.jpg"
+    },
+    {
+      "key": "TR1",
+      "title": "Train: three-car consist",
+      "photo": "T01",
+      "traits": "Framed windows/doors, rigid cars and dark joints. Photo has four cars; intended game consist has three.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "train-whole",
+      "panelId": "I7R1-TR1",
+      "pairPath": "pairs/I7R1-TR1.png",
+      "nativeCropPath": "renders/I7R1-TR1.png",
+      "photoPath": "photos/T01.jpg"
+    },
+    {
+      "key": "TR2",
+      "title": "Train: intermediate body and joints",
+      "photo": "T01",
+      "traits": "Body/window/door rhythm and inter-car separation; middle car has no outward cab.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "train-body",
+      "panelId": "I7R1-TR2",
+      "pairPath": "pairs/I7R1-TR2.png",
+      "nativeCropPath": "renders/I7R1-TR2.png",
+      "photoPath": "photos/T01.jpg"
+    },
+    {
+      "key": "TR3",
+      "title": "Train: plus-end cab car",
+      "photo": "CAB",
+      "traits": "Blunt dark framed windscreen, pale body and beam skirt; no branding.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "train-plus-cab",
+      "panelId": "I7R1-TR3",
+      "pairPath": "pairs/I7R1-TR3.png",
+      "nativeCropPath": "renders/I7R1-TR3.png",
+      "photoPath": "photos/CAB.jpg"
+    },
+    {
+      "key": "TR4",
+      "title": "Train: minus-end cab car",
+      "photo": "CAB",
+      "traits": "Opposite outward cab language; no operator logos or colour replication.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "train-minus-cab",
+      "panelId": "I7R1-TR4",
+      "pairPath": "pairs/I7R1-TR4.png",
+      "nativeCropPath": "renders/I7R1-TR4.png",
+      "photoPath": "photos/CAB.jpg"
+    },
+    {
+      "key": "WI1",
+      "title": "Turbine: rotor, nacelle and tower",
+      "photo": "N2",
+      "traits": "Rounded hub/nacelle, tapered three-blade rotor and neck; still imagery is not continuous-motion proof.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "turbine-whole",
+      "panelId": "I7R1-WI1",
+      "pairPath": "pairs/I7R1-WI1.png",
+      "nativeCropPath": "renders/I7R1-WI1.png",
+      "photoPath": "photos/N2.jpg"
+    },
+    {
+      "key": "WI2",
+      "title": "Windfarm across connected ridges",
+      "photo": "N1",
+      "traits": "Turbine spacing and varied green ridges; no exact site or evening-light replication. N1 is PD-self, not CC0.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "rear-wind-context",
+      "panelId": "I7R1-WI2",
+      "pairPath": "pairs/I7R1-WI2.png",
+      "nativeCropPath": "renders/I7R1-WI2.png",
+      "photoPath": "photos/N1.jpg"
+    },
+    {
+      "key": "HI1",
+      "title": "Rolling hills: slopes and terrain contacts",
+      "photo": "N3",
+      "traits": "Connected saddles, ridges and terrain contacts; obscured footings are not engineering evidence.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "rear-wind-context",
+      "panelId": "I7R1-HI1",
+      "pairPath": "pairs/I7R1-HI1.png",
+      "nativeCropPath": "renders/I7R1-HI1.png",
+      "photoPath": "photos/N3.jpg"
+    },
+    {
+      "key": "B1-GOLD",
+      "title": "Balloon: gold/red/blue pattern",
+      "photo": "B1",
+      "traits": "Rounded envelope, narrowing skirt, fabric gores, basket and suspension; palette adaptation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "balloon-gold-whole",
+      "panelId": "I7R1-B1-GOLD",
+      "pairPath": "pairs/I7R1-B1-GOLD.png",
+      "nativeCropPath": "renders/I7R1-B1-GOLD.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "B1-CYAN",
+      "title": "Balloon: cyan/white pattern",
+      "photo": "B1",
+      "traits": "Same whole construction photo; cyan/white is palette adaptation, not another source photo.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "balloon-cyan-whole",
+      "panelId": "I7R1-B1-CYAN",
+      "pairPath": "pairs/I7R1-B1-CYAN.png",
+      "nativeCropPath": "renders/I7R1-B1-CYAN.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "B1-PINK",
+      "title": "Balloon: pink/orange pattern",
+      "photo": "B1",
+      "traits": "Same whole construction photo; pink/orange is palette adaptation.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "balloon-pink-whole",
+      "panelId": "I7R1-B1-PINK",
+      "pairPath": "pairs/I7R1-B1-PINK.png",
+      "nativeCropPath": "renders/I7R1-B1-PINK.png",
+      "photoPath": "photos/B1.jpg"
+    },
+    {
+      "key": "D1",
+      "title": "Petal Pavilion: MAGNIFIED native30 shells and base",
+      "photo": "D1",
+      "traits": "Whole D1 broad pointed curved nested shells. 27 petals/3 ninefold rings/12 radial terraces/9 SCHEMATIC pools are source facts, not photo counts or exact unseen plan. Generic unbranded, not religious replica; dusk/people not required.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "petal-whole",
+      "panelId": "I7R1-D1",
+      "pairPath": "pairs/I7R1-D1.png",
+      "nativeCropPath": "renders/I7R1-D1.png",
+      "photoPath": "photos/D1.jpg"
+    },
+    {
+      "key": "P1",
+      "title": "Petal Pavilion: MAGNIFIED native30 whole-model arrival",
+      "photo": "D1",
+      "traits": "Whole D1 broad pointed curved nested shells. Source declares27 petals/3 ninefold rings/12 radial terraces/9 SCHEMATIC pools; not photo counts or exact unseen plan. Generic, unbranded, not a religious replica.",
+      "crop": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "frame": "petal-whole",
+      "panelId": "I7R1-P1",
+      "pairPath": "pairs/I7R1-P1.png",
+      "nativeCropPath": "renders/I7R1-P1.png",
+      "photoPath": "photos/D1.jpg"
+    }
+  ],
+  "references": {
+    "A01": {
+      "id": "A01",
+      "title": "Frankfurt Westhafen Tower 2011a.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Frankfurt_Westhafen_Tower_2011a.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/westhafen.jpg",
+      "dimensions": [
+        1280,
+        1425
+      ],
+      "imageDimensions": [
+        1280,
+        1425
+      ],
+      "caption": "Curved glazing, mullions and crown",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "A02": {
+      "id": "A02",
+      "title": "One Central Park, Chippendale, Sydney 01.jpg",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:One_Central_Park,_Chippendale,_Sydney_01.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/planted-tower.jpg",
+      "dimensions": [
+        1280,
+        1707
+      ],
+      "imageDimensions": [
+        1280,
+        1707
+      ],
+      "caption": "Planted architectural ledges",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "A03": {
+      "id": "A03",
+      "title": "Frankfurt Commerzbank Tower (Kaiserplatz).jpg",
+      "author": "Tilman AB",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Frankfurt_Commerzbank_Tower_(Kaiserplatz).jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/tower-mast.jpg",
+      "dimensions": [
+        1280,
+        1707
+      ],
+      "imageDimensions": [
+        1280,
+        1707
+      ],
+      "caption": "Host building and roof mast",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "A04": {
+      "id": "A04",
+      "title": "Eden Project Temperate Biome, Cornwall.jpg",
+      "author": "tomyst",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Eden_Project_Temperate_Biome,_Cornwall.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/eden-domes.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "imageDimensions": [
+        1280,
+        960
+      ],
+      "caption": "Low enclosure shape; ETFE, not glass",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "A05": {
+      "id": "A05",
+      "title": "Kew Gardens Palm House (view from south-west) 2025-05-14.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House_(view_from_south-west)_2025-05-14.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/kew-palm-house.jpg",
+      "dimensions": [
+        1280,
+        964
+      ],
+      "imageDimensions": [
+        1280,
+        964
+      ],
+      "caption": "Ribbed glazing and vault construction",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "T02": {
+      "id": "T02",
+      "title": "Tama Monorail tracks near Takamatsu — concrete beam, bearing and pier cap",
+      "author": "Haruhiko Okumura from Tsu, Japan",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama_Monorail_tracks.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-guideway-pylons.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "caption": "Guide beam, bearing and crosshead",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "T01": {
+      "id": "T01",
+      "title": "Tama 1000 series set 1110 approaching Tama-Dobutsukoen — complete cab and intermediate sides",
+      "author": "LERK",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1110F-20191231-121548.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-station-approach.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "imageWidth": 1280,
+      "imageHeight": 720,
+      "caption": "Cab, intermediate sides and joints",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "T03": {
+      "id": "T03",
+      "title": "Tama Monorail near Tachikawa — full-height grounded pier sequence",
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama_Toshi_Monorail_near_Tachikawa_station_-_march7-2016.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-grounded-supports.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "caption": "Guideway supports and visible surface contacts",
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "N1": {
+      "id": "N1",
+      "title": "Te Āpiti: modern three-blade turbines across rolling green hills",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain (author dedication, PD-self; not CC0)",
+      "licenseURL": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Te_Apiti_wind_farm_in_early_evening_sunlight.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N1.jpg",
+      "dimensions": [
+        1280,
+        753
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "N2": {
+      "id": "N2",
+      "title": "Operating turbine detail: rounded hub/nacelle, tapered blades and tower",
+      "author": "Adl252",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Enercon_E-53_Ebersheim.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N2.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "N3": {
+      "id": "N3",
+      "title": "Te Āpiti near view: rolling green slopes and planted turbine feet",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Te_Apiti_Wind_Farm,_New_Zealand_02.JPG",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N3.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "N4": {
+      "id": "N4",
+      "title": "Weathered grey limestone cliff beneath blue photographic sky",
+      "author": "Carroll Pierce",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Malham_-_geograph.org.uk_-_4525709.jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N4.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "N5": {
+      "id": "N5",
+      "title": "Waterfall crest continuity, vertical water sheet and soft impact mist",
+      "author": "Giuseppe Milo",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Skogafoss_waterfall_-_Iceland_-_Landscape_photography_(34692750741).jpg",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/nature/N5.jpg",
+      "dimensions": [
+        1080,
+        720
+      ],
+      "note": "Historical authorized supplied N5 input: left1080x720 of1280x720, right200px visitors removed and previously JPEG-reencoded. NOT untouched download. No further photo crop."
+    },
+    "CAB": {
+      "id": "transport-tama-train-exterior",
+      "title": "Tama Toshi Monorail 1000 series — cab, side doors and straddle-beam clearance",
+      "author": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Tama-monorail-1000.JPG",
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-2-reference/architecture/transport/tama-train-exterior.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "imageWidth": 1280,
+      "imageHeight": 960,
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "R1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/assets/rock/rock_face_03_diff_2k.jpg",
+      "author": "Dario Barresi; processing Rico Cilliers",
+      "license": "CC0",
+      "licenseURL": "https://polyhaven.com/license",
+      "sourceURL": "https://polyhaven.com/a/rock_face_03",
+      "title": "Rock Face 03 diffuse photographic scan",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "note": "Whole supplied photograph/scan; fit/letterbox only, no new photo crop."
+    },
+    "B1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/nature/hot-air-balloon-blue-sky-original.jpg",
+      "author": "Kupono Kuwamura / Unsplash via Wikimedia Commons",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_in_blue_sky_(Unsplash).jpg",
+      "directURL": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hot_air_balloon_in_blue_sky_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Hot air balloon in blue sky (Unsplash).jpg",
+      "dimensions": [
+        5760,
+        3840
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "D1": {
+      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/destination/01-petal-pavilion.jpg",
+      "author": "Jorge Láscar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Bahai_Lotus_Temple_in_Delhi.jpg",
+      "directURL": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bahai_Lotus_Temple_in_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bahai Lotus Temple in Delhi.jpg",
+      "dimensions": [
+        2539,
+        1904
+      ],
+      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
+    },
+    "S1": {
+      "id": "S1",
+      "title": "Kloofendal 48d Partly Cloudy (Pure Sky) — official whole tonemapped photograph",
+      "image": "kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg",
+      "author": "Greg Zaal; edited by Jarod Guest",
+      "license": "CC0",
+      "licenseURL": "https://polyhaven.com/license",
+      "sourceURL": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "filesAPI": "https://api.polyhaven.com/files/kloofendal_48d_partly_cloudy_puresky",
+      "apiSelection": "tonemapped.url (official author whole tonemapped JPG; not HDR/EXR, preview sphere or generated render)",
+      "directURL": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_48d_partly_cloudy_puresky.jpg",
+      "downloadedDate": "2026-12-08",
+      "dimensions": [
+        8192,
+        4096
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 22162150,
+      "officialAPIMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
+      "actualMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
+      "actualSHA256": "2bdd7abe32f1d2f7a626e0a6e45bb808313f29bd41d758eacbdba91560e93f04",
+      "note": "Whole official8192x4096 tonemapped JPEG downloaded unchanged. No local photo crop, resizing, tone adjustment, retouch or reencoding. Pair display fit/letterbox only. Author-tonemapped photographic panorama, not untouched RAW or HDR.",
+      "path": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/sky-source/kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg",
+      "currentSourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+      "renderState": "Delivered I7R1-S1 current normal sky context"
+    }
+  },
+  "criticHalves": {
+    "A": [
+      "EN1",
+      "EN2",
+      "EN3",
+      "EN4",
+      "EN5",
+      "RL1",
+      "RL2",
+      "TR1",
+      "TR2",
+      "TR3",
+      "TR4",
+      "D1",
+      "P1",
+      "TW1",
+      "TW2"
+    ],
+    "B": [
+      "S1",
+      "CL1",
+      "CL2",
+      "WF1",
+      "WF2",
+      "WF3",
+      "TW3",
+      "TW4",
+      "TW5",
+      "WI1",
+      "WI2",
+      "HI1",
+      "B1-GOLD",
+      "B1-CYAN",
+      "B1-PINK"
+    ]
+  },
+  "sharedStationViews": [
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
+      "sourceFrame": "petal-athlete-normal70",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8485999999999996,
+      "fovDegrees": 70,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "relativeLink": "../../station-gap-first/destinations/petal-athlete-normal70.png"
+    },
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-terminus-adjoining-detail50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-terminus-adjoining-detail50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
+      "sourceFrame": "petal-terminus-adjoining-detail50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          511,
+          50.641361987427956,
+          -22,
+          -40.36453657309736,
+          -16.147682836469503
+        ],
+        "nativeLeftEye": [
+          510.97601318359375,
+          50.65336227416992,
+          -22.020401000976562
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            510.97601318359375,
+            50.65336227416992,
+            -22.020401000976562
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            511.02398681640625,
+            50.65336227416992,
+            -21.979598999023438
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 1.1452999998092643,
+      "fovDegrees": 50,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
+      "relativeLink": "../../station-gap-first/destinations/petal-terminus-adjoining-detail50.png"
+    },
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-site-contact-front50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-site-contact-front50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
+      "sourceFrame": "petal-site-contact-front50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          420,
+          26,
+          -40,
+          -81.46923439005188,
+          -4.804963665975187
+        ],
+        "nativeLeftEye": [
+          419.9953308105469,
+          26.011999130249023,
+          -40.031150817871094
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            419.9953308105469,
+            26.011999130249023,
+            -40.031150817871094
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            420.0046691894531,
+            26.011999130249023,
+            -39.968849182128906
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 1.3931999994277946,
+      "fovDegrees": 50,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof; ORIGINAL edge-clipped front framing retained, not a full-front claim",
+      "relativeLink": "../../station-gap-first/destinations/petal-site-contact-front50.png"
+    },
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/petal-site-contact-front50-reframed.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/petal-site-contact-front50-reframed.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/report.json",
+      "sourceFrame": "petal-site-contact-front50-reframed",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          330,
+          32,
+          -40,
+          -85.00432575849183,
+          -3.5876336513318896
+        ],
+        "nativeLeftEye": [
+          329.99725341796875,
+          32.012001037597656,
+          -40.03137969970703
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            329.99725341796875,
+            32.012001037597656,
+            -40.03137969970703
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            330.00274658203125,
+            32.012001037597656,
+            -39.96862030029297
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8205000001907357,
+      "fovDegrees": 50,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof; approved site-camera-only reframe, NOT athlete-body change",
+      "relativeLink": "../../station-gap-first/supplements/petal-site-contact-front50-reframed.png"
+    },
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/petal-buffer-inside-platform50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/petal-buffer-inside-platform50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/report.json",
+      "sourceFrame": "petal-buffer-inside-platform50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          634,
+          14,
+          -146.64101615137753,
+          -50.19442890773481,
+          -2.931827580835159
+        ],
+        "nativeLeftEye": [
+          633.9798583984375,
+          14.01200008392334,
+          -146.66522216796875
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            633.9798583984375,
+            14.01200008392334,
+            -146.66522216796875
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            634.0201416015625,
+            14.01200008392334,
+            -146.6168212890625
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8210000000000005,
+      "fovDegrees": 50,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "INSIDE-PLATFORM NORMAL-PRUNED diagnostic; native50deg; both eyes; NOT walking/full-back/top/physical clearance proof; root west50 scope label is historical, actual frame pose is authoritative",
+      "relativeLink": "../../qualified-9662e35/buffer/petal-buffer-inside-platform50.png"
+    }
+  ],
+  "roleMap": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/role-to-frame-map.json",
+  "clockSemantics": {
+    "assets": "EXISTING ART-ONLY app.timeScale0/ctx.time20; rotor-detail-time22 uses22. Actual train values may be null/absent: preserve exactly. Frozen stills are not motion/FPS/train-only-live proof.",
+    "hall-correction": "EXISTING corrected EN3 native70 ART20/app.timeScale0/train114, actualClock20/0; historical time75 filename is not train time.",
+    "supplements": "Original athlete SAME body/aim MAGNIFIED native30, not closer-body/native70/second zoom; train114ONLY/worldLIVE; actual state.time in report.",
+    "destinations": "Original FIRST3/athlete70 unchanged; train114ONLY/worldLIVE, not controlled ART20.",
+    "front-supplement": "C4-approved site-camera-only50 eye330,32,-40/target616,14,-65; train114ONLY/worldLIVE. Athlete70 never changed.",
+    "buffer": "ONLY current inside-platform50: train114ONLY/worldLIVE; explicit INSIDE-PLATFORM NORMAL-PRUNED diagnostic, not walking/full-backs/tops proof. Failed outside west50/metadata history excluded."
+  },
+  "publicationStatus": {
+    "consensus": "A GO/B GO WITH FOLLOWUPS/C4acceptedwithBincidentalhistorycaveat",
+    "publicQA": "Sourcepublic63pending",
+    "noPerfectHistoryIsolationClaim": true
+  }
+}

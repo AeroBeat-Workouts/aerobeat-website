@@ -21,6 +21,11 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
   const batches=[batch('structure'),batch('glass'),batch('planting')],parts=[];
   const [structure,glass,planting]=batches,siteY=0.08,buriedY=-1.2,deckY=landing[1];
   const W=p=>[centre[0]+p[0],p[1],centre[2]+p[2]];
+  // C4: FRONT seating only; rear remains intentionally culled. The two fixed
+  // review eyes are centre-relative versions of existing front and 3/4 poses.
+  // R2m +/-.2m covers native eyes/lean, not a walk-around or rear domain.
+  const frontEyes=[[centre[0]-200,26,centre[2]+15],[centre[0]-140,30,centre[2]+145]];
+  let frontJoin=false;
   // Winding and the true face plane are calculated BEFORE filtering. Supplied
   // shell normals are calculated from the full roof, never the retained subset.
   function triangle(b,points,uvs,desired,normals){
@@ -36,7 +41,10 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
     // Exact maximum of this face plane over R2m / eye Y .6..2.2m.
     const facing=n[0]*(eye.x-c[0])+n[2]*(eye.z-c[2])+2*Math.hypot(n[0],n[2])
       +Math.max(n[1]*(0.6-c[1]),n[1]*(2.2-c[1]));
-    if(prune&&facing<=0)return;
+    const frontFacing=frontJoin&&frontEyes.some(([x,y,z])=>
+      n[0]*(x-c[0])+n[2]*(z-c[2])+2*Math.hypot(n[0],n[2])
+        +Math.max(n[1]*(y-.2-c[1]),n[1]*(y+.2-c[1]))>0);
+    if(prune&&facing<=0&&!frontFacing)return;
     const first=b.p.length/3;
     for(let j=0;j<3;j++){b.p.push(...p[j]);b.n.push(...(ns?ns[j]:n));b.uv.push(...uv[j]);}
     b.idx.push(first,first+1,first+2);
@@ -46,7 +54,9 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
     triangle(b,[p[0],p[2],p[3]],[uv[0],uv[2],uv[3]],n);
   }
   function part(kind,b,make,meta={}){
-    const firstIndex=b.idx.length;make();
+    const firstIndex=b.idx.length,previous=frontJoin;
+    frontJoin=['site-curb','podium','glazing','body-roof','arrival-access','shell'].includes(kind);
+    make();frontJoin=previous;
     parts.push({kind,batch:b.name,firstIndex,indexCount:b.idx.length-firstIndex,...meta});
   }
   function box(b,c,half,uvX=0){

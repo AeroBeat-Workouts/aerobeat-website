@@ -1,0 +1,3808 @@
+{
+  "sourcePin": "af1303f1506dab7cf9bfc773597a9f45b074aa4b",
+  "scope": "I8 native70 local-built DEFAULT C3 FRONT-only QA; no critic/public/physical-headset/FPS/walking approval",
+  "pass": true,
+  "build": {
+    "files": 64,
+    "coreBytes": 8110792,
+    "fullBytesIncludingEngine": 13619322
+  },
+  "nativeSourceHashes": [
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/index.js",
+      "sha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c",
+      "expectedSha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/palette.js",
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f",
+      "expectedSha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/kit-parts.js",
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc",
+      "expectedSha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/shaders.js",
+      "sha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d",
+      "expectedSha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/geometry.js",
+      "sha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937",
+      "expectedSha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/shoreline.js",
+      "sha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20",
+      "expectedSha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/cliff.js",
+      "sha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7",
+      "expectedSha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/distant-city.js",
+      "sha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369",
+      "expectedSha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/meadow.js",
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186",
+      "expectedSha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/wind-turbines.js",
+      "sha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0",
+      "expectedSha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/sky.js",
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47",
+      "expectedSha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/balloons.js",
+      "sha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e",
+      "expectedSha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/destination.js",
+      "sha256": "91fbc5dad66dbadcee5bafabe72db2296c4ee403f5e3eaa22252a6fd54501b49",
+      "expectedSha256": "91fbc5dad66dbadcee5bafabe72db2296c4ee403f5e3eaa22252a6fd54501b49"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/environment-map.js",
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2",
+      "expectedSha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/art.js",
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de",
+      "expectedSha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/destination-layout.js",
+      "sha256": "84c2a46527b31012cc212aa5dfabef80328c907d9b007008d27ff4b9152bd37e",
+      "expectedSha256": "84c2a46527b31012cc212aa5dfabef80328c907d9b007008d27ff4b9152bd37e"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/platform.js",
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc",
+      "expectedSha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/scenery.js",
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae",
+      "expectedSha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/monorail.js",
+      "sha256": "c9e8a9c960179d6047c82537fbc886b905e8f67bec150afd9b5cc0e48cfa01ea",
+      "expectedSha256": "c9e8a9c960179d6047c82537fbc886b905e8f67bec150afd9b5cc0e48cfa01ea"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/city-structures.js",
+      "sha256": "fb15042ec7b7b3888d95c5f166f7399751cdd4bdb0090d80923f559faf740e20",
+      "expectedSha256": "fb15042ec7b7b3888d95c5f166f7399751cdd4bdb0090d80923f559faf740e20"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/destination-petal.js",
+      "sha256": "d9b892e43c73ff136fbba17df0dad44fb24a26bb57a151452e51529fa656fee1",
+      "expectedSha256": "d9b892e43c73ff136fbba17df0dad44fb24a26bb57a151452e51529fa656fee1"
+    },
+    {
+      "path": "/.review/aero-iteration-8/af1303f/built/vr/theme/src/parts.js",
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18",
+      "expectedSha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    }
+  ],
+  "primaryFrames": [
+    {
+      "view": "standing70",
+      "nativeBothEyes": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-standing70.png",
+      "fullEyeExtracts": [
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-standing70-full-LEFT.png",
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-standing70-full-RIGHT.png"
+      ],
+      "pose": [
+        0,
+        1.6,
+        0,
+        -84.93057986738751,
+        2.1529809814205554
+      ],
+      "fov": 70,
+      "actual": {
+        "contextTime": 20,
+        "appTimeScale": 0,
+        "train": {
+          "s": 1373.8878705829416,
+          "len": 1405.8878705829416,
+          "s0": 44,
+          "sEast": 1022.9795260436782,
+          "s1": 1373.8878705829416,
+          "timetable": {
+            "eastArrival": 75,
+            "eastDeparture": 79,
+            "destinationArrival": 114,
+            "destinationDeparture": 118,
+            "eastReturnArrival": 153,
+            "eastReturnDeparture": 157,
+            "cityArrival": 232,
+            "cycle": 236
+          },
+          "legSeconds": [
+            75,
+            35
+          ],
+          "dwellSeconds": 4,
+          "arrival": {
+            "id": "destination",
+            "platformY": 12.64136198742796,
+            "platforms": [
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -148.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              },
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -164.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              }
+            ],
+            "concourse": {
+              "start": [
+                640,
+                12.64136198742796,
+                -150.64101615137753
+              ],
+              "end": [
+                640,
+                12.64136198742796,
+                -146.64101615137753
+              ],
+              "width": 8,
+              "integrated": true
+            },
+            "landing": [
+              620,
+              12.64136198742796,
+              -108
+            ],
+            "boardingJoin": {
+              "centre": [
+                640,
+                12.64136198742796,
+                -148.64101615137753
+              ],
+              "width": 8,
+              "platformEdgeZ": -142.64101615137753,
+              "gap": 0
+            },
+            "groundAccess": {
+              "start": [
+                620,
+                0.16,
+                -142.04101615137753
+              ],
+              "end": [
+                620,
+                0.16,
+                -122
+              ],
+              "width": 8
+            },
+            "stationParts": [
+              {
+                "kind": "plaza",
+                "firstIndex": 6432,
+                "indexCount": 18,
+                "topY": 0.16,
+                "start": [
+                  620,
+                  0.16,
+                  -142.04101615137753
+                ],
+                "end": [
+                  620,
+                  0.16,
+                  -122
+                ],
+                "width": 8
+              },
+              {
+                "kind": "buffer",
+                "firstIndex": 6450,
+                "indexCount": 72,
+                "bounds": [
+                  [
+                    645,
+                    647
+                  ],
+                  [
+                    12.24136198742796,
+                    14.14136198742796
+                  ],
+                  [
+                    -159.14101615137753,
+                    -154.14101615137753
+                  ]
+                ],
+                "cabClearance": 5
+              }
+            ],
+            "firstIndex": 6360,
+            "platformIndexCount": 72,
+            "indexCount": 162
+          },
+          "centre": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "deck": [
+            616.0025520208719,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "height": 3.9,
+          "sink": 0,
+          "bottom": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "top": [
+            616,
+            15.24136198742796,
+            -156.64101615137753
+          ],
+          "pixels": {
+            "deck": [
+              [
+                936,
+                494.2
+              ],
+              [
+                944,
+                490.9
+              ],
+              [
+                952,
+                488.3
+              ],
+              [
+                960,
+                485.9
+              ],
+              [
+                968,
+                483.8
+              ],
+              [
+                976,
+                481.9
+              ],
+              [
+                984,
+                480.2
+              ],
+              [
+                992,
+                479
+              ],
+              [
+                1000,
+                476.9
+              ],
+              [
+                1008,
+                475.2
+              ],
+              [
+                1016,
+                473.9
+              ],
+              [
+                1024,
+                472.3
+              ],
+              [
+                1032,
+                471.5
+              ],
+              [
+                1040,
+                470.4
+              ],
+              [
+                1048,
+                469.9
+              ],
+              [
+                1056,
+                469.4
+              ],
+              [
+                1064,
+                469.6
+              ],
+              [
+                1072,
+                469.7
+              ],
+              [
+                1080,
+                470.4
+              ],
+              [
+                1088,
+                471
+              ],
+              [
+                1096,
+                471.6
+              ],
+              [
+                1104,
+                472.2
+              ],
+              [
+                1112,
+                473
+              ],
+              [
+                1120,
+                473.8
+              ],
+              [
+                1128,
+                474.7
+              ],
+              [
+                1136,
+                476.5
+              ],
+              [
+                1144,
+                476.9
+              ],
+              [
+                1152,
+                478.1
+              ],
+              [
+                1160,
+                478.6
+              ],
+              [
+                1168,
+                478.6
+              ],
+              [
+                1176,
+                481.2
+              ],
+              [
+                1184,
+                481.3
+              ],
+              [
+                1192,
+                482.3
+              ],
+              [
+                1200,
+                484.5
+              ],
+              [
+                1208,
+                485.3
+              ],
+              [
+                1216,
+                486.6
+              ],
+              [
+                1224,
+                487.2
+              ],
+              [
+                1232,
+                486.6
+              ],
+              [
+                1240,
+                487.7
+              ],
+              [
+                1248,
+                489.4
+              ],
+              [
+                1256,
+                492.6
+              ],
+              [
+                1264,
+                493.6
+              ],
+              [
+                1272,
+                495
+              ],
+              [
+                1280,
+                496.4
+              ],
+              [
+                1288,
+                497.8
+              ],
+              [
+                1296,
+                499.1
+              ],
+              [
+                1304,
+                500.2
+              ],
+              [
+                1312,
+                501.2
+              ],
+              [
+                1320,
+                502
+              ],
+              [
+                1328,
+                504.6
+              ],
+              [
+                1332,
+                506.3
+              ]
+            ],
+            "size": [
+              2048,
+              1024
+            ]
+          },
+          "cars": [
+            {
+              "role": "cab",
+              "centre": [
+                599.8,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "intermediate",
+              "centre": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "cab",
+              "centre": [
+                632.2,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            }
+          ],
+          "stations": [
+            {
+              "id": "city",
+              "centre": [
+                -203.18076242741301,
+                19.3,
+                -627.9471138395455
+              ],
+              "forward": [
+                0.34695611282741545,
+                0,
+                0.9378813655104199
+              ],
+              "railY": 18,
+              "platformY": 19.3,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 44,
+              "stop": [
+                -203.18076242741301,
+                18,
+                -627.9471138395455
+              ]
+            },
+            {
+              "id": "east",
+              "centre": [
+                412.286617484851,
+                12.64136198742796,
+                -298.0004591251896
+              ],
+              "forward": [
+                0.8792645397198672,
+                0,
+                -0.4763337791834737
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 1022.9795260436782,
+              "stop": [
+                412.286617484851,
+                11.341361987427959,
+                -298.0004591251896
+              ]
+            },
+            {
+              "id": "destination",
+              "centre": [
+                616,
+                12.64136198742796,
+                -156.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "guidewayEndOffset": 32,
+              "s": 1373.8878705829416,
+              "stop": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ]
+            }
+          ],
+          "terminus": {
+            "stopS": 1373.8878705829416,
+            "endS": 1405.8878705829416,
+            "end": [
+              648,
+              11.341361987427959,
+              -156.64101615137753
+            ],
+            "endClearance": 8
+          },
+          "beam": {
+            "width": 0.85,
+            "depth": 1.8,
+            "topAboveCarBottom": 0.9,
+            "slotWidth": 2.4,
+            "slotHeight": 1.2
+          },
+          "supportCount": 37,
+          "cost": {
+            "draws": 2,
+            "bridgeTriangles": 2174,
+            "trainTriangles": 180,
+            "textureBytes": 0
+          },
+          "screen": {
+            "centre": [
+              694.0386987054766,
+              990.2650194616353,
+              627.3542253908458
+            ],
+            "deck": [
+              694.0400902677459,
+              990.2651056172305,
+              627.3567656345753
+            ],
+            "top": [
+              694.0905241559523,
+              981.7428845480888,
+              627.5007396724764
+            ],
+            "cars": [
+              [
+                684.9721065093185,
+                989.7036808404835,
+                611.2289856371226
+              ],
+              [
+                694.0386987054766,
+                990.2650194616353,
+                627.3542253908458
+              ],
+              [
+                702.6508833227404,
+                990.7982244115847,
+                643.4794651445691
+              ]
+            ]
+          }
+        },
+        "trainActualTimeField": "ABSENT in existing train state API; requested114 and actual car/position state retained",
+        "exposure": 1,
+        "gammaCorrection": "ABSENT",
+        "toneMapping": "ABSENT",
+        "region": [
+          {
+            "centre": [
+              617.7245670280472,
+              36.72068099371398,
+              -53.78427649749777
+            ],
+            "halfExtents": [
+              85.72456702804726,
+              37.92068099371398,
+              86.78427649749777
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "name": "destination-petal-structure",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 3,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 3,
+                "drawCount": 18
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-glass",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 18
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-planting",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 18
+              }
+            ]
+          }
+        ]
+      },
+      "state": {
+        "requested": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              -0.0027834249194711447,
+              1.6119999885559082,
+              -0.031376782804727554
+            ],
+            "xzRadius": 0.03149999926122824,
+            "matrix": [
+              0.13225677609443665,
+              -0.05344245955348015,
+              0.9955096244812012,
+              0.9953851699829102,
+              2.2109409858472873e-09,
+              1.4271398782730103,
+              0.0375724621117115,
+              0.03756776452064514,
+              1.4908941984176636,
+              0.004740862641483545,
+              -0.08831135183572769,
+              -0.08830031007528305,
+              0.047147590667009354,
+              -2.3005495071411133,
+              -0.1605730503797531,
+              -0.06055923178792
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              0.0027834249194711447,
+              1.6119999885559082,
+              0.031376782804727554
+            ],
+            "xzRadius": 0.03149999926122824,
+            "matrix": [
+              0.13225677609443665,
+              -0.05344245955348015,
+              0.9955096244812012,
+              0.9953851699829102,
+              2.2109409858472873e-09,
+              1.4271398782730103,
+              0.0375724621117115,
+              0.03756776452064514,
+              1.4908941984176636,
+              0.004740862641483545,
+              -0.08831135183572769,
+              -0.08830031007528305,
+              -0.04714759439229965,
+              -2.3005495071411133,
+              -0.1605730503797531,
+              -0.06055923178792
+            ]
+          }
+        ]
+      },
+      "sourcePin": "af1303f1506dab7cf9bfc773597a9f45b074aa4b"
+    },
+    {
+      "view": "front50",
+      "nativeBothEyes": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "fullEyeExtracts": [
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50-full-LEFT.png",
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50-full-RIGHT.png"
+      ],
+      "pose": [
+        420,
+        26,
+        -40,
+        -85.710846671181,
+        -0.28567419166333874
+      ],
+      "fov": 50,
+      "actual": {
+        "contextTime": 20,
+        "appTimeScale": 0,
+        "train": {
+          "s": 1373.8878705829416,
+          "len": 1405.8878705829416,
+          "s0": 44,
+          "sEast": 1022.9795260436782,
+          "s1": 1373.8878705829416,
+          "timetable": {
+            "eastArrival": 75,
+            "eastDeparture": 79,
+            "destinationArrival": 114,
+            "destinationDeparture": 118,
+            "eastReturnArrival": 153,
+            "eastReturnDeparture": 157,
+            "cityArrival": 232,
+            "cycle": 236
+          },
+          "legSeconds": [
+            75,
+            35
+          ],
+          "dwellSeconds": 4,
+          "arrival": {
+            "id": "destination",
+            "platformY": 12.64136198742796,
+            "platforms": [
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -148.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              },
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -164.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              }
+            ],
+            "concourse": {
+              "start": [
+                640,
+                12.64136198742796,
+                -150.64101615137753
+              ],
+              "end": [
+                640,
+                12.64136198742796,
+                -146.64101615137753
+              ],
+              "width": 8,
+              "integrated": true
+            },
+            "landing": [
+              620,
+              12.64136198742796,
+              -108
+            ],
+            "boardingJoin": {
+              "centre": [
+                640,
+                12.64136198742796,
+                -148.64101615137753
+              ],
+              "width": 8,
+              "platformEdgeZ": -142.64101615137753,
+              "gap": 0
+            },
+            "groundAccess": {
+              "start": [
+                620,
+                0.16,
+                -142.04101615137753
+              ],
+              "end": [
+                620,
+                0.16,
+                -122
+              ],
+              "width": 8
+            },
+            "stationParts": [
+              {
+                "kind": "plaza",
+                "firstIndex": 6432,
+                "indexCount": 18,
+                "topY": 0.16,
+                "start": [
+                  620,
+                  0.16,
+                  -142.04101615137753
+                ],
+                "end": [
+                  620,
+                  0.16,
+                  -122
+                ],
+                "width": 8
+              },
+              {
+                "kind": "buffer",
+                "firstIndex": 6450,
+                "indexCount": 72,
+                "bounds": [
+                  [
+                    645,
+                    647
+                  ],
+                  [
+                    12.24136198742796,
+                    14.14136198742796
+                  ],
+                  [
+                    -159.14101615137753,
+                    -154.14101615137753
+                  ]
+                ],
+                "cabClearance": 5
+              }
+            ],
+            "firstIndex": 6360,
+            "platformIndexCount": 72,
+            "indexCount": 162
+          },
+          "centre": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "deck": [
+            616.0025520208719,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "height": 3.9,
+          "sink": 0,
+          "bottom": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "top": [
+            616,
+            15.24136198742796,
+            -156.64101615137753
+          ],
+          "pixels": {
+            "deck": [
+              [
+                936,
+                494.2
+              ],
+              [
+                944,
+                490.9
+              ],
+              [
+                952,
+                488.3
+              ],
+              [
+                960,
+                485.9
+              ],
+              [
+                968,
+                483.8
+              ],
+              [
+                976,
+                481.9
+              ],
+              [
+                984,
+                480.2
+              ],
+              [
+                992,
+                479
+              ],
+              [
+                1000,
+                476.9
+              ],
+              [
+                1008,
+                475.2
+              ],
+              [
+                1016,
+                473.9
+              ],
+              [
+                1024,
+                472.3
+              ],
+              [
+                1032,
+                471.5
+              ],
+              [
+                1040,
+                470.4
+              ],
+              [
+                1048,
+                469.9
+              ],
+              [
+                1056,
+                469.4
+              ],
+              [
+                1064,
+                469.6
+              ],
+              [
+                1072,
+                469.7
+              ],
+              [
+                1080,
+                470.4
+              ],
+              [
+                1088,
+                471
+              ],
+              [
+                1096,
+                471.6
+              ],
+              [
+                1104,
+                472.2
+              ],
+              [
+                1112,
+                473
+              ],
+              [
+                1120,
+                473.8
+              ],
+              [
+                1128,
+                474.7
+              ],
+              [
+                1136,
+                476.5
+              ],
+              [
+                1144,
+                476.9
+              ],
+              [
+                1152,
+                478.1
+              ],
+              [
+                1160,
+                478.6
+              ],
+              [
+                1168,
+                478.6
+              ],
+              [
+                1176,
+                481.2
+              ],
+              [
+                1184,
+                481.3
+              ],
+              [
+                1192,
+                482.3
+              ],
+              [
+                1200,
+                484.5
+              ],
+              [
+                1208,
+                485.3
+              ],
+              [
+                1216,
+                486.6
+              ],
+              [
+                1224,
+                487.2
+              ],
+              [
+                1232,
+                486.6
+              ],
+              [
+                1240,
+                487.7
+              ],
+              [
+                1248,
+                489.4
+              ],
+              [
+                1256,
+                492.6
+              ],
+              [
+                1264,
+                493.6
+              ],
+              [
+                1272,
+                495
+              ],
+              [
+                1280,
+                496.4
+              ],
+              [
+                1288,
+                497.8
+              ],
+              [
+                1296,
+                499.1
+              ],
+              [
+                1304,
+                500.2
+              ],
+              [
+                1312,
+                501.2
+              ],
+              [
+                1320,
+                502
+              ],
+              [
+                1328,
+                504.6
+              ],
+              [
+                1332,
+                506.3
+              ]
+            ],
+            "size": [
+              2048,
+              1024
+            ]
+          },
+          "cars": [
+            {
+              "role": "cab",
+              "centre": [
+                599.8,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "intermediate",
+              "centre": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "cab",
+              "centre": [
+                632.2,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            }
+          ],
+          "stations": [
+            {
+              "id": "city",
+              "centre": [
+                -203.18076242741301,
+                19.3,
+                -627.9471138395455
+              ],
+              "forward": [
+                0.34695611282741545,
+                0,
+                0.9378813655104199
+              ],
+              "railY": 18,
+              "platformY": 19.3,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 44,
+              "stop": [
+                -203.18076242741301,
+                18,
+                -627.9471138395455
+              ]
+            },
+            {
+              "id": "east",
+              "centre": [
+                412.286617484851,
+                12.64136198742796,
+                -298.0004591251896
+              ],
+              "forward": [
+                0.8792645397198672,
+                0,
+                -0.4763337791834737
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 1022.9795260436782,
+              "stop": [
+                412.286617484851,
+                11.341361987427959,
+                -298.0004591251896
+              ]
+            },
+            {
+              "id": "destination",
+              "centre": [
+                616,
+                12.64136198742796,
+                -156.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "guidewayEndOffset": 32,
+              "s": 1373.8878705829416,
+              "stop": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ]
+            }
+          ],
+          "terminus": {
+            "stopS": 1373.8878705829416,
+            "endS": 1405.8878705829416,
+            "end": [
+              648,
+              11.341361987427959,
+              -156.64101615137753
+            ],
+            "endClearance": 8
+          },
+          "beam": {
+            "width": 0.85,
+            "depth": 1.8,
+            "topAboveCarBottom": 0.9,
+            "slotWidth": 2.4,
+            "slotHeight": 1.2
+          },
+          "supportCount": 37,
+          "cost": {
+            "draws": 2,
+            "bridgeTriangles": 2174,
+            "trainTriangles": 180,
+            "textureBytes": 0
+          },
+          "screen": {
+            "centre": [
+              -108.33731631904936,
+              1097.6123765471496,
+              204.24523022987694
+            ],
+            "deck": [
+              -108.32262966407643,
+              1097.6105340593667,
+              204.24777507165686
+            ],
+            "top": [
+              -108.4348475285072,
+              1058.3114720150486,
+              204.22578508497963
+            ],
+            "cars": [
+              [
+                -209.5752937080152,
+                1110.31300421401,
+                188.090802463077
+              ],
+              [
+                -108.33731631904936,
+                1097.6123765471496,
+                204.24523022987694
+              ],
+              [
+                -21.940029771914404,
+                1086.773560954792,
+                220.39965799667686
+              ]
+            ]
+          }
+        },
+        "trainActualTimeField": "ABSENT in existing train state API; requested114 and actual car/position state retained",
+        "exposure": 1,
+        "gammaCorrection": "ABSENT",
+        "toneMapping": "ABSENT",
+        "region": [
+          {
+            "centre": [
+              617.7245670280472,
+              36.72068099371398,
+              -53.78427649749777
+            ],
+            "halfExtents": [
+              85.72456702804726,
+              37.92068099371398,
+              86.78427649749777
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "name": "destination-petal-structure",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 3,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 3,
+                "drawCount": 42
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-glass",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 42
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-planting",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 42
+              }
+            ]
+          }
+        ]
+      },
+      "state": {
+        "requested": [
+          420,
+          26,
+          -40,
+          -85.710846671181,
+          -0.28567419166333874
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              419.9976501464844,
+              26.011999130249023,
+              -40.031410217285156
+            ],
+            "xzRadius": 421.9011020755377,
+            "matrix": [
+              0.16809189319610596,
+              0.010662426240742207,
+              0.9973115921020508,
+              0.9971868991851807,
+              -7.901126974907413e-11,
+              2.1444802284240723,
+              -0.004986558109521866,
+              -0.004985934589058161,
+              2.2412233352661133,
+              -0.0007996826898306608,
+              -0.07479842752218246,
+              -0.07478907704353333,
+              19.121135711669922,
+              -60.29242706298828,
+              -421.8331298828125,
+              -421.6803894042969
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              420.0023498535156,
+              26.011999130249023,
+              -39.968589782714844
+            ],
+            "xzRadius": 421.8998246642132,
+            "matrix": [
+              0.16809189319610596,
+              0.010662426240742207,
+              0.9973115921020508,
+              0.9971868991851807,
+              -7.901126974907413e-11,
+              2.1444802284240723,
+              -0.004986558109521866,
+              -0.004985934589058161,
+              2.2412233352661133,
+              -0.0007996826898306608,
+              -0.07479842752218246,
+              -0.07478907704353333,
+              18.979549407958984,
+              -60.29242706298828,
+              -421.8330993652344,
+              -421.68035888671875
+            ]
+          }
+        ]
+      },
+      "sourcePin": "af1303f1506dab7cf9bfc773597a9f45b074aa4b"
+    },
+    {
+      "view": "closer-three-quarter70",
+      "nativeBothEyes": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "fullEyeExtracts": [
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70-full-LEFT.png",
+        "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70-full-RIGHT.png"
+      ],
+      "pose": [
+        480,
+        30,
+        90,
+        -43.99491399474582,
+        -1.4210419130401517
+      ],
+      "fov": 70,
+      "actual": {
+        "contextTime": 20,
+        "appTimeScale": 0,
+        "train": {
+          "s": 1373.8878705829416,
+          "len": 1405.8878705829416,
+          "s0": 44,
+          "sEast": 1022.9795260436782,
+          "s1": 1373.8878705829416,
+          "timetable": {
+            "eastArrival": 75,
+            "eastDeparture": 79,
+            "destinationArrival": 114,
+            "destinationDeparture": 118,
+            "eastReturnArrival": 153,
+            "eastReturnDeparture": 157,
+            "cityArrival": 232,
+            "cycle": 236
+          },
+          "legSeconds": [
+            75,
+            35
+          ],
+          "dwellSeconds": 4,
+          "arrival": {
+            "id": "destination",
+            "platformY": 12.64136198742796,
+            "platforms": [
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -148.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              },
+              {
+                "centre": [
+                  616,
+                  12.64136198742796,
+                  -164.64101615137753
+                ],
+                "forward": [
+                  1,
+                  0,
+                  0
+                ],
+                "halfWidth": 6,
+                "halfLength": 38
+              }
+            ],
+            "concourse": {
+              "start": [
+                640,
+                12.64136198742796,
+                -150.64101615137753
+              ],
+              "end": [
+                640,
+                12.64136198742796,
+                -146.64101615137753
+              ],
+              "width": 8,
+              "integrated": true
+            },
+            "landing": [
+              620,
+              12.64136198742796,
+              -108
+            ],
+            "boardingJoin": {
+              "centre": [
+                640,
+                12.64136198742796,
+                -148.64101615137753
+              ],
+              "width": 8,
+              "platformEdgeZ": -142.64101615137753,
+              "gap": 0
+            },
+            "groundAccess": {
+              "start": [
+                620,
+                0.16,
+                -142.04101615137753
+              ],
+              "end": [
+                620,
+                0.16,
+                -122
+              ],
+              "width": 8
+            },
+            "stationParts": [
+              {
+                "kind": "plaza",
+                "firstIndex": 6432,
+                "indexCount": 18,
+                "topY": 0.16,
+                "start": [
+                  620,
+                  0.16,
+                  -142.04101615137753
+                ],
+                "end": [
+                  620,
+                  0.16,
+                  -122
+                ],
+                "width": 8
+              },
+              {
+                "kind": "buffer",
+                "firstIndex": 6450,
+                "indexCount": 72,
+                "bounds": [
+                  [
+                    645,
+                    647
+                  ],
+                  [
+                    12.24136198742796,
+                    14.14136198742796
+                  ],
+                  [
+                    -159.14101615137753,
+                    -154.14101615137753
+                  ]
+                ],
+                "cabClearance": 5
+              }
+            ],
+            "firstIndex": 6360,
+            "platformIndexCount": 72,
+            "indexCount": 162
+          },
+          "centre": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "deck": [
+            616.0025520208719,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "height": 3.9,
+          "sink": 0,
+          "bottom": [
+            616,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "top": [
+            616,
+            15.24136198742796,
+            -156.64101615137753
+          ],
+          "pixels": {
+            "deck": [
+              [
+                936,
+                494.2
+              ],
+              [
+                944,
+                490.9
+              ],
+              [
+                952,
+                488.3
+              ],
+              [
+                960,
+                485.9
+              ],
+              [
+                968,
+                483.8
+              ],
+              [
+                976,
+                481.9
+              ],
+              [
+                984,
+                480.2
+              ],
+              [
+                992,
+                479
+              ],
+              [
+                1000,
+                476.9
+              ],
+              [
+                1008,
+                475.2
+              ],
+              [
+                1016,
+                473.9
+              ],
+              [
+                1024,
+                472.3
+              ],
+              [
+                1032,
+                471.5
+              ],
+              [
+                1040,
+                470.4
+              ],
+              [
+                1048,
+                469.9
+              ],
+              [
+                1056,
+                469.4
+              ],
+              [
+                1064,
+                469.6
+              ],
+              [
+                1072,
+                469.7
+              ],
+              [
+                1080,
+                470.4
+              ],
+              [
+                1088,
+                471
+              ],
+              [
+                1096,
+                471.6
+              ],
+              [
+                1104,
+                472.2
+              ],
+              [
+                1112,
+                473
+              ],
+              [
+                1120,
+                473.8
+              ],
+              [
+                1128,
+                474.7
+              ],
+              [
+                1136,
+                476.5
+              ],
+              [
+                1144,
+                476.9
+              ],
+              [
+                1152,
+                478.1
+              ],
+              [
+                1160,
+                478.6
+              ],
+              [
+                1168,
+                478.6
+              ],
+              [
+                1176,
+                481.2
+              ],
+              [
+                1184,
+                481.3
+              ],
+              [
+                1192,
+                482.3
+              ],
+              [
+                1200,
+                484.5
+              ],
+              [
+                1208,
+                485.3
+              ],
+              [
+                1216,
+                486.6
+              ],
+              [
+                1224,
+                487.2
+              ],
+              [
+                1232,
+                486.6
+              ],
+              [
+                1240,
+                487.7
+              ],
+              [
+                1248,
+                489.4
+              ],
+              [
+                1256,
+                492.6
+              ],
+              [
+                1264,
+                493.6
+              ],
+              [
+                1272,
+                495
+              ],
+              [
+                1280,
+                496.4
+              ],
+              [
+                1288,
+                497.8
+              ],
+              [
+                1296,
+                499.1
+              ],
+              [
+                1304,
+                500.2
+              ],
+              [
+                1312,
+                501.2
+              ],
+              [
+                1320,
+                502
+              ],
+              [
+                1328,
+                504.6
+              ],
+              [
+                1332,
+                506.3
+              ]
+            ],
+            "size": [
+              2048,
+              1024
+            ]
+          },
+          "cars": [
+            {
+              "role": "cab",
+              "centre": [
+                599.8,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "intermediate",
+              "centre": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            },
+            {
+              "role": "cab",
+              "centre": [
+                632.2,
+                11.341361987427959,
+                -156.64101615137753
+              ],
+              "length": 15.6,
+              "width": 3.2,
+              "height": 3.9
+            }
+          ],
+          "stations": [
+            {
+              "id": "city",
+              "centre": [
+                -203.18076242741301,
+                19.3,
+                -627.9471138395455
+              ],
+              "forward": [
+                0.34695611282741545,
+                0,
+                0.9378813655104199
+              ],
+              "railY": 18,
+              "platformY": 19.3,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 44,
+              "stop": [
+                -203.18076242741301,
+                18,
+                -627.9471138395455
+              ]
+            },
+            {
+              "id": "east",
+              "centre": [
+                412.286617484851,
+                12.64136198742796,
+                -298.0004591251896
+              ],
+              "forward": [
+                0.8792645397198672,
+                0,
+                -0.4763337791834737
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "s": 1022.9795260436782,
+              "stop": [
+                412.286617484851,
+                11.341361987427959,
+                -298.0004591251896
+              ]
+            },
+            {
+              "id": "destination",
+              "centre": [
+                616,
+                12.64136198742796,
+                -156.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "railY": 11.341361987427959,
+              "platformY": 12.64136198742796,
+              "halfLength": 38,
+              "halfWidth": 14,
+              "roofHeight": 11,
+              "guidewayEndOffset": 32,
+              "s": 1373.8878705829416,
+              "stop": [
+                616,
+                11.341361987427959,
+                -156.64101615137753
+              ]
+            }
+          ],
+          "terminus": {
+            "stopS": 1373.8878705829416,
+            "endS": 1405.8878705829416,
+            "end": [
+              648,
+              11.341361987427959,
+              -156.64101615137753
+            ],
+            "endClearance": 8
+          },
+          "beam": {
+            "width": 0.85,
+            "depth": 1.8,
+            "topAboveCarBottom": 0.9,
+            "slotWidth": 2.4,
+            "slotHeight": 1.2
+          },
+          "supportCount": 37,
+          "cost": {
+            "draws": 2,
+            "bridgeTriangles": 2174,
+            "trainTriangles": 180,
+            "textureBytes": 0
+          },
+          "screen": {
+            "centre": [
+              546.1752134956145,
+              1020.0316859601315,
+              272.27817921869234
+            ],
+            "deck": [
+              546.186864939222,
+              1020.0310739047097,
+              272.2799512931897
+            ],
+            "top": [
+              546.0437994221534,
+              1000.4141286159115,
+              272.1814618819185
+            ],
+            "cars": [
+              [
+                469.0250080183868,
+                1024.0844199501687,
+                261.0292089723773
+              ],
+              [
+                546.1752134956145,
+                1020.0316859601315,
+                272.27817921869234
+              ],
+              [
+                617.2035335199112,
+                1016.3005372867467,
+                283.52714946500737
+              ]
+            ]
+          }
+        },
+        "trainActualTimeField": "ABSENT in existing train state API; requested114 and actual car/position state retained",
+        "exposure": 1,
+        "gammaCorrection": "ABSENT",
+        "toneMapping": "ABSENT",
+        "region": [
+          {
+            "centre": [
+              617.7245670280472,
+              36.72068099371398,
+              -53.78427649749777
+            ],
+            "halfExtents": [
+              85.72456702804726,
+              37.92068099371398,
+              86.78427649749777
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "name": "destination-petal-structure",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 3,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 3,
+                "drawCount": 60
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-glass",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 60
+              }
+            ]
+          },
+          {
+            "name": "destination-petal-planting",
+            "depthWrite": true,
+            "blendType": 3,
+            "blending": false,
+            "preview": 0,
+            "programs": [
+              {
+                "ready": true,
+                "failed": false,
+                "linked": true,
+                "actualPreviewUniform": 0,
+                "drawCount": 60
+              }
+            ]
+          }
+        ]
+      },
+      "state": {
+        "requested": [
+          480,
+          30,
+          90,
+          -43.99491399474582,
+          -1.4210419130401517
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              479.9773254394531,
+              30.011999130249023,
+              89.97811889648438
+            ],
+            "xzRadius": 488.3382995589846,
+            "matrix": [
+              1.0767635107040405,
+              0.024600520730018616,
+              0.6944677233695984,
+              0.6943808794021606,
+              -1.7363060988984103e-09,
+              1.4277087450027466,
+              -0.024802418425679207,
+              -0.024799317121505737,
+              1.0396336317062378,
+              -0.025479109957814217,
+              -0.7192701697349548,
+              -0.7191802263259888,
+              -610.3663330078125,
+              -52.363529205322266,
+              -267.9657897949219,
+              -267.8323059082031
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              480.0226745605469,
+              30.011999130249023,
+              90.02188110351562
+            ],
+            "xzRadius": 488.3909368218007,
+            "matrix": [
+              1.0767635107040405,
+              0.024600520730018616,
+              0.6944677233695984,
+              0.6943808794021606,
+              -1.7363060988984103e-09,
+              1.4277087450027466,
+              -0.024802418425679207,
+              -0.024799317121505737,
+              1.0396336317062378,
+              -0.025479109957814217,
+              -0.7192701697349548,
+              -0.7191802263259888,
+              -610.4606323242188,
+              -52.363529205322266,
+              -267.9658203125,
+              -267.83233642578125
+            ]
+          }
+        ]
+      },
+      "sourcePin": "af1303f1506dab7cf9bfc773597a9f45b074aa4b"
+    }
+  ],
+  "crops": [
+    {
+      "view": "front50",
+      "label": "Upper ten terrace/riser levels and deck immediately under shell feet",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        170,
+        1020,
+        1660,
+        1360
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-terraces-root-deck-LEFT.png",
+      "size": [
+        1490,
+        340
+      ]
+    },
+    {
+      "view": "front50",
+      "label": "Upper ten terrace/riser levels and deck immediately under shell feet",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        2002,
+        1020,
+        3492,
+        1360
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-terraces-root-deck-RIGHT.png",
+      "size": [
+        1490,
+        340
+      ]
+    },
+    {
+      "view": "front50",
+      "label": "Visible front hall roof/glazing beneath broad seated leaf arches",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        480,
+        980,
+        1400,
+        1160
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-roof-glazing-LEFT.png",
+      "size": [
+        920,
+        180
+      ]
+    },
+    {
+      "view": "front50",
+      "label": "Visible front hall roof/glazing beneath broad seated leaf arches",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        2312,
+        980,
+        3232,
+        1160
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-roof-glazing-RIGHT.png",
+      "size": [
+        920,
+        180
+      ]
+    },
+    {
+      "view": "front50",
+      "label": "Front base curb, arrival-slab connection and adjoining pool edge",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        0,
+        1110,
+        650,
+        1430
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-curb-arrival-LEFT.png",
+      "size": [
+        650,
+        320
+      ]
+    },
+    {
+      "view": "front50",
+      "label": "Front base curb, arrival-slab connection and adjoining pool edge",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-front50.png",
+      "sourceRectangle": [
+        1832,
+        1110,
+        2482,
+        1430
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/front50-curb-arrival-RIGHT.png",
+      "size": [
+        650,
+        320
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Terrace/riser stack and supporting deck below front/three-quarter shell feet",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        425,
+        980,
+        1400,
+        1245
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-terraces-root-deck-LEFT.png",
+      "size": [
+        975,
+        265
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Terrace/riser stack and supporting deck below front/three-quarter shell feet",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        2257,
+        980,
+        3232,
+        1245
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-terraces-root-deck-RIGHT.png",
+      "size": [
+        975,
+        265
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Visible front roof/glazing and root-foot junctions; broad arches remain intentional",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        570,
+        975,
+        1260,
+        1100
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-roof-glazing-LEFT.png",
+      "size": [
+        690,
+        125
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Visible front roof/glazing and root-foot junctions; broad arches remain intentional",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        2402,
+        975,
+        3092,
+        1100
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-roof-glazing-RIGHT.png",
+      "size": [
+        690,
+        125
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Front arrival slab/base curb and adjoining pool edge",
+      "eye": "LEFT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        300,
+        1030,
+        830,
+        1290
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-curb-arrival-LEFT.png",
+      "size": [
+        530,
+        260
+      ]
+    },
+    {
+      "view": "closer-three-quarter70",
+      "label": "Front arrival slab/base curb and adjoining pool edge",
+      "eye": "RIGHT",
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/native/petal-style3-closer-three-quarter70.png",
+      "sourceRectangle": [
+        2132,
+        1030,
+        2662,
+        1290
+      ],
+      "coordinateConvention": "[x0,y0,x1,y1), original BOTH-eye3664x1920; unmodified pixel-exact crop",
+      "output": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-8/af1303f/crops/closer-three-quarter70-curb-arrival-RIGHT.png",
+      "size": [
+        530,
+        260
+      ]
+    }
+  ],
+  "normalResource": {
+    "summary": {
+      "scope": "REAL normal complete menu/card/platform/theme; canonical enabled-visible MI budget, not viewer-only or stereo draw calls",
+      "durationMs": 8113.39999961853,
+      "samples": 29,
+      "triangles": 80894,
+      "canonicalMeshInstances": 77,
+      "allGpuTextureBytes": 99050676,
+      "rawStereoDrawCallPeak": 108,
+      "thresholds": {
+        "triangles": 100000,
+        "canonicalMeshInstances": 80,
+        "allGpuTextureBytes": 100663296
+      },
+      "enoughWallTime": true,
+      "pass": true
+    },
+    "conservativeWholePageGpuBytes": 99050684,
+    "materialSelection": {
+      "style": 3,
+      "freshDefault": 3,
+      "actualSelected": 3,
+      "before": [
+        {
+          "name": "destination-petal-structure",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 3
+        },
+        {
+          "name": "destination-petal-glass",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 0
+        },
+        {
+          "name": "destination-petal-planting",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 0
+        }
+      ],
+      "after": [
+        {
+          "name": "destination-petal-structure",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 3
+        },
+        {
+          "name": "destination-petal-glass",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 0
+        },
+        {
+          "name": "destination-petal-planting",
+          "material": "Untitled",
+          "blendType": 3,
+          "opaque": true,
+          "depthTest": true,
+          "depthWrite": true,
+          "enabled": true,
+          "visible": true,
+          "preview": 0
+        }
+      ]
+    },
+    "liveStart": {
+      "contextTime": 20.52019999980927,
+      "appTimeScale": 1,
+      "matchedStillClockPresent": false,
+      "trainGetter": "state",
+      "trainState": {
+        "s": 223.7527131533658,
+        "len": 1405.8878705829416,
+        "s0": 44,
+        "sEast": 1022.9795260436782,
+        "s1": 1373.8878705829416,
+        "timetable": {
+          "eastArrival": 75,
+          "eastDeparture": 79,
+          "destinationArrival": 114,
+          "destinationDeparture": 118,
+          "eastReturnArrival": 153,
+          "eastReturnDeparture": 157,
+          "cityArrival": 232,
+          "cycle": 236
+        },
+        "legSeconds": [
+          75,
+          35
+        ],
+        "dwellSeconds": 4,
+        "arrival": {
+          "id": "destination",
+          "platformY": 12.64136198742796,
+          "platforms": [
+            {
+              "centre": [
+                616,
+                12.64136198742796,
+                -148.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "halfWidth": 6,
+              "halfLength": 38
+            },
+            {
+              "centre": [
+                616,
+                12.64136198742796,
+                -164.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "halfWidth": 6,
+              "halfLength": 38
+            }
+          ],
+          "concourse": {
+            "start": [
+              640,
+              12.64136198742796,
+              -150.64101615137753
+            ],
+            "end": [
+              640,
+              12.64136198742796,
+              -146.64101615137753
+            ],
+            "width": 8,
+            "integrated": true
+          },
+          "landing": [
+            620,
+            12.64136198742796,
+            -108
+          ],
+          "boardingJoin": {
+            "centre": [
+              640,
+              12.64136198742796,
+              -148.64101615137753
+            ],
+            "width": 8,
+            "platformEdgeZ": -142.64101615137753,
+            "gap": 0
+          },
+          "groundAccess": {
+            "start": [
+              620,
+              0.16,
+              -142.04101615137753
+            ],
+            "end": [
+              620,
+              0.16,
+              -122
+            ],
+            "width": 8
+          },
+          "stationParts": [
+            {
+              "kind": "plaza",
+              "firstIndex": 6432,
+              "indexCount": 18,
+              "topY": 0.16,
+              "start": [
+                620,
+                0.16,
+                -142.04101615137753
+              ],
+              "end": [
+                620,
+                0.16,
+                -122
+              ],
+              "width": 8
+            },
+            {
+              "kind": "buffer",
+              "firstIndex": 6450,
+              "indexCount": 72,
+              "bounds": [
+                [
+                  645,
+                  647
+                ],
+                [
+                  12.24136198742796,
+                  14.14136198742796
+                ],
+                [
+                  -159.14101615137753,
+                  -154.14101615137753
+                ]
+              ],
+              "cabClearance": 5
+            }
+          ],
+          "firstIndex": 6360,
+          "platformIndexCount": 72,
+          "indexCount": 162
+        },
+        "centre": [
+          -142.19136168301625,
+          18.48618292562404,
+          -458.86125621945433
+        ],
+        "deck": [
+          -142.11375304637974,
+          18.487453480007062,
+          -458.64536258654704
+        ],
+        "height": 3.9,
+        "sink": 0,
+        "bottom": [
+          -142.19136168301625,
+          18.48618292562404,
+          -458.86125621945433
+        ],
+        "top": [
+          -142.19866805542947,
+          22.386123118670092,
+          -458.8815812676967
+        ],
+        "pixels": {
+          "deck": [
+            [
+              936,
+              494.2
+            ],
+            [
+              944,
+              490.9
+            ],
+            [
+              952,
+              488.3
+            ],
+            [
+              960,
+              485.9
+            ],
+            [
+              968,
+              483.8
+            ],
+            [
+              976,
+              481.9
+            ],
+            [
+              984,
+              480.2
+            ],
+            [
+              992,
+              479
+            ],
+            [
+              1000,
+              476.9
+            ],
+            [
+              1008,
+              475.2
+            ],
+            [
+              1016,
+              473.9
+            ],
+            [
+              1024,
+              472.3
+            ],
+            [
+              1032,
+              471.5
+            ],
+            [
+              1040,
+              470.4
+            ],
+            [
+              1048,
+              469.9
+            ],
+            [
+              1056,
+              469.4
+            ],
+            [
+              1064,
+              469.6
+            ],
+            [
+              1072,
+              469.7
+            ],
+            [
+              1080,
+              470.4
+            ],
+            [
+              1088,
+              471
+            ],
+            [
+              1096,
+              471.6
+            ],
+            [
+              1104,
+              472.2
+            ],
+            [
+              1112,
+              473
+            ],
+            [
+              1120,
+              473.8
+            ],
+            [
+              1128,
+              474.7
+            ],
+            [
+              1136,
+              476.5
+            ],
+            [
+              1144,
+              476.9
+            ],
+            [
+              1152,
+              478.1
+            ],
+            [
+              1160,
+              478.6
+            ],
+            [
+              1168,
+              478.6
+            ],
+            [
+              1176,
+              481.2
+            ],
+            [
+              1184,
+              481.3
+            ],
+            [
+              1192,
+              482.3
+            ],
+            [
+              1200,
+              484.5
+            ],
+            [
+              1208,
+              485.3
+            ],
+            [
+              1216,
+              486.6
+            ],
+            [
+              1224,
+              487.2
+            ],
+            [
+              1232,
+              486.6
+            ],
+            [
+              1240,
+              487.7
+            ],
+            [
+              1248,
+              489.4
+            ],
+            [
+              1256,
+              492.6
+            ],
+            [
+              1264,
+              493.6
+            ],
+            [
+              1272,
+              495
+            ],
+            [
+              1280,
+              496.4
+            ],
+            [
+              1288,
+              497.8
+            ],
+            [
+              1296,
+              499.1
+            ],
+            [
+              1304,
+              500.2
+            ],
+            [
+              1312,
+              501.2
+            ],
+            [
+              1320,
+              502
+            ],
+            [
+              1328,
+              504.6
+            ],
+            [
+              1332,
+              506.3
+            ]
+          ],
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        "cars": [
+          {
+            "role": "cab",
+            "centre": [
+              -147.65592466878897,
+              18.398975352699175,
+              -474.11153033818897
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          },
+          {
+            "role": "intermediate",
+            "centre": [
+              -142.19136168301625,
+              18.48618292562404,
+              -458.86125621945433
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          },
+          {
+            "role": "cab",
+            "centre": [
+              -136.69370155578554,
+              18.578143902915826,
+              -443.622911841516
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          }
+        ],
+        "stations": [
+          {
+            "id": "city",
+            "centre": [
+              -203.18076242741301,
+              19.3,
+              -627.9471138395455
+            ],
+            "forward": [
+              0.34695611282741545,
+              0,
+              0.9378813655104199
+            ],
+            "railY": 18,
+            "platformY": 19.3,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "s": 44,
+            "stop": [
+              -203.18076242741301,
+              18,
+              -627.9471138395455
+            ]
+          },
+          {
+            "id": "east",
+            "centre": [
+              412.286617484851,
+              12.64136198742796,
+              -298.0004591251896
+            ],
+            "forward": [
+              0.8792645397198672,
+              0,
+              -0.4763337791834737
+            ],
+            "railY": 11.341361987427959,
+            "platformY": 12.64136198742796,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "s": 1022.9795260436782,
+            "stop": [
+              412.286617484851,
+              11.341361987427959,
+              -298.0004591251896
+            ]
+          },
+          {
+            "id": "destination",
+            "centre": [
+              616,
+              12.64136198742796,
+              -156.64101615137753
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "railY": 11.341361987427959,
+            "platformY": 12.64136198742796,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "guidewayEndOffset": 32,
+            "s": 1373.8878705829416,
+            "stop": [
+              616,
+              11.341361987427959,
+              -156.64101615137753
+            ]
+          }
+        ],
+        "terminus": {
+          "stopS": 1373.8878705829416,
+          "endS": 1405.8878705829416,
+          "end": [
+            648,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "endClearance": 8
+        },
+        "beam": {
+          "width": 0.85,
+          "depth": 1.8,
+          "topAboveCarBottom": 0.9,
+          "slotWidth": 2.4,
+          "slotHeight": 1.2
+        },
+        "supportCount": 37,
+        "cost": {
+          "draws": 2,
+          "bridgeTriangles": 2174,
+          "trainTriangles": 180,
+          "textureBytes": 0
+        },
+        "screen": {
+          "centre": [
+            609.5406290362903,
+            718.7302724209852,
+            445.32318631370765
+          ],
+          "deck": [
+            609.5624359678668,
+            718.70979259445,
+            445.11174631899297
+          ],
+          "top": [
+            608.979563055872,
+            710.0536902831462,
+            444.53222407282016
+          ],
+          "cars": [
+            [
+              608.087176481094,
+              720.1238541030149,
+              460.2583363020792
+            ],
+            [
+              609.5406290362903,
+              718.7302724209852,
+              445.32318631370765
+            ],
+            [
+              611.1763451769713,
+              717.2300929687477,
+              430.3987170839509
+            ]
+          ]
+        }
+      }
+    },
+    "liveEnd": {
+      "contextTime": 26.426900001525954,
+      "appTimeScale": 1,
+      "matchedStillClockPresent": false,
+      "trainGetter": "state",
+      "trainState": {
+        "s": 322.98426042877674,
+        "len": 1405.8878705829416,
+        "s0": 44,
+        "sEast": 1022.9795260436782,
+        "s1": 1373.8878705829416,
+        "timetable": {
+          "eastArrival": 75,
+          "eastDeparture": 79,
+          "destinationArrival": 114,
+          "destinationDeparture": 118,
+          "eastReturnArrival": 153,
+          "eastReturnDeparture": 157,
+          "cityArrival": 232,
+          "cycle": 236
+        },
+        "legSeconds": [
+          75,
+          35
+        ],
+        "dwellSeconds": 4,
+        "arrival": {
+          "id": "destination",
+          "platformY": 12.64136198742796,
+          "platforms": [
+            {
+              "centre": [
+                616,
+                12.64136198742796,
+                -148.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "halfWidth": 6,
+              "halfLength": 38
+            },
+            {
+              "centre": [
+                616,
+                12.64136198742796,
+                -164.64101615137753
+              ],
+              "forward": [
+                1,
+                0,
+                0
+              ],
+              "halfWidth": 6,
+              "halfLength": 38
+            }
+          ],
+          "concourse": {
+            "start": [
+              640,
+              12.64136198742796,
+              -150.64101615137753
+            ],
+            "end": [
+              640,
+              12.64136198742796,
+              -146.64101615137753
+            ],
+            "width": 8,
+            "integrated": true
+          },
+          "landing": [
+            620,
+            12.64136198742796,
+            -108
+          ],
+          "boardingJoin": {
+            "centre": [
+              640,
+              12.64136198742796,
+              -148.64101615137753
+            ],
+            "width": 8,
+            "platformEdgeZ": -142.64101615137753,
+            "gap": 0
+          },
+          "groundAccess": {
+            "start": [
+              620,
+              0.16,
+              -142.04101615137753
+            ],
+            "end": [
+              620,
+              0.16,
+              -122
+            ],
+            "width": 8
+          },
+          "stationParts": [
+            {
+              "kind": "plaza",
+              "firstIndex": 6432,
+              "indexCount": 18,
+              "topY": 0.16,
+              "start": [
+                620,
+                0.16,
+                -142.04101615137753
+              ],
+              "end": [
+                620,
+                0.16,
+                -122
+              ],
+              "width": 8
+            },
+            {
+              "kind": "buffer",
+              "firstIndex": 6450,
+              "indexCount": 72,
+              "bounds": [
+                [
+                  645,
+                  647
+                ],
+                [
+                  12.24136198742796,
+                  14.14136198742796
+                ],
+                [
+                  -159.14101615137753,
+                  -154.14101615137753
+                ]
+              ],
+              "cabClearance": 5
+            }
+          ],
+          "firstIndex": 6360,
+          "platformIndexCount": 72,
+          "indexCount": 162
+        },
+        "centre": [
+          -107.62564989879483,
+          19.113130607804973,
+          -365.8497289943776
+        ],
+        "deck": [
+          -107.62928721145911,
+          19.113060213589648,
+          -365.85906511701353
+        ],
+        "height": 3.9,
+        "sink": 0,
+        "bottom": [
+          -107.62564989879483,
+          19.113130607804973,
+          -365.8497289943776
+        ],
+        "top": [
+          -107.63560082181871,
+          23.013034306392058,
+          -365.87526565190615
+        ],
+        "pixels": {
+          "deck": [
+            [
+              936,
+              494.2
+            ],
+            [
+              944,
+              490.9
+            ],
+            [
+              952,
+              488.3
+            ],
+            [
+              960,
+              485.9
+            ],
+            [
+              968,
+              483.8
+            ],
+            [
+              976,
+              481.9
+            ],
+            [
+              984,
+              480.2
+            ],
+            [
+              992,
+              479
+            ],
+            [
+              1000,
+              476.9
+            ],
+            [
+              1008,
+              475.2
+            ],
+            [
+              1016,
+              473.9
+            ],
+            [
+              1024,
+              472.3
+            ],
+            [
+              1032,
+              471.5
+            ],
+            [
+              1040,
+              470.4
+            ],
+            [
+              1048,
+              469.9
+            ],
+            [
+              1056,
+              469.4
+            ],
+            [
+              1064,
+              469.6
+            ],
+            [
+              1072,
+              469.7
+            ],
+            [
+              1080,
+              470.4
+            ],
+            [
+              1088,
+              471
+            ],
+            [
+              1096,
+              471.6
+            ],
+            [
+              1104,
+              472.2
+            ],
+            [
+              1112,
+              473
+            ],
+            [
+              1120,
+              473.8
+            ],
+            [
+              1128,
+              474.7
+            ],
+            [
+              1136,
+              476.5
+            ],
+            [
+              1144,
+              476.9
+            ],
+            [
+              1152,
+              478.1
+            ],
+            [
+              1160,
+              478.6
+            ],
+            [
+              1168,
+              478.6
+            ],
+            [
+              1176,
+              481.2
+            ],
+            [
+              1184,
+              481.3
+            ],
+            [
+              1192,
+              482.3
+            ],
+            [
+              1200,
+              484.5
+            ],
+            [
+              1208,
+              485.3
+            ],
+            [
+              1216,
+              486.6
+            ],
+            [
+              1224,
+              487.2
+            ],
+            [
+              1232,
+              486.6
+            ],
+            [
+              1240,
+              487.7
+            ],
+            [
+              1248,
+              489.4
+            ],
+            [
+              1256,
+              492.6
+            ],
+            [
+              1264,
+              493.6
+            ],
+            [
+              1272,
+              495
+            ],
+            [
+              1280,
+              496.4
+            ],
+            [
+              1288,
+              497.8
+            ],
+            [
+              1296,
+              499.1
+            ],
+            [
+              1304,
+              500.2
+            ],
+            [
+              1312,
+              501.2
+            ],
+            [
+              1320,
+              502
+            ],
+            [
+              1328,
+              504.6
+            ],
+            [
+              1332,
+              506.3
+            ]
+          ],
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        "cars": [
+          {
+            "role": "cab",
+            "centre": [
+              -113.45714921337228,
+              19.001022368389197,
+              -380.9632996500525
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          },
+          {
+            "role": "intermediate",
+            "centre": [
+              -107.62564989879483,
+              19.113130607804973,
+              -365.8497289943776
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          },
+          {
+            "role": "cab",
+            "centre": [
+              -101.68083791181041,
+              19.22889110045012,
+              -350.7804153753988
+            ],
+            "length": 15.6,
+            "width": 3.2,
+            "height": 3.9
+          }
+        ],
+        "stations": [
+          {
+            "id": "city",
+            "centre": [
+              -203.18076242741301,
+              19.3,
+              -627.9471138395455
+            ],
+            "forward": [
+              0.34695611282741545,
+              0,
+              0.9378813655104199
+            ],
+            "railY": 18,
+            "platformY": 19.3,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "s": 44,
+            "stop": [
+              -203.18076242741301,
+              18,
+              -627.9471138395455
+            ]
+          },
+          {
+            "id": "east",
+            "centre": [
+              412.286617484851,
+              12.64136198742796,
+              -298.0004591251896
+            ],
+            "forward": [
+              0.8792645397198672,
+              0,
+              -0.4763337791834737
+            ],
+            "railY": 11.341361987427959,
+            "platformY": 12.64136198742796,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "s": 1022.9795260436782,
+            "stop": [
+              412.286617484851,
+              11.341361987427959,
+              -298.0004591251896
+            ]
+          },
+          {
+            "id": "destination",
+            "centre": [
+              616,
+              12.64136198742796,
+              -156.64101615137753
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "railY": 11.341361987427959,
+            "platformY": 12.64136198742796,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "guidewayEndOffset": 32,
+            "s": 1373.8878705829416,
+            "stop": [
+              616,
+              11.341361987427959,
+              -156.64101615137753
+            ]
+          }
+        ],
+        "terminus": {
+          "stopS": 1373.8878705829416,
+          "endS": 1405.8878705829416,
+          "end": [
+            648,
+            11.341361987427959,
+            -156.64101615137753
+          ],
+          "endClearance": 8
+        },
+        "beam": {
+          "width": 0.85,
+          "depth": 1.8,
+          "topAboveCarBottom": 0.9,
+          "slotWidth": 2.4,
+          "slotHeight": 1.2
+        },
+        "supportCount": 37,
+        "cost": {
+          "draws": 2,
+          "bridgeTriangles": 2174,
+          "trainTriangles": 180,
+          "textureBytes": 0
+        },
+        "screen": {
+          "centre": [
+            624.3954092841693,
+            707.4207504417614,
+            354.21383756985335
+          ],
+          "deck": [
+            624.3930814050823,
+            707.4221984938878,
+            354.2229843112685
+          ],
+          "top": [
+            623.7199891492302,
+            696.4830702936626,
+            353.4279806395302
+          ],
+          "cars": [
+            [
+              620.9252399056437,
+              709.665933141806,
+              369.0204485380562
+            ],
+            [
+              624.3954092841693,
+              707.4207504417614,
+              354.21383756985335
+            ],
+            [
+              628.5248738132451,
+              704.9755018926858,
+              339.44975716826394
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "actualUI": {
+    "views": [
+      {
+        "name": "desktop1440",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "pageErrors": [],
+        "screenshot": "/tmp/aero-cliff-dec7-1240/.review/aero-iteration-8/af1303f/ui/desktop1440.png",
+        "response": {
+          "url": "http://127.0.0.1:38781/.review/aero-iteration-8/af1303f/built/vr/?probe=1",
+          "status": 200,
+          "bytes": 1790,
+          "indexHTML": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Aero sky-only \u2014 VR viewer</title>\n<style>\nhtml,body{margin:0;width:100%;height:100%;overflow:hidden;background:#4f9bf0;font:16px system-ui,sans-serif}\n#world{display:block;width:100%;height:100%;touch-action:none}\n#controls{position:fixed;bottom:12px;left:12px;right:12px;display:flex;align-items:center;gap:12px;pointer-events:none}\nbutton,#review-index,#status,#geometry-note{background:#fff;color:#14283a;border:0;border-radius:6px;padding:12px}\n#review-index{font:inherit;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;pointer-events:auto;text-decoration:none;white-space:nowrap}\n#controls{flex-wrap:wrap}\nbutton{font:inherit;min-height:44px;pointer-events:auto;white-space:nowrap;cursor:pointer}button:disabled{cursor:default;opacity:.7}\n#status{margin:0;font-size:14px;max-width:46em}#status[data-error]{color:#a00000}\n#geometry-note{margin:0;flex-basis:100%;box-sizing:border-box;max-width:48em;font-size:13px}\n</style>\n<script type=\"importmap\">{\"imports\":{\"playcanvas\":\"./lib/playcanvas.min.mjs\",\"@aerobeat/theme-frutiger-aero\":\"./theme/src/index.js\"}}</script>\n</head>\n<body>\n<canvas id=\"world\" aria-label=\"Aero world. Drag to look around.\"></canvas>\n<div id=\"controls\"><button id=\"vr\" type=\"button\" disabled>Enter VR</button><a id=\"review-index\" href=\"/review/\">Review index</a><p id=\"status\" role=\"status\">Loading world\u2026</p><p id=\"geometry-note\">Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.</p></div>\n<script type=\"module\" src=\"./viewer.js\"></script>\n</body>\n</html>\n",
+          "exactBuiltBytes": true
+        },
+        "actual": {
+          "note": {
+            "id": "geometry-note",
+            "tag": "P",
+            "text": "Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.",
+            "type": null,
+            "box": {
+              "x": 12,
+              "y": 919,
+              "width": 624,
+              "height": 69,
+              "right": 636,
+              "bottom": 988
+            },
+            "innerText": "Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.",
+            "clientWidth": 624,
+            "scrollWidth": 624,
+            "clientHeight": 69,
+            "scrollHeight": 69,
+            "computed": {
+              "font": "13px system-ui, sans-serif",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "color": "rgb(20, 40, 58)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1"
+            }
+          },
+          "documentWidth": 1440,
+          "clientWidth": 1440,
+          "bodyWidth": 1440,
+          "innerWidth": 1440,
+          "innerHeight": 1000,
+          "vr": {
+            "id": "vr",
+            "tag": "BUTTON",
+            "text": "Enter VR",
+            "type": "button",
+            "box": {
+              "x": 12,
+              "y": 863,
+              "width": 94.09375,
+              "height": 44,
+              "right": 106.09375,
+              "bottom": 907
+            }
+          },
+          "exit": null,
+          "vrIdentity": true,
+          "buttons": [
+            {
+              "id": "vr",
+              "tag": "BUTTON",
+              "text": "Enter VR",
+              "type": "button",
+              "box": {
+                "x": 12,
+                "y": 863,
+                "width": 94.09375,
+                "height": 44,
+                "right": 106.09375,
+                "bottom": 907
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "mobile375",
+        "viewport": {
+          "width": 375,
+          "height": 900
+        },
+        "pageErrors": [],
+        "screenshot": "/tmp/aero-cliff-dec7-1240/.review/aero-iteration-8/af1303f/ui/mobile375.png",
+        "response": {
+          "url": "http://127.0.0.1:38781/.review/aero-iteration-8/af1303f/built/vr/?probe=1",
+          "status": 200,
+          "bytes": 1790,
+          "indexHTML": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Aero sky-only \u2014 VR viewer</title>\n<style>\nhtml,body{margin:0;width:100%;height:100%;overflow:hidden;background:#4f9bf0;font:16px system-ui,sans-serif}\n#world{display:block;width:100%;height:100%;touch-action:none}\n#controls{position:fixed;bottom:12px;left:12px;right:12px;display:flex;align-items:center;gap:12px;pointer-events:none}\nbutton,#review-index,#status,#geometry-note{background:#fff;color:#14283a;border:0;border-radius:6px;padding:12px}\n#review-index{font:inherit;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;pointer-events:auto;text-decoration:none;white-space:nowrap}\n#controls{flex-wrap:wrap}\nbutton{font:inherit;min-height:44px;pointer-events:auto;white-space:nowrap;cursor:pointer}button:disabled{cursor:default;opacity:.7}\n#status{margin:0;font-size:14px;max-width:46em}#status[data-error]{color:#a00000}\n#geometry-note{margin:0;flex-basis:100%;box-sizing:border-box;max-width:48em;font-size:13px}\n</style>\n<script type=\"importmap\">{\"imports\":{\"playcanvas\":\"./lib/playcanvas.min.mjs\",\"@aerobeat/theme-frutiger-aero\":\"./theme/src/index.js\"}}</script>\n</head>\n<body>\n<canvas id=\"world\" aria-label=\"Aero world. Drag to look around.\"></canvas>\n<div id=\"controls\"><button id=\"vr\" type=\"button\" disabled>Enter VR</button><a id=\"review-index\" href=\"/review/\">Review index</a><p id=\"status\" role=\"status\">Loading world\u2026</p><p id=\"geometry-note\">Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.</p></div>\n<script type=\"module\" src=\"./viewer.js\"></script>\n</body>\n</html>\n",
+          "exactBuiltBytes": true
+        },
+        "actual": {
+          "note": {
+            "id": "geometry-note",
+            "tag": "P",
+            "text": "Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.",
+            "type": null,
+            "box": {
+              "x": 12,
+              "y": 789,
+              "width": 351,
+              "height": 99,
+              "right": 363,
+              "bottom": 888
+            },
+            "innerText": "Petal is optimized for the athlete platform and front/three-quarter views. Rear faces are intentionally omitted to stay within the performance budget; this is not a walk-around model.",
+            "clientWidth": 351,
+            "scrollWidth": 351,
+            "clientHeight": 99,
+            "scrollHeight": 99,
+            "computed": {
+              "font": "13px system-ui, sans-serif",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "color": "rgb(20, 40, 58)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1"
+            }
+          },
+          "documentWidth": 375,
+          "clientWidth": 375,
+          "bodyWidth": 375,
+          "innerWidth": 375,
+          "innerHeight": 900,
+          "vr": {
+            "id": "vr",
+            "tag": "BUTTON",
+            "text": "Enter VR",
+            "type": "button",
+            "box": {
+              "x": 12,
+              "y": 665,
+              "width": 94.09375,
+              "height": 44,
+              "right": 106.09375,
+              "bottom": 709
+            }
+          },
+          "exit": null,
+          "vrIdentity": true,
+          "buttons": [
+            {
+              "id": "vr",
+              "tag": "BUTTON",
+              "text": "Enter VR",
+              "type": "button",
+              "box": {
+                "x": 12,
+                "y": 665,
+                "width": 94.09375,
+                "height": 44,
+                "right": 106.09375,
+                "bottom": 709
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "pass": true
+  },
+  "limitations": [
+    "FRONT canonical standing70/front50/closer-three-quarter70 only; rear intentionally culled, not a full exterior/walk-around model",
+    "Original north8m doorway, broad seated leaf arches and open pointed crown spaces intentional",
+    "Still ctx20/app0/exposure1; requestedtrain114 control, train.state.time getter ABSENT; actual car state retained in each frame",
+    "Legacy designEye[] is unreadable Vec3 conversion, NOT coordinates; actual native eyes/matrices retained",
+    "Live normal separateapp1/train-unpinned/world-advanced; wall duration is not FPS or simulated duration",
+    "No UI/XR handler replacement or label injection; same original#vr is Enter/Exit, no separate#exit",
+    "Native names retain legacy style3 prefix but actual fresh C3 was read BEFORE any override; NO preview overrides executed"
+  ]
+}
