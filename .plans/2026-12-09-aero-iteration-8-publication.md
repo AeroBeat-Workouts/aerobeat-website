@@ -1,5 +1,15 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Preparation complete17:46 — exact source handoff pending, no public changes
+
+Checkpoint a4ffbb2 committed/pushed before code/copy. Read website README/status/active plan and actual local af1303f FRONT-pack index. Runtime full pin is visible in the pack. Exact qualified viewer count/identity/read-only copy location and source public-QA owner handoff are still parent-requested; do not infer an old bundle or build. Authorized incoming read-copy may follow only the source confirmation. No remote product write/claim/server.
+
+Bounded actual live snapshot confirms current index29/4566B/SHA8680ef9209f3d36554894689de60fec02b9d1c82bcf262305b9bdf0f6c3fc9fa with knee historical warning; current I7main4116B/45a554dc6715e8e457741e3018bed5210a934d1e197946e3aacd4da61fadd2c3; CSS1776B/ec7a892e82b0dfb2e60b20c755e1d13fe0cc818fd351cc53d6b6a3f2e9be4e4e. Preserve fixed breakable prose,375bounds/44px and all foreign index content. Explicit NOindexPUT/PURGE. Same four routes/buttons are already ready; no placeholders.
+
+Current publication must visibly retain the exact rear limitation below and use ONLY the three current BOTH-eye/source-rectangle media ASIS. I7literal30-photo boards and material-option preview are HISTORY, not currentaf1303f qualification; no newphoto/current30-board assertion. Preserve BEFORE/original6c AFTER/review.js/pixels. Stills controlledctx20/app0/exposure1/requestedtrain114 with actual train getter ABSENT are distinct from live advancing NORMAL meter; no fabricated train-state/clock/source fields. Close-threequarter camera does not replace originalathlete70 or imply rear/walkaround/FPS/headset approval.
+
+After final exact handoff: intake supplied qualified bytes, coherent source push BEFORE minimal assets/entries, send early4actualURLs/source/tree/runtime/cachepins immediately to parent→f68/C4 before scopedCF/fullproof, finish narrow HTTP/protectedoutside/docs, collect jobs and stop/GitFREE. Source publicQA/hardware/matrix remains f68-owned, not publisher browser/6ed/art/native suite. This turn made no source payload copy, public PUT/CF/browser/rebuild/cleanup. Foreign.tmp/private/cited/failedhistory preserved. ChildzkyemledgerREADONLY/AM09:55notrepeated/P3separate. End prep awaiting parent-forwarded exact source handoff without polling or routine human question.
+
 Owner6364 / Bead zkyem in progress. C4 standing-approved republication17:43 for sourcef68. Use the same existing publisher210 lane; no parallel run. Read the exact qualified handoff from f68 before publishing. This is not authority to change product art, rear geometry or release defaults.
 
 ## Approved inputs and visible scope
