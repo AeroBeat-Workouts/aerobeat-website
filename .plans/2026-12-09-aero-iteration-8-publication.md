@@ -1,5 +1,13 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Linked-pack correction delivered18:38 — source actual73 pending
+
+Checkpoint1ceab65 pushed before edit/sourcecff7ab313e37f4ee2cca1c671b75ba7238bdeb63 pushed BEFOREONElinkedHTMLPUT/NOPURGE. ONLYexactpininlinecodeoverflow-wrap:anywhere in references/front-i8/index.html; everyword/rearlabel/imageDOM/rectanglelabel/otherbyte unchanged. Privateoriginalpack/captures/runtime untouched. Actualdirect+directoryalias200/9485B/SHAb4cf7e10655ed346c3d4cd365d54acf22bdf8b03d2f26004ce9ed36ceef960d2/HTMLUTF8/no-cache/originalCSP. Earlynewsource/tree/fullSHA sent18:38report8a0e3fb2 toparentforf68C4 BEFOREdocs.
+
+Retainedhexpreflight ALL4entries+linkedfront+i7history actualPASSexit0 BEFOREPUT; originalunwrappedlinkedFAILexit1 retained. No browser/mobilePASS/gate expansion. Main4658/03fadefc refs9845/88dac5ea dest10433/8ed2b06 unchanged/notreuploaded. INTERIM2Home71545JS04cee25b143249/indexCSSruntime64viewer1790CSP exact beforeafter. Source-onlyonefilediff+onePUT; no full566redo/nativeart/CFaction/purge. Sourcepublic73actualchecks pending; no statusuploadloop.
+
+Receipts mobile-pin-wrap/linked-{before,preflight-results,early-live,public-results}.json. Jobs92/96collected/no scratch/browserresourcescreated/allfailedprivatecitedhistoryforeign.tmp retained. Finalproofpush/STOP/GitFREE; childzkyemledgerREADONLY.
+
 ## Explicit C4 linked-pack pin fix18:33 — checkpoint before edit
 
 C4 approved previously reported rawpin in references/front-i8/index.html: identical inlinecode overflow-wrap:anywhere around exactaf1303f only. Preserve allwords/rearlabel/images/source-rectanglelabels/otherbytes/privateoriginalpack/runtime. Existingmain/refs/dest not changed/reuploaded; one linkedHTMLPUT only, NOPURGE. Checkpoint before edit/sourcepush before PUT; retained preflight ALL4currententries+linkedfront+i7history beforePUT; originallinkedcounterexamplefail/currentall6pass source-only, not mobile/public73PASS. EARLYnewwebsitepin/tree/linkedbytesfullSHAactual200→parentforf68C4 beforedocs. NEWHome71545JS04cee25b143249/index/CSS/runtime64 frozen1790label protected. Finalproofpush/jobsSTOP/GitFREE; no browser/full566/nativeart/newgate.

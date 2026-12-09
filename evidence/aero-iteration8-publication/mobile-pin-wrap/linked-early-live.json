@@ -1,0 +1,34 @@
+{
+  "websiteSource": "cff7ab313e37f4ee2cca1c671b75ba7238bdeb63",
+  "expectedWebsiteTree": "/home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/review/aero-sky-only",
+  "runtimeUnchanged": "af1303f1506dab7cf9bfc773597a9f45b074aa4b",
+  "checkpoint": "1ceab65/pushedbeforeedit",
+  "onlyChangedPublicFile": "review/aero-sky-only/references/front-i8/index.html",
+  "actual": [
+    {
+      "path": "/review/aero-sky-only/references/front-i8/index.html",
+      "status": 200,
+      "bytes": 9485,
+      "sha256": "b4cf7e10655ed346c3d4cd365d54acf22bdf8b03d2f26004ce9ed36ceef960d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    },
+    {
+      "path": "/review/aero-sky-only/references/front-i8/",
+      "status": 200,
+      "bytes": 9485,
+      "sha256": "b4cf7e10655ed346c3d4cd365d54acf22bdf8b03d2f26004ce9ed36ceef960d2",
+      "mime": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "csp": "default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com; font-src 'self'; connect-src 'self' https://aerobeat-workouts.auth.us-east-1.amazoncognito.com https://aerobeat-charts-843645575621.s3.amazonaws.com https://aerobeat-charts-843645575621.s3.us-east-1.amazonaws.com blob: data: https://api.beatsaver.com https://r2cdn.beatsaver.com https://cfcdn.beatsaver.com https://api.aerobeat-workouts.com https://cdn.jsdelivr.net https://storage.googleapis.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; media-src 'self' blob: https://cfcdn.beatsaver.com https://r2cdn.beatsaver.com https://cdn.beatsaver.com https://eu.cdn.beatsaver.com https://na.cdn.beatsaver.com https://aerobeat-recordings-843645575621.s3.us-east-1.amazonaws.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    }
+  ],
+  "onlyExactLinkedPinWrapper": true,
+  "allWordsRearLabelImagesRectanglesOtherBytesUnchanged": true,
+  "originalPrivatePackUnchanged": true,
+  "onlyOnePUTNoPurge": true,
+  "preflightAllCurrent4LinkedAndHistoryPASS": true,
+  "mobilePASS": false,
+  "public73": "SourceactualchecksPending/notpreflightPASS"
+}
