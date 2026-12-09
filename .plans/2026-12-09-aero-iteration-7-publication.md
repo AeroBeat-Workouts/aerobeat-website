@@ -1,5 +1,13 @@
 # Publish I7 — station shifted left, stairs removed
 
+## Mobile prose fix delivered13:55 — actual public63 rerun pending
+
+Checkpoint53228a4 pushed before edit; sourcebeb32cb12d20dc3da400bd37e723d019f91d18ea pushed BEFOREsinglemainHTMLPUT. Replaced ONLY final paragraph's physical headset/FPS/walking/fullback/top/defaultgame-release approval. with physical headset, FPS, walking, full backs or tops, default game or release approval. All other main bytes/tags/style/DOM/control/otherparagraph/status/index/runtime64/images/history/CSP unchanged; no broader copy edit.
+
+Actual main and directindex200/4116B/SHA45a554dc6715e8e457741e3018bed5210a934d1e197946e3aacd4da61fadd2c3/HTMLUTF8/no-cache/originalCSP. Explicit NO PURGE requested/performed and no stale response observed. New expected website commit/tree/fullSHA sent13:55report53676334 immediately for same sourceNative54/public63. Actual375/remainingmobile-runtime-XR remains source recheck PENDING, NOTpublisherPASS; failure417/diagnostic421 remain unchanged, no restamp. Existing index/knee/Home/CSS/viewer exact beforeafter; scoped diff/onePUT shows all other product files unchanged. No publisher browser/native/art/64gate/build/guard/viewport change.
+
+Receipts: evidence/aero-iteration7-publication/mobile-copy-correction/{before,early-live,public-results}.json. Jobs432/434 collected; no scratch/browser resources created. Finalproofpush/STOP/GitFREE follows; ktmpp parent ledgerREADONLY/closure only after actual accepted rerun.
+
 ## Approved observed mobile prose fix13:50 — checkpoint before code
 
 Read full source published-9662e35/debug-mobile-overflow.md54lines and current main/status. Actual public63job417 failed375px viewport/394px document; diagnostic421 directly measured final unbreakable token headset/FPS/walking/fullback/top/defaultgame-release at378.078125px in343px paragraph. Actual4102B/7cc6790… matches42de17c, not cache. Images/controls/viewport alternatives contradicted by range measurements; no prior fix. Desktop four pages/index passed; remaining mobile/runtime/XR phases NOT reached and NOT PASS. Preserve417/421failure/diagnostic unchanged.
