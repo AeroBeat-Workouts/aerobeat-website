@@ -1,0 +1,18 @@
+{
+  "scope": "Follow-up source-only check after completed two-page publication; no new PUT or purge",
+  "timing": "Before the two PUTs, three affected templates were actually checked. VR was checked afterward; do not claim it was checked before those PUTs.",
+  "currentFour": {
+    "index.html": "PASS exit0",
+    "vr/index.html": "PASS exit0",
+    "references/index.html": "PASS exit0",
+    "destinations/index.html": "PASS exit0"
+  },
+  "linkedOtherHTML": {
+    "references/history-i7.html": "PASS exit0",
+    "references/front-i8/index.html": "FAIL exit1: preexisting unwrapped visible af1303f1506dab7cf9bfc773597a9f45b074aa4b; outside approved two-entry correction, left unchanged and reported, not a new gate"
+  },
+  "futureProcedure": "Run existing check-visible-pins.py across all current review HTML pages before each publish, including VR and linked current/history HTML where relevant. Preserve exact qualified viewer and JSON bodies. Report historical/out-of-scope findings rather than silently fixing or expanding gates.",
+  "commandCurrentFour": "python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html review/aero-sky-only/vr/index.html review/aero-sky-only/references/index.html review/aero-sky-only/destinations/index.html",
+  "noBrowserOrMobilePass": true,
+  "noAdditionalPublicChange": true
+}

@@ -1,5 +1,11 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## All-page preflight procedure18:31 — no further public changes
+
+C4 requires existing pin/hash check across ALL current review HTML before EACH future publish: include main, VR, refs, destinations and linked current/history pages where relevant, not just main. Preserve qualified viewer/JSON bytes; no framework or browser gate. Command: `python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html review/aero-sky-only/vr/index.html review/aero-sky-only/references/index.html review/aero-sky-only/destinations/index.html`, adding relevant linked HTML paths.
+
+Timing honest: before the completed twoPUTs threeaffectedtemplates ran, not VR. Follow-up18:31 now allFOUR currentroutesPASSexit0 and history-i7.htmlPASS. Linked front-i8/index.html has preexisting rawaf1303f FAILexit1; outside approvedtwoentryfix, reported/leftunchanged, not a silently expanded gate. No additional live edit/PUT/purge/mobilePASS claim. Evidence mobile-pin-wrap/all-pages-preflight.json. Current expected website/source5464838 and ALL3bodypins remain stable; final docs-only push follows, then STOP/GitFREE.
+
 ## Measured two-page extension delivered18:27 — source actual73 pending
 
 Checkpointf0266e5 pushed before edits; coherent website5464838f5db988776ea88bd2b0a3f1b0e70be587 pushed BEFOREonlyrefs+destHTMLPUT/NOPURGE. Exactpin codeoverflow-wrap:anywhere wrappers only; everyword/rearlabel/imageDOM/otherbyte unchanged. Mainc04fix NOTreverted/NOTuploaded. ALL3currentmain4658B/03fadefc5aa86d0df201b599e91303cc1e69bd2f8cea877c44a24b05d85227a8, refs9845B/88dac5ea6b286e489c7d3a0f3d69f69fb10fb109344809fd1125f24d5ab6f80a, dest10433B/8ed2b06e638c5ee062bc6ab6e7bfe25a52e4aa5fd5fdef0abbba5b79eefa69d9 direct+aliases200/exactsource/HTMLUTF8/no-cache/originalCSP. EarlyALL3pins/tree/source sent18:27report348d0c5f forsourcepublic73 beforedocs.
