@@ -1,0 +1,1207 @@
+{
+  "physical": false,
+  "performanceClaim": false,
+  "scope": "Five NEW CURRENT6c AFTER gallery frames; original BEFORE5/history untouched; existing pose/fit/visibility functions, NOT another art/coverage/resource qualification",
+  "errors": [],
+  "frames": [
+    {
+      "name": "world-west",
+      "pose": [
+        0,
+        1.6,
+        0,
+        90,
+        5
+      ],
+      "state": {
+        "requested": [
+          0,
+          1.6,
+          0,
+          90,
+          5
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              7.619001957115401e-11,
+              1.6119999885559082,
+              0.03150000050663948
+            ],
+            "xzRadius": 0.03150000050663948,
+            "matrix": [
+              -3.6064569108873457e-9,
+              0.12447129189968109,
+              -0.9963192343711853,
+              -0.9961946606636047,
+              3.1552407908641555e-10,
+              1.4227133989334106,
+              0.08716663718223572,
+              0.08715573698282242,
+              -1.4967490434646606,
+              -3.010625637678288e-10,
+              2.4098281148354772e-9,
+              2.409526800306594e-9,
+              0.04714759439229965,
+              -2.2934141159057617,
+              -0.24051886796951294,
+              -0.14049504697322845
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              -7.619001957115401e-11,
+              1.6119999885559082,
+              -0.03150000050663948
+            ],
+            "xzRadius": 0.03150000050663948,
+            "matrix": [
+              -3.6064569108873457e-9,
+              0.12447129189968109,
+              -0.9963192343711853,
+              -0.9961946606636047,
+              3.1552407908641555e-10,
+              1.4227133989334106,
+              0.08716663718223572,
+              0.08715573698282242,
+              -1.4967490434646606,
+              -3.010625637678288e-10,
+              2.4098281148354772e-9,
+              2.409526800306594e-9,
+              -0.04714759439229965,
+              -2.2934141159057617,
+              -0.24051886796951294,
+              -0.14049504697322845
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            7.619001957115401e-11,
+            1.6119999885559082,
+            0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -7.619001957115401e-11,
+            1.6119999885559082,
+            -0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "comparison": {
+        "beforeTime": 18,
+        "currentRequestedTime": 20,
+        "clock": "normal standalone clock; not runtime-rewritten/frozen GPU-time proof",
+        "verticalFOV": 70,
+        "baseline": "sky-only-dec7-final/report.json baseline-pose-world-west",
+        "scope": "SAME world camera/per-eye metadata; gallery only: UI targets and bubbles cleared by existing probe, not full-enabled athlete/coverage view; changed art/time NOT pixel equality"
+      }
+    },
+    {
+      "name": "world-lateral",
+      "pose": [
+        2,
+        1.6,
+        0,
+        90,
+        5
+      ],
+      "state": {
+        "requested": [
+          2,
+          1.6,
+          0,
+          90,
+          5
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              2,
+              1.6119999885559082,
+              0.03150000050663948
+            ],
+            "xzRadius": 2.0002480471261355,
+            "matrix": [
+              -3.6064569108873457e-9,
+              0.12447129189968109,
+              -0.9963192343711853,
+              -0.9961946606636047,
+              3.1552407908641555e-10,
+              1.4227133989334106,
+              0.08716663718223572,
+              0.08715573698282242,
+              -1.4967490434646606,
+              -3.010625637678288e-10,
+              2.4098281148354772e-9,
+              2.409526800306594e-9,
+              0.04714760184288025,
+              -2.5423567295074463,
+              1.752119541168213,
+              1.8518942594528198
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              2,
+              1.6119999885559082,
+              -0.03150000050663948
+            ],
+            "xzRadius": 2.0002480471261355,
+            "matrix": [
+              -3.6064569108873457e-9,
+              0.12447129189968109,
+              -0.9963192343711853,
+              -0.9961946606636047,
+              3.1552407908641555e-10,
+              1.4227133989334106,
+              0.08716663718223572,
+              0.08715573698282242,
+              -1.4967490434646606,
+              -3.010625637678288e-10,
+              2.4098281148354772e-9,
+              2.409526800306594e-9,
+              -0.047147590667009354,
+              -2.5423567295074463,
+              1.752119541168213,
+              1.8518942594528198
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            2,
+            1.6119999885559082,
+            0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            2,
+            1.6119999885559082,
+            -0.03150000050663948
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "comparison": {
+        "beforeTime": 18,
+        "currentRequestedTime": 20,
+        "clock": "normal standalone clock; not runtime-rewritten/frozen GPU-time proof",
+        "verticalFOV": 70,
+        "baseline": "sky-only-dec7-final/report.json baseline-pose-world-lateral",
+        "scope": "SAME world camera/per-eye metadata; gallery only: UI targets and bubbles cleared by existing probe, not full-enabled athlete/coverage view; changed art/time NOT pixel equality"
+      }
+    },
+    {
+      "name": "rock-front",
+      "pose": [
+        74.70954081922913,
+        6.310000091791153,
+        -48.672403722873305,
+        123.08377933167695,
+        0
+      ],
+      "state": {
+        "requested": [
+          74.70954081922913,
+          6.310000091791153,
+          -48.672403722873305,
+          123.08377933167695,
+          0
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              74.72673797607422,
+              6.322000026702881,
+              -48.64601135253906
+            ],
+            "xzRadius": 89.16568728527926,
+            "matrix": [
+              -1.0989655256271362,
+              0,
+              -0.8379781246185303,
+              -0.8378733396530151,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              -1.6868537664413452,
+              0,
+              0.545932948589325,
+              0.5458647012710571,
+              0.06340248882770538,
+              -12.144449234008789,
+              89.07682037353516,
+              89.16567993164062
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              74.69234466552734,
+              6.322000026702881,
+              -48.69879913330078
+            ],
+            "xzRadius": 89.16568504003942,
+            "matrix": [
+              -1.0989655256271362,
+              0,
+              -0.8379781246185303,
+              -0.8378733396530151,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              -1.6868537664413452,
+              0,
+              0.545932948589325,
+              0.5458647012710571,
+              -0.06343983113765717,
+              -12.144449234008789,
+              89.07682037353516,
+              89.16567993164062
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            74.72673797607422,
+            6.322000026702881,
+            -48.64601135253906
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            74.69234466552734,
+            6.322000026702881,
+            -48.69879913330078
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "inspection": {
+        "worldBounds": {
+          "min": [
+            -53.90107345581055,
+            -0.18000000715255737,
+            -24.5178279876709
+          ],
+          "max": [
+            9.754515647888184,
+            12.800000190734863,
+            53.27880096435547
+          ],
+          "parts": [
+            {
+              "name": "rock-cliff-front",
+              "triangles": 1969,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            },
+            {
+              "name": "rock-cliff-sides",
+              "triangles": 309,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            }
+          ]
+        },
+        "verticalFOV": 55,
+        "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+        "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+      }
+    },
+    {
+      "name": "rock-side",
+      "pose": [
+        44.29696239624576,
+        6.310000091791153,
+        116.2552630009657,
+        33.08377933167695,
+        0
+      ],
+      "state": {
+        "requested": [
+          44.29696239624576,
+          6.310000091791153,
+          116.2552630009657,
+          33.08377933167695,
+          0
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              44.27056884765625,
+              6.322000026702881,
+              116.2724609375
+            ],
+            "xzRadius": 124.41530628727935,
+            "matrix": [
+              1.6868535280227661,
+              0,
+              -0.5459331274032593,
+              -0.5458648800849915,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              -1.0989658832550049,
+              0,
+              -0.8379780054092407,
+              -0.8378732204437256,
+              53.101505279541016,
+              -12.144449234008789,
+              121.50253295898438,
+              121.58733367919922
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              44.32335662841797,
+              6.322000026702881,
+              116.23806762695312
+            ],
+            "xzRadius": 124.40196263909205,
+            "matrix": [
+              1.6868535280227661,
+              0,
+              -0.5459331274032593,
+              -0.5458648800849915,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              -1.0989658832550049,
+              0,
+              -0.8379780054092407,
+              -0.8378732204437256,
+              52.97466278076172,
+              -12.144449234008789,
+              121.50252532958984,
+              121.58732604980469
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            44.27056884765625,
+            6.322000026702881,
+            116.2724609375
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            44.32335662841797,
+            6.322000026702881,
+            116.23806762695312
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "inspection": {
+        "worldBounds": {
+          "min": [
+            -53.90107345581055,
+            -0.18000000715255737,
+            -24.5178279876709
+          ],
+          "max": [
+            9.754515647888184,
+            12.800000190734863,
+            53.27880096435547
+          ],
+          "parts": [
+            {
+              "name": "rock-cliff-front",
+              "triangles": 1969,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            },
+            {
+              "name": "rock-cliff-sides",
+              "triangles": 309,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            }
+          ]
+        },
+        "verticalFOV": 55,
+        "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+        "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+      }
+    },
+    {
+      "name": "rock-TOP",
+      "pose": [
+        -22.07327890396118,
+        124.84134405183957,
+        14.381671801781886,
+        0,
+        -89.99942704220489
+      ],
+      "state": {
+        "requested": [
+          -22.07327890396118,
+          124.84134405183957,
+          14.381671801781886,
+          0,
+          -89.99942704220489
+        ],
+        "time": 20,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              -22.104778289794922,
+              124.85334777832031,
+              14.381671905517578
+            ],
+            "xzRadius": 26.371456350359995,
+            "matrix": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              0.000019173055989085697,
+              -1.0001250505447388,
+              -1,
+              0,
+              -1.9209821224212646,
+              -0.000009982109077100176,
+              -0.000009980861250369344,
+              44.50258255004883,
+              27.624542236328125,
+              124.76910400390625,
+              124.85350036621094
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              -22.041778564453125,
+              124.85334777832031,
+              14.381671905517578
+            ],
+            "xzRadius": 26.31867187155041,
+            "matrix": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              0.000019173055989085697,
+              -1.0001250505447388,
+              -1,
+              0,
+              -1.9209821224212646,
+              -0.000009982109077100176,
+              -0.000009980861250369344,
+              44.37575149536133,
+              27.624542236328125,
+              124.76910400390625,
+              124.85350036621094
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -22.104778289794922,
+            124.85334777832031,
+            14.381671905517578
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -22.041778564453125,
+            124.85334777832031,
+            14.381671905517578
+          ],
+          "projection": [
+            2.013256311416626,
+            0,
+            0,
+            0,
+            0,
+            1.9209821224212646,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "inspection": {
+        "worldBounds": {
+          "min": [
+            -53.90107345581055,
+            -0.18000000715255737,
+            -24.5178279876709
+          ],
+          "max": [
+            9.754515647888184,
+            12.800000190734863,
+            53.27880096435547
+          ],
+          "parts": [
+            {
+              "name": "rock-cliff-front",
+              "triangles": 1969,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            },
+            {
+              "name": "rock-cliff-sides",
+              "triangles": 309,
+              "cull": 1,
+              "depthTest": true,
+              "depthWrite": true
+            }
+          ]
+        },
+        "verticalFOV": 55,
+        "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+        "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/index.js",
+      "sha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/palette.js",
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/kit-parts.js",
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/geometry.js",
+      "sha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/shaders.js",
+      "sha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/cliff.js",
+      "sha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/meadow.js",
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/distant-city.js",
+      "sha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/wind-turbines.js",
+      "sha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/balloons.js",
+      "sha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/shoreline.js",
+      "sha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination.js",
+      "sha256": "bb194478d6258dbd6dfc5a2492d14982c3d7ae63d5bf247ad1456a6776b7373c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/sky.js",
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/environment-map.js",
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/scenery.js",
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/art.js",
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/platform.js",
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/monorail.js",
+      "sha256": "7a636438799a1b1d146d2e11f300e393477576e8f25a500829a1c18e7e469a07"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-layout.js",
+      "sha256": "ae74837167a5574d1757eaec39aa98134abbf4f44513b90f12e7b9555c5d3d2c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-grove.js",
+      "sha256": "55e0d3de918a58dbe33d0b1808e0ca947be02a43dd52f8596d2cf119ffa0a723"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/city-structures.js",
+      "sha256": "17f337747aa566754de2bfde6f9be4dfcab089a5051a952d6a7b0c0d3b6c7779"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-petal.js",
+      "sha256": "220db678ceaab05cb5d514f59c35830c50c815cf5c9d009b56f6bed8b50d98fb"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/parts.js",
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    }
+  ],
+  "snapshot": {
+    "sourcePin": "6c4f432e6c92cf8f460c1cdf41d240284eea8a25"
+  },
+  "sourceCorrespondence": [
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/index.js",
+      "sha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c",
+      "expectedSha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/palette.js",
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f",
+      "expectedSha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/kit-parts.js",
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc",
+      "expectedSha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/geometry.js",
+      "sha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937",
+      "expectedSha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/shaders.js",
+      "sha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d",
+      "expectedSha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/cliff.js",
+      "sha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7",
+      "expectedSha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/meadow.js",
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186",
+      "expectedSha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/distant-city.js",
+      "sha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369",
+      "expectedSha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/wind-turbines.js",
+      "sha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0",
+      "expectedSha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/balloons.js",
+      "sha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e",
+      "expectedSha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/shoreline.js",
+      "sha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20",
+      "expectedSha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination.js",
+      "sha256": "bb194478d6258dbd6dfc5a2492d14982c3d7ae63d5bf247ad1456a6776b7373c",
+      "expectedSha256": "bb194478d6258dbd6dfc5a2492d14982c3d7ae63d5bf247ad1456a6776b7373c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/sky.js",
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47",
+      "expectedSha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/environment-map.js",
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2",
+      "expectedSha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/scenery.js",
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae",
+      "expectedSha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/art.js",
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de",
+      "expectedSha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/platform.js",
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc",
+      "expectedSha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/monorail.js",
+      "sha256": "7a636438799a1b1d146d2e11f300e393477576e8f25a500829a1c18e7e469a07",
+      "expectedSha256": "7a636438799a1b1d146d2e11f300e393477576e8f25a500829a1c18e7e469a07"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-layout.js",
+      "sha256": "ae74837167a5574d1757eaec39aa98134abbf4f44513b90f12e7b9555c5d3d2c",
+      "expectedSha256": "ae74837167a5574d1757eaec39aa98134abbf4f44513b90f12e7b9555c5d3d2c"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-grove.js",
+      "sha256": "55e0d3de918a58dbe33d0b1808e0ca947be02a43dd52f8596d2cf119ffa0a723",
+      "expectedSha256": "55e0d3de918a58dbe33d0b1808e0ca947be02a43dd52f8596d2cf119ffa0a723"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/city-structures.js",
+      "sha256": "17f337747aa566754de2bfde6f9be4dfcab089a5051a952d6a7b0c0d3b6c7779",
+      "expectedSha256": "17f337747aa566754de2bfde6f9be4dfcab089a5051a952d6a7b0c0d3b6c7779"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/destination-petal.js",
+      "sha256": "220db678ceaab05cb5d514f59c35830c50c815cf5c9d009b56f6bed8b50d98fb",
+      "expectedSha256": "220db678ceaab05cb5d514f59c35830c50c815cf5c9d009b56f6bed8b50d98fb"
+    },
+    {
+      "path": "/.review/aero-iteration-4/corrective-second/source/docs/sky-only-review/vr/theme/src/parts.js",
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18",
+      "expectedSha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    }
+  ],
+  "all23SourcesExact": true,
+  "asset": {
+    "min": [
+      -53.90107345581055,
+      -0.18000000715255737,
+      -24.5178279876709
+    ],
+    "max": [
+      9.754515647888184,
+      12.800000190734863,
+      53.27880096435547
+    ],
+    "parts": [
+      {
+        "name": "rock-cliff-front",
+        "triangles": 1969,
+        "cull": 1,
+        "depthTest": true,
+        "depthWrite": true
+      },
+      {
+        "name": "rock-cliff-sides",
+        "triangles": 309,
+        "cull": 1,
+        "depthTest": true,
+        "depthWrite": true
+      }
+    ]
+  },
+  "fullAssemblyAsset": {
+    "min": [
+      -53.90107345581055,
+      -0.18000000715255737,
+      -24.5178279876709
+    ],
+    "max": [
+      9.754515647888184,
+      12.800000190734863,
+      53.27880096435547
+    ],
+    "parts": [
+      {
+        "name": "rock-cliff-front",
+        "triangles": 1969,
+        "cull": 1,
+        "depthTest": true,
+        "depthWrite": true
+      },
+      {
+        "name": "rock-cliff-slope",
+        "triangles": 640,
+        "cull": 1,
+        "depthTest": true,
+        "depthWrite": true
+      },
+      {
+        "name": "rock-cliff-sides",
+        "triangles": 309,
+        "cull": 1,
+        "depthTest": true,
+        "depthWrite": true
+      }
+    ]
+  },
+  "pass": true
+}

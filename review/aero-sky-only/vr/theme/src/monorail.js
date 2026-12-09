@@ -229,7 +229,9 @@ function route(E) {
   // straight destination throat. Common anchors stay fixed for both variants.
   const a3=raw.at(-1),d3=point(destination,-44);
   bezier(a3,a3.map((v,k)=>v+east.forward[k]*110),d3.map((v,k)=>v-destination.forward[k]*120),d3,600);
-  appendStraight(destination,-44,44);
+  // Finite terminus:32m past the train-centre stop, NOT through/beyond
+  // the destination. The48m train fits with8m cab-to-end clearance.
+  appendStraight(destination,-44,destination.guidewayEndOffset);
   // Measure stop distances on the actual source polyline before resampling;
   // neither the intermediate east stop nor its original anchor is discarded.
   const clean=raw.filter((p,i)=>i===0||Math.hypot(...sub(p,raw[i-1]))>1e-7),centre=resample(clean),cum=[0];
@@ -304,11 +306,13 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
     for(const offset of [-25,0,25])pier(x,cz+offset);
     platforms.push({centre:[x,top,cz],halfWidth:6,halfLength:38});
   }
-  const start=[cx+8,top,cz+32],end=[...layout.landing],dx=end[0]-start[0],dz=end[2]-start[2],length=Math.hypot(dx,dz);
-  box(bridge,(start[0]+end[0])/2,top-.5,(start[2]+end[2])/2,6,1,length,Math.atan2(dx,dz));
-  for(let i=0;i<=3;i++)pier(start[0]+dx*i/3,start[2]+dz*i/3);
-  box(bridge,end[0],top-.5,end[2],12,1,12);
-  const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:6},landing:end,
+  // The existing destination deck starts at landing and runs south. Its10m
+  // wide edge now directly touches the east platform's12m wide end, at the
+  // SAME height. The last4m of platform IS the boarding path; do not overlay
+  // duplicate coplanar connector/landing slabs or extend them into either model.
+  const end=[...layout.landing],start=[end[0],top,end[2]-4];
+  const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:6,integrated:true},landing:end,
+    boardingJoin:{centre:end,width:10,platformEdgeZ:cz+q.halfLength,gap:0},
     firstIndex:arrivalFirst,indexCount:bridge.idx.length-arrivalFirst};
   // T01: broad rounded-rectangle cabs, only at outward ends; full-size intermediate car.
   // The concave lower section wraps a 2.4m bogie/beam slot, clearing the beam on bends.
@@ -328,7 +332,7 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
     }
     parts.push({offset,role:offset===0?'intermediate':'cab',first,count:train.p.length/3-first});
   }
-  return {bridge,train,parts,centre,deck,stations,supports,arrival,guideway:{rings,samples:sweep},beamWidth:.85,beamDepth:1.8,underbodySlotWidth:2.4,underbodySlotHeight:1.2,s0:stations[0].s,sEast:stations[1].s,s1:stations[2].s};
+  return {bridge,train,parts,centre,deck,stations,supports,arrival,guideway:{rings,samples:sweep,end:centre.pts.at(-1),endS:centre.len,stopS:stations[2].s,endClearance:stations[2].guidewayEndOffset-TRAIN_LEN/2},beamWidth:.85,beamDepth:1.8,underbodySlotWidth:2.4,underbodySlotHeight:1.2,s0:stations[0].s,sEast:stations[1].s,s1:stations[2].s};
 }
 
 /** Existing call remains valid, but texFrom/img are no longer needed or allocated. */
@@ -385,5 +389,5 @@ export function describeMonorail(tr) {
     legSeconds:[TRAVEL,DESTINATION_TRAVEL],dwellSeconds:DWELL,arrival:tr.arrival,centre:c,deck:best,height:tr.h,sink:0,
     bottom:c,top:transform(f,[0,tr.h,0]),pixels:{deck:DECK,size:[PW,PH]},
     cars:tr.parts.map(p=>({role:p.role,centre:frame(tr.centre,tr.s+p.offset).p,length:15.6,width:TRAIN_WIDTH,height:tr.h})),
-    stations:tr.stations,beam:{width:tr.beamWidth,depth:tr.beamDepth,topAboveCarBottom:.9,slotWidth:tr.underbodySlotWidth,slotHeight:tr.underbodySlotHeight},supportCount:tr.supports.length,cost:tr.cost};
+    stations:tr.stations,terminus:{stopS:tr.s1,endS:tr.guideway.endS,end:tr.guideway.end,endClearance:tr.guideway.endClearance},beam:{width:tr.beamWidth,depth:tr.beamDepth,topAboveCarBottom:.9,slotWidth:tr.underbodySlotWidth,slotHeight:tr.underbodySlotHeight},supportCount:tr.supports.length,cost:tr.cost};
 }

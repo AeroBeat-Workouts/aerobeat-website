@@ -1,6 +1,12 @@
-// Candidate Petal Pavilion: THREE asymmetric overlapping shell roofs, not the
-// reference landmark's radial plan, symbolism or facade. See destination/options.md
-// for the unchanged photo/photographer/CC BY 2.0 reference credit. No image is used.
+// Generic Petal Pavilion: three concentric ninefold rings of pointed shells.
+// Whole D1 (Jorge Lascar, CC BY 2.0) governs curvature/layering; original bytes and
+// credits remain in destination/options.md. No photo texture or religious detail.
+// Supplement: https://bahaihouseofworship.in/architecture/ describes three groups
+// of nine leaves and nine pools. Pool sectors/access below are schematic game
+// geometry, NOT a measured reconstruction of D1's unseen plan. Height ratios use
+// the published inner/middle/entrance leaf proportions, enlarged for this site:
+// 34.3:22.5:7.8, Naharoy, Architectural Blossoming of the Lotus,
+// https://bahai-library.com/pdf/n/naharoy_architectural_blossoming_lotus.pdf .
 // Pure world geometry; the parent owns the switch, opaque materials and arrival.
 const add=(a,b)=>a.map((v,i)=>v+b[i]);
 const sub=(a,b)=>a.map((v,i)=>v-b[i]);
@@ -52,8 +58,8 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
       quad(b,p,n,Array.from({length:4},()=>[uvX,0]));
     }
   }
-  // A genuine continuous planted site, penetrated by the podium and six roof
-  // footings. White retaining edge is solid below ground, not an elevated disk.
+  // A continuous planted site, penetrated by the grounded podium. Shell bases
+  // seat in its top; the white retaining edge continues below ground.
   const siteRadius=Math.min(88,radius-1),segments=80;
   part('site',planting,()=>{
     for(let j=0;j<segments;j++){
@@ -71,28 +77,43 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
     }
   },{bottomY:buriedY,topY:siteY});
 
-  // An occupied, enclosed nine-sided garden hall. The broad blue body and
-  // battered white podium distinguish this from a canopy sign or a city tower.
-  const outline=[[-45,-32],[-26,-47],[15,-48],[43,-34],[47,9],[30,42],[-8,48],[-43,31],[-49,0]];
-  const P=(q,y,s=1)=>W([q[0]*s,y,q[1]*s]),bodyTop=29;
+  // Low enclosed central hall beneath the leaves; the shell silhouette, not a
+  // blue box, is the building. First polygon edge faces the north arrival.
+  const outline=Array.from({length:9},(_,j)=>{
+    const a=(-110+j*40)*Math.PI/180;return [29*Math.cos(a),29*Math.sin(a)];
+  });
+  const P=(q,y,s=1)=>W([q[0]*s,y,q[1]*s]),bodyTop=deckY+7.8;
+  // D1 shows a grounded, articulated stair/plinth composition, not a blank
+  // cylindrical wall. Twelve radial terraces step back toward a level R54 hall
+  // deck. This schematic base keeps the original R53 landing/door elevation.
+  const terraceCount=12,podiumSegments=36,deckRadius=54,footRadius=67;
   part('podium',structure,()=>{
-    for(let j=0;j<outline.length;j++){
-      const a=outline[j],d=outline[(j+1)%outline.length],out=[a[0]+d[0],0,a[1]+d[1]];
-      quad(structure,[P(a,buriedY,1.20),P(d,buriedY,1.20),P(d,deckY,1.16),P(a,deckY,1.16)],out);
-      triangle(structure,[W([0,deckY,0]),P(a,deckY,1.16),P(d,deckY,1.16)],[[0,0],[1,0],[0,1]],[0,1,0]);
-      triangle(structure,[W([0,buriedY,0]),P(d,buriedY,1.20),P(a,buriedY,1.20)],[[0,0],[0,0],[0,0]],[0,-1,0]);
+    const p=(r,a,y)=>W([r*Math.cos(a),y,r*Math.sin(a)]);
+    for(let j=0;j<podiumSegments;j++){
+      const a=j/podiumSegments*2*Math.PI,b=(j+1)/podiumSegments*2*Math.PI;
+      const out=[Math.cos((a+b)/2),0,Math.sin((a+b)/2)];
+      for(let step=0;step<terraceCount;step++){
+        const r=footRadius-(footRadius-deckRadius)*step/terraceCount;
+        const inner=footRadius-(footRadius-deckRadius)*(step+1)/terraceCount;
+        const bottom=step===0?buriedY:siteY+(deckY-siteY)*step/terraceCount;
+        const top=siteY+(deckY-siteY)*(step+1)/terraceCount;
+        quad(structure,[p(r,a,bottom),p(r,b,bottom),p(r,b,top),p(r,a,top)],out);
+        quad(structure,[p(r,a,top),p(r,b,top),p(inner,b,top),p(inner,a,top)],[0,1,0]);
+      }
+      triangle(structure,[W([0,deckY,0]),p(deckRadius,a,deckY),p(deckRadius,b,deckY)],[[0,0],[1,0],[0,1]],[0,1,0]);
+      triangle(structure,[W([0,buriedY,0]),p(footRadius,b,buriedY),p(footRadius,a,buriedY)],[[0,0],[0,0],[0,0]],[0,-1,0]);
     }
-  },{bottomY:buriedY,topY:deckY,arrival:landing.slice()});
+  },{bottomY:buriedY,topY:deckY,arrival:landing.slice(),terraces:terraceCount,deckRadius,footRadius});
   part('glazing',glass,()=>{
     for(let j=0;j<outline.length;j++){
       const a=outline[j],d=outline[(j+1)%outline.length],out=[a[0]+d[0],0,a[1]+d[1]];
       const wall=(p,q,bottom,top)=>quad(glass,[P(p,bottom),P(q,bottom),P(q,top),P(p,top)],out,
         [[0,0],[Math.hypot(...sub(q,p))/4,0],[Math.hypot(...sub(q,p))/4,(top-bottom)/4],[0,(top-bottom)/4]]);
-      if(j===1){
+      if(j===0){
         // Actual open 8m-wide door from the common landing, not a painted portal.
         const at=x=>[x,a[1]+(d[1]-a[1])*(x-a[0])/(d[0]-a[0])];
         const left=at(-4),right=at(4);
-        wall(a,left,deckY,bodyTop);wall(right,d,deckY,bodyTop);wall(left,right,deckY+8,bodyTop);
+        wall(a,left,deckY,bodyTop);wall(right,d,deckY,bodyTop);wall(left,right,deckY+6.8,bodyTop);
       }else wall(a,d,deckY,bodyTop);
     }
   },{bottomY:deckY,topY:bodyTop,doorWidth:8});
@@ -101,22 +122,47 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
       P(outline[(j+1)%outline.length],bodyTop)],[[0,0],[1,0],[0,1]],[0,1,0]);
     // Substantial sill/corner members join glazing to the occupied podium/roof.
     for(const [x,z] of outline)box(structure,[x,(deckY+bodyTop)/2,z],[0.65,(bodyTop-deckY)/2,0.65]);
-    box(structure,[0,deckY+8.35,-47.65],[4.6,0.35,0.75]);
+    box(structure,[0,deckY+7.15,outline[0][1]],[4.6,0.35,0.75]);
   },{topY:bodyTop});
 
-  const shells=[{offset:[-14,-18],angle:70,length:112,width:55,height:61},
-    {offset:[11,3],angle:94,length:136,width:60,height:72},
-    {offset:[-9,23],angle:122,length:108,width:54,height:57}];
-  const NU=24,NV=12,thickness=1.1;
-  for(const [shellIndex,shell] of shells.entries()){
-    const a=shell.angle*Math.PI/180,axis=[Math.cos(a),Math.sin(a)],side=[-axis[1],axis[0]];
+  const rings=[
+    {ring:'crown',baseRadius:30,tipRadius:9,height:62,bulge:6},
+    // Crown crosses this height at R28.81; R26 buried the actual middle peak.
+    {ring:'middle',baseRadius:45,tipRadius:31,height:40.7,bulge:4},
+    {ring:'entrance',baseRadius:45,tipRadius:63,height:14.1,bulge:2}
+  ];
+  const NU=12,NV=8,thickness=0.65;
+  for(const shell of rings)for(let petal=0;petal<9;petal++){
+    const angle=-90+petal*40,a=angle*Math.PI/180;
+    const axis=[Math.cos(a),Math.sin(a)],side=[-axis[1],axis[0]];
     const grid=[],uv=[],faces=[];
     for(let u=0;u<=NU;u++)for(let v=0;v<=NV;v++){
-      const t=u/NU,s=v/NV*2-1,S=Math.sin(Math.PI*t),width=shell.width/2*Math.pow(Math.max(0,S),0.75);
-      const along=(t-0.5)*shell.length,across=s*width;
-      const y=2.8+(shell.height-2.8)*S-8.5*s*s*S;
-      grid.push(W([shell.offset[0]+axis[0]*along+side[0]*across,y,
-        shell.offset[1]+axis[1]*along+side[1]*across]));
+      const t=u/NU,s=v/NV*2-1;
+      // Both principal directions curve. Broad grounded base, convex face and
+      // a SINGLE welded pointed tip (not a rounded end or an extruded fin).
+      // Keep broad shoulders until a short final taper; shrinking linearly over
+      // the whole height made the native crown read as separated spear blades.
+      // Crown is unchanged. The shorter, wider lower rings need a narrower
+      // terminal wedge: one shared quartic taper made them blunt bulbs/spoons.
+      const taper=shell.ring==='crown'?4:shell.ring==='middle'?2:1.5;
+      const width=shell.baseRadius*Math.sin(19.6*Math.PI/180)*(1-t**taper);
+      const camber=Math.sin(Math.PI*t)**2;
+      const along=shell.baseRadius+(shell.tipRadius-shell.baseRadius)*t
+        +shell.bulge*Math.sin(Math.PI*t)+(1-s*s)*(2.4*(1-t)+2*camber);
+      const across=s*width;
+      // Crown retains nonzero terminal rise (dy/dt=.82*height) and linear
+      // terminal taper. The old sine rise eased flat into a lobed dome.
+      // Uniform transverse entrance arch clears the full 8m boarding path;
+      // grounded side edges and apex heights remain unchanged in all rings.
+      // Sustain transverse convexity through the body, not only at the base.
+      // The envelope vanishes at both ends: boarding arch/feet and pointed apex
+      // stay fixed. These are reference-informed profiles, not photo measurements.
+      // Reserve more rise for the lower-layer peaks instead of flattening their
+      // broad tips. Preserve the exact crown arithmetic and all three endpoints.
+      const rise=shell.ring==='crown'?shell.height*t*(1.18-.18*t)
+        :shell.height*(shell.ring==='middle'?t*(.75+.25*t):t**1.6);
+      const y=deckY+rise+(1-s*s)*(4.3*(1-t)*(1-t)+.1*shell.height*camber);
+      grid.push(W([axis[0]*along+side[0]*across,y,axis[1]*along+side[1]*across]));
       uv.push([t*12,v/NV*5]);
     }
     const id=(u,v)=>u*(NV+1)+v;
@@ -147,18 +193,55 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
         const p=grid[id(u,v)],q=grid[id(u+1,v)],sign=v===0?-1:1;
         quad(structure,[p,q,add(q,[0,-thickness,0]),add(p,[0,-thickness,0])],[side[0]*sign,0,side[1]*sign]);
       }
-    },{id:`petal-${shellIndex}`,height:shell.height,thickness,offset:shell.offset.slice(),angle:shell.angle});
-    for(const end of [0,NU]){
-      const p=grid[id(end,0)];
-      part('roof-footing',structure,()=>box(structure,[p[0]-centre[0],0.95,p[2]-centre[2]],[2.3,2.15,2.3]),
-        {bottomY:buriedY,topY:3.1,roofPoint:p.slice(),shellId:`petal-${shellIndex}`});
-    }
+      // Close the broad base too. Tip collapses to one vertical thickness edge;
+      // the two side strips meet there without a degenerate cap.
+      const sign=shell.tipRadius>shell.baseRadius?-1:1;
+      for(let v=0;v<NV;v++){
+        const p=grid[id(0,v)],q=grid[id(0,v+1)];
+        quad(structure,[p,q,add(q,[0,-thickness,0]),add(p,[0,-thickness,0])],
+          [axis[0]*sign,0,axis[1]*sign]);
+      }
+    },{id:`${shell.ring}-${petal}`,ring:shell.ring,petal,angle,height:shell.height,
+      baseRadius:shell.baseRadius,tipRadius:shell.tipRadius,baseY:deckY,thickness});
   }
+
+  // Nine shallow reflecting basins, separated by dry radial access gaps. The
+  // north gap aligns with the entrance; no claim of exact unseen reference plan.
+  for(let j=0;j<9;j++){
+    const mid=(-70+j*40)*Math.PI/180,half=16*Math.PI/180,N=8;
+    const p=(r,t,y)=>W([r*Math.cos(t),y,r*Math.sin(t)]);
+    part('pool',glass,()=>{
+      for(let k=0;k<N;k++){
+        const a=mid-half+2*half*k/N,b=mid-half+2*half*(k+1)/N;
+        quad(glass,[p(68,a,.22),p(83,a,.22),p(83,b,.22),p(68,b,.22)],[0,1,0]);
+      }
+    },{id:`pool-${j}`,innerRadius:68,outerRadius:83,topY:.22,schematic:true});
+    part('pool-rim',structure,()=>{
+      for(let k=0;k<N;k++){
+        const a=mid-half+2*half*k/N,b=mid-half+2*half*(k+1)/N;
+        for(const r of [67.5,83])quad(structure,[p(r,a,.5),p(r+.5,a,.5),p(r+.5,b,.5),p(r,b,.5)],[0,1,0]);
+        for(const r of [68,83])quad(structure,[p(r,a,siteY),p(r,b,siteY),p(r,b,.5),p(r,a,.5)],
+          [Math.cos((a+b)/2)*(r===68?1:-1),0,Math.sin((a+b)/2)*(r===68?1:-1)]);
+      }
+      for(const t of [mid-half,mid+half])quad(structure,[p(67.5,t,siteY),p(83.5,t,siteY),p(83.5,t,.5),p(67.5,t,.5)],
+        [-Math.sin(t)*(t<mid?-1:1),0,Math.cos(t)*(t<mid?-1:1)]);
+    },{id:`pool-rim-${j}`});
+  }
+  // A continuous dry deck connects the immutable landing (r53) to the real
+  // north doorway (r27). Broad stairs descend through the north pool gap.
+  part('arrival-access',structure,()=>{
+    box(structure,[landing[0]-centre[0],deckY-.3,(landing[2]-centre[2]-27)/2],
+      [4,.3,Math.abs(landing[2]-centre[2]+27)/2]);
+    for(let j=0;j<24;j++){
+      const y=siteY+(deckY-siteY)*(j+1)/24;
+      box(structure,[0,(siteY+y)/2,-85+j*1.35],[4,(y-siteY)/2,.7]);
+    }
+  },{landing:landing.slice(),door:[centre[0],deckY,centre[2]+outline[0][1]],width:8,stairs:24});
 
   // Low solid landscaping, not alpha cards or another tall grove. Keep the north
   // arrival corridor clear. Each clump roots through the continuous site surface.
-  for(let j=0;j<16;j++){
-    const a=(j+0.5)/16*2*Math.PI,rr=76+(j%2)*3,x=Math.cos(a)*rr,z=Math.sin(a)*rr;
+  for(let j=1;j<9;j++){
+    const a=(-90+j*40)*Math.PI/180,rr=77,x=Math.cos(a)*rr,z=Math.sin(a)*rr;
     if(z<-58&&Math.abs(x)<22)continue;
     part('plant-bed',planting,()=>{
       const centreY=siteY+1.25,rx=3.4+(j%3)*0.4,rz=2.5,ry=1.55;

@@ -1,58 +1,130 @@
 {
-  "title": "Iteration3 four-page publication for actual QA",
-  "currentSource": "11853915666d7d68d6507f4cacff4178ea70abcb",
-  "viewerPackage": "Preserved integrated-nine65files/13616587B AS-IS; no rebuild",
+  "title": "Iteration4 four-page publication for actual Native.32 QA",
+  "runtimeSource": "5fcf623d31c567e01217d6acc9b95b0ecbb1021b",
+  "docsOnlyNotPayload": "d51dd66be0a29f4e5dd8d408a77c61803080bb9f",
+  "viewer": {
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/source/docs/sky-only-review/vr",
+    "files": 65,
+    "coreBytes": 8110792,
+    "totalBytes": 13622405,
+    "ASIS": true
+  },
+  "consensus": "Source consensus COMPLETED19:03–05: Q GO; R GO WITH FOLLOWUPS. Each independently opened ALL33 literal pairs plus6 current Petal supplements (39 exact files). Optional Petal spread/tower greenery followups were NOT executed. Both alternatives remain; no winner or final human art approval. Actual PUBLIC Native.32 QA is separate and pending.",
+  "references": {
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/photo-render-panels/I4R3",
+    "pairs": 33,
+    "wholePhotos": 19,
+    "imageBytesUnchanged": true,
+    "D1P1D3": "MAGNIFIEDnative30",
+    "P3FOREST": "actualnative70"
+  },
+  "staticBoth": {
+    "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/photo-render-panels/I4R3/withheld/I4R3-DESTINATIONS.png",
+    "fullLefts": "PetalLEFT/GroveRIGHT",
+    "FOV": 70,
+    "train": 114,
+    "globalClockFrozen": false,
+    "priorFooterHoldSatisfied": true
+  },
+  "original6cAfterSource": "6c4f432e6c92cf8f460c1cdf41d240284eea8a25",
   "currentViews": {
     "west": {
-      "path": "images/i3-rock-standing-context.png",
-      "label": "Prior west / current cliff standing",
-      "role": "cliff-whole",
-      "source": {
-        "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
-        "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
-        "leftEye": [
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-second/before-after/world-west.png",
+      "copy": "images/i4-6c-world-west.png",
+      "frame": {
+        "name": "world-west",
+        "pose": [
           0,
+          1.6,
           0,
-          1832,
-          1920
+          90,
+          5
         ],
-        "variant": "grove",
-        "mode": "normal",
-        "sourceMode": "normal",
-        "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
-        "pose": {
-          "headPositionYawPitch": [
+        "state": {
+          "requested": [
             0,
             1.6,
             0,
             90,
             5
           ],
-          "nativeLeftEye": [
-            7.619001957115401e-11,
-            1.6119999885559082,
-            0.03150000050663948
+          "time": 20,
+          "designEye": [],
+          "eyes": [
+            {
+              "eye": "left",
+              "position": [
+                7.619001957115401e-11,
+                1.6119999885559082,
+                0.03150000050663948
+              ],
+              "xzRadius": 0.03150000050663948,
+              "matrix": [
+                -3.6064569108873457e-09,
+                0.12447129189968109,
+                -0.9963192343711853,
+                -0.9961946606636047,
+                3.1552407908641555e-10,
+                1.4227133989334106,
+                0.08716663718223572,
+                0.08715573698282242,
+                -1.4967490434646606,
+                -3.010625637678288e-10,
+                2.4098281148354772e-09,
+                2.409526800306594e-09,
+                0.04714759439229965,
+                -2.2934141159057617,
+                -0.24051886796951294,
+                -0.14049504697322845
+              ]
+            },
+            {
+              "eye": "right",
+              "position": [
+                -7.619001957115401e-11,
+                1.6119999885559082,
+                -0.03150000050663948
+              ],
+              "xzRadius": 0.03150000050663948,
+              "matrix": [
+                -3.6064569108873457e-09,
+                0.12447129189968109,
+                -0.9963192343711853,
+                -0.9961946606636047,
+                3.1552407908641555e-10,
+                1.4227133989334106,
+                0.08716663718223572,
+                0.08715573698282242,
+                -1.4967490434646606,
+                -3.010625637678288e-10,
+                2.4098281148354772e-09,
+                2.409526800306594e-09,
+                -0.04714759439229965,
+                -2.2934141159057617,
+                -0.24051886796951294,
+                -0.14049504697322845
+              ]
+            }
           ]
         },
-        "projection": [
-          1.4967490434646606,
-          0,
-          0,
-          0,
-          0,
-          1.4281480312347412,
-          0,
-          0,
-          0,
-          0,
-          -1.0001250505447388,
-          -1,
-          0,
-          0,
-          -0.10000625252723694,
-          0
-        ],
-        "captureEyes": [
+        "width": 3664,
+        "height": 1920,
+        "error": 0,
+        "aa": {
+          "context": false,
+          "layer": false,
+          "samples": 0,
+          "buffers": 0,
+          "dither": true,
+          "bits": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+        "eyes": [
           {
             "eye": "left",
             "viewport": [
@@ -118,790 +190,1697 @@
             ]
           }
         ],
-        "timeSeconds": 20,
-        "fovDegrees": 70,
-        "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
-        "sourceFrame": "rock-standing-context",
-        "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
-      }
+        "rgbNonzero": true,
+        "comparison": {
+          "beforeTime": 18,
+          "currentRequestedTime": 20,
+          "clock": "normal standalone clock; not runtime-rewritten/frozen GPU-time proof",
+          "verticalFOV": 70,
+          "baseline": "sky-only-dec7-final/report.json baseline-pose-world-west",
+          "scope": "SAME world camera/per-eye metadata; gallery only: UI targets and bubbles cleared by existing probe, not full-enabled athlete/coverage view; changed art/time NOT pixel equality"
+        }
+      },
+      "label": "World west — NORMAL70"
     },
     "lateral": {
-      "path": "images/i3-rock-side.png",
-      "label": "Prior lateral / current rock-side diagnostic",
-      "role": "cliff-material",
-      "source": {
-        "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
-        "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
-        "leftEye": [
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-second/before-after/world-lateral.png",
+      "copy": "images/i4-6c-world-lateral.png",
+      "frame": {
+        "name": "world-lateral",
+        "pose": [
+          2,
+          1.6,
           0,
-          0,
-          1832,
-          1920
+          90,
+          5
         ],
-        "variant": "grove",
-        "mode": "normal",
-        "sourceMode": "normal",
-        "viewType": "outside-standing normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
-        "pose": {
-          "headPositionYawPitch": [
-            -12,
-            6,
-            15,
-            36.384351815835885,
-            0
-          ],
-          "nativeLeftEye": [
-            -12.025359153747559,
-            6.01200008392334,
-            15.018685340881348
-          ]
-        },
-        "projection": [
-          1.4967490434646606,
-          0,
-          0,
-          0,
-          0,
-          1.4281480312347412,
-          0,
-          0,
-          0,
-          0,
-          -1.0001250505447388,
-          -1,
-          0,
-          0,
-          -0.10000625252723694,
-          0
-        ],
-        "captureEyes": [
-          {
-            "eye": "left",
-            "viewport": [
-              0,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -12.025359153747559,
-              6.01200008392334,
-              15.018685340881348
-            ],
-            "projection": [
-              1.4967490434646606,
-              0,
-              0,
-              0,
-              0,
-              1.4281480312347412,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          },
-          {
-            "eye": "right",
-            "viewport": [
-              1832,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -11.974640846252441,
-              6.01200008392334,
-              14.981314659118652
-            ],
-            "projection": [
-              1.4967490434646606,
-              0,
-              0,
-              0,
-              0,
-              1.4281480312347412,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          }
-        ],
-        "timeSeconds": 20,
-        "fovDegrees": 70,
-        "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
-        "sourceFrame": "rock-side",
-        "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
-      }
-    },
-    "front": {
-      "path": "images/i3-fall-crest-wide50.png",
-      "label": "Prior front / current crest diagnostic",
-      "role": "fall-crest",
-      "source": {
-        "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
-        "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
-        "leftEye": [
-          0,
-          0,
-          1832,
-          1920
-        ],
-        "variant": "grove",
-        "mode": "normal",
-        "sourceMode": "normal",
-        "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
-        "pose": {
-          "headPositionYawPitch": [
-            -7.0702534518531515,
-            19.950000000000003,
-            0.5103082914487116,
-            74.42648474481288,
-            -24.532277344879073
-          ],
-          "nativeLeftEye": [
-            -7.078710556030273,
-            19.961999893188477,
-            0.540651798248291
-          ]
-        },
-        "projection": [
-          2.2475180625915527,
-          0,
-          0,
-          0,
-          0,
-          2.1445069313049316,
-          0,
-          0,
-          0,
-          0,
-          -1.0001250505447388,
-          -1,
-          0,
-          0,
-          -0.10000625252723694,
-          0
-        ],
-        "captureEyes": [
-          {
-            "eye": "left",
-            "viewport": [
-              0,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -7.078710556030273,
-              19.961999893188477,
-              0.540651798248291
-            ],
-            "projection": [
-              2.2475180625915527,
-              0,
-              0,
-              0,
-              0,
-              2.1445069313049316,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          },
-          {
-            "eye": "right",
-            "viewport": [
-              1832,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -7.061796188354492,
-              19.961999893188477,
-              0.4799647331237793
-            ],
-            "projection": [
-              2.2475180625915527,
-              0,
-              0,
-              0,
-              0,
-              2.1445069313049316,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          }
-        ],
-        "timeSeconds": 20,
-        "fovDegrees": 50,
-        "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
-        "sourceFrame": "fall-crest-wide50",
-        "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
-      }
-    },
-    "side": {
-      "path": "images/i3-fall-pool-spray-wide50.png",
-      "label": "Prior side / current pool diagnostic",
-      "role": "fall-impact",
-      "source": {
-        "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
-        "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
-        "leftEye": [
-          0,
-          0,
-          1832,
-          1920
-        ],
-        "variant": "grove",
-        "mode": "normal",
-        "sourceMode": "normal",
-        "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
-        "pose": {
-          "headPositionYawPitch": [
-            -4.813411056292399,
-            4,
-            0.9154431938343315,
-            74.42648474481288,
-            -7.645525379156007
-          ],
-          "nativeLeftEye": [
-            -4.821868419647217,
-            4.01200008392334,
-            0.945786714553833
-          ]
-        },
-        "projection": [
-          2.2475180625915527,
-          0,
-          0,
-          0,
-          0,
-          2.1445069313049316,
-          0,
-          0,
-          0,
-          0,
-          -1.0001250505447388,
-          -1,
-          0,
-          0,
-          -0.10000625252723694,
-          0
-        ],
-        "captureEyes": [
-          {
-            "eye": "left",
-            "viewport": [
-              0,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -4.821868419647217,
-              4.01200008392334,
-              0.945786714553833
-            ],
-            "projection": [
-              2.2475180625915527,
-              0,
-              0,
-              0,
-              0,
-              2.1445069313049316,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          },
-          {
-            "eye": "right",
-            "viewport": [
-              1832,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -4.8049540519714355,
-              4.01200008392334,
-              0.8850996494293213
-            ],
-            "projection": [
-              2.2475180625915527,
-              0,
-              0,
-              0,
-              0,
-              2.1445069313049316,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          }
-        ],
-        "timeSeconds": 20,
-        "fovDegrees": 50,
-        "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
-        "sourceFrame": "fall-pool-spray-wide50",
-        "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
-      }
-    },
-    "top": {
-      "path": "images/i3-rear-wind-context.png",
-      "label": "Prior top / current rear-sky standing",
-      "role": "sky-context",
-      "source": {
-        "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
-        "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
-        "leftEye": [
-          0,
-          0,
-          1832,
-          1920
-        ],
-        "variant": "grove",
-        "mode": "normal",
-        "sourceMode": "normal",
-        "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
-        "pose": {
-          "headPositionYawPitch": [
-            0,
-            1.6,
-            0,
-            -180,
-            9.900973904764996
-          ],
-          "nativeLeftEye": [
-            0.03150000050663948,
-            1.6119999885559082,
-            -3.857637850341075e-18
-          ]
-        },
-        "projection": [
-          1.4967490434646606,
-          0,
-          0,
-          0,
-          0,
-          1.4281480312347412,
-          0,
-          0,
-          0,
-          0,
-          -1.0001250505447388,
-          -1,
-          0,
-          0,
-          -0.10000625252723694,
-          0
-        ],
-        "captureEyes": [
-          {
-            "eye": "left",
-            "viewport": [
-              0,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              0.03150000050663948,
-              1.6119999885559082,
-              -3.857637850341075e-18
-            ],
-            "projection": [
-              1.4967490434646606,
-              0,
-              0,
-              0,
-              0,
-              1.4281480312347412,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          },
-          {
-            "eye": "right",
-            "viewport": [
-              1832,
-              0,
-              1832,
-              1920
-            ],
-            "position": [
-              -0.03150000050663948,
-              1.6119999885559082,
-              3.857637850341075e-18
-            ],
-            "projection": [
-              1.4967490434646606,
-              0,
-              0,
-              0,
-              0,
-              1.4281480312347412,
-              0,
-              0,
-              0,
-              0,
-              -1.0001250505447388,
-              -1,
-              0,
-              0,
-              -0.10000625252723694,
-              0
-            ]
-          }
-        ],
-        "timeSeconds": 20,
-        "fovDegrees": 70,
-        "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
-        "sourceFrame": "rear-wind-context",
-        "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
-      }
-    }
-  },
-  "before": "Five preserved originalb304 frames, independently framed from I3",
-  "references": "Finalstanding-main-1/33pairs19wholephotos; authorized copy-only count/S1 corrections; image bytes untouched",
-  "both": "PetalLEFT/GroveRIGHTactual70/622.4m/time114; no winner/human approval",
-  "pending": "Source-parent SparkD public desktop/mobile/selector/original-CSP and current118balloon drift/frozen/reduced/head criterion; no old8restamp",
-  "historicalIteration2": {
-    "title": "Aero iteration 2: frozen fifth, GO WITH FOLLOW-UPS; five native comparison images verified",
-    "beforeSource": "b3040b241e121b35318d306924c258ef33b029f2",
-    "afterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
-    "candidate": "iteration-2/corrective-fifth",
-    "publication": "Decoder-compatible P6a2d379/F2fc4458/worldS3e739df is public via website2823b63. Actual fresh desktop/mobile viewer startup, real pointer/touch look, resize, both compressed-map response bodies finished200, GL0/nonblank scenes and honest unsupportedVR pass under ORIGINAL CSP. All81Pfiles71,822,734B match. Prior3index/comparison passes are explicitly retained after76unchangedcomponent and changedmetadata readback, NOT30freshly rerun states. Source startup incompatibility is resolved without art/policy changes. The separate24panel per-asset reference page has its own publication/QA record; no new art verdict or human approval. Artwork remains frozen.",
-    "sourceIdentity": {
-      "qualifiedCommit": "3e739df",
-      "qualifiedHash": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
-      "status": "Qualified WORLD SOURCE supplied by parent:31 owned source files actually committed and pushed origin/main. Hash is world Git identity, NOT whole-bundle identity or later comparison-document commit.",
-      "observedCorrespondence": "Full-normal QA records all17 deployed normal theme sources and actual HTTP response hashes matching immutable FIFTH, including city shader. Actual-built and served-copyback records identify rendered inputs; not installed Root or shipped game acceptance."
-    },
-    "artConsensus": {
-      "iteration": 2,
-      "candidate": "corrective-fifth",
-      "direction": "Reference-guided procedural landscape: weathered scan-textured rock, crest-fed fall and anchored spray; curved glass city, supported planting/masts, grounded ribbed terminals and three-car monorail; continuous rolling hills and shaped wind turbines.",
-      "critics": [
-        {
-          "reviewer": "I",
-          "bead": "aerobeat-web-assembly-y4t1h.10",
-          "freshIndependent": true,
-          "verdict": "GO WITH FOLLOW-UPS",
-          "originalPhotosIndividuallyOpened": 16,
-          "actualStereoViewsIndividuallyOpened": 26,
-          "bothEyeHalvesInspected": true
-        },
-        {
-          "reviewer": "J",
-          "bead": "aerobeat-web-assembly-y4t1h.11",
-          "freshIndependent": true,
-          "verdict": "GO WITH FOLLOW-UPS",
-          "originalPhotosIndividuallyOpened": 16,
-          "actualStereoViewsIndividuallyOpened": 26,
-          "bothEyeHalvesInspected": true
-        }
-      ],
-      "sharedFinding": "No significant normal-standing reference-goal defect demonstrated in the supplied fifth set. Not photographic equivalence, technical acceptance, physical-headset proof or final human approval.",
-      "optionalFutureFollowups": {
-        "bead": "aerobeat-web-assembly-y4t1h.13",
-        "blocking": false,
-        "items": [
-          "Supported crown foliage naturalism",
-          "Ground/hill saturation and surface variation",
-          "Glass/metal richness and cab rounding",
-          "Large rock recess rhythm",
-          "Waterfall lip/impact definition"
-        ]
-      }
-    },
-    "images": {
-      "kind": "Untouched actual native framebuffer PNGs, left/right eyes side by side",
-      "framebuffer": [
-        3664,
-        1920
-      ],
-      "perEye": [
-        1832,
-        1920
-      ],
-      "runtime": "PlayCanvas 2.21.4 + IWER metaQuest3",
-      "renderer": "software Vulkan llvmpipe, not physical Quest",
-      "beforeMapping": "Preserve existing before-{west,lateral,front,side,top}.png byte-exact: original b3040b2 AFTER originals already copied in the previous qualified bundle. Never recopy newer AFTER pixels over them.",
-      "currentAfterCopyStatus": "VERIFIED byte-exact ROOT final job471 files; no attempt468/470 sources.",
-      "currentAfterMapping": {
-        "after-west.png": "before-after/world-west.png",
-        "after-lateral.png": "before-after/world-lateral.png",
-        "after-front.png": "before-after/rock-front.png",
-        "after-side.png": "before-after/rock-side.png",
-        "after-top.png": "before-after/rock-TOP.png"
-      },
-      "currentAfterSHA256": {
-        "after-west.png": "ca4f176168355c8f380835414b7045e92c79674d82d7032118aa341ed1cda9fa",
-        "after-lateral.png": "b7bdbd754a17a65ce0b985c9ac0bea8049be7b9cf6e701cf570e036490893d13",
-        "after-front.png": "01987f126f473121b269df20601425d15605073936c7116ce3f672da18171839",
-        "after-side.png": "da7dbc251e13c1b4f31d8cc96f6acfd5796d34002c3915eeb7d44aea717206ee",
-        "after-top.png": "2fdb2a040ec915f7433b3aca3cbd977299e1dd203f1775c700697e4692ff8244"
-      },
-      "currentCapture": {
-        "job": 471,
-        "errors": [],
-        "allFiveNativeGlError": 0,
-        "all17NormalSourcesExact": true,
-        "localSourceSHA256sMatch": true
-      },
-      "currentlyDisplayedComparisonAfterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
-      "currentlyDisplayedComparisonAfterStatus": "CURRENT frozen fifth final job471; qualified world Git pin supplied by parent. Runtime identity is exact; final documentation/preview bytes differ as recorded below.",
-      "worldComparison": {
-        "baselineReportFrames": [
-          "baseline-pose-world-west",
-          "baseline-pose-world-lateral"
-        ],
-        "headPosesXYZYawPitch": [
-          [
-            0,
-            1.6,
-            0,
-            90,
-            5
-          ],
-          [
+        "state": {
+          "requested": [
             2,
             1.6,
             0,
             90,
             5
+          ],
+          "time": 20,
+          "designEye": [],
+          "eyes": [
+            {
+              "eye": "left",
+              "position": [
+                2,
+                1.6119999885559082,
+                0.03150000050663948
+              ],
+              "xzRadius": 2.0002480471261355,
+              "matrix": [
+                -3.6064569108873457e-09,
+                0.12447129189968109,
+                -0.9963192343711853,
+                -0.9961946606636047,
+                3.1552407908641555e-10,
+                1.4227133989334106,
+                0.08716663718223572,
+                0.08715573698282242,
+                -1.4967490434646606,
+                -3.010625637678288e-10,
+                2.4098281148354772e-09,
+                2.409526800306594e-09,
+                0.04714760184288025,
+                -2.5423567295074463,
+                1.752119541168213,
+                1.8518942594528198
+              ]
+            },
+            {
+              "eye": "right",
+              "position": [
+                2,
+                1.6119999885559082,
+                -0.03150000050663948
+              ],
+              "xzRadius": 2.0002480471261355,
+              "matrix": [
+                -3.6064569108873457e-09,
+                0.12447129189968109,
+                -0.9963192343711853,
+                -0.9961946606636047,
+                3.1552407908641555e-10,
+                1.4227133989334106,
+                0.08716663718223572,
+                0.08715573698282242,
+                -1.4967490434646606,
+                -3.010625637678288e-10,
+                2.4098281148354772e-09,
+                2.409526800306594e-09,
+                -0.047147590667009354,
+                -2.5423567295074463,
+                1.752119541168213,
+                1.8518942594528198
+              ]
+            }
           ]
-        ],
-        "verticalFOVDegrees": 70,
-        "nativeOperatorReport": "Final root world-pose-comparison.json independently rechecked: exact requested poses/dimensions/per-eye positions/projections/viewports/native view-projection matrices against original baseline report. FOV70 verified from actual projection.",
-        "finalOutputsLocallyVerified": true,
-        "beforeTimeSeconds": 18,
-        "afterTimeSeconds": 20,
-        "limit": "Deliberate different scene times. Camera matching is not a same-state or pixel-fidelity golden."
-      },
-      "isolatedComparison": "Final front/side/TOP reuse inherited iteration11 actual-buffer rock-only front+sides visibility/bounds/frustum fit (TOP sphere fit) on CURRENT normal standing-pruned geometry:1975front+314sides triangles, FOV55. Slope/falls/mist/broad scene excluded. Independently fitted, NOT same-camera or pixel-aligned to BEFORE. Retained coloured facets/open-pruned portions are shown honestly; exterior/TOP is outside standing contract, not reconstructed FULL or an idealized closed model.",
-      "historicalGallery": [
-        {
-          "files": [
-            "after-endpoint.png",
-            "after-menu.png",
-            "after-low.png",
-            "after-threequarter.png",
-            "after-back.png"
-          ],
-          "source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
-          "status": "Untouched iteration11 history; individually labeled, not current fifth proof"
         },
-        {
-          "files": [
-            "after-train-later.png",
-            "after-city-train.png"
-          ],
-          "source": "b3040b241e121b35318d306924c258ef33b029f2",
-          "status": "Untouched PRIOR b3040b2 supplements, not current fifth train/city acceptance"
-        }
-      ]
-    },
-    "canonicalNormalScene": {
-      "status": "PASS: CURRENT fifth original full-normal menu/card/platform demo, not standalone viewer",
-      "durationMs": 8270,
-      "observedSamples": 36,
-      "sampleCountIsMinimumGate": false,
-      "triangles": 63559,
-      "enabledVisibleMeshInstanceProxy": 76,
-      "gpuTextureBytes": 99292596,
-      "gpuTextureMiBApprox": 94.692799,
-      "errors": [],
-      "nativeGlError": 0,
-      "bothEyeRegionsNonblankNonuniform": true,
-      "strictCaps": {
-        "triangles": 100000,
-        "enabledVisibleMeshInstanceProxy": 80,
-        "gpuTextureMiB": 96,
-        "coreAssetMiB": 8,
-        "totalAssetMiB": 25
-      },
-      "measuredRuntimeMetricsBelowCaps": true,
-      "separateRawStereoDrawDiagnostic": 108,
-      "allocatedTextureObjects": 63,
-      "allocatedTextureObjectByteSum": 99292596,
-      "coreAssetBytes": 8110792,
-      "coreAndLazyAssetBytes": 8133244,
-      "preview": {
-        "width": 1280,
-        "height": 720,
-        "bytes": 179338,
-        "status": "Parent actual current preview export complete"
-      },
-      "finalPayloadBytes": 13573646,
-      "finalPayloadFiles": 59,
-      "payloadStatus": "Normal viewer after decoder source2fc4458:59files/core8110792B/total13573646B including engine, passes8MiB/25MiB. P6a2d379 actual public desktop/mobile startup and controls PASS under ORIGINAL policy; see website decoder-P actual results. This does not restamp the original full-world meter as a new viewer measurement.",
-      "finalBundleCorrespondence": {
-        "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": false,
-        "renderSourcesEngineSkyMapsWasmByteExactImmutableFifth": true,
-        "decoderJsCompatibilityCommit": "2fc44588c4255dcc4e510abc554fc176ee2585c3",
-        "decoderJsSha256": "c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422",
-        "decoderValidation": "Strict JS-string-codegen-disabled/WASM-enabled initialization and actual decoding PASS; all60native compressed mip buffers byte-identical to original across DXT1,ETC1RGB,DXT5,ETC2RGBA,ASTC. WASM/maps/formats/12levels and art unchanged. This is source compatibility proof, not actual public startup proof.",
-        "wholeBundleByteIdentical": false,
-        "onlyDifferences": [
+        "width": 3664,
+        "height": 1920,
+        "error": 0,
+        "aa": {
+          "context": false,
+          "layer": false,
+          "samples": 0,
+          "buffers": 0,
+          "dither": true,
+          "bits": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+        "eyes": [
           {
-            "file": "theme/LICENSE.md",
-            "fifthBytes": 3015,
-            "finalBytes": 4256
-          },
-          {
-            "file": "theme/assets/preview.jpg",
-            "fifthBytes": 158774,
-            "finalBytes": 179338,
-            "dimensionsUnchanged": [
-              1280,
-              720
+            "eye": "left",
+            "viewport": [
+              0,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              2,
+              1.6119999885559082,
+              0.03150000050663948
+            ],
+            "projection": [
+              1.4967490434646606,
+              0,
+              0,
+              0,
+              0,
+              1.4281480312347412,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
             ]
           },
           {
-            "file": "theme/assets/rock/README.md",
-            "fifthBytes": 16827,
-            "finalBytes": 19317
+            "eye": "right",
+            "viewport": [
+              1832,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              2,
+              1.6119999885559082,
+              -0.03150000050663948
+            ],
+            "projection": [
+              1.4967490434646606,
+              0,
+              0,
+              0,
+              0,
+              1.4281480312347412,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          }
+        ],
+        "rgbNonzero": true,
+        "comparison": {
+          "beforeTime": 18,
+          "currentRequestedTime": 20,
+          "clock": "normal standalone clock; not runtime-rewritten/frozen GPU-time proof",
+          "verticalFOV": 70,
+          "baseline": "sky-only-dec7-final/report.json baseline-pose-world-lateral",
+          "scope": "SAME world camera/per-eye metadata; gallery only: UI targets and bubbles cleared by existing probe, not full-enabled athlete/coverage view; changed art/time NOT pixel equality"
+        }
+      },
+      "label": "World lateral — NORMAL70"
+    },
+    "front": {
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-second/before-after/rock-front.png",
+      "copy": "images/i4-6c-rock-front.png",
+      "frame": {
+        "name": "rock-front",
+        "pose": [
+          74.70954081922913,
+          6.310000091791153,
+          -48.672403722873305,
+          123.08377933167695,
+          0
+        ],
+        "state": {
+          "requested": [
+            74.70954081922913,
+            6.310000091791153,
+            -48.672403722873305,
+            123.08377933167695,
+            0
+          ],
+          "time": 20,
+          "designEye": [],
+          "eyes": [
+            {
+              "eye": "left",
+              "position": [
+                74.72673797607422,
+                6.322000026702881,
+                -48.64601135253906
+              ],
+              "xzRadius": 89.16568728527926,
+              "matrix": [
+                -1.0989655256271362,
+                0,
+                -0.8379781246185303,
+                -0.8378733396530151,
+                0,
+                1.9209821224212646,
+                0,
+                0,
+                -1.6868537664413452,
+                0,
+                0.545932948589325,
+                0.5458647012710571,
+                0.06340248882770538,
+                -12.144449234008789,
+                89.07682037353516,
+                89.16567993164062
+              ]
+            },
+            {
+              "eye": "right",
+              "position": [
+                74.69234466552734,
+                6.322000026702881,
+                -48.69879913330078
+              ],
+              "xzRadius": 89.16568504003942,
+              "matrix": [
+                -1.0989655256271362,
+                0,
+                -0.8379781246185303,
+                -0.8378733396530151,
+                0,
+                1.9209821224212646,
+                0,
+                0,
+                -1.6868537664413452,
+                0,
+                0.545932948589325,
+                0.5458647012710571,
+                -0.06343983113765717,
+                -12.144449234008789,
+                89.07682037353516,
+                89.16567993164062
+              ]
+            }
+          ]
+        },
+        "width": 3664,
+        "height": 1920,
+        "error": 0,
+        "aa": {
+          "context": false,
+          "layer": false,
+          "samples": 0,
+          "buffers": 0,
+          "dither": true,
+          "bits": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+        "eyes": [
+          {
+            "eye": "left",
+            "viewport": [
+              0,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              74.72673797607422,
+              6.322000026702881,
+              -48.64601135253906
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
           },
           {
-            "file": "theme/assets/rock/basis/basis.wasm.js",
-            "fifthBytes": 60106,
-            "finalBytes": 58657
+            "eye": "right",
+            "viewport": [
+              1832,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              74.69234466552734,
+              6.322000026702881,
+              -48.69879913330078
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          }
+        ],
+        "rgbNonzero": true,
+        "inspection": {
+          "worldBounds": {
+            "min": [
+              -53.90107345581055,
+              -0.18000000715255737,
+              -24.5178279876709
+            ],
+            "max": [
+              9.754515647888184,
+              12.800000190734863,
+              53.27880096435547
+            ],
+            "parts": [
+              {
+                "name": "rock-cliff-front",
+                "triangles": 1969,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              },
+              {
+                "name": "rock-cliff-sides",
+                "triangles": 309,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              }
+            ]
+          },
+          "verticalFOV": 55,
+          "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+          "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+        }
+      },
+      "label": "Rock front — isolated fit55"
+    },
+    "side": {
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-second/before-after/rock-side.png",
+      "copy": "images/i4-6c-rock-side.png",
+      "frame": {
+        "name": "rock-side",
+        "pose": [
+          44.29696239624576,
+          6.310000091791153,
+          116.2552630009657,
+          33.08377933167695,
+          0
+        ],
+        "state": {
+          "requested": [
+            44.29696239624576,
+            6.310000091791153,
+            116.2552630009657,
+            33.08377933167695,
+            0
+          ],
+          "time": 20,
+          "designEye": [],
+          "eyes": [
+            {
+              "eye": "left",
+              "position": [
+                44.27056884765625,
+                6.322000026702881,
+                116.2724609375
+              ],
+              "xzRadius": 124.41530628727935,
+              "matrix": [
+                1.6868535280227661,
+                0,
+                -0.5459331274032593,
+                -0.5458648800849915,
+                0,
+                1.9209821224212646,
+                0,
+                0,
+                -1.0989658832550049,
+                0,
+                -0.8379780054092407,
+                -0.8378732204437256,
+                53.101505279541016,
+                -12.144449234008789,
+                121.50253295898438,
+                121.58733367919922
+              ]
+            },
+            {
+              "eye": "right",
+              "position": [
+                44.32335662841797,
+                6.322000026702881,
+                116.23806762695312
+              ],
+              "xzRadius": 124.40196263909205,
+              "matrix": [
+                1.6868535280227661,
+                0,
+                -0.5459331274032593,
+                -0.5458648800849915,
+                0,
+                1.9209821224212646,
+                0,
+                0,
+                -1.0989658832550049,
+                0,
+                -0.8379780054092407,
+                -0.8378732204437256,
+                52.97466278076172,
+                -12.144449234008789,
+                121.50252532958984,
+                121.58732604980469
+              ]
+            }
+          ]
+        },
+        "width": 3664,
+        "height": 1920,
+        "error": 0,
+        "aa": {
+          "context": false,
+          "layer": false,
+          "samples": 0,
+          "buffers": 0,
+          "dither": true,
+          "bits": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+        "eyes": [
+          {
+            "eye": "left",
+            "viewport": [
+              0,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              44.27056884765625,
+              6.322000026702881,
+              116.2724609375
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          },
+          {
+            "eye": "right",
+            "viewport": [
+              1832,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              44.32335662841797,
+              6.322000026702881,
+              116.23806762695312
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          }
+        ],
+        "rgbNonzero": true,
+        "inspection": {
+          "worldBounds": {
+            "min": [
+              -53.90107345581055,
+              -0.18000000715255737,
+              -24.5178279876709
+            ],
+            "max": [
+              9.754515647888184,
+              12.800000190734863,
+              53.27880096435547
+            ],
+            "parts": [
+              {
+                "name": "rock-cliff-front",
+                "triangles": 1969,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              },
+              {
+                "name": "rock-cliff-sides",
+                "triangles": 309,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              }
+            ]
+          },
+          "verticalFOV": 55,
+          "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+          "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+        }
+      },
+      "label": "Rock side — isolated fit55"
+    },
+    "top": {
+      "source": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-second/before-after/rock-TOP.png",
+      "copy": "images/i4-6c-rock-TOP.png",
+      "frame": {
+        "name": "rock-TOP",
+        "pose": [
+          -22.07327890396118,
+          124.84134405183957,
+          14.381671801781886,
+          0,
+          -89.99942704220489
+        ],
+        "state": {
+          "requested": [
+            -22.07327890396118,
+            124.84134405183957,
+            14.381671801781886,
+            0,
+            -89.99942704220489
+          ],
+          "time": 20,
+          "designEye": [],
+          "eyes": [
+            {
+              "eye": "left",
+              "position": [
+                -22.104778289794922,
+                124.85334777832031,
+                14.381671905517578
+              ],
+              "xzRadius": 26.371456350359995,
+              "matrix": [
+                2.013256311416626,
+                0,
+                0,
+                0,
+                0,
+                1.9173055989085697e-05,
+                -1.0001250505447388,
+                -1,
+                0,
+                -1.9209821224212646,
+                -9.982109077100176e-06,
+                -9.980861250369344e-06,
+                44.50258255004883,
+                27.624542236328125,
+                124.76910400390625,
+                124.85350036621094
+              ]
+            },
+            {
+              "eye": "right",
+              "position": [
+                -22.041778564453125,
+                124.85334777832031,
+                14.381671905517578
+              ],
+              "xzRadius": 26.31867187155041,
+              "matrix": [
+                2.013256311416626,
+                0,
+                0,
+                0,
+                0,
+                1.9173055989085697e-05,
+                -1.0001250505447388,
+                -1,
+                0,
+                -1.9209821224212646,
+                -9.982109077100176e-06,
+                -9.980861250369344e-06,
+                44.37575149536133,
+                27.624542236328125,
+                124.76910400390625,
+                124.85350036621094
+              ]
+            }
+          ]
+        },
+        "width": 3664,
+        "height": 1920,
+        "error": 0,
+        "aa": {
+          "context": false,
+          "layer": false,
+          "samples": 0,
+          "buffers": 0,
+          "dither": true,
+          "bits": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+        "eyes": [
+          {
+            "eye": "left",
+            "viewport": [
+              0,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              -22.104778289794922,
+              124.85334777832031,
+              14.381671905517578
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          },
+          {
+            "eye": "right",
+            "viewport": [
+              1832,
+              0,
+              1832,
+              1920
+            ],
+            "position": [
+              -22.041778564453125,
+              124.85334777832031,
+              14.381671905517578
+            ],
+            "projection": [
+              2.013256311416626,
+              0,
+              0,
+              0,
+              0,
+              1.9209821224212646,
+              0,
+              0,
+              0,
+              0,
+              -1.0001250505447388,
+              -1,
+              0,
+              0,
+              -0.10000625252723694,
+              0
+            ]
+          }
+        ],
+        "rgbNonzero": true,
+        "inspection": {
+          "worldBounds": {
+            "min": [
+              -53.90107345581055,
+              -0.18000000715255737,
+              -24.5178279876709
+            ],
+            "max": [
+              9.754515647888184,
+              12.800000190734863,
+              53.27880096435547
+            ],
+            "parts": [
+              {
+                "name": "rock-cliff-front",
+                "triangles": 1969,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              },
+              {
+                "name": "rock-cliff-sides",
+                "triangles": 309,
+                "cull": 1,
+                "depthTest": true,
+                "depthWrite": true
+              }
+            ]
+          },
+          "verticalFOV": 55,
+          "fit": "Existing accepted rock-front+sides actual-buffer fit; TOP sphere fit; independently fitted CURRENT pruned geometry",
+          "scope": "ISOLATED COMPONENT diagnostic: only rock front+sides visible; fit bounds use those parts, excluding slope/fall/mist; NOT full scene, standing coverage, closed backs or camera/pixel aligned BEFORE"
+        }
+      },
+      "label": "Rock TOP — isolated fit55"
+    }
+  },
+  "sourceOnlyQualification": "54newstereos/Petal432/nativeMeter qualified; Grove/route original0cd6c justifiedcarry; NOTpublisherinstalledPASS",
+  "publicQA": "Source Native.32 pending; not oldI3PASS or all45",
+  "historicalIteration3": {
+    "title": "Iteration3 four-page publication for actual QA",
+    "currentSource": "11853915666d7d68d6507f4cacff4178ea70abcb",
+    "viewerPackage": "Preserved integrated-nine65files/13616587B AS-IS; no rebuild",
+    "currentViews": {
+      "west": {
+        "path": "images/i3-rock-standing-context.png",
+        "label": "Prior west / current cliff standing",
+        "role": "cliff-whole",
+        "source": {
+          "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
+          "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-standing-context.png",
+          "leftEye": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "variant": "grove",
+          "mode": "normal",
+          "sourceMode": "normal",
+          "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+          "pose": {
+            "headPositionYawPitch": [
+              0,
+              1.6,
+              0,
+              90,
+              5
+            ],
+            "nativeLeftEye": [
+              7.619001957115401e-11,
+              1.6119999885559082,
+              0.03150000050663948
+            ]
+          },
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ],
+          "captureEyes": [
+            {
+              "eye": "left",
+              "viewport": [
+                0,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                7.619001957115401e-11,
+                1.6119999885559082,
+                0.03150000050663948
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            },
+            {
+              "eye": "right",
+              "viewport": [
+                1832,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -7.619001957115401e-11,
+                1.6119999885559082,
+                -0.03150000050663948
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            }
+          ],
+          "timeSeconds": 20,
+          "fovDegrees": 70,
+          "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+          "sourceFrame": "rock-standing-context",
+          "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+        }
+      },
+      "lateral": {
+        "path": "images/i3-rock-side.png",
+        "label": "Prior lateral / current rock-side diagnostic",
+        "role": "cliff-material",
+        "source": {
+          "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
+          "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rock-side.png",
+          "leftEye": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "variant": "grove",
+          "mode": "normal",
+          "sourceMode": "normal",
+          "viewType": "outside-standing normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+          "pose": {
+            "headPositionYawPitch": [
+              -12,
+              6,
+              15,
+              36.384351815835885,
+              0
+            ],
+            "nativeLeftEye": [
+              -12.025359153747559,
+              6.01200008392334,
+              15.018685340881348
+            ]
+          },
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ],
+          "captureEyes": [
+            {
+              "eye": "left",
+              "viewport": [
+                0,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -12.025359153747559,
+                6.01200008392334,
+                15.018685340881348
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            },
+            {
+              "eye": "right",
+              "viewport": [
+                1832,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -11.974640846252441,
+                6.01200008392334,
+                14.981314659118652
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            }
+          ],
+          "timeSeconds": 20,
+          "fovDegrees": 70,
+          "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+          "sourceFrame": "rock-side",
+          "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+        }
+      },
+      "front": {
+        "path": "images/i3-fall-crest-wide50.png",
+        "label": "Prior front / current crest diagnostic",
+        "role": "fall-crest",
+        "source": {
+          "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
+          "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-crest-wide50.png",
+          "leftEye": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "variant": "grove",
+          "mode": "normal",
+          "sourceMode": "normal",
+          "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+          "pose": {
+            "headPositionYawPitch": [
+              -7.0702534518531515,
+              19.950000000000003,
+              0.5103082914487116,
+              74.42648474481288,
+              -24.532277344879073
+            ],
+            "nativeLeftEye": [
+              -7.078710556030273,
+              19.961999893188477,
+              0.540651798248291
+            ]
+          },
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ],
+          "captureEyes": [
+            {
+              "eye": "left",
+              "viewport": [
+                0,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -7.078710556030273,
+                19.961999893188477,
+                0.540651798248291
+              ],
+              "projection": [
+                2.2475180625915527,
+                0,
+                0,
+                0,
+                0,
+                2.1445069313049316,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            },
+            {
+              "eye": "right",
+              "viewport": [
+                1832,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -7.061796188354492,
+                19.961999893188477,
+                0.4799647331237793
+              ],
+              "projection": [
+                2.2475180625915527,
+                0,
+                0,
+                0,
+                0,
+                2.1445069313049316,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            }
+          ],
+          "timeSeconds": 20,
+          "fovDegrees": 50,
+          "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+          "sourceFrame": "fall-crest-wide50",
+          "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
+        }
+      },
+      "side": {
+        "path": "images/i3-fall-pool-spray-wide50.png",
+        "label": "Prior side / current pool diagnostic",
+        "role": "fall-impact",
+        "source": {
+          "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
+          "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/fall-pool-spray-wide50.png",
+          "leftEye": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "variant": "grove",
+          "mode": "normal",
+          "sourceMode": "normal",
+          "viewType": "outside-standing normal diagnostic; native50deg; static-pruning limits, not closed-back proof",
+          "pose": {
+            "headPositionYawPitch": [
+              -4.813411056292399,
+              4,
+              0.9154431938343315,
+              74.42648474481288,
+              -7.645525379156007
+            ],
+            "nativeLeftEye": [
+              -4.821868419647217,
+              4.01200008392334,
+              0.945786714553833
+            ]
+          },
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ],
+          "captureEyes": [
+            {
+              "eye": "left",
+              "viewport": [
+                0,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -4.821868419647217,
+                4.01200008392334,
+                0.945786714553833
+              ],
+              "projection": [
+                2.2475180625915527,
+                0,
+                0,
+                0,
+                0,
+                2.1445069313049316,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            },
+            {
+              "eye": "right",
+              "viewport": [
+                1832,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -4.8049540519714355,
+                4.01200008392334,
+                0.8850996494293213
+              ],
+              "projection": [
+                2.2475180625915527,
+                0,
+                0,
+                0,
+                0,
+                2.1445069313049316,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            }
+          ],
+          "timeSeconds": 20,
+          "fovDegrees": 50,
+          "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+          "sourceFrame": "fall-pool-spray-wide50",
+          "captureScope": "Actual production widened split fall/notch/vegetation/spray, outside-standing diagnostic; pruned static backdrop not full-back/standing coverage"
+        }
+      },
+      "top": {
+        "path": "images/i3-rear-wind-context.png",
+        "label": "Prior top / current rear-sky standing",
+        "role": "sky-context",
+        "source": {
+          "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+          "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/rear-wind-context.png",
+          "leftEye": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "variant": "grove",
+          "mode": "normal",
+          "sourceMode": "normal",
+          "viewType": "actual standing position normal diagnostic; native70deg; static-pruning limits, not closed-back proof",
+          "pose": {
+            "headPositionYawPitch": [
+              0,
+              1.6,
+              0,
+              -180,
+              9.900973904764996
+            ],
+            "nativeLeftEye": [
+              0.03150000050663948,
+              1.6119999885559082,
+              -3.857637850341075e-18
+            ]
+          },
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ],
+          "captureEyes": [
+            {
+              "eye": "left",
+              "viewport": [
+                0,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                0.03150000050663948,
+                1.6119999885559082,
+                -3.857637850341075e-18
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            },
+            {
+              "eye": "right",
+              "viewport": [
+                1832,
+                0,
+                1832,
+                1920
+              ],
+              "position": [
+                -0.03150000050663948,
+                1.6119999885559082,
+                3.857637850341075e-18
+              ],
+              "projection": [
+                1.4967490434646606,
+                0,
+                0,
+                0,
+                0,
+                1.4281480312347412,
+                0,
+                0,
+                0,
+                0,
+                -1.0001250505447388,
+                -1,
+                0,
+                0,
+                -0.10000625252723694,
+                0
+              ]
+            }
+          ],
+          "timeSeconds": 20,
+          "fovDegrees": 70,
+          "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/integrated-nine/report.json",
+          "sourceFrame": "rear-wind-context",
+          "captureScope": "Existing actual26 pose/FOV; asset diagnostics outside standing retain honest static-pruning limits"
+        }
+      }
+    },
+    "before": "Five preserved originalb304 frames, independently framed from I3",
+    "references": "Finalstanding-main-1/33pairs19wholephotos; authorized copy-only count/S1 corrections; image bytes untouched",
+    "both": "PetalLEFT/GroveRIGHTactual70/622.4m/time114; no winner/human approval",
+    "pending": "Source-parent SparkD public desktop/mobile/selector/original-CSP and current118balloon drift/frozen/reduced/head criterion; no old8restamp",
+    "historicalIteration2": {
+      "title": "Aero iteration 2: frozen fifth, GO WITH FOLLOW-UPS; five native comparison images verified",
+      "beforeSource": "b3040b241e121b35318d306924c258ef33b029f2",
+      "afterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+      "candidate": "iteration-2/corrective-fifth",
+      "publication": "Decoder-compatible P6a2d379/F2fc4458/worldS3e739df is public via website2823b63. Actual fresh desktop/mobile viewer startup, real pointer/touch look, resize, both compressed-map response bodies finished200, GL0/nonblank scenes and honest unsupportedVR pass under ORIGINAL CSP. All81Pfiles71,822,734B match. Prior3index/comparison passes are explicitly retained after76unchangedcomponent and changedmetadata readback, NOT30freshly rerun states. Source startup incompatibility is resolved without art/policy changes. The separate24panel per-asset reference page has its own publication/QA record; no new art verdict or human approval. Artwork remains frozen.",
+      "sourceIdentity": {
+        "qualifiedCommit": "3e739df",
+        "qualifiedHash": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+        "status": "Qualified WORLD SOURCE supplied by parent:31 owned source files actually committed and pushed origin/main. Hash is world Git identity, NOT whole-bundle identity or later comparison-document commit.",
+        "observedCorrespondence": "Full-normal QA records all17 deployed normal theme sources and actual HTTP response hashes matching immutable FIFTH, including city shader. Actual-built and served-copyback records identify rendered inputs; not installed Root or shipped game acceptance."
+      },
+      "artConsensus": {
+        "iteration": 2,
+        "candidate": "corrective-fifth",
+        "direction": "Reference-guided procedural landscape: weathered scan-textured rock, crest-fed fall and anchored spray; curved glass city, supported planting/masts, grounded ribbed terminals and three-car monorail; continuous rolling hills and shaped wind turbines.",
+        "critics": [
+          {
+            "reviewer": "I",
+            "bead": "aerobeat-web-assembly-y4t1h.10",
+            "freshIndependent": true,
+            "verdict": "GO WITH FOLLOW-UPS",
+            "originalPhotosIndividuallyOpened": 16,
+            "actualStereoViewsIndividuallyOpened": 26,
+            "bothEyeHalvesInspected": true
+          },
+          {
+            "reviewer": "J",
+            "bead": "aerobeat-web-assembly-y4t1h.11",
+            "freshIndependent": true,
+            "verdict": "GO WITH FOLLOW-UPS",
+            "originalPhotosIndividuallyOpened": 16,
+            "actualStereoViewsIndividuallyOpened": 26,
+            "bothEyeHalvesInspected": true
+          }
+        ],
+        "sharedFinding": "No significant normal-standing reference-goal defect demonstrated in the supplied fifth set. Not photographic equivalence, technical acceptance, physical-headset proof or final human approval.",
+        "optionalFutureFollowups": {
+          "bead": "aerobeat-web-assembly-y4t1h.13",
+          "blocking": false,
+          "items": [
+            "Supported crown foliage naturalism",
+            "Ground/hill saturation and surface variation",
+            "Glass/metal richness and cab rounding",
+            "Large rock recess rhythm",
+            "Waterfall lip/impact definition"
+          ]
+        }
+      },
+      "images": {
+        "kind": "Untouched actual native framebuffer PNGs, left/right eyes side by side",
+        "framebuffer": [
+          3664,
+          1920
+        ],
+        "perEye": [
+          1832,
+          1920
+        ],
+        "runtime": "PlayCanvas 2.21.4 + IWER metaQuest3",
+        "renderer": "software Vulkan llvmpipe, not physical Quest",
+        "beforeMapping": "Preserve existing before-{west,lateral,front,side,top}.png byte-exact: original b3040b2 AFTER originals already copied in the previous qualified bundle. Never recopy newer AFTER pixels over them.",
+        "currentAfterCopyStatus": "VERIFIED byte-exact ROOT final job471 files; no attempt468/470 sources.",
+        "currentAfterMapping": {
+          "after-west.png": "before-after/world-west.png",
+          "after-lateral.png": "before-after/world-lateral.png",
+          "after-front.png": "before-after/rock-front.png",
+          "after-side.png": "before-after/rock-side.png",
+          "after-top.png": "before-after/rock-TOP.png"
+        },
+        "currentAfterSHA256": {
+          "after-west.png": "ca4f176168355c8f380835414b7045e92c79674d82d7032118aa341ed1cda9fa",
+          "after-lateral.png": "b7bdbd754a17a65ce0b985c9ac0bea8049be7b9cf6e701cf570e036490893d13",
+          "after-front.png": "01987f126f473121b269df20601425d15605073936c7116ce3f672da18171839",
+          "after-side.png": "da7dbc251e13c1b4f31d8cc96f6acfd5796d34002c3915eeb7d44aea717206ee",
+          "after-top.png": "2fdb2a040ec915f7433b3aca3cbd977299e1dd203f1775c700697e4692ff8244"
+        },
+        "currentCapture": {
+          "job": 471,
+          "errors": [],
+          "allFiveNativeGlError": 0,
+          "all17NormalSourcesExact": true,
+          "localSourceSHA256sMatch": true
+        },
+        "currentlyDisplayedComparisonAfterSource": "3e739dfe2b369b3712f33a4c9ef393134b2db415",
+        "currentlyDisplayedComparisonAfterStatus": "CURRENT frozen fifth final job471; qualified world Git pin supplied by parent. Runtime identity is exact; final documentation/preview bytes differ as recorded below.",
+        "worldComparison": {
+          "baselineReportFrames": [
+            "baseline-pose-world-west",
+            "baseline-pose-world-lateral"
+          ],
+          "headPosesXYZYawPitch": [
+            [
+              0,
+              1.6,
+              0,
+              90,
+              5
+            ],
+            [
+              2,
+              1.6,
+              0,
+              90,
+              5
+            ]
+          ],
+          "verticalFOVDegrees": 70,
+          "nativeOperatorReport": "Final root world-pose-comparison.json independently rechecked: exact requested poses/dimensions/per-eye positions/projections/viewports/native view-projection matrices against original baseline report. FOV70 verified from actual projection.",
+          "finalOutputsLocallyVerified": true,
+          "beforeTimeSeconds": 18,
+          "afterTimeSeconds": 20,
+          "limit": "Deliberate different scene times. Camera matching is not a same-state or pixel-fidelity golden."
+        },
+        "isolatedComparison": "Final front/side/TOP reuse inherited iteration11 actual-buffer rock-only front+sides visibility/bounds/frustum fit (TOP sphere fit) on CURRENT normal standing-pruned geometry:1975front+314sides triangles, FOV55. Slope/falls/mist/broad scene excluded. Independently fitted, NOT same-camera or pixel-aligned to BEFORE. Retained coloured facets/open-pruned portions are shown honestly; exterior/TOP is outside standing contract, not reconstructed FULL or an idealized closed model.",
+        "historicalGallery": [
+          {
+            "files": [
+              "after-endpoint.png",
+              "after-menu.png",
+              "after-low.png",
+              "after-threequarter.png",
+              "after-back.png"
+            ],
+            "source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
+            "status": "Untouched iteration11 history; individually labeled, not current fifth proof"
+          },
+          {
+            "files": [
+              "after-train-later.png",
+              "after-city-train.png"
+            ],
+            "source": "b3040b241e121b35318d306924c258ef33b029f2",
+            "status": "Untouched PRIOR b3040b2 supplements, not current fifth train/city acceptance"
           }
         ]
       },
-      "important": "36 is observed, not a minimum. Raw stereo draw108 is distinct from76 canonical mesh instances and is NOT claimed <=80. No physical Quest or frame-time pass."
-    },
-    "finalContactReview": {
-      "status": "PASS, parent actual image inspection",
-      "actualContact2Normal70StereoPosesOpened": 3,
-      "additionalNativeOneToOneEyeViews": [
-        "centre-left",
-        "leanR-right"
-      ],
-      "finding": "No objectionable thin high-contrast contact band appears/disappears; near pool preserved, broad20–80m blend remains.",
-      "limit": "Finite reviewed poses/eye views, not continuous-volume or physical-headset/frame-time proof. No new gameplay-flow draw/join run."
-    },
-    "affectedCoverage": {
-      "status": "PASS",
-      "errors": [],
-      "finiteSameBuilderFullPrunedPoses": 432,
-      "missingPixels": 0,
-      "addedPixels": 0,
-      "scope": "Same current builder full/pruned static rock-front/slope/sides, city, city-structure, bridge and wind-hills with actual current platform control; actual geometry/camera/occlusion records retained.",
-      "platform": {
-        "currentTriangles": 504,
-        "referenceTriangles": 504,
-        "referenceKind": "CURRENT control, NOT buried FULL platform",
-        "vertices": 365,
-        "maximumWorldRadius": 1.4940000754151281,
-        "maximumWorldY": 0.012000000104308128,
-        "qualification": "C4 at05:45 accepted unchanged platform source plus current actual geometry/occlusion and historical paired proof.",
-        "newGameplayFlowJoinRun": false
+      "canonicalNormalScene": {
+        "status": "PASS: CURRENT fifth original full-normal menu/card/platform demo, not standalone viewer",
+        "durationMs": 8270,
+        "observedSamples": 36,
+        "sampleCountIsMinimumGate": false,
+        "triangles": 63559,
+        "enabledVisibleMeshInstanceProxy": 76,
+        "gpuTextureBytes": 99292596,
+        "gpuTextureMiBApprox": 94.692799,
+        "errors": [],
+        "nativeGlError": 0,
+        "bothEyeRegionsNonblankNonuniform": true,
+        "strictCaps": {
+          "triangles": 100000,
+          "enabledVisibleMeshInstanceProxy": 80,
+          "gpuTextureMiB": 96,
+          "coreAssetMiB": 8,
+          "totalAssetMiB": 25
+        },
+        "measuredRuntimeMetricsBelowCaps": true,
+        "separateRawStereoDrawDiagnostic": 108,
+        "allocatedTextureObjects": 63,
+        "allocatedTextureObjectByteSum": 99292596,
+        "coreAssetBytes": 8110792,
+        "coreAndLazyAssetBytes": 8133244,
+        "preview": {
+          "width": 1280,
+          "height": 720,
+          "bytes": 179338,
+          "status": "Parent actual current preview export complete"
+        },
+        "finalPayloadBytes": 13573646,
+        "finalPayloadFiles": 59,
+        "payloadStatus": "Normal viewer after decoder source2fc4458:59files/core8110792B/total13573646B including engine, passes8MiB/25MiB. P6a2d379 actual public desktop/mobile startup and controls PASS under ORIGINAL policy; see website decoder-P actual results. This does not restamp the original full-world meter as a new viewer measurement.",
+        "finalBundleCorrespondence": {
+          "runtimeEngineSkyMapsDecoderByteExactImmutableFifth": false,
+          "renderSourcesEngineSkyMapsWasmByteExactImmutableFifth": true,
+          "decoderJsCompatibilityCommit": "2fc44588c4255dcc4e510abc554fc176ee2585c3",
+          "decoderJsSha256": "c2e44bc1aba740a85d260fc79d409387c82972050ab61b9bf8783ce584859422",
+          "decoderValidation": "Strict JS-string-codegen-disabled/WASM-enabled initialization and actual decoding PASS; all60native compressed mip buffers byte-identical to original across DXT1,ETC1RGB,DXT5,ETC2RGBA,ASTC. WASM/maps/formats/12levels and art unchanged. This is source compatibility proof, not actual public startup proof.",
+          "wholeBundleByteIdentical": false,
+          "onlyDifferences": [
+            {
+              "file": "theme/LICENSE.md",
+              "fifthBytes": 3015,
+              "finalBytes": 4256
+            },
+            {
+              "file": "theme/assets/preview.jpg",
+              "fifthBytes": 158774,
+              "finalBytes": 179338,
+              "dimensionsUnchanged": [
+                1280,
+                720
+              ]
+            },
+            {
+              "file": "theme/assets/rock/README.md",
+              "fifthBytes": 16827,
+              "finalBytes": 19317
+            },
+            {
+              "file": "theme/assets/rock/basis/basis.wasm.js",
+              "fifthBytes": 60106,
+              "finalBytes": 58657
+            }
+          ]
+        },
+        "important": "36 is observed, not a minimum. Raw stereo draw108 is distinct from76 canonical mesh instances and is NOT claimed <=80. No physical Quest or frame-time pass."
       },
-      "rotorGPUTimeAdvanced": true,
-      "headTrackingEyesMoved": true,
-      "headTrackingTrainBuffersUnchanged": true,
-      "train": {
-        "rigidityDelta": 5.956747624935588e-05,
-        "eastDwell": true,
-        "cityDwell": true,
-        "allActualRanges": true
+      "finalContactReview": {
+        "status": "PASS, parent actual image inspection",
+        "actualContact2Normal70StereoPosesOpened": 3,
+        "additionalNativeOneToOneEyeViews": [
+          "centre-left",
+          "leanR-right"
+        ],
+        "finding": "No objectionable thin high-contrast contact band appears/disappears; near pool preserved, broad20–80m blend remains.",
+        "limit": "Finite reviewed poses/eye views, not continuous-volume or physical-headset/frame-time proof. No new gameplay-flow draw/join run."
       },
-      "limit": "Finite sampled evidence, not continuous-volume proof. No new gameplay-flow join run. Later Integration owns actual real-game build/flow checks."
-    },
-    "historicalEvidence": {
-      "priorQualifiedSource": "b3040b241e121b35318d306924c258ef33b029f2",
-      "oldComparisonBeforeSource": "8e615775d094bc0119dba96853f1e29930ecc390",
-      "oldComparisonReviewArtifact": "2b1ff688bb59e86b314b9e769131590f14daf954",
-      "iteration11Source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
-      "iteration11Art": "Former pale faceted stone/turf art accepted by U/V at8.5/8.1; historical and superseded by iteration2's approved reference-guided direction, not current fifth consensus.",
-      "priorArtQualification": "Original b3040b2 dark/green toe and grass/photo split were disclosed as unfinished; neither this qualification nor old captures are relabeled current fifth.",
-      "trainJourney": "Prior21-check real-buffer journey and later0245 formal28/28 are historical, not a new full fifth gameplay-flow run.",
-      "captureGaps": "Prior b3040b2 train5s identifiable; train18s unproven in fixed north-facing frame; city3quarter blank/unusable under historical yqnv0. Current26 fifth views and checks are separate; do not silently restamp old gaps as new proof.",
-      "platformPairedProof": "Retains historical attribution; C4 accepted unchanged source/current actual geometry and occlusion plus this history, not a new joined gameplay-flow run.",
-      "proxyWarning": "Historical24.38ms GB10 scaled proxy remains history, not a hardware pass or waiver."
-    },
-    "honestResiduals": [
-      "Existing viewer/comparison PUBLIC and actual installed5rows PASS with P6a2d379/world3e739df:2freshdesktop/mobileviewer cases plus3explicit unchangedcomponent/metadata-qualified carryforwards. Native website135146/b8068ef; archive9458fc3. Separate24literal per-asset photo/render panels in references/ have their own publication/QA receipt. No new art verdict or physicalQuest proof.",
-      "Moderate art refinements are optional future.13 work, not a significant normal-standing blocker or proof of photographic equivalence.",
-      "Elevated isolated diagnostics can expose intentional outside-standing-envelope omissions. No closed-shell or continuous-standing-volume claim.",
-      "No new gameplay-flow join run; later Integration owns real game build/flow checks.",
-      "No physical Quest sharpness/comfort/timing, installed Root, final human approval, default promotion or release acceptance.",
-      "Shared software-Vulkan/IWER measurements are not exclusive GPU timing. Historical gallery images remain labeled history."
-    ],
-    "records": {
-      "plan": "2026-12-07-aero-iteration-2",
-      "parentBead": "aerobeat-web-assembly-y4t1h",
-      "coderBead": "aerobeat-web-assembly-y4t1h.14",
-      "owner": "Aero2 review bundle coder; parent owns integration/qualification/bsgen handoff",
-      "currentEvidenceRoot": "project .review/aero-iteration-2/corrective-fifth/",
-      "critics": [
-        "critic-I.md",
-        "critic-J.md"
+      "affectedCoverage": {
+        "status": "PASS",
+        "errors": [],
+        "finiteSameBuilderFullPrunedPoses": 432,
+        "missingPixels": 0,
+        "addedPixels": 0,
+        "scope": "Same current builder full/pruned static rock-front/slope/sides, city, city-structure, bridge and wind-hills with actual current platform control; actual geometry/camera/occlusion records retained.",
+        "platform": {
+          "currentTriangles": 504,
+          "referenceTriangles": 504,
+          "referenceKind": "CURRENT control, NOT buried FULL platform",
+          "vertices": 365,
+          "maximumWorldRadius": 1.4940000754151281,
+          "maximumWorldY": 0.012000000104308128,
+          "qualification": "C4 at05:45 accepted unchanged platform source plus current actual geometry/occlusion and historical paired proof.",
+          "newGameplayFlowJoinRun": false
+        },
+        "rotorGPUTimeAdvanced": true,
+        "headTrackingEyesMoved": true,
+        "headTrackingTrainBuffersUnchanged": true,
+        "train": {
+          "rigidityDelta": 5.956747624935588e-05,
+          "eastDwell": true,
+          "cityDwell": true,
+          "allActualRanges": true
+        },
+        "limit": "Finite sampled evidence, not continuous-volume proof. No new gameplay-flow join run. Later Integration owns actual real-game build/flow checks."
+      },
+      "historicalEvidence": {
+        "priorQualifiedSource": "b3040b241e121b35318d306924c258ef33b029f2",
+        "oldComparisonBeforeSource": "8e615775d094bc0119dba96853f1e29930ecc390",
+        "oldComparisonReviewArtifact": "2b1ff688bb59e86b314b9e769131590f14daf954",
+        "iteration11Source": "50ed679d10f5d6774d0f4d63f1aa72f4a1d0fcbb",
+        "iteration11Art": "Former pale faceted stone/turf art accepted by U/V at8.5/8.1; historical and superseded by iteration2's approved reference-guided direction, not current fifth consensus.",
+        "priorArtQualification": "Original b3040b2 dark/green toe and grass/photo split were disclosed as unfinished; neither this qualification nor old captures are relabeled current fifth.",
+        "trainJourney": "Prior21-check real-buffer journey and later0245 formal28/28 are historical, not a new full fifth gameplay-flow run.",
+        "captureGaps": "Prior b3040b2 train5s identifiable; train18s unproven in fixed north-facing frame; city3quarter blank/unusable under historical yqnv0. Current26 fifth views and checks are separate; do not silently restamp old gaps as new proof.",
+        "platformPairedProof": "Retains historical attribution; C4 accepted unchanged source/current actual geometry and occlusion plus this history, not a new joined gameplay-flow run.",
+        "proxyWarning": "Historical24.38ms GB10 scaled proxy remains history, not a hardware pass or waiver."
+      },
+      "honestResiduals": [
+        "Existing viewer/comparison PUBLIC and actual installed5rows PASS with P6a2d379/world3e739df:2freshdesktop/mobileviewer cases plus3explicit unchangedcomponent/metadata-qualified carryforwards. Native website135146/b8068ef; archive9458fc3. Separate24literal per-asset photo/render panels in references/ have their own publication/QA receipt. No new art verdict or physicalQuest proof.",
+        "Moderate art refinements are optional future.13 work, not a significant normal-standing blocker or proof of photographic equivalence.",
+        "Elevated isolated diagnostics can expose intentional outside-standing-envelope omissions. No closed-shell or continuous-standing-volume claim.",
+        "No new gameplay-flow join run; later Integration owns real game build/flow checks.",
+        "No physical Quest sharpness/comfort/timing, installed Root, final human approval, default promotion or release acceptance.",
+        "Shared software-Vulkan/IWER measurements are not exclusive GPU timing. Historical gallery images remain labeled history."
       ],
-      "actualStereoViews": [
-        "first-six/",
-        "remaining/"
-      ],
-      "normalResources": "full-theme-resources/result.md",
-      "affectedCoverage": "final-affected-coverage/summary.json",
-      "finalComparison": "before-after/ ROOT final job471: result.md, summary.json, world-pose-comparison.json, source-correspondence.json and five original PNGs",
-      "baselineCameraReport": "project .review/qa6qe-capture/sky-only-dec7-final/report.json",
-      "selfContained": "Paths above are provenance text, not required publication dependencies."
+      "records": {
+        "plan": "2026-12-07-aero-iteration-2",
+        "parentBead": "aerobeat-web-assembly-y4t1h",
+        "coderBead": "aerobeat-web-assembly-y4t1h.14",
+        "owner": "Aero2 review bundle coder; parent owns integration/qualification/bsgen handoff",
+        "currentEvidenceRoot": "project .review/aero-iteration-2/corrective-fifth/",
+        "critics": [
+          "critic-I.md",
+          "critic-J.md"
+        ],
+        "actualStereoViews": [
+          "first-six/",
+          "remaining/"
+        ],
+        "normalResources": "full-theme-resources/result.md",
+        "affectedCoverage": "final-affected-coverage/summary.json",
+        "finalComparison": "before-after/ ROOT final job471: result.md, summary.json, world-pose-comparison.json, source-correspondence.json and five original PNGs",
+        "baselineCameraReport": "project .review/qa6qe-capture/sky-only-dec7-final/report.json",
+        "selfContained": "Paths above are provenance text, not required publication dependencies."
+      }
     }
   }
 }
