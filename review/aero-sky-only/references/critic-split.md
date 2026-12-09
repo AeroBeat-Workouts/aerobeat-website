@@ -1,56 +1,57 @@
 # Current publication status
 
-Iteration6 selected Petal: original cyan-glass/white-rib lake barrel hall moved beside the finite Petal end, with stairs/plaza/buffer; old lake hall and rejected grey hall/flat canopy removed. Fresh split A/B consensus COMPLETED: each15boards plus SAME4station stereos/both eyes, GO WITH FOLLOWUPS/no blockers. Source qualification49 and composition/critics50/51/52 are complete. Actual I6 public QA53 is PENDING, not I5 public PASS, human visual, physical-headset/FPS, game/default or release approval.
+Iteration7 selected Petal: station AND finite end shifted40m screen-LEFT; external64station and24Petal stairs removed,12terraces/pools/shells retained. Fresh split reviews COMPLETED: A GO; B GO WITH FOLLOWUPS, each15boards plus SAME5station stereos/BOTH eyes, no product blocker. C4 explicitly accepted BOTH reviews WITH caveat: B saw incidental history in expanded Beads dependency notes and reported not using prior review files/reports. Perfect history isolation is NOT claimed. Source/native59/composition60 are complete. Actual I7 public63 QA is PENDING, not older I5/I6 public acceptance or final human visual/headset/FPS/game/default/release approval.
 
-Per-frame clocks differ: asset ART inputs and corrected EN3 use controlled app.timeScale0/ctx.time20 (rotor22 uses22); EN3 actual train114 despite filename75. Null actualTrainTime stays unknown. FIRST3/buffer/Petal30 are train114 ONLY with live world, not controlled art clocks. Read actual input-map/crop-table metadata; neither stills nor controlled clocks prove motion/performance.
+Actual per-frame metadata governs: ART inputs/corrected EN3 controlled app.timeScale0/ctx.time20, rotor22; FIRST/buffer/Petal30 train114 ONLY/worldLIVE. Null/absent train/clock/source fields remain unknown/absent. Raw ART report has no sourcePin; source correspondence uses driver9662 and22servedhashes, not a fabricated field. No blanket packet clock or motion proof.
 
-Original neutral intake below is historical preparation, not an awaiting-consensus instruction.
+Original neutral intake below describes earlier preparation, not a new critic/publication hold.
 
-# I6R1 — critic image split
+# I7R1 — current candidate critic split
 
-Neutral CANDIDATE; no art disposition is assigned here. Each critic personally opens their 15 boards and all four shared station stereos. Use `README.md` and `input-map.json` for composition, capture bindings and limits. Do not use earlier opinions, plans, history or the other critic’s report.
+**Neutral CURRENT CANDIDATE, not an art disposition.** Source `9662e35566508e381223ea67b7517defe322e4fc`. Each critic personally opens their 15 boards and BOTH eyes of all five shared actual station stereos. Actual bindings belong to the authoritative map identified in `README.md`. Fresh critic launches remain parent-owned.
 
 ## Critic A — 15 boards
 
-- `pairs/I6R1-EN1.png`
-- `pairs/I6R1-EN2.png`
-- `pairs/I6R1-EN3.png`
-- `pairs/I6R1-EN4.png`
-- `pairs/I6R1-EN5.png`
-- `pairs/I6R1-RL1.png`
-- `pairs/I6R1-RL2.png`
-- `pairs/I6R1-TR1.png`
-- `pairs/I6R1-TR2.png`
-- `pairs/I6R1-TR3.png`
-- `pairs/I6R1-TR4.png`
-- `pairs/I6R1-D1.png`
-- `pairs/I6R1-P1.png`
-- `pairs/I6R1-TW1.png`
-- `pairs/I6R1-TW2.png`
+- `pairs/I7R1-EN1.png`
+- `pairs/I7R1-EN2.png`
+- `pairs/I7R1-EN3.png`
+- `pairs/I7R1-EN4.png`
+- `pairs/I7R1-EN5.png`
+- `pairs/I7R1-RL1.png`
+- `pairs/I7R1-RL2.png`
+- `pairs/I7R1-TR1.png`
+- `pairs/I7R1-TR2.png`
+- `pairs/I7R1-TR3.png`
+- `pairs/I7R1-TR4.png`
+- `pairs/I7R1-D1.png`
+- `pairs/I7R1-P1.png`
+- `pairs/I7R1-TW1.png`
+- `pairs/I7R1-TW2.png`
 
 ## Critic B — 15 boards
 
-- `pairs/I6R1-S1.png`
-- `pairs/I6R1-CL1.png`
-- `pairs/I6R1-CL2.png`
-- `pairs/I6R1-WF1.png`
-- `pairs/I6R1-WF2.png`
-- `pairs/I6R1-WF3.png`
-- `pairs/I6R1-TW3.png`
-- `pairs/I6R1-TW4.png`
-- `pairs/I6R1-TW5.png`
-- `pairs/I6R1-WI1.png`
-- `pairs/I6R1-WI2.png`
-- `pairs/I6R1-HI1.png`
-- `pairs/I6R1-B1-GOLD.png`
-- `pairs/I6R1-B1-CYAN.png`
-- `pairs/I6R1-B1-PINK.png`
+- `pairs/I7R1-S1.png`
+- `pairs/I7R1-CL1.png`
+- `pairs/I7R1-CL2.png`
+- `pairs/I7R1-WF1.png`
+- `pairs/I7R1-WF2.png`
+- `pairs/I7R1-WF3.png`
+- `pairs/I7R1-TW3.png`
+- `pairs/I7R1-TW4.png`
+- `pairs/I7R1-TW5.png`
+- `pairs/I7R1-WI1.png`
+- `pairs/I7R1-WI2.png`
+- `pairs/I7R1-HI1.png`
+- `pairs/I7R1-B1-GOLD.png`
+- `pairs/I7R1-B1-CYAN.png`
+- `pairs/I7R1-B1-PINK.png`
 
-## Shared current station stereos — both critics open all four
+## Five shared actual station stereos — both critics, BOTH eyes
 
-- `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-athlete-normal70.png` — true70 athlete scale.
-- `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-terminus-adjoining-detail50.png` — adjoining terminus50.
-- `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-site-contact-front50.png` — outside-standing front50.
-- `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/supplements/petal-buffer-entry-west50.png` — preferred buffer-entry west50.
+1. Athlete true70 — `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png`.
+2. Adjoining terminus50 — `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-terminus-adjoining-detail50.png`.
+3. Inherited FIRST front50 — `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-site-contact-front50.png`; honestly cropped front, not a full-front claim.
+4. C4-approved camera-only front50 reframe — `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/petal-site-contact-front50-reframed.png`; not an athlete-body change.
+5. Inside-platform normal-pruned buffer50 diagnostic — `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/petal-buffer-inside-platform50.png`; not a west-wall view or walking/physical-clearance proof.
 
-Outside-standing/pruned-top/back limits apply. Alternative inside-buffer/rear30 diagnostics do not prove full backs, full tops or walking. These shared views report train114 only with a live world clock; stills do not establish motion or performance.
+The failed west-wall frame/history are excluded. Outside-standing/pruned-top/back diagnostics do not prove normal-standing holes or full backs/tops. The fifth view is the approved inside-platform diagnostic; its precise pose and live-clock limits are in `README.md`. Corrected EN3 and MAGNIFIED original-athlete30 are literal board inputs, not additional shared views. No earlier opinions, dispositions, plans or history are review inputs. No reviewer judgment, publication or walking approval is assigned here.

@@ -227,16 +227,12 @@ export function petalDestinationGeometry(layout,{prune=true}={}) {
         [-Math.sin(t)*(t<mid?-1:1),0,Math.cos(t)*(t<mid?-1:1)]);
     },{id:`pool-rim-${j}`});
   }
-  // A continuous dry deck connects the immutable landing (r53) to the real
-  // north doorway (r27). Broad stairs descend through the north pool gap.
+  // Keep the existing dry deck from the immutable landing (r53) to the north
+  // doorway (r27). I7 removes the external24-step run, not podium terraces.
   part('arrival-access',structure,()=>{
     box(structure,[landing[0]-centre[0],deckY-.3,(landing[2]-centre[2]-27)/2],
       [4,.3,Math.abs(landing[2]-centre[2]+27)/2]);
-    for(let j=0;j<24;j++){
-      const y=siteY+(deckY-siteY)*(j+1)/24;
-      box(structure,[0,(siteY+y)/2,-85+j*1.35],[4,(y-siteY)/2,.7]);
-    }
-  },{landing:landing.slice(),door:[centre[0],deckY,centre[2]+outline[0][1]],width:8,stairs:24});
+  },{landing:landing.slice(),door:[centre[0],deckY,centre[2]+outline[0][1]],width:8,stairs:0});
 
   // Low solid landscaping, not alpha cards or another tall grove. Keep the north
   // arrival corridor clear. Each clump roots through the continuous site surface.

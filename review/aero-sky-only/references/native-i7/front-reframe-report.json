@@ -1,0 +1,1155 @@
+{
+  "physical": false,
+  "performanceClaim": false,
+  "scope": "ONE C4-approved9662 camera-only front50 supplement; original FIRST3 unchanged; train114ONLY/live world",
+  "errors": [],
+  "frames": [
+    {
+      "name": "petal-site-contact-front50-reframed",
+      "pose": [
+        330,
+        32,
+        -40,
+        -85.00432575849183,
+        -3.5876336513318896
+      ],
+      "state": {
+        "requested": [
+          330,
+          32,
+          -40,
+          -85.00432575849183,
+          -3.5876336513318896
+        ],
+        "time": 0.8205000001907357,
+        "designEye": [],
+        "eyes": [
+          {
+            "eye": "left",
+            "position": [
+              329.99725341796875,
+              32.012001037597656,
+              -40.03137969970703
+            ],
+            "xzRadius": 332.41645360009665,
+            "matrix": [
+              0.195715069770813,
+              0.1336829960346222,
+              0.9943733215332031,
+              0.9942489862442017,
+              3.0712601351012836e-9,
+              2.1403043270111084,
+              -0.06258293241262436,
+              -0.06257510930299759,
+              2.238980293273926,
+              -0.011685576289892197,
+              -0.08692074567079544,
+              -0.08690987527370453,
+              25.044038772583008,
+              -113.09822845458984,
+              -329.71661376953125,
+              -329.5754089355469
+            ]
+          },
+          {
+            "eye": "right",
+            "position": [
+              330.00274658203125,
+              32.012001037597656,
+              -39.96862030029297
+            ],
+            "xzRadius": 332.41435492528495,
+            "matrix": [
+              0.195715069770813,
+              0.1336829960346222,
+              0.9943733215332031,
+              0.9942489862442017,
+              3.0712601351012836e-9,
+              2.1403043270111084,
+              -0.06258293241262436,
+              -0.06257510930299759,
+              2.238980293273926,
+              -0.011685576289892197,
+              -0.08692074567079544,
+              -0.08690987527370453,
+              24.902446746826172,
+              -113.09822845458984,
+              -329.71661376953125,
+              -329.5754089355469
+            ]
+          }
+        ]
+      },
+      "width": 3664,
+      "height": 1920,
+      "error": 0,
+      "aa": {
+        "context": false,
+        "layer": false,
+        "samples": 0,
+        "buffers": 0,
+        "dither": true,
+        "bits": [
+          8,
+          8,
+          8,
+          0
+        ]
+      },
+      "renderer": "ANGLE (Mesa, Vulkan 1.4.318 (llvmpipe (LLVM 20.1.2 128 bits) (0x00000000)), llvmpipe)",
+      "eyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            329.99725341796875,
+            32.012001037597656,
+            -40.03137969970703
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            330.00274658203125,
+            32.012001037597656,
+            -39.96862030029297
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "rgbNonzero": true,
+      "choice": "petal",
+      "scope": "C4-approved camera-only front50: eye[330,32,-40],target[616,14,-65]. SAME source/50FOV, original athlete body/aim unchanged, no crop/zoom/geometry edits. Train114ONLY/worldLIVE. Outside-standing normal-pruned diagnostic, NOT full backs/tops/walking proof.",
+      "fov": 50,
+      "actualTrainTime": 114,
+      "noObjectsHidden": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/index.js",
+      "sha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/palette.js",
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/geometry.js",
+      "sha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/shoreline.js",
+      "sha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/kit-parts.js",
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/shaders.js",
+      "sha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/cliff.js",
+      "sha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination.js",
+      "sha256": "79b7d175fe556d4c757873073637aed287f705ef9218dbcc3864827e0aae109c"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/meadow.js",
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/distant-city.js",
+      "sha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/wind-turbines.js",
+      "sha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/balloons.js",
+      "sha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/sky.js",
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/scenery.js",
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/art.js",
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/monorail.js",
+      "sha256": "c9e8a9c960179d6047c82537fbc886b905e8f67bec150afd9b5cc0e48cfa01ea"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/environment-map.js",
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/platform.js",
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/city-structures.js",
+      "sha256": "fb15042ec7b7b3888d95c5f166f7399751cdd4bdb0090d80923f559faf740e20"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination-petal.js",
+      "sha256": "ad6badd0dea9f05016e1bb8f3904c8d1fb7fe065ca2e4bce5b550d53cceb7e9f"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination-layout.js",
+      "sha256": "84c2a46527b31012cc212aa5dfabef80328c907d9b007008d27ff4b9152bd37e"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/parts.js",
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    }
+  ],
+  "shaderAdmission": [
+    {
+      "frame": "petal-site-contact-front50-reframed",
+      "rows": [
+        {
+          "name": "distant-city",
+          "index": 0,
+          "meshId": 9,
+          "materialId": 216,
+          "triangles": 1536,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 10,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 21,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    4608,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "distant-city-structure",
+          "index": 0,
+          "meshId": 10,
+          "materialId": 217,
+          "triangles": 6148,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 9,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 21,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    18444,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "monorail",
+          "index": 0,
+          "meshId": 12,
+          "materialId": 219,
+          "triangles": 180,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 7,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 21,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    540,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "monorail-bridge",
+          "index": 0,
+          "meshId": 11,
+          "materialId": 218,
+          "triangles": 2174,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 8,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 21,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    6522,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-structure",
+          "index": 0,
+          "meshId": 13,
+          "materialId": 220,
+          "triangles": 7005,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 17,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 8,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    21015,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-glass",
+          "index": 0,
+          "meshId": 14,
+          "materialId": 221,
+          "triangles": 152,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 16,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 8,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    456,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-planting",
+          "index": 0,
+          "meshId": 15,
+          "materialId": 222,
+          "triangles": 320,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 15,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 8,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    960,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "petal-all-current-positive",
+      "rows": [
+        {
+          "name": "distant-city",
+          "index": 0,
+          "meshId": 9,
+          "materialId": 216,
+          "triangles": 1536,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 10,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 25,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    4608,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "distant-city-structure",
+          "index": 0,
+          "meshId": 10,
+          "materialId": 217,
+          "triangles": 6148,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 9,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 25,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    18444,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "monorail",
+          "index": 0,
+          "meshId": 12,
+          "materialId": 219,
+          "triangles": 180,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 7,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 25,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    540,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "monorail-bridge",
+          "index": 0,
+          "meshId": 11,
+          "materialId": 218,
+          "triangles": 2174,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 8,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 25,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    6522,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-structure",
+          "index": 0,
+          "meshId": 13,
+          "materialId": 220,
+          "triangles": 7005,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 17,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 12,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    21015,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-glass",
+          "index": 0,
+          "meshId": 14,
+          "materialId": 221,
+          "triangles": 152,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 16,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 12,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    456,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-planting",
+          "index": 0,
+          "meshId": 15,
+          "materialId": 222,
+          "triangles": 320,
+          "visible": true,
+          "visibleThisFrame": true,
+          "programs": [
+            {
+              "id": 15,
+              "ready": true,
+              "failed": false,
+              "vertexCompile": true,
+              "vertexLog": "",
+              "fragmentCompile": true,
+              "fragmentLog": "",
+              "programLink": true,
+              "programLog": "",
+              "draws": {
+                "count": 12,
+                "last": {
+                  "method": "drawElements",
+                  "args": [
+                    4,
+                    960,
+                    5123,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+  "worlds": [
+    {
+      "choice": "petal",
+      "frames": 1,
+      "probe": {
+        "choice": "petal",
+        "layout": {
+          "eye": {
+            "x": 0,
+            "y": 1.6,
+            "z": 0
+          },
+          "centre": [
+            620,
+            0,
+            -55
+          ],
+          "radius": 90,
+          "landing": [
+            620,
+            12.64136198742796,
+            -108
+          ],
+          "groundArrival": [
+            620,
+            0.16,
+            -122
+          ],
+          "station": {
+            "id": "destination",
+            "centre": [
+              616,
+              12.64136198742796,
+              -156.64101615137753
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "railY": 11.341361987427959,
+            "platformY": 12.64136198742796,
+            "halfLength": 38,
+            "halfWidth": 14,
+            "roofHeight": 11,
+            "guidewayEndOffset": 32
+          }
+        },
+        "cost": {
+          "draws": 3,
+          "triangles": 7477,
+          "textureBytes": 0
+        }
+      },
+      "rows": [
+        {
+          "name": "destination-petal-structure",
+          "triangles": 7005,
+          "visible": true,
+          "enabled": true,
+          "depthWrite": true,
+          "cull": 1,
+          "blendType": 3,
+          "textureParameters": [
+            {
+              "name": "uNoise",
+              "id": 10,
+              "textureName": "",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-glass",
+          "triangles": 152,
+          "visible": true,
+          "enabled": true,
+          "depthWrite": true,
+          "cull": 1,
+          "blendType": 3,
+          "textureParameters": [
+            {
+              "name": "uNoise",
+              "id": 10,
+              "textureName": "",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        },
+        {
+          "name": "destination-petal-planting",
+          "triangles": 320,
+          "visible": true,
+          "enabled": true,
+          "depthWrite": true,
+          "cull": 1,
+          "blendType": 3,
+          "textureParameters": [
+            {
+              "name": "uNoise",
+              "id": 10,
+              "textureName": "",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      ],
+      "inactiveEntities": [],
+      "textureInventory": [
+        {
+          "name": "AreaLightLUTplaceholder",
+          "width": 2,
+          "height": 2,
+          "format": 12,
+          "gpuBytes": 32
+        },
+        {
+          "name": "CookieAtlas",
+          "width": 1,
+          "height": 1,
+          "format": 20,
+          "gpuBytes": 4
+        },
+        {
+          "name": "ShadowMap2D_DEPTH",
+          "width": 1,
+          "height": 1,
+          "format": 16,
+          "gpuBytes": 4
+        },
+        {
+          "name": "element-system",
+          "width": 1,
+          "height": 1,
+          "format": 20,
+          "gpuBytes": 4
+        },
+        {
+          "name": "",
+          "width": 4096,
+          "height": 1024,
+          "format": 7,
+          "gpuBytes": 16777216
+        },
+        {
+          "name": "rock-albedo",
+          "width": 2048,
+          "height": 2048,
+          "format": 8,
+          "gpuBytes": 2796216
+        },
+        {
+          "name": "rock-normal-rough",
+          "width": 2048,
+          "height": 2048,
+          "format": 10,
+          "gpuBytes": 5592432
+        },
+        {
+          "name": "",
+          "width": 2048,
+          "height": 1024,
+          "format": 7,
+          "gpuBytes": 8388608
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "format": 7,
+          "gpuBytes": 2097152
+        },
+        {
+          "name": "aero-water-mask",
+          "width": 1024,
+          "height": 512,
+          "format": 52,
+          "gpuBytes": 524288
+        },
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "format": 7,
+          "gpuBytes": 349524
+        },
+        {
+          "name": "",
+          "width": 4,
+          "height": 4,
+          "format": 7,
+          "gpuBytes": 64
+        },
+        {
+          "name": "BlueNoise32",
+          "width": 32,
+          "height": 32,
+          "format": 7,
+          "gpuBytes": 4096
+        },
+        {
+          "name": "LightsTexture",
+          "width": 9,
+          "height": 255,
+          "format": 14,
+          "gpuBytes": 36720
+        },
+        {
+          "name": "ClusterTexture",
+          "width": 4,
+          "height": 1,
+          "format": 33,
+          "gpuBytes": 4
+        }
+      ],
+      "cullBack": 1,
+      "blendNone": 3
+    }
+  ],
+  "domSwitch": [],
+  "actualComparisonPose": [
+    0,
+    1.6,
+    0,
+    -84.93057986738751,
+    2.1529809814205554
+  ],
+  "athleteSiteDistance": 622.434735534578,
+  "stationBearing": 75.7327927968009,
+  "siteBearing": 84.93057986738751,
+  "dom": {
+    "canvases": 1,
+    "selector": false
+  },
+  "sourceCorrespondence": [
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/index.js",
+      "sha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c",
+      "expectedSha256": "a3340b6f45bc1a958b91c4a2edf5e057dce1e4a14d7b6bae445866659f9ae62c"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/palette.js",
+      "sha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f",
+      "expectedSha256": "6d4871ebda36a4e029a569265c24a00f894a586aedcc0b585269d0a830f8eb1f"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/geometry.js",
+      "sha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937",
+      "expectedSha256": "1fc6abb10591d85131f6d4efd6d7bea711066ea967c0465e6eddc407fdbc5937"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/shoreline.js",
+      "sha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20",
+      "expectedSha256": "02b052c59984ce5b1f3a18b26bd0ea3530a9ff3cf20193a4650e5066926beb20"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/kit-parts.js",
+      "sha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc",
+      "expectedSha256": "3e8412612b4a91788efc3d44316fc9e1be42bae95dd7729da71c3becddd9accc"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/shaders.js",
+      "sha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d",
+      "expectedSha256": "4c3cdc69fe5dd26e764c96b990c4e792fad62adafff570978acab34a5fdb106d"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/cliff.js",
+      "sha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7",
+      "expectedSha256": "6588240280a3192b68cbb41c65b9c600f7f5d438eca0647c2874d5120f4ffec7"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination.js",
+      "sha256": "79b7d175fe556d4c757873073637aed287f705ef9218dbcc3864827e0aae109c",
+      "expectedSha256": "79b7d175fe556d4c757873073637aed287f705ef9218dbcc3864827e0aae109c"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/meadow.js",
+      "sha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186",
+      "expectedSha256": "b33a6287bce2dfb0241b65cbc34f191613572b552f75dffc04fa3eb77c12c186"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/distant-city.js",
+      "sha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369",
+      "expectedSha256": "76b55bbc455216ca127aa23e7ab399504768778c88630e107118b10f10dea369"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/wind-turbines.js",
+      "sha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0",
+      "expectedSha256": "e11f8a546d059447f5dc64cdc74378940aaf4e11ad19fac1765041a102b9ffd0"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/balloons.js",
+      "sha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e",
+      "expectedSha256": "f55cc6f4b309a7d39d57cc18e56adc3f7aa807d6244d9dc3009e9f2a417ac09e"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/sky.js",
+      "sha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47",
+      "expectedSha256": "4f929ac9b435f5b2a776ef1805ce2c31736a2506166cedf556abd0a77d63ea47"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/scenery.js",
+      "sha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae",
+      "expectedSha256": "7d2450d60853fc9c7dd179c860f0e80b2bbe1e82e3f6a8808d10704cc6fe14ae"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/art.js",
+      "sha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de",
+      "expectedSha256": "47e6015c33f7dc85266393a59b19570c47e39d304334caea587133f31d2b58de"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/monorail.js",
+      "sha256": "c9e8a9c960179d6047c82537fbc886b905e8f67bec150afd9b5cc0e48cfa01ea",
+      "expectedSha256": "c9e8a9c960179d6047c82537fbc886b905e8f67bec150afd9b5cc0e48cfa01ea"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/environment-map.js",
+      "sha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2",
+      "expectedSha256": "d5b9e4384a582c37aa5da30293f5006df97e012bb9d6221309ccff35bf65c5c2"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/platform.js",
+      "sha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc",
+      "expectedSha256": "94483c4cd1afcd4e62e80f0e587232751929cf69d2017dcb760a7f8dcf5ce3bc"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/city-structures.js",
+      "sha256": "fb15042ec7b7b3888d95c5f166f7399751cdd4bdb0090d80923f559faf740e20",
+      "expectedSha256": "fb15042ec7b7b3888d95c5f166f7399751cdd4bdb0090d80923f559faf740e20"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination-petal.js",
+      "sha256": "ad6badd0dea9f05016e1bb8f3904c8d1fb7fe065ca2e4bce5b550d53cceb7e9f",
+      "expectedSha256": "ad6badd0dea9f05016e1bb8f3904c8d1fb7fe065ca2e4bce5b550d53cceb7e9f"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/destination-layout.js",
+      "sha256": "84c2a46527b31012cc212aa5dfabef80328c907d9b007008d27ff4b9152bd37e",
+      "expectedSha256": "84c2a46527b31012cc212aa5dfabef80328c907d9b007008d27ff4b9152bd37e"
+    },
+    {
+      "path": "/.review/aero-iteration-7/station-gap-first/built/vr/theme/src/parts.js",
+      "sha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18",
+      "expectedSha256": "5249b4cf535cc9e3a9ca4c39b0905ae663d1d088c607f9046b1d8d15b6202a18"
+    }
+  ],
+  "distinctSourceModules": [
+    "index.js",
+    "palette.js",
+    "geometry.js",
+    "shoreline.js",
+    "kit-parts.js",
+    "shaders.js",
+    "cliff.js",
+    "destination.js",
+    "meadow.js",
+    "distant-city.js",
+    "wind-turbines.js",
+    "balloons.js",
+    "sky.js",
+    "scenery.js",
+    "art.js",
+    "monorail.js",
+    "environment-map.js",
+    "platform.js",
+    "city-structures.js",
+    "destination-petal.js",
+    "destination-layout.js",
+    "parts.js"
+  ],
+  "expectedSourceModules": [
+    "art.js",
+    "balloons.js",
+    "city-structures.js",
+    "cliff.js",
+    "destination-layout.js",
+    "destination-petal.js",
+    "destination.js",
+    "distant-city.js",
+    "environment-map.js",
+    "geometry.js",
+    "index.js",
+    "kit-parts.js",
+    "meadow.js",
+    "monorail.js",
+    "palette.js",
+    "parts.js",
+    "platform.js",
+    "scenery.js",
+    "shaders.js",
+    "shoreline.js",
+    "sky.js",
+    "wind-turbines.js"
+  ],
+  "allSourcesExact": true,
+  "noMaterialOrGeometryOverrides": true,
+  "pass": true,
+  "browserClosed": true,
+  "serverClosed": true
+}

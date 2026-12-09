@@ -1,25 +1,23 @@
 {
-  "round": "I6R1",
-  "sourcePin": "39150ae4425a7b9d44b1d063c7403960d14922b0",
-  "candidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae",
-  "roleMap": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/role-to-frame-map.json",
-  "state": "Iteration6 selected Petal: original cyan-glass/white-rib lake barrel hall moved beside the finite Petal end, with stairs/plaza/buffer; old lake hall and rejected grey hall/flat canopy removed. Fresh split A/B consensus COMPLETED: each15boards plus SAME4station stereos/both eyes, GO WITH FOLLOWUPS/no blockers. Source qualification49 and composition/critics50/51/52 are complete. Actual I6 public QA53 is PENDING, not I5 public PASS, human visual, physical-headset/FPS, game/default or release approval.",
+  "round": "I7R1",
+  "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+  "expectedSourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+  "candidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35",
+  "expectedRoleMap": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/role-to-frame-map.json",
+  "state": "Iteration7 selected Petal: station AND finite end shifted40m screen-LEFT; external64station and24Petal stairs removed,12terraces/pools/shells retained. Fresh split reviews COMPLETED: A GO; B GO WITH FOLLOWUPS, each15boards plus SAME5station stereos/BOTH eyes, no product blocker. C4 explicitly accepted BOTH reviews WITH caveat: B saw incidental history in expanded Beads dependency notes and reported not using prior review files/reports. Perfect history isolation is NOT claimed. Source/native59/composition60 are complete. Actual I7 public63 QA is PENDING, not older I5/I6 public acceptance or final human visual/headset/FPS/game/default/release approval.",
+  "inputState": "Bound to actual current reports after parent GO",
   "physical": false,
   "performanceClaim": false,
   "photoPolicy": "Reuse only the 18 used supplied photo paths with unchanged bytes, full metadata, credits and dimensions. Whole photos fit/letterbox only. N5 retains its historical authorized crop with no further crop. S1 is the whole official author-tonemapped JPEG, not RAW/HDR. No new photographs or media.",
   "petalSourceFacts": "Whole D1 broad pointed curved nested shells. 27 petals in 3 ninefold rings, 12 radial terraces and 9 SCHEMATIC pools are declared source facts, not photograph counts or measurements; unseen plan is not exact. Generic, unbranded architecture, not a religious replica; dusk and people are not required.",
-  "cameraLimits": "Outside-standing and site50 views can expose pruned tops/backs; they are not proof of normal-standing holes, full closed backs or walkable surfaces. No unseen joins, heights, headroom or counts are inferred from images. Source coordinates never establish visible contact.",
-  "clockSemantics": {
-    "assets": "Parent-approved EXISTING controlled ART-ONLY app.timeScale0 and ctx.time20; rotor-detail-time22 uses22. Each frame records controlledReferenceTime, actualClock and actualTrainTime. Not motion/performance or train-only live-world proof.",
-    "hall-correction": "SAME approved ART-ONLY controlled clock20/app.timeScale0, train114; actual frame records actualClock. Historical time75 name is not current train time.",
-    "supplements": "Petal original native30: train114ONLY, live world; normal shaders/no geometry hiding.",
-    "destinations": "Accepted FIRST3: train114ONLY, live world; preferred buffer under shared root uses same genuine live-world semantics."
-  },
+  "cameraLimits": "Both original exterior50 and approved front50/inside-platform buffer are NORMAL-pruned site diagnostics, not full backs/tops/physical walking or normal-standing hole proof. Buffer image visibly exposes dark stop/cab/short grey guideway ending before far portal, with no continued rail visible; mapped645..647/end648/frontcab640 are source facts, not photo clearance measurement. Only unchanged original standing70 establishes accepted visible gap at athlete distance.",
+  "requirements": "Same station AND finite end shifted40m screenLEFT for clear gap from unchanged athlete viewpoint. BOTH64station+24Petal external stairs removed;12terraces/pools/shells retained. Source requirements are not visual acceptance.",
+  "clockPolicy": "Preserve exact per-frame controlledReferenceTime/actualClock/actualTrainTime; controlled ART20/rotor22 distinct from FIRST/buffer/Petal30 train114-only live world. Null/absent fields remain unknown; no global packet clock or motion claim.",
   "frames": {
     "sky-context": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-wind-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-wind-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "rear-wind-context",
       "variant": "petal",
       "mode": "normal",
@@ -129,23 +127,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "cliff-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rock-standing-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rock-standing-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-standing-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-standing-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "rock-standing-context",
       "variant": "petal",
       "mode": "normal",
@@ -255,23 +258,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "cliff-material": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rock-side.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rock-side.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-side.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rock-side.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "rock-side",
       "variant": "petal",
       "mode": "normal",
@@ -381,23 +389,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "fall-crest": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/fall-crest-wide50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/fall-crest-wide50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-crest-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-crest-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "fall-crest-wide50",
       "variant": "petal",
       "mode": "normal",
@@ -507,23 +520,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "fall-impact": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/fall-pool-spray-wide50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/fall-pool-spray-wide50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-pool-spray-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/fall-pool-spray-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "fall-pool-spray-wide50",
       "variant": "petal",
       "mode": "normal",
@@ -633,23 +651,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "tower-curved-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-families-standing30",
       "variant": "petal",
       "mode": "normal",
@@ -759,23 +782,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 30,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 30
     },
     "tower-planted-783-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-families-standing30",
       "variant": "petal",
       "mode": "normal",
@@ -885,23 +913,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 30,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 30
     },
     "tower-planted-810-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-families-standing30",
       "variant": "petal",
       "mode": "normal",
@@ -1011,23 +1044,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 30,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 30
     },
     "tower-masted-855-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-families-standing30",
       "variant": "petal",
       "mode": "normal",
@@ -1137,23 +1175,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 30,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 30
     },
     "tower-masted-887-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-families-standing30",
       "variant": "petal",
       "mode": "normal",
@@ -1263,23 +1306,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 30,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native30deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 30
     },
     "city-hall-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-dock-time0.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-dock-time0.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-dock-time0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-dock-time0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-dock-time0",
       "variant": "petal",
       "mode": "normal",
@@ -1389,23 +1437,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 0,
       "fovDegrees": 70,
+      "actualTrainTime": 0,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "city-hall-standing": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-footings-standing.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/city-footings-standing.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-footings-standing.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/city-footings-standing.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "city-footings-standing",
       "variant": "petal",
       "mode": "normal",
@@ -1515,23 +1568,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 75,
       "fovDegrees": 14,
+      "actualTrainTime": 75,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native14deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 14
     },
     "east-hall-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/hall-correction/petal-east-dock-time75.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/hall-correction/petal-east-dock-time75.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/hall-correction/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/petal-east-dock-time75.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/petal-east-dock-time75.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/hall-correction/report.json",
       "sourceFrame": "petal-east-dock-time75",
       "variant": "petal",
       "mode": "normal",
@@ -1544,16 +1602,16 @@
       ],
       "pose": {
         "headPositionYawPitch": [
-          515,
+          535,
           21.64136198742796,
-          -92,
+          -126.64101615137753,
           -69.67686317033706,
           -3.3129108393213555
         ],
         "nativeLeftEye": [
-          514.9890747070312,
+          534.9890747070312,
           21.65336036682129,
-          -92.029541015625
+          -126.6705551147461
         ]
       },
       "projection": [
@@ -1584,9 +1642,9 @@
             1920
           ],
           "position": [
-            514.9890747070312,
+            534.9890747070312,
             21.65336036682129,
-            -92.029541015625
+            -126.6705551147461
           ],
           "projection": [
             1.4967490434646606,
@@ -1616,9 +1674,9 @@
             1920
           ],
           "position": [
-            515.0109252929688,
+            535.0109252929688,
             21.65336036682129,
-            -91.970458984375
+            -126.6114730834961
           ],
           "projection": [
             1.4967490434646606,
@@ -1641,23 +1699,26 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 114,
       "fovDegrees": 70,
+      "actualTrainTime": 114,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING ART-ONLY app.timeScale0/ctx.time20",
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "hall-correction",
       "requestedFovDegrees": 70
     },
     "blue-companion-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-pattern2-standing70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-pattern2-standing70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-pattern2-standing70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-pattern2-standing70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "balloon-pattern2-standing70",
       "variant": "petal",
       "mode": "normal",
@@ -1767,23 +1828,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "rail-heads": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/contact2-detail20.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/contact2-detail20.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-detail20.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-detail20.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "contact2-detail20",
       "variant": "petal",
       "mode": "normal",
@@ -1893,23 +1959,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 20,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native20deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 20
     },
     "rail-contacts": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/contact2-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/contact2-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/contact2-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "contact2-normal70",
       "variant": "petal",
       "mode": "normal",
@@ -2019,23 +2090,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "train-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-side-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-side-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "train-side-time37_5",
       "variant": "petal",
       "mode": "normal",
@@ -2145,23 +2221,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 37.5,
       "fovDegrees": 50,
+      "actualTrainTime": 37.5,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "train-body": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-side-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-side-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "train-side-time37_5",
       "variant": "petal",
       "mode": "normal",
@@ -2271,23 +2352,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 37.5,
       "fovDegrees": 50,
+      "actualTrainTime": 37.5,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "train-plus-cab": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-3q-plus-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-3q-plus-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-plus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-plus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "train-3q-plus-time37_5",
       "variant": "petal",
       "mode": "normal",
@@ -2397,23 +2483,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 37.5,
       "fovDegrees": 50,
+      "actualTrainTime": 37.5,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "train-minus-cab": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-3q-minus-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/train-3q-minus-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-minus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/train-3q-minus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "train-3q-minus-time37_5",
       "variant": "petal",
       "mode": "normal",
@@ -2523,23 +2614,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": 37.5,
       "fovDegrees": 50,
+      "actualTrainTime": 37.5,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "turbine-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-oblique-normal50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-oblique-normal50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-oblique-normal50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-oblique-normal50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "rear-oblique-normal50",
       "variant": "petal",
       "mode": "normal",
@@ -2649,23 +2745,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "rear-wind-context": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-wind-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/rear-wind-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "rear-wind-context",
       "variant": "petal",
       "mode": "normal",
@@ -2775,23 +2876,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 70,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 70
     },
     "balloon-gold-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-front-pattern0.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-front-pattern0.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-front-pattern0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-front-pattern0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "balloon-asset-front-pattern0",
       "variant": "petal",
       "mode": "normal",
@@ -2901,23 +3007,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "balloon-cyan-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-side-pattern1.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-side-pattern1.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-side-pattern1.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-side-pattern1.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "balloon-asset-side-pattern1",
       "variant": "petal",
       "mode": "normal",
@@ -3027,23 +3138,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "balloon-pink-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-back-pattern2.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/balloon-asset-back-pattern2.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/assets/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-back-pattern2.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/balloon-asset-back-pattern2.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/report.json",
       "sourceFrame": "balloon-asset-back-pattern2",
       "variant": "petal",
       "mode": "normal",
@@ -3153,23 +3269,28 @@
         }
       ],
       "timeSeconds": 20,
-      "actualTrainTime": null,
       "fovDegrees": 50,
+      "actualTrainTime": null,
       "controlledReferenceTime": 20,
       "actualClock": {
         "time": 20,
         "timeScale": 0
       },
       "clockMode": "EXISTING controlled reference clock: app.timeScale0 + ctx.time referenceTime; ART INPUT ONLY, not motion/performance/train-only-live proof",
+      "rawReportMetadata": {
+        "snapshot": {
+          "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+        }
+      },
       "clockSemantics": "Controlled ART-ONLY reference clock; NOT motion/performance proof",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
       "captureSet": "assets",
       "requestedFovDegrees": 50
     },
     "petal-whole": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/supplements/petal-athlete-detail30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/supplements/petal-athlete-detail30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/qualified-39150ae/supplements/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/petal-athlete-detail30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/petal-athlete-detail30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/supplements/report.json",
       "sourceFrame": "petal-athlete-detail30",
       "variant": "petal",
       "mode": "normal",
@@ -3278,18 +3399,21 @@
           ]
         }
       ],
-      "timeSeconds": 0.7989000001907353,
-      "actualTrainTime": 114,
+      "timeSeconds": 0.9132999996185307,
       "fovDegrees": 30,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
-      "viewType": "actual original athlete position; MAGNIFIED native30deg; FULL LEFT eye; NOT closer body/native70 readability or a second crop/zoom",
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "actual original athlete position; MAGNIFIED native30deg; FULL LEFT eye; NOT closer body/native70 readability or second crop/zoom",
       "captureSet": "supplements",
       "requestedFovDegrees": 30
     },
     "petal-athlete": {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-athlete-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-athlete-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
       "sourceFrame": "petal-athlete-normal70",
       "variant": "petal",
       "mode": "normal",
@@ -3398,10 +3522,13 @@
           ]
         }
       ],
-      "timeSeconds": 0.8438000011444095,
-      "actualTrainTime": 114,
+      "timeSeconds": 0.8485999999999996,
       "fovDegrees": 70,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
       "viewType": "actual athlete-distance native70deg; FULL LEFT eye; no magnified30 substitution",
       "captureSet": "destinations",
       "requestedFovDegrees": 70
@@ -3420,9 +3547,9 @@
         1920
       ],
       "frame": "sky-context",
-      "panelId": "I6R1-S1",
-      "pairPath": "pairs/I6R1-S1.png",
-      "nativeCropPath": "renders/I6R1-S1.png",
+      "panelId": "I7R1-S1",
+      "pairPath": "pairs/I7R1-S1.png",
+      "nativeCropPath": "renders/I7R1-S1.png",
       "photoPath": "photos/S1.jpg"
     },
     {
@@ -3437,9 +3564,9 @@
         1920
       ],
       "frame": "cliff-whole",
-      "panelId": "I6R1-CL1",
-      "pairPath": "pairs/I6R1-CL1.png",
-      "nativeCropPath": "renders/I6R1-CL1.png",
+      "panelId": "I7R1-CL1",
+      "pairPath": "pairs/I7R1-CL1.png",
+      "nativeCropPath": "renders/I7R1-CL1.png",
       "photoPath": "photos/N4.jpg"
     },
     {
@@ -3454,9 +3581,9 @@
         1920
       ],
       "frame": "cliff-material",
-      "panelId": "I6R1-CL2",
-      "pairPath": "pairs/I6R1-CL2.png",
-      "nativeCropPath": "renders/I6R1-CL2.png",
+      "panelId": "I7R1-CL2",
+      "pairPath": "pairs/I7R1-CL2.png",
+      "nativeCropPath": "renders/I7R1-CL2.png",
       "photoPath": "photos/R1.jpg"
     },
     {
@@ -3471,9 +3598,9 @@
         1920
       ],
       "frame": "cliff-whole",
-      "panelId": "I6R1-WF1",
-      "pairPath": "pairs/I6R1-WF1.png",
-      "nativeCropPath": "renders/I6R1-WF1.png",
+      "panelId": "I7R1-WF1",
+      "pairPath": "pairs/I7R1-WF1.png",
+      "nativeCropPath": "renders/I7R1-WF1.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3488,9 +3615,9 @@
         1920
       ],
       "frame": "fall-crest",
-      "panelId": "I6R1-WF2",
-      "pairPath": "pairs/I6R1-WF2.png",
-      "nativeCropPath": "renders/I6R1-WF2.png",
+      "panelId": "I7R1-WF2",
+      "pairPath": "pairs/I7R1-WF2.png",
+      "nativeCropPath": "renders/I7R1-WF2.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3505,9 +3632,9 @@
         1920
       ],
       "frame": "fall-impact",
-      "panelId": "I6R1-WF3",
-      "pairPath": "pairs/I6R1-WF3.png",
-      "nativeCropPath": "renders/I6R1-WF3.png",
+      "panelId": "I7R1-WF3",
+      "pairPath": "pairs/I7R1-WF3.png",
+      "nativeCropPath": "renders/I7R1-WF3.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3522,9 +3649,9 @@
         1920
       ],
       "frame": "tower-curved-whole",
-      "panelId": "I6R1-TW1",
-      "pairPath": "pairs/I6R1-TW1.png",
-      "nativeCropPath": "renders/I6R1-TW1.png",
+      "panelId": "I7R1-TW1",
+      "pairPath": "pairs/I7R1-TW1.png",
+      "nativeCropPath": "renders/I7R1-TW1.png",
       "photoPath": "photos/A01.jpg"
     },
     {
@@ -3539,9 +3666,9 @@
         1920
       ],
       "frame": "tower-planted-783-whole",
-      "panelId": "I6R1-TW2",
-      "pairPath": "pairs/I6R1-TW2.png",
-      "nativeCropPath": "renders/I6R1-TW2.png",
+      "panelId": "I7R1-TW2",
+      "pairPath": "pairs/I7R1-TW2.png",
+      "nativeCropPath": "renders/I7R1-TW2.png",
       "photoPath": "photos/A02.jpg"
     },
     {
@@ -3556,9 +3683,9 @@
         1920
       ],
       "frame": "tower-planted-810-whole",
-      "panelId": "I6R1-TW3",
-      "pairPath": "pairs/I6R1-TW3.png",
-      "nativeCropPath": "renders/I6R1-TW3.png",
+      "panelId": "I7R1-TW3",
+      "pairPath": "pairs/I7R1-TW3.png",
+      "nativeCropPath": "renders/I7R1-TW3.png",
       "photoPath": "photos/A02.jpg"
     },
     {
@@ -3573,9 +3700,9 @@
         1920
       ],
       "frame": "tower-masted-855-whole",
-      "panelId": "I6R1-TW4",
-      "pairPath": "pairs/I6R1-TW4.png",
-      "nativeCropPath": "renders/I6R1-TW4.png",
+      "panelId": "I7R1-TW4",
+      "pairPath": "pairs/I7R1-TW4.png",
+      "nativeCropPath": "renders/I7R1-TW4.png",
       "photoPath": "photos/A03.jpg"
     },
     {
@@ -3590,9 +3717,9 @@
         1920
       ],
       "frame": "tower-masted-887-whole",
-      "panelId": "I6R1-TW5",
-      "pairPath": "pairs/I6R1-TW5.png",
-      "nativeCropPath": "renders/I6R1-TW5.png",
+      "panelId": "I7R1-TW5",
+      "pairPath": "pairs/I7R1-TW5.png",
+      "nativeCropPath": "renders/I7R1-TW5.png",
       "photoPath": "photos/A03.jpg"
     },
     {
@@ -3607,9 +3734,9 @@
         1920
       ],
       "frame": "city-hall-whole",
-      "panelId": "I6R1-EN1",
-      "pairPath": "pairs/I6R1-EN1.png",
-      "nativeCropPath": "renders/I6R1-EN1.png",
+      "panelId": "I7R1-EN1",
+      "pairPath": "pairs/I7R1-EN1.png",
+      "nativeCropPath": "renders/I7R1-EN1.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3624,16 +3751,16 @@
         1920
       ],
       "frame": "city-hall-standing",
-      "panelId": "I6R1-EN2",
-      "pairPath": "pairs/I6R1-EN2.png",
-      "nativeCropPath": "renders/I6R1-EN2.png",
+      "panelId": "I7R1-EN2",
+      "pairPath": "pairs/I7R1-EN2.png",
+      "nativeCropPath": "renders/I7R1-EN2.png",
       "photoPath": "photos/A05.jpg"
     },
     {
       "key": "EN3",
-      "title": "Moved lake hall beside Petal: original native70",
+      "title": "Existing lake hall shifted screen-left of Petal: native70",
       "photo": "A05",
-      "traits": "Curved cyan glazing, white ribs, stairs/plaza and grounded hall beside Petal. Generic adaptation; original lake hall relocated, not an invented replacement.",
+      "traits": "Curved cyan glazing and white ribs of the reused hall; clear standing separation and flat access without external station or Petal arrival stairs. Generic adaptation; not an invented replacement.",
       "crop": [
         0,
         0,
@@ -3641,9 +3768,9 @@
         1920
       ],
       "frame": "east-hall-whole",
-      "panelId": "I6R1-EN3",
-      "pairPath": "pairs/I6R1-EN3.png",
-      "nativeCropPath": "renders/I6R1-EN3.png",
+      "panelId": "I7R1-EN3",
+      "pairPath": "pairs/I7R1-EN3.png",
+      "nativeCropPath": "renders/I7R1-EN3.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3658,9 +3785,9 @@
         1920
       ],
       "frame": "blue-companion-whole",
-      "panelId": "I6R1-EN4",
-      "pairPath": "pairs/I6R1-EN4.png",
-      "nativeCropPath": "renders/I6R1-EN4.png",
+      "panelId": "I7R1-EN4",
+      "pairPath": "pairs/I7R1-EN4.png",
+      "nativeCropPath": "renders/I7R1-EN4.png",
       "photoPath": "photos/A04.jpg"
     },
     {
@@ -3675,9 +3802,9 @@
         1920
       ],
       "frame": "blue-companion-whole",
-      "panelId": "I6R1-EN5",
-      "pairPath": "pairs/I6R1-EN5.png",
-      "nativeCropPath": "renders/I6R1-EN5.png",
+      "panelId": "I7R1-EN5",
+      "pairPath": "pairs/I7R1-EN5.png",
+      "nativeCropPath": "renders/I7R1-EN5.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3692,9 +3819,9 @@
         1920
       ],
       "frame": "rail-heads",
-      "panelId": "I6R1-RL1",
-      "pairPath": "pairs/I6R1-RL1.png",
-      "nativeCropPath": "renders/I6R1-RL1.png",
+      "panelId": "I7R1-RL1",
+      "pairPath": "pairs/I7R1-RL1.png",
+      "nativeCropPath": "renders/I7R1-RL1.png",
       "photoPath": "photos/T02.jpg"
     },
     {
@@ -3709,9 +3836,9 @@
         1920
       ],
       "frame": "rail-contacts",
-      "panelId": "I6R1-RL2",
-      "pairPath": "pairs/I6R1-RL2.png",
-      "nativeCropPath": "renders/I6R1-RL2.png",
+      "panelId": "I7R1-RL2",
+      "pairPath": "pairs/I7R1-RL2.png",
+      "nativeCropPath": "renders/I7R1-RL2.png",
       "photoPath": "photos/T03.jpg"
     },
     {
@@ -3726,9 +3853,9 @@
         1920
       ],
       "frame": "train-whole",
-      "panelId": "I6R1-TR1",
-      "pairPath": "pairs/I6R1-TR1.png",
-      "nativeCropPath": "renders/I6R1-TR1.png",
+      "panelId": "I7R1-TR1",
+      "pairPath": "pairs/I7R1-TR1.png",
+      "nativeCropPath": "renders/I7R1-TR1.png",
       "photoPath": "photos/T01.jpg"
     },
     {
@@ -3743,9 +3870,9 @@
         1920
       ],
       "frame": "train-body",
-      "panelId": "I6R1-TR2",
-      "pairPath": "pairs/I6R1-TR2.png",
-      "nativeCropPath": "renders/I6R1-TR2.png",
+      "panelId": "I7R1-TR2",
+      "pairPath": "pairs/I7R1-TR2.png",
+      "nativeCropPath": "renders/I7R1-TR2.png",
       "photoPath": "photos/T01.jpg"
     },
     {
@@ -3760,9 +3887,9 @@
         1920
       ],
       "frame": "train-plus-cab",
-      "panelId": "I6R1-TR3",
-      "pairPath": "pairs/I6R1-TR3.png",
-      "nativeCropPath": "renders/I6R1-TR3.png",
+      "panelId": "I7R1-TR3",
+      "pairPath": "pairs/I7R1-TR3.png",
+      "nativeCropPath": "renders/I7R1-TR3.png",
       "photoPath": "photos/CAB.jpg"
     },
     {
@@ -3777,9 +3904,9 @@
         1920
       ],
       "frame": "train-minus-cab",
-      "panelId": "I6R1-TR4",
-      "pairPath": "pairs/I6R1-TR4.png",
-      "nativeCropPath": "renders/I6R1-TR4.png",
+      "panelId": "I7R1-TR4",
+      "pairPath": "pairs/I7R1-TR4.png",
+      "nativeCropPath": "renders/I7R1-TR4.png",
       "photoPath": "photos/CAB.jpg"
     },
     {
@@ -3794,9 +3921,9 @@
         1920
       ],
       "frame": "turbine-whole",
-      "panelId": "I6R1-WI1",
-      "pairPath": "pairs/I6R1-WI1.png",
-      "nativeCropPath": "renders/I6R1-WI1.png",
+      "panelId": "I7R1-WI1",
+      "pairPath": "pairs/I7R1-WI1.png",
+      "nativeCropPath": "renders/I7R1-WI1.png",
       "photoPath": "photos/N2.jpg"
     },
     {
@@ -3811,9 +3938,9 @@
         1920
       ],
       "frame": "rear-wind-context",
-      "panelId": "I6R1-WI2",
-      "pairPath": "pairs/I6R1-WI2.png",
-      "nativeCropPath": "renders/I6R1-WI2.png",
+      "panelId": "I7R1-WI2",
+      "pairPath": "pairs/I7R1-WI2.png",
+      "nativeCropPath": "renders/I7R1-WI2.png",
       "photoPath": "photos/N1.jpg"
     },
     {
@@ -3828,9 +3955,9 @@
         1920
       ],
       "frame": "rear-wind-context",
-      "panelId": "I6R1-HI1",
-      "pairPath": "pairs/I6R1-HI1.png",
-      "nativeCropPath": "renders/I6R1-HI1.png",
+      "panelId": "I7R1-HI1",
+      "pairPath": "pairs/I7R1-HI1.png",
+      "nativeCropPath": "renders/I7R1-HI1.png",
       "photoPath": "photos/N3.jpg"
     },
     {
@@ -3845,9 +3972,9 @@
         1920
       ],
       "frame": "balloon-gold-whole",
-      "panelId": "I6R1-B1-GOLD",
-      "pairPath": "pairs/I6R1-B1-GOLD.png",
-      "nativeCropPath": "renders/I6R1-B1-GOLD.png",
+      "panelId": "I7R1-B1-GOLD",
+      "pairPath": "pairs/I7R1-B1-GOLD.png",
+      "nativeCropPath": "renders/I7R1-B1-GOLD.png",
       "photoPath": "photos/B1.jpg"
     },
     {
@@ -3862,9 +3989,9 @@
         1920
       ],
       "frame": "balloon-cyan-whole",
-      "panelId": "I6R1-B1-CYAN",
-      "pairPath": "pairs/I6R1-B1-CYAN.png",
-      "nativeCropPath": "renders/I6R1-B1-CYAN.png",
+      "panelId": "I7R1-B1-CYAN",
+      "pairPath": "pairs/I7R1-B1-CYAN.png",
+      "nativeCropPath": "renders/I7R1-B1-CYAN.png",
       "photoPath": "photos/B1.jpg"
     },
     {
@@ -3879,9 +4006,9 @@
         1920
       ],
       "frame": "balloon-pink-whole",
-      "panelId": "I6R1-B1-PINK",
-      "pairPath": "pairs/I6R1-B1-PINK.png",
-      "nativeCropPath": "renders/I6R1-B1-PINK.png",
+      "panelId": "I7R1-B1-PINK",
+      "pairPath": "pairs/I7R1-B1-PINK.png",
+      "nativeCropPath": "renders/I7R1-B1-PINK.png",
       "photoPath": "photos/B1.jpg"
     },
     {
@@ -3896,9 +4023,9 @@
         1920
       ],
       "frame": "petal-whole",
-      "panelId": "I6R1-D1",
-      "pairPath": "pairs/I6R1-D1.png",
-      "nativeCropPath": "renders/I6R1-D1.png",
+      "panelId": "I7R1-D1",
+      "pairPath": "pairs/I7R1-D1.png",
+      "nativeCropPath": "renders/I7R1-D1.png",
       "photoPath": "photos/D1.jpg"
     },
     {
@@ -3913,9 +4040,9 @@
         1920
       ],
       "frame": "petal-whole",
-      "panelId": "I6R1-P1",
-      "pairPath": "pairs/I6R1-P1.png",
-      "nativeCropPath": "renders/I6R1-P1.png",
+      "panelId": "I7R1-P1",
+      "pairPath": "pairs/I7R1-P1.png",
+      "nativeCropPath": "renders/I7R1-P1.png",
       "photoPath": "photos/D1.jpg"
     }
   ],
@@ -4216,9 +4343,9 @@
       "actualMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
       "actualSHA256": "2bdd7abe32f1d2f7a626e0a6e45bb808313f29bd41d758eacbdba91560e93f04",
       "note": "Whole official8192x4096 tonemapped JPEG downloaded unchanged. No local photo crop, resizing, tone adjustment, retouch or reencoding. Pair display fit/letterbox only. Author-tonemapped photographic panorama, not untouched RAW or HDR.",
-      "currentSourcePin": "39150ae4425a7b9d44b1d063c7403960d14922b0",
-      "renderState": "Delivered I6R1-S1 current normal sky context",
-      "path": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/sky-source/kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg"
+      "path": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/sky-source/kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg",
+      "currentSourcePin": "9662e35566508e381223ea67b7517defe322e4fc",
+      "renderState": "Delivered I7R1-S1 current normal sky context"
     }
   },
   "criticHalves": {
@@ -4259,9 +4386,9 @@
   },
   "sharedStationViews": [
     {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-athlete-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-athlete-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-athlete-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
       "sourceFrame": "petal-athlete-normal70",
       "variant": "petal",
       "mode": "normal",
@@ -4370,17 +4497,20 @@
           ]
         }
       ],
-      "timeSeconds": 0.8438000011444095,
-      "actualTrainTime": 114,
+      "timeSeconds": 0.8485999999999996,
       "fovDegrees": 70,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
       "viewType": "valid actual standing position; native70deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
-      "relativeLink": "../../moved-lake-station-first/destinations/petal-athlete-normal70.png"
+      "relativeLink": "../../station-gap-first/destinations/petal-athlete-normal70.png"
     },
     {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-terminus-adjoining-detail50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-terminus-adjoining-detail50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-terminus-adjoining-detail50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-terminus-adjoining-detail50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
       "sourceFrame": "petal-terminus-adjoining-detail50",
       "variant": "petal",
       "mode": "normal",
@@ -4489,17 +4619,20 @@
           ]
         }
       ],
-      "timeSeconds": 1.1830000009536747,
-      "actualTrainTime": 114,
+      "timeSeconds": 1.1452999998092643,
       "fovDegrees": 50,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
       "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
-      "relativeLink": "../../moved-lake-station-first/destinations/petal-terminus-adjoining-detail50.png"
+      "relativeLink": "../../station-gap-first/destinations/petal-terminus-adjoining-detail50.png"
     },
     {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-site-contact-front50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/petal-site-contact-front50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/destinations/report.json",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-site-contact-front50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/petal-site-contact-front50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/destinations/report.json",
       "sourceFrame": "petal-site-contact-front50",
       "variant": "petal",
       "mode": "normal",
@@ -4608,18 +4741,21 @@
           ]
         }
       ],
-      "timeSeconds": 1.3709000005722054,
-      "actualTrainTime": 114,
+      "timeSeconds": 1.3931999994277946,
       "fovDegrees": 50,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
-      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
-      "relativeLink": "../../moved-lake-station-first/destinations/petal-site-contact-front50.png"
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof; ORIGINAL edge-clipped front framing retained, not a full-front claim",
+      "relativeLink": "../../station-gap-first/destinations/petal-site-contact-front50.png"
     },
     {
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/supplements/petal-buffer-entry-west50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/supplements/petal-buffer-entry-west50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-6/moved-lake-station-first/supplements/report.json",
-      "sourceFrame": "petal-buffer-entry-west50",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/petal-site-contact-front50-reframed.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/petal-site-contact-front50-reframed.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/station-gap-first/supplements/report.json",
+      "sourceFrame": "petal-site-contact-front50-reframed",
       "variant": "petal",
       "mode": "normal",
       "sourceMode": "normal",
@@ -4631,16 +4767,16 @@
       ],
       "pose": {
         "headPositionYawPitch": [
-          614,
-          14,
-          -103,
-          -32.27564431457763,
-          -2.038841977643314
+          330,
+          32,
+          -40,
+          -85.00432575849183,
+          -3.5876336513318896
         ],
         "nativeLeftEye": [
-          613.973388671875,
-          14.01200008392334,
-          -103.0168228149414
+          329.99725341796875,
+          32.012001037597656,
+          -40.03137969970703
         ]
       },
       "projection": [
@@ -4671,9 +4807,9 @@
             1920
           ],
           "position": [
-            613.973388671875,
-            14.01200008392334,
-            -103.0168228149414
+            329.99725341796875,
+            32.012001037597656,
+            -40.03137969970703
           ],
           "projection": [
             2.2475180625915527,
@@ -4703,9 +4839,9 @@
             1920
           ],
           "position": [
-            614.026611328125,
-            14.01200008392334,
-            -102.9831771850586
+            330.00274658203125,
+            32.012001037597656,
+            -39.96862030029297
           ],
           "projection": [
             2.2475180625915527,
@@ -4727,17 +4863,151 @@
           ]
         }
       ],
-      "timeSeconds": 0.8415000003814695,
-      "actualTrainTime": 114,
+      "timeSeconds": 0.8205000001907357,
       "fovDegrees": 50,
-      "clockSemantics": "Train114 ONLY; live world. No global-clock freeze or phase-equality claim",
-      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof",
-      "relativeLink": "../../moved-lake-station-first/supplements/petal-buffer-entry-west50.png"
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "outside-standing diagnostic; native50deg; FULL LEFT eye; pruned backs/tops not full-solid or walking proof; approved site-camera-only reframe, NOT athlete-body change",
+      "relativeLink": "../../station-gap-first/supplements/petal-site-contact-front50-reframed.png"
+    },
+    {
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/petal-buffer-inside-platform50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/petal-buffer-inside-platform50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/buffer/report.json",
+      "sourceFrame": "petal-buffer-inside-platform50",
+      "variant": "petal",
+      "mode": "normal",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          634,
+          14,
+          -146.64101615137753,
+          -50.19442890773481,
+          -2.931827580835159
+        ],
+        "nativeLeftEye": [
+          633.9798583984375,
+          14.01200008392334,
+          -146.66522216796875
+        ]
+      },
+      "projection": [
+        2.2475180625915527,
+        0,
+        0,
+        0,
+        0,
+        2.1445069313049316,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            633.9798583984375,
+            14.01200008392334,
+            -146.66522216796875
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            634.0201416015625,
+            14.01200008392334,
+            -146.6168212890625
+          ],
+          "projection": [
+            2.2475180625915527,
+            0,
+            0,
+            0,
+            0,
+            2.1445069313049316,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8210000000000005,
+      "fovDegrees": 50,
+      "actualTrainTime": 114,
+      "rawReportMetadata": {
+        "sourcePin": "9662e35566508e381223ea67b7517defe322e4fc"
+      },
+      "clockSemantics": "Train114 ONLY; live world; no global-clock freeze or phase-equality claim",
+      "viewType": "INSIDE-PLATFORM NORMAL-PRUNED diagnostic; native50deg; both eyes; NOT walking/full-back/top/physical clearance proof; root west50 scope label is historical, actual frame pose is authoritative",
+      "relativeLink": "../../qualified-9662e35/buffer/petal-buffer-inside-platform50.png"
     }
   ],
+  "roleMap": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-7/qualified-9662e35/assets/role-to-frame-map.json",
+  "clockSemantics": {
+    "assets": "EXISTING ART-ONLY app.timeScale0/ctx.time20; rotor-detail-time22 uses22. Actual train values may be null/absent: preserve exactly. Frozen stills are not motion/FPS/train-only-live proof.",
+    "hall-correction": "EXISTING corrected EN3 native70 ART20/app.timeScale0/train114, actualClock20/0; historical time75 filename is not train time.",
+    "supplements": "Original athlete SAME body/aim MAGNIFIED native30, not closer-body/native70/second zoom; train114ONLY/worldLIVE; actual state.time in report.",
+    "destinations": "Original FIRST3/athlete70 unchanged; train114ONLY/worldLIVE, not controlled ART20.",
+    "front-supplement": "C4-approved site-camera-only50 eye330,32,-40/target616,14,-65; train114ONLY/worldLIVE. Athlete70 never changed.",
+    "buffer": "ONLY current inside-platform50: train114ONLY/worldLIVE; explicit INSIDE-PLATFORM NORMAL-PRUNED diagnostic, not walking/full-backs/tops proof. Failed outside west50/metadata history excluded."
+  },
   "publicationStatus": {
-    "runtime": "39150ae4425a7b9d44b1d063c7403960d14922b0",
-    "consensus": "SplitA/BcompletedGOwithfollowups",
-    "publicQA": "QA53pending/notI5PASS"
+    "consensus": "A GO/B GO WITH FOLLOWUPS/C4acceptedwithBincidentalhistorycaveat",
+    "publicQA": "Sourcepublic63pending",
+    "noPerfectHistoryIsolationClaim": true
   }
 }
