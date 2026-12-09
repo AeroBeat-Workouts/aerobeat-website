@@ -1,5 +1,19 @@
 # Publish iteration5 — selected Petal
 
+## HTTP delivery complete02:20; source Native.47 public QA separate
+
+Checkpoint45f2c5f was committed/pushed before copying/code. Read actual first-integrated/result.md48lines, I5R1README49lines/input-map/crop-table34lines/composition-result.md68lines. Source89e61184de0c14e096238134ce346701e56ea3a8 was committed/pushed BEFORE public writes. Early actual four URLs/runtime/response pins were sent02:18 to parent for f68/C4/Native.47 BEFORE CF/fullproof/docs (report022f9b61).
+
+- Current viewer is exact AS-IS qualified64closure/13,613,506B including engine/core8,110,792B/22modules at runtimefd992839b86b86c64178c43e0ca4165df6f11b95. Default and legacy grove/petal query shells match the qualified no-selector page; source contract loads only Petal/onecanvas/threeopaque. Historical Grove file remains unreferenced, not part of the64 current closure; no deletion or oldselector graft/rebuild/new gate.
+- Current references have all30I5R1pairs/30nativecrops/18wholephotos/27roles and six exact current native supplements, with all copied image bytes and private source packets untouched. T/U consensus is COMPLETED30+6each/GO WITH FOLLOWUPS; S retired without verdict. Public copied README/map/index clearly distinguish this completed consensus from Native.47 public QA still pending. D1/P1MAGNIFIED30 versus small/partlyoccluded true70 overview remain honest; no new crop/reframe/render or claim of full rendered cap/walked tops. N5historicalcrop/S1tonemap/credits/sourcefact limits remain.
+- Destinations now shows selected Petal and six current native views, not current Grove/BOTH/withheld selection. Historical I3/I4BOTH sheets remain linked explicitly retired/history. Main wrapper only current claim/link cleanup; ALLBEFORE/original6cAFTER/review.js/imagehistory unchanged. No capture/posecarry substitution. Existing review.css1776B/ec7/375bounds/44pxtargets and original CSP/module/decoder remain intact.
+- Published82minimal current file deltas, assets before entries, then ONLY existing destination-card title changed to “AeroBeat — selected Petal”. Index29/4534B/SHAac7e7b14766813740a7cd12f31b84de3a1d613cffec319ec4308bfa74244af4f; all foreign order/styles/restbytes preserved from fresh live baseline. Four routes/buttons and review return links remain.
+- All388tracked site files/579,890,635B including retained history plus four directory aliases/default+legacyquery shells are actualHTTP200/source-exact bytes/SHA/MIME/no-cache. This does NOT call all retained history current: the manifest marks the exact64current viewer closure separately. CF I36RWRDMOX3EL7OK14NNE9NI8Q completed only aerosky/* and index aliases. Home27bc/gallery/R7/board/legal/CSP unchanged before/after; no root/API/private/default/game/release writes or broad sync/deletes.
+
+Source Native.47 owns actual public desktop/mobile/legacy-query/assets/CSP/VR QA after early URLs; no publisher browser/oldI4PASS/source-local432trainmeter-to-installed restamp, extra art/critic/standing/meter/train rerun/costsuite/team or physical claim. Optional P3 remains separate. Child v4igr ledger stays READONLY. Morning maintenance not due02:12 and not run.
+
+Evidence: evidence/aero-iteration5-publication/{intake,manifest,protected-before,early-live,invalidation,public-results}.json. Owned jobs1220/1222/1224/1227 collected; completed own copy/helper removed as ephemeral scratch only; foreign.tmp/all cited/private/history retained. Final docs/proof push follows; stop at agreed HTTP boundary.
+
 Owner6364 / Bead v4igr in progress. C4 standing approval and f68's exact02:12 handoff authorize publication. Derrick selected Petal; current Grove/BOTH alternatives are retired, but their history is preserved. Sourcef68 owns actual public QA.47 after early actual URLs; no duplicate publisher browser or qualification loop.
 
 ## Frozen inputs
