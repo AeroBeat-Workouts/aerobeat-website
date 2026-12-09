@@ -1,7 +1,7 @@
 # Home v2 interim refresh
 
 Status: COMPLETE at actual public HTTP delivery boundary. Live02:31:06ET; early actual URLs/servedJS SHA sent02:31 before CF/fullproof. Original owner retains browser/native/visual acceptance.
-Owner: publisherde1688b4; parent6364 owns canonical assembly Bead oz9k6 (in progress) and ledger; child ledger read-only.
+Owner: publisherde1688b4; parent6364 owns canonical assembly Bead oz9k6 and ledger; child ledger read-only. Parent accepted the actual HTTP delivery/closure evidence02:34 and normally closes the completed publication. Early links were forwarded immediately to813/C4; no additional browser acceptance is inferred. Archive this completed plan without changing the live payload.
 
 ## Approved corrected tuple
 C4 GO01:46, Homeowner813 request02:17, corrected owner handoff02:26. Publish exact Git46b1c976681dde74e2839644c148376c19459537, menu-layouts-interim-72dd/design/menu-layouts ONLY. Entry assets/index-Cd_lwcXw.js SHA256d43f3a1e41e7ed970166a409c19fb17a29d17029148c2074a97fc79aada41326. Frozen gallery129states/230JPGrefs all present;247files/44,252,362bytes including README/fonts and13normal runtime/support files. Runtime bindings match prior pattern: import.meta-relative fonts/sky/previews, same-assets BeatSaverPNG, local report/copyright HTML/CSS/JS, embedded supplied SVG markup (docname not externaldependency).
