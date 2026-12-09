@@ -1,5 +1,9 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Explicit C4 linked-pack pin fix18:33 — checkpoint before edit
+
+C4 approved previously reported rawpin in references/front-i8/index.html: identical inlinecode overflow-wrap:anywhere around exactaf1303f only. Preserve allwords/rearlabel/images/source-rectanglelabels/otherbytes/privateoriginalpack/runtime. Existingmain/refs/dest not changed/reuploaded; one linkedHTMLPUT only, NOPURGE. Checkpoint before edit/sourcepush before PUT; retained preflight ALL4currententries+linkedfront+i7history beforePUT; originallinkedcounterexamplefail/currentall6pass source-only, not mobile/public73PASS. EARLYnewwebsitepin/tree/linkedbytesfullSHAactual200→parentforf68C4 beforedocs. NEWHome71545JS04cee25b143249/index/CSS/runtime64 frozen1790label protected. Finalproofpush/jobsSTOP/GitFREE; no browser/full566/nativeart/newgate.
+
 ## All-page preflight procedure18:31 — no further public changes
 
 C4 requires existing pin/hash check across ALL current review HTML before EACH future publish: include main, VR, refs, destinations and linked current/history pages where relevant, not just main. Preserve qualified viewer/JSON bytes; no framework or browser gate. Command: `python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html review/aero-sky-only/vr/index.html review/aero-sky-only/references/index.html review/aero-sky-only/destinations/index.html`, adding relevant linked HTML paths.
