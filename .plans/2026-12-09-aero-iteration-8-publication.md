@@ -1,5 +1,13 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Approved pin-wrap fix18:14 — checkpoint before edits
+
+C4 actual public73 observation:375px viewport/document401 due to visible40-character runtime pin. Read main41366acc/4614B/a6806662: raw af1303f1506dab7cf9bfc773597a9f45b074aa4b in first paragraph has no token wrap. Root cause is the unbroken pin in narrow mobile content; measurement attributed to C4, not publisher browser. Missing diagnostic file is not a gate. No prior fix or waived guard; post-fix mobile result remains source73-owned.
+
+Parent explicitly released Git lane after Home95a04908/archive86b6536. Protect NEW INTERIM2 Home71545f81/JS04cee25b/143states249refs, not old46. ONLYmain change: enclose exact pin in code style overflow-wrap:anywhere, preserve every word/rear limitation/otherbyte. No globalCSS/runtime/images/statuscopy/nav/opsdeploy changes. SinglemainPUT, explicit NOPURGE.
+
+C4 approved smallest reusable preflight in bounded copy procedure: visible40/64hex pin/hash tokens need wrap or breakpoints before mainPUT. Retain narrow script in evidence/aero-iteration8-publication/mobile-pin-wrap and document command. Original unwrapped must fail; wrapped current must pass source-only, not mobilePASS/framework/64gate. Checkpoint before edit; source+script push before PUT; EARLYactual200/newsourcepin/tree/mainbytesFULLSHA→parent for f68C4/original73assertions; preservation/proofpush/jobsSTOP/GitFREE. ChildzkyemledgerREADONLY/allfailedprivatecitedhistoryforeign.tmp retained.
+
 ## Actual public handoff17:56 — HTTP delivery, source public73 separate
 
 Final exact checkpoint0603669 pushed BEFOREstaticreadcopy/code. Read result36lines, exact native70-handoff/crop-source-rects and criticA60/B57. SCPreadcopied ONLY existing SparkD ASISviewer into own incoming directory:64/13,619,322B incengine+frozenlabel/core8,110,792B/index1790B. No remote Node/browser/build/product write/server/claim. Coherent website41366acc60ac12ea5faea43fb688a84dbdd6fed2 pushed BEFORE44minimaldeltaPUT/assetsbeforeentries. Early actual4URLs/sourcepin/exacttree/runtime/body-header-cache sent17:56reportd9c39cb6 BEFORECF/fullproof/docs for f68/C4/source54/public73.
