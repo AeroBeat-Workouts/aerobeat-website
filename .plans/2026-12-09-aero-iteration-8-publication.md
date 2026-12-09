@@ -1,5 +1,13 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Measured two-page extension delivered18:27 — source actual73 pending
+
+Checkpointf0266e5 pushed before edits; coherent website5464838f5db988776ea88bd2b0a3f1b0e70be587 pushed BEFOREonlyrefs+destHTMLPUT/NOPURGE. Exactpin codeoverflow-wrap:anywhere wrappers only; everyword/rearlabel/imageDOM/otherbyte unchanged. Mainc04fix NOTreverted/NOTuploaded. ALL3currentmain4658B/03fadefc5aa86d0df201b599e91303cc1e69bd2f8cea877c44a24b05d85227a8, refs9845B/88dac5ea6b286e489c7d3a0f3d69f69fb10fb109344809fd1125f24d5ab6f80a, dest10433B/8ed2b06e638c5ee062bc6ab6e7bfe25a52e4aa5fd5fdef0abbba5b79eefa69d9 direct+aliases200/exactsource/HTMLUTF8/no-cache/originalCSP. EarlyALL3pins/tree/source sent18:27report348d0c5f forsourcepublic73 beforedocs.
+
+Preflight existingcommand now runs ALL3affectedtemplates: `python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html review/aero-sky-only/references/index.html review/aero-sky-only/destinations/index.html`. Originaltwo unwrapped counterexamples fail exit1; currentall3 pass exit0, runagainbeforePUT. source-only/notmobilePASS. Actualfailed41366Range/report/diagnostic preserved; original375guard/remaining73checks source-owned/PENDING.
+
+Proof under mobile-pin-wrap/refs-dest-{before,preflight-results,early-live,public-results}.json. Narrowbeforeafter showsmainc04, NEWINTERIM2Home71545JS04cee25b143249/index/CSSviewer/CSP exact; twofilediff+only2PUT leavesallotherproductpixelsruntimehistoryunchanged. No full566inventory/browser/nativeartcritic/gate/framework/fontguardCSS/layout/clock/statuschanges. Jobs68/69collected/no scratchresources. Finalproofpush/STOP/GitFREE; childzkyemledgerREADONLY.
+
 ## Approved measured two-page extension18:24 — checkpoint before edit
 
 Read actual published-41366ac/debug-mobile-overflow.md37lines, failed report752–753 and diagnostic/report.json: original41366 main401, refs/dest397 at375. DOMRange measures pin+punctuation384.78125px (mainx16→400.78125; refs/destx12→396.78125), overflow-wrap normal; VR375clean. These are original41366 captures, not a failed currentc04main fix. Preserve originalreports/failedlogs; mainwrapped4658B/03fadefc remains unchanged.
