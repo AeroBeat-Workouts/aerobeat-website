@@ -1,5 +1,24 @@
 # Publish the qualified iteration4 Aero reviews
 
+## Preparation complete19:13 — awaiting exact full source handoff, no payload/public writes
+
+Checkpointee80ae8 was committed/pushed before code or copying. Read the website README, current branch/status, this plan and review.css. Product files are unchanged. A bounded read-only live snapshot19:12 found index29/4555bytes/SHAa77c787e7ab26aacce1773a88d0dcf51cf1e111670114fe48d4368d77e0efafd with all four existing cards:
+
+| Route under /review/aero-sky-only/ | Existing card to preserve |
+|---|---|
+| root | Aero sky-only theme (before/after) |
+| vr/ | Aero sky-only — VR viewer |
+| references/ | AeroBeat — photo references vs current assets |
+| destinations/ | AeroBeat — destination options (Petal / Grove) |
+
+Live review.css remains1776bytes/SHAec7a892e82b0dfb2e60b20c755e1d13fe0cc818fd351cc53d6b6a3f2e9be4e4e, including375px label/select bounds,44px targets and global border-box. Keep it intact; do not copy an older wrapper CSS over it. Re-fetch the actual index at publication, preserve all foreign cards/order/styles/restbytes and avoid an index PUT unless an actual final ready-link change requires one. This snapshot is existing-site observation, NOT I4 acceptance.
+
+The bounded source/package procedure is ready; no new script/framework or provenance gate is needed. Await parent forwarding f68's exact full19:08 handoff: qualified pins/captions, exact original6c corrective-second/before-after mapping and source publication instructions. Do not infer these from old commits, current pages or private captures. The concrete corrective-fifth65viewer and I4R3 references/BOTH paths below are the only candidate source locations, but no intake or writes follow from path status alone. Final consensus wording must use the confirmed state, not awaiting; source technical qualification stays distinct from human approval/no winner.
+
+On final GO: read supplied final mapping/metadata, checkpoint the exact intake, copy qualified source files AS-IS/minimal delta, preserve current CSS/security/index, push coherent source before writes, upload assets before entries, send actual four URLs/pins immediately to parent→f68/C4 before CF/full proof, then finish narrow correspondence/protection receipts. Actual public QA/hardware/matrix stays sourcef68-owned; no Pico/SparkC/6ed duplicate, oldI3PASS reuse, art/render/crop/critic/standing/meter/performance suite, physical or game/default/Root/release claim.
+
+STOP after this preparation turn awaiting the full source handoff. No source payload, old tracked viewer, private capture, source-WIP overlay, S3 PUT, CF action, browser or cleanup/deletion was performed. Preserve cited artifacts/history/foreign.tmp. Parentr82q1 ledger is read-only here. PriorI3/.1/Home and completed Dec8morning maintenance remain closed; no repeat or P3 implementation.
+
 Owner6364; Bead r82q1 in progress. C4 standing approval19:08 covers the existing four review routes. Source ownerf68 will supply its exact full handoff and owns actual public QA. Prepare the existing publisher210 now; intake that handoff before public writes. No new human question or extra qualification gate is needed.
 
 ## Exact approved sources and boundaries
