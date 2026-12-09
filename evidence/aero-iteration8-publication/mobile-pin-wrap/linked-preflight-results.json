@@ -1,0 +1,13 @@
+{
+  "originalLinkedExit": 1,
+  "originalResult": "FAIL -: unwrapped visible pin/hash: af1303f1506dab7cf9bfc773597a9f45b074aa4b\n",
+  "all6CurrentAndHistoryExit": 0,
+  "result": "PASS review/aero-sky-only/index.html: no unwrapped visible 40/64-hex pin/hash (source-only)\nPASS review/aero-sky-only/vr/index.html: no unwrapped visible 40/64-hex pin/hash (source-only)\nPASS review/aero-sky-only/references/index.html: no unwrapped visible 40/64-hex pin/hash (source-only)\nPASS review/aero-sky-only/destinations/index.html: no unwrapped visible 40/64-hex pin/hash (source-only)\nPASS review/aero-sky-only/references/front-i8/index.html: no unwrapped visible 40/64-hex pin/hash (source-only)\nPASS review/aero-sky-only/references/history-i7.html: no unwrapped visible 40/64-hex pin/hash (source-only)\n",
+  "onlyExactLinkedPinMarkupDelta": true,
+  "allOtherWordsRearLabelImageDOMBytesUnchanged": true,
+  "privateOriginalPackUnchanged": true,
+  "sourceOnlyNotMobilePASS": true,
+  "bytes": 9485,
+  "sha256": "b4cf7e10655ed346c3d4cd365d54acf22bdf8b03d2f26004ce9ed36ceef960d2",
+  "command": "python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html review/aero-sky-only/vr/index.html review/aero-sky-only/references/index.html review/aero-sky-only/destinations/index.html review/aero-sky-only/references/front-i8/index.html review/aero-sky-only/references/history-i7.html"
+}
