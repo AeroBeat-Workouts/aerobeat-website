@@ -1,6 +1,16 @@
 # Publish the qualified iteration4 Aero reviews
 
-## Preparation complete19:13 — awaiting exact full source handoff, no payload/public writes
+## FINALGO received19:14 — exact source handoff, execute four-page publication
+
+Runtime5fcf623d31c567e01217d6acc9b95b0ecbb1021b; d51dd66be0a29f4e5dd8d408a77c61803080bb9f is DOCS ONLY, not payload. Read actual corrective-fifth/result.md, I4R3 README54lines/crop-table37rows/input-map and original corrective-second/before-after report. ONLY65viewer ASIS is13,622,405B including engine/core8,110,792B; do not copy other stale snapshot pages. References use all33I4R3pairs/19wholephotos/current native supplements. Static BOTH uses I4R3/withheld/I4R3-DESTINATIONS.png; its prior footer hold is NOW SATISFIED, not current withheld status.
+
+Source parent confirms consensus completed19:03–05: Q GO, R GO WITH FOLLOWUPS, each39actualfiles/33pairs+6Petal; optional Petal spread/tower greenery NOT executed, KEEP waterfall/balloons/city. Correct copied public README/HTML/metadata to that confirmed state, never awaiting consensus. No human winner/new-art or installed approval. D1/P1/D3 are MAGNIFIEDnative30; P3/FORESTnative70. BOTH fullLEFT PetalLEFT/GroveRIGHT has same70pose/projection/train114, NOT frozen global animation phase. Petal27shells/3ninefoldrings/12terraces/9SCHEMATICpools are source facts, not photo measurements/religious replica. Retain credits, occlusions/N5historicalcrop/S1tonemapped-notRAW labels.
+
+BEFORE/history stays intact. ONLY five original6c AFTERs from corrective-second/before-after: world-west/world-lateral NORMAL70 at declared heads; rock-front/side/TOP isolated component fit55 with slopes/fall/mist hidden. Original6c carry, not new5fc captures; requested20 is not frozen global clock. No fullscene/closedback/walkabletop/pixelalignment claim. 6c→5fc changes only Petal factory; west cliff unchanged. Station/cappedrail/dwell/48m proof retain original0cd/6c labels. Source-local qualification54newstereos/Petal432/normal resource numbers are attributed ONLY; unchangedGrove/route carry is explicit, no publisher rerun/installed promotion.
+
+Preserve ec7CSS/375bounds/44px/fourindexcards/decoder2fc44588/originalCSP(noJSunsafe-eval). Native.32 sourcef68 owns actualpublicdesktop/mobile/bothselector/assets/CSP/VR on assigned C4slice after EARLYURLhandoff. No publisher browser/extraQA/art/standing/meter suite or oldI3PASS reuse. Broadermatrix6590162current/45and34/45ever is NOT all45. Parentr82q1ledgerREADONLY. Checkpoint this exact handoff BEFOREcopy/code, coherent source push BEFOREpublicwrites, assets→entries→early4URLs/pins→CF/fullHTTP/outside receipts. No further source handoff gate.
+
+## Preparation checkpoint19:13 — historical, superseded by FINALGO above
 
 Checkpointee80ae8 was committed/pushed before code or copying. Read the website README, current branch/status, this plan and review.css. Product files are unchanged. A bounded read-only live snapshot19:12 found index29/4555bytes/SHAa77c787e7ab26aacce1773a88d0dcf51cf1e111670114fe48d4368d77e0efafd with all four existing cards:
 
