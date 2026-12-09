@@ -1,0 +1,18 @@
+{
+  "sourcePin": "71545f819f262cf5d05b042dd4fa981916599055",
+  "all266MatchGitObjects": true,
+  "galleryStates": 143,
+  "galleryJPGs": 249,
+  "runtimeReferences": "entryJS; import.meta-relative fonts/sky/fourpreviews; BeatSaverPNG; local report/copyright HTML/CSS/JS; all266actualHTTPsource-exact",
+  "suppliedSVGs": "Embedded markup metadata, not missing externaldependency",
+  "sourceOwnerProof": "runtime61b9ee08 e2e8832PASS/6KNOWNITEMS attributed only; INTERIMbanner/openitems preserved byteexact",
+  "browserAcceptance": "No publisherbrowser/native/goldenPASS; originalowner retains acceptance/knownfailureownership",
+  "I8Preservation": "CURRENTwebsite41366acc/runtimeaf1303f/current64+fourrearlabelpages+CSS exactfreshHTTPbaseline; inherited566/historypreviouspublishedmanifest unchanged; no outsidewrite/purge",
+  "checkpointBeforeSharedCopyAndWrites": "3c266812769b129dff64bf56be950c7f04dcbbfb",
+  "privatePrepBeforeGitLane": "privateGitstage only/no sharedwrites until explicitparentFREE18:01",
+  "ownPrivateStageRemoved": true,
+  "jobsCollected": [
+    "bash-41 exit0",
+    "bash-45 exit0"
+  ]
+}
