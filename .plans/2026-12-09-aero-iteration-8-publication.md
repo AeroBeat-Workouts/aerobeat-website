@@ -1,5 +1,13 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Pin-wrap delivered18:20 — source public73 actual rerun pending
+
+Checkpoint415ccf5 pushed before edit; coherent websitec04d14e556d3851c0bd82c0e57e80551993938e6 pushed before ONLYmainHTMLPUT. Exact existing runtime pin enclosed in code style overflow-wrap:anywhere. Every word, rear limitation and all other main bytes unchanged; no globalCSS/runtime/otherpages/status/navigation/pixels change. Main+directindexactual200/4658B/SHA03fadefc5aa86d0df201b599e91303cc1e69bd2f8cea877c44a24b05d85227a8/HTMLUTF8/no-cache/originalCSP. ExplicitNOPURGE/no stale response. Earlynewexpectedsource/tree/fullSHA sent18:20report61c77a06 to parent for f68C4/public73 before final docs.
+
+Retained reusable bounded source preflight (not browser layout proof): `python3 evidence/aero-iteration8-publication/mobile-pin-wrap/check-visible-pins.py review/aero-sky-only/index.html`. Run before copying/publishing review templates with visible pin/hash text; intact40/64hex requires explicit wrap or breakpoints. Original unwrapped HTML via stdin failed exit1; current wrapped passed exit0 and passed again immediately beforePUT. preflight-results.json records actual outputs. No framework/globalCSS/opsdeploy change or new runtime64 gate.
+
+Current INTERIM2Home71545f81/JS04cee25b/143states249refs, index29/kneehistoricalwarning, CSSec7 and viewer1790/CSP exact beforeafter. Singlefilediff+singlePUT confirms allotherproductbytes unchanged. Source actual375public73remainingflow still PENDING, not counterexample/HTTPmobilePASS; actual failedlogs retained/no guard weakening/browserloop/native/art. Evidence mobile-pin-wrap/{before,preflight-results,early-live,public-results}.json plus retained check-visible-pins.py. Jobs55/58 collected; no scratch/browser resources created. Finalproofpush/STOP/GitFREE follows; parentzkyemledgerREADONLY.
+
 ## Approved pin-wrap fix18:14 — checkpoint before edits
 
 C4 actual public73 observation:375px viewport/document401 due to visible40-character runtime pin. Read main41366acc/4614B/a6806662: raw af1303f1506dab7cf9bfc773597a9f45b074aa4b in first paragraph has no token wrap. Root cause is the unbroken pin in narrow mobile content; measurement attributed to C4, not publisher browser. Missing diagnostic file is not a gate. No prior fix or waived guard; post-fix mobile result remains source73-owned.
