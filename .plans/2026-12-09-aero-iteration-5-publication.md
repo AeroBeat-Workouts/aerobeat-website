@@ -1,5 +1,13 @@
 # Publish iteration5 — selected Petal
 
+## Approved copy-only correction02:36 — checkpoint before edits
+
+Read actual published-fd992839/result.md36lines: source Native.47 wholeCLI1233 and supplement1234 functional PASS accepted by parent. Eight desktop/mobile layouts,30main states,sixdefault/legacyqueries,64runtime responses,96page/image comparisons, original-CSP EnterXR and original DOM Exit→Ready passed. IWER overlay still limits immersive pointer; no physical-headset/FPS/human-visual/game/default/release approval or all45 claim.
+
+Observed stale main historical-section link says Current33/19 instead of current30/18. Current public status sentences still say QA pending. Correct only those readable current captions/status docs/metadata as needed. Clarify historical0cd/6c station/route labels apply to the gallery; CURRENT I5 finite journey NEW1137PASS is actual48m/fourdwells/reversal at fd. Preserve original6c AFTER/camera/image labels and every runtime/image/style/control/navigation/decoder/CSP byte. No whole388/browser/native suite rerun: source owner will focused375copy+HTTP only after early pins.
+
+Home publication completed before this scope: protect NEW current46b1c976/129states230JPG/JSd43 baseline, not old27bc. Parent Home lane stopped/free at709d1ce. Checkpoint before copy edits, coherent source push before only changed HTML/docs/metadata PUT; narrow exact-file purge, early changedfiles/sourcecommit/actualbytesSHAs immediately to parent, then preservation/proof push and STOP/Git lane FREE. v4igr parent ledger READONLY; private/historical/cited artifacts and foreign.tmp stay intact.
+
 ## HTTP delivery complete02:20; source Native.47 public QA separate
 
 Checkpoint45f2c5f was committed/pushed before copying/code. Read actual first-integrated/result.md48lines, I5R1README49lines/input-map/crop-table34lines/composition-result.md68lines. Source89e61184de0c14e096238134ce346701e56ea3a8 was committed/pushed BEFORE public writes. Early actual four URLs/runtime/response pins were sent02:18 to parent for f68/C4/Native.47 BEFORE CF/fullproof/docs (report022f9b61).
