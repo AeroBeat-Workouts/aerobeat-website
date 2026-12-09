@@ -1,54 +1,53 @@
-# I4R3 — literal PHOTO / current RENDER
+# I5R1 — selected Petal candidate, literal PHOTO / current RENDER
 
-**Source consensus COMPLETED19:03–05: Q GO; R GO WITH FOLLOWUPS. Each independently opened ALL33 literal pairs plus6 current Petal supplements (39 exact files). Optional Petal spread/tower greenery followups were NOT executed. Both alternatives remain; no winner or final human art approval. Actual PUBLIC Native.32 QA is separate and pending.**
+**Derrick selected Petal. Source consensus COMPLETED: fresh T and U each opened ALL30 literal pairs plus6 current supplements and gave GO WITH FOLLOWUPS. Source owner read each full99-line report. S retired without verdict and is not counted. Selection and source consensus are not final human visual, physical-headset or frame-rate approval. Actual public Native.47 QA remains source-owned and pending.**
 
-Published AeroBeat Frutiger Aero theme review packet. This document supplies neutral requirements and source-fact limits, not an art judgment. Independent review inputs are this README, `input-map.json`, the named images and requirements below. Source README files, plans and review histories are not inputs.
+Human selection of Petal is not approval of this candidate. `index.html` links all30 literal PHOTO/current RENDER boards and six actual current Petal supplements. Each fresh critic must personally open/name all30 plus all six supplements. Inputs are only this neutral README, input map and images; source README, plan history, earlier opinions and other critic reports are not review inputs.
 
-## All33 exact IDs
+## Literal inventory
 
-`index.html` links the literal boards. Each has the whole supplied photograph LEFT and the current render RIGHT. Each fresh critic must personally open and name ALL33:
+`S1 CL1 CL2 WF1 WF2 WF3 TW1 TW2 TW3 TW4 TW5 EN1 EN2 EN3 EN4 EN5 RL1 RL2 TR1 TR2 TR3 TR4 WI1 WI2 HI1 B1-GOLD B1-CYAN B1-PINK D1 P1`
 
-`S1 CL1 CL2 WF1 WF2 WF3 TW1 TW2 TW3 TW4 TW5 EN1 EN2 EN3 EN4 EN5 RL1 RL2 TR1 TR2 TR3 TR4 WI1 WI2 HI1 B1-GOLD B1-CYAN B1-PINK D1 D3 D3-FOREST P1 P3`
+30 pairs use18 distinct supplied photographs (`A01 A02 A03 A04 A05 B1 CAB D1 N1 N2 N3 N4 N5 R1 S1 T01 T02 T03`),26 distinct literal camera roles and the separate `petal-athlete` true70 role:27 actual frame bindings. There are no current Grove panels, selector or BOTH comparison/withholding sheet. Earlier packets remain immutable.
 
-Boards: `pairs/I4R3-<ID>.png`. Native crops: `renders/I4R3-<ID>.png`. Whole supplied photos: `photos/<photo-role>.jpg`. The catalog contains29 actual normal camera-role bindings and19 photo references. `crop-table.md` records actual source/crop bindings. Assess actual image evidence and distinguish camera limits from visible structural appearance.
+Runtime: `fd992839b86b86c64178c43e0ca4165df6f11b95`. Native root: `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/`. Actual reports are `assets/report.json` (42 normal asset frames), `destinations/report.json` (four native views) and `supplements/report.json` (two native views). Only these delivered current image inputs are used. `input-map.json` records actual file/report/pose/projection/FOV/time bindings. `crop-table.md` records actual literal crops. Image-input composition is distinct from separately owned coverage/journey/resources/native functional qualification.
 
-## Current source and framing
+## Unchanged whole PHOTO / native LEFT-eye composition
 
-Source: `5fcf623d31c567e01217d6acc9b95b0ecbb1021b`.
+Each2200x1900 board has whole PHOTO left and actual current RENDER right. Each fits/letterboxes inside1040x970 at x30 and x1130, y140. Every render uses the complete native LEFT eye `[0,0,1832,1920]` of the3664x1920 stereo source. No second crop, zoom, photo alteration or fabricated hidden geometry is allowed. Original supplied photograph bytes, dimensions, credits and licenses are retained.
 
-Current native root: `/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/`. `destinations/report.json` identifies12 native destination frames and `assets/report.json` identifies42 normal asset frames. Both identify this exact source and have errors[]. The packet binds only these current native inputs.
+D1/P1 use actual valid-standing **MAGNIFIED native30** from `supplements/petal-athlete-detail30.png`, not native70 readability. Athlete-distance scale is shown separately by `destinations/petal-athlete-normal70.png`; small or occluded structures in that standing view must not be represented as magnified native70.
 
-The existing composition uses2200x1900 boards. Each render half contains the complete LEFT eye [0,0,1832,1920] of its3664x1920 stereo source, fit/letterboxed without a second model crop. Each photograph is also fit/letterboxed whole, not newly cropped or altered. The existing actual-output checks cover33 native crops,66 fitted image rectangles,19 unchanged photo copies,29 current normal-role bindings and local links.
+### Six actual current Petal stereo supplements
 
-D1/P1/D3 are **MAGNIFIED native30** at the valid athlete position, not native70 readability or scale evidence. P3 and D3-FOREST are actual native70. Matching pose, FOV/projection and train114 is NOT frozen global animation time or identical world-animation phase.
+Paths below are relative to the native root. The index links each file:
 
-## Six current Petal native supplements
+- `destinations/petal-athlete-normal70.png` — valid-standing true70.
+- `supplements/petal-athlete-detail30.png` — valid-standing MAGNIFIED30.
+- `destinations/petal-site-contact-front50.png` — outside-standing front50.
+- `destinations/petal-site-threequarter50.png` — outside-standing three-quarter50.
+- `supplements/petal-site-layer-side50.png` — outside-standing layer/side50.
+- `destinations/petal-terminus-adjoining-detail50.png` — outside-standing current-station-derived terminus50.
 
-The final index links all six current Petal stereo sources under `native-destinations/`:
-
-- `petal-athlete-normal70.png`: true native70, valid athlete position.
-- `petal-athlete-detail30.png`: MAGNIFIED native30, valid athlete position.
-- `petal-site-contact-front50.png`: outside-standing front diagnostic.
-- `petal-site-threequarter50.png`: outside-standing three-quarter diagnostic.
-- `petal-site-layer-side50.png`: outside-standing layer/side diagnostic.
-- `petal-terminus-adjoining-detail50.png`: outside-standing terminus diagnostic.
-
-The destination report also supplies the corresponding six Grove sources. High/site views show standing-pruned geometry from outside the standing volume. They cannot establish normal-standing holes, closed full backs or walkable tops. Judge valid-standing visibility from valid-standing views. A still does not establish hidden joins, traversal or continuous-motion behavior. Supplements are native source views, not additional literal-pair IDs.
+High/site50 and outside-standing views are diagnostics. Standing-pruned backs/tops viewed from outside the standing volume do not prove normal-standing holes, closed full backs or walkable surfaces. Actual source poses/FOVs and reported state times are in the map. Reported train114 is train state ONLY; global animation time is not frozen and identical world-animation phase is not asserted.
 
 ## Requirements and declared source facts
 
-- BOTH Petal Pavilion and Solar Grove remain alternatives; neither is a selected winner. KEEP the waterfall, balloons and city without redesign. Incidental photographed people and dusk lighting are not required.
-- The whole D1 photograph governs broad pointed, curved, nested shells. The model is generic and unbranded, not a religious or exact landmark replica. Generic identity does not waive the broad structural-form requirement.
-- Declared Petal facts are27 closed curved shells in three ninefold rings,12 radial terraces and nine schematic pools. They are source declarations, not counts/measurements from D1. The frontal photo does not expose an exact complete plan/pool layout; unseen elements remain schematic. Opaque geometry and three source batches are construction facts, not art approval.
-- The station adjoins the landing. The physical capped beam end is inside the station32m beyond train-centre stop, with8m train/end clearance and no beyond-station rail. Intended Petal deck width is8m. These are source requirements, not proof of off-frame geometry, walkable tops or every clearance from a screenshot.
-- Transport photographs guide framed windows/doors, body, joint and support vocabulary. The photographed train has four cars; the game uses three. Grove collector caps are not photographed solar panels. Retain the forest and its actual occlusions.
+- KEEP waterfall, balloons, city and Petal shell/podium/pool appearance without redesign. The pavilion is generic and unbranded, not a religious or exact landmark replica. Photographed people and dusk lighting are not required.
+- Whole D1 governs broad pointed, curved, nested shells. Declared27 shells in three ninefold rings,12 radial terraces and nine schematic pools are source facts, not photometric measurements or photo counts. The unseen complete plan/pool layout is not exact.
+- Station EAST, parallel to the pavilion north frontage; its long SOUTH platform side directly adjoins the unchanged8m entry, and the finite capped beam end moves with the station. Assess actual visible connection and terminus images; coordinates, source clearances and hidden connections are not visual contact acceptance or traversal proof.
+- Preserve full48m train fit, dwell/reversal and finite end. Stills do not establish continuous motion or off-frame geometry. The train reference has four cars; the game has three.
 
-## Photos and credits
+## Photograph limits
 
-Retain all19 supplied photo bytes, original credits, licenses and dimensions. N5 retains its historical authorized crop/recode label: whole supplied input, not an untouched-download claim. No further photo crop/recode is performed.
+N5 retains its historical authorized1080x720 crop/right-edge visitor removal/recode label: whole supplied input, not an untouched-download claim. No new crop/recode is performed.
 
-S1 is the whole8192x4096 official author-tonemapped JPEG, not RAW/HDR. Runtime uses its upper4096x1024 transformation/projection/grade/yaw alignment. Source dimensions do not establish runtime resolution or physical-headset quality. Original photo paths identify images and credits, not source documentation/history to read.
+S1 is the whole official8192x4096 author-tonemapped JPEG, not RAW/HDR. Runtime upper crop/downsample/projection/grade/yaw do not establish full source resolution or physical-headset quality. Historical photo paths identify original supplied photograph bytes/credits, not product history or documents to read.
 
-## Scope
+## Delivery boundary
 
-Matched BOTH70 was opened/shown by the source owner19:05 AFTER completed consensus and is now published on ../destinations/. Any prior WITHHELD footer is historical: its hold is satisfied. It is not a34th photo pair, a frozen global clock, a winner or human/physical-headset acceptance. Publication proves source/HTTP correspondence only; actual public Native.32 QA remains source-owned.
+Existing checks compare30 native crops,60 fitted rectangles,18 original photo copies,27 current normal-role bindings, delivered reports and all local links/six supplements. These are image-composition checks, not whole-phase qualification or a pixel-mockup fidelity claim. No renderer, proof framework, browser or product/publication change belongs to this task. Bead aerobeat-web-assembly-y4t1h.43 stays open/in progress until parent acceptance of the bounded actual input-composition delivery.
+
+## Current publication status
+
+Derrick selected Petal. Source consensus COMPLETED: fresh T and U each opened ALL30 literal pairs plus6 current supplements and gave GO WITH FOLLOWUPS. Source owner read each full99-line report. S retired without verdict and is not counted. Selection and source consensus are not final human visual, physical-headset or frame-rate approval. Actual public Native.47 QA remains source-owned and pending. The original composition checklist below is historical input validation, not an awaiting-consensus instruction.

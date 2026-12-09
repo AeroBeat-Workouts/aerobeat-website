@@ -1,538 +1,39 @@
 {
-  "round": "I4R3",
-  "sourcePin": "5fcf623d31c567e01217d6acc9b95b0ecbb1021b",
-  "expectedSourcePin": "5fcf623d31c567e01217d6acc9b95b0ecbb1021b",
-  "candidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth",
-  "expectedCandidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth",
+  "round": "I5R1",
+  "sourcePin": "fd992839b86b86c64178c43e0ca4165df6f11b95",
+  "expectedSourcePin": "fd992839b86b86c64178c43e0ca4165df6f11b95",
+  "candidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated",
+  "expectedCandidateRoot": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated",
+  "state": "Derrick selected Petal. Source consensus COMPLETED: fresh T and U each opened ALL30 literal pairs plus6 current supplements and gave GO WITH FOLLOWUPS. Source owner read each full99-line report. S retired without verdict and is not counted. Selection and source consensus are not final human visual, physical-headset or frame-rate approval. Actual public Native.47 QA remains source-owned and pending.",
+  "inputState": "Current image-composition inputs delivered and parent composition GO; not whole-phase qualification or art approval",
   "physical": false,
   "performanceClaim": false,
-  "state": "Source consensus COMPLETED19:03–05: Q GO; R GO WITH FOLLOWUPS. Each independently opened ALL33 literal pairs plus6 current Petal supplements (39 exact files). Optional Petal spread/tower greenery followups were NOT executed. Both alternatives remain; no winner or final human art approval. Actual PUBLIC Native.32 QA is separate and pending.",
-  "bindingPolicy": "Actual current normal frames/crops bound to the pinned native reports.",
-  "photoPolicy": "Reuse only the 19 supplied photo paths and unchanged bytes, credits and dimensions. Whole photos fit/letterbox only. N5 retains its historical authorized crop label and receives no further crop. S1 is the whole official author-tonemapped JPEG, not RAW/HDR. No new photographs or media.",
-  "petalSourceFacts": "Approved requirement: whole D1 broad pointed curved nested shells. Declared source facts: 27 petals in 3 ninefold rings, 12 radial terraces and 9 SCHEMATIC pools. These are not counted or measured from the photograph; the unseen plan is not exact. Generic, unbranded architecture, not a religious replica; dusk and people are not required.",
-  "comparisonTiming": "Actual BOTH native70 pose/projection/FOV/train114 match; global animation clock is not frozen and identical world-animation phase is not asserted.",
-  "retainedRequirements": "BOTH destinations, no winner. KEEP waterfall, balloons and city. Opaque 3 batches is a declared source fact, not art approval.",
-  "cameraLimits": "High/site and outside-standing views may expose pruned backs; they are not proof of normal-standing holes, closed full backs or walkable tops. No unseen joins, heights, headroom or counts are inferred from images.",
-  "terminusCaption": "Station immediately adjoins the destination landing. Physical capped beam end is INSIDE the station, 32m beyond the train-centre stop, leaving 8m train clearance; no rail continues beyond the station. Dimensions and off-frame relationships are source requirements, not picture proof. Do not infer unseen joins or walkable surfaces.",
-  "skySource": "Whole official8192x4096 author-tonemapped photo unchanged; current normal sky context delivered as I4R3-S1. Runtime upper crop/downsample/projection/grade/yaw are not RAW/HDR or physical-headset proof.",
+  "bindingPolicy": "Actual current normal Petal candidate frames/crops bound to the pinned native reports.",
+  "photoPolicy": "Reuse only the 18 used supplied photo paths with unchanged bytes, full metadata, credits and dimensions. Whole photos fit/letterbox only. N5 retains its historical authorized crop with no further crop. S1 is the whole official author-tonemapped JPEG, not RAW/HDR. No new photographs or media.",
+  "petalSourceFacts": "Whole D1 broad pointed curved nested shells. 27 petals in 3 ninefold rings, 12 radial terraces and 9 SCHEMATIC pools are declared source facts, not photograph counts or measurements; unseen plan is not exact. Generic, unbranded architecture, not a religious replica; dusk and people are not required.",
+  "retainedRequirements": "Human selected Petal. This is not art, headset or FPS acceptance. KEEP waterfall, balloons and city. All intended variants are PETAL.",
+  "comparisonTiming": "Reported train114 ONLY for the destination views; global animation clock is not frozen and identical world-animation phase is not asserted.",
+  "cameraLimits": "Outside-standing and site50 views can expose pruned tops/backs; they are not proof of normal-standing holes, full closed backs or walkable surfaces. No unseen joins, heights, headroom or counts are inferred from images. Source coordinates never establish visible contact.",
+  "terminusCaption": "Station EAST, parallel to pavilion north frontage. Long SOUTH platform side provides direct 8m entry. Finite capped beam end moves with the station; no rail continues beyond the station. Spatial relationships and dimensions are requirements, not source-coordinate proof of visible contact, off-frame joins or walkability.",
+  "skySource": "Whole official8192x4096 author-tonemapped photo unchanged; current normal sky context delivered as I5R1-S1. Runtime upper crop/downsample/projection/grade/yaw are not RAW/HDR or physical-headset proof.",
+  "intendedCrop": [
+    0,
+    0,
+    1832,
+    1920
+  ],
+  "cropPolicy": "FULL LEFT [0,0,1832,1920] bound from current native reports for every render; whole supplied photo fit/letterbox.",
   "frames": {
-    "petal-whole": {
-      "captureSet": "destinations",
-      "sourceFrame": "petal-athlete-detail30",
-      "variant": "petal",
-      "mode": "normal",
-      "requestedFovDegrees": 30,
-      "requestedTimeSeconds": 114,
-      "requestedHeadPosition": [
-        0,
-        1.6,
-        0
-      ],
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/petal-athlete-detail30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/petal-athlete-detail30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/report.json",
-      "sourceMode": "normal",
-      "leftEye": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "pose": {
-        "headPositionYawPitch": [
-          0,
-          1.6,
-          0,
-          -84.93057986738751,
-          2.1529809814205554
-        ],
-        "nativeLeftEye": [
-          -0.0027834249194711447,
-          1.6119999885559082,
-          -0.031376782804727554
-        ]
-      },
-      "projection": [
-        3.9113197326660156,
-        0,
-        0,
-        0,
-        0,
-        3.732050895690918,
-        0,
-        0,
-        0,
-        0,
-        -1.0001250505447388,
-        -1,
-        0,
-        0,
-        -0.10000625252723694,
-        0
-      ],
-      "captureEyes": [
-        {
-          "eye": "left",
-          "viewport": [
-            0,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            -0.0027834249194711447,
-            1.6119999885559082,
-            -0.031376782804727554
-          ],
-          "projection": [
-            3.9113197326660156,
-            0,
-            0,
-            0,
-            0,
-            3.732050895690918,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        },
-        {
-          "eye": "right",
-          "viewport": [
-            1832,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            0.0027834249194711447,
-            1.6119999885559082,
-            0.031376782804727554
-          ],
-          "projection": [
-            3.9113197326660156,
-            0,
-            0,
-            0,
-            0,
-            3.732050895690918,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        }
-      ],
-      "timeSeconds": 114,
-      "actualTrainTimeSeconds": 114,
-      "worldAnimationClockFrozen": false,
-      "fovDegrees": 30,
-      "viewType": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof",
-      "captureScope": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof"
-    },
-    "grove-whole": {
-      "captureSet": "destinations",
-      "sourceFrame": "grove-athlete-detail30",
-      "variant": "grove",
-      "mode": "normal",
-      "requestedFovDegrees": 30,
-      "requestedTimeSeconds": 114,
-      "requestedHeadPosition": [
-        0,
-        1.6,
-        0
-      ],
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/grove-athlete-detail30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/grove-athlete-detail30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/report.json",
-      "sourceMode": "normal",
-      "leftEye": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "pose": {
-        "headPositionYawPitch": [
-          0,
-          1.6,
-          0,
-          -84.93057986738751,
-          2.1529809814205554
-        ],
-        "nativeLeftEye": [
-          -0.0027834249194711447,
-          1.6119999885559082,
-          -0.031376782804727554
-        ]
-      },
-      "projection": [
-        3.9113197326660156,
-        0,
-        0,
-        0,
-        0,
-        3.732050895690918,
-        0,
-        0,
-        0,
-        0,
-        -1.0001250505447388,
-        -1,
-        0,
-        0,
-        -0.10000625252723694,
-        0
-      ],
-      "captureEyes": [
-        {
-          "eye": "left",
-          "viewport": [
-            0,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            -0.0027834249194711447,
-            1.6119999885559082,
-            -0.031376782804727554
-          ],
-          "projection": [
-            3.9113197326660156,
-            0,
-            0,
-            0,
-            0,
-            3.732050895690918,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        },
-        {
-          "eye": "right",
-          "viewport": [
-            1832,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            0.0027834249194711447,
-            1.6119999885559082,
-            0.031376782804727554
-          ],
-          "projection": [
-            3.9113197326660156,
-            0,
-            0,
-            0,
-            0,
-            3.732050895690918,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        }
-      ],
-      "timeSeconds": 114,
-      "actualTrainTimeSeconds": 114,
-      "worldAnimationClockFrozen": false,
-      "fovDegrees": 30,
-      "viewType": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof",
-      "captureScope": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof"
-    },
-    "petal-athlete": {
-      "captureSet": "destinations",
-      "sourceFrame": "petal-athlete-normal70",
-      "variant": "petal",
-      "mode": "normal",
-      "requestedFovDegrees": 70,
-      "requestedTimeSeconds": 114,
-      "requestedHeadPosition": [
-        0,
-        1.6,
-        0
-      ],
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/petal-athlete-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/petal-athlete-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/report.json",
-      "sourceMode": "normal",
-      "leftEye": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "pose": {
-        "headPositionYawPitch": [
-          0,
-          1.6,
-          0,
-          -84.93057986738751,
-          2.1529809814205554
-        ],
-        "nativeLeftEye": [
-          -0.0027834249194711447,
-          1.6119999885559082,
-          -0.031376782804727554
-        ]
-      },
-      "projection": [
-        1.4967490434646606,
-        0,
-        0,
-        0,
-        0,
-        1.4281480312347412,
-        0,
-        0,
-        0,
-        0,
-        -1.0001250505447388,
-        -1,
-        0,
-        0,
-        -0.10000625252723694,
-        0
-      ],
-      "captureEyes": [
-        {
-          "eye": "left",
-          "viewport": [
-            0,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            -0.0027834249194711447,
-            1.6119999885559082,
-            -0.031376782804727554
-          ],
-          "projection": [
-            1.4967490434646606,
-            0,
-            0,
-            0,
-            0,
-            1.4281480312347412,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        },
-        {
-          "eye": "right",
-          "viewport": [
-            1832,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            0.0027834249194711447,
-            1.6119999885559082,
-            0.031376782804727554
-          ],
-          "projection": [
-            1.4967490434646606,
-            0,
-            0,
-            0,
-            0,
-            1.4281480312347412,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        }
-      ],
-      "timeSeconds": 114,
-      "actualTrainTimeSeconds": 114,
-      "worldAnimationClockFrozen": false,
-      "fovDegrees": 70,
-      "viewType": "actual athlete-distance native70deg; FULL LEFT eye; train114, global animation clock NOT frozen; not telephoto or independent crop/zoom",
-      "captureScope": "actual athlete-distance native70deg; FULL LEFT eye; train114, global animation clock NOT frozen; not telephoto or independent crop/zoom"
-    },
-    "grove-athlete": {
-      "captureSet": "destinations",
-      "sourceFrame": "grove-athlete-normal70",
-      "variant": "grove",
-      "mode": "normal",
-      "requestedFovDegrees": 70,
-      "requestedTimeSeconds": 114,
-      "requestedHeadPosition": [
-        0,
-        1.6,
-        0
-      ],
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/grove-athlete-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/grove-athlete-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/report.json",
-      "sourceMode": "normal",
-      "leftEye": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "pose": {
-        "headPositionYawPitch": [
-          0,
-          1.6,
-          0,
-          -84.93057986738751,
-          2.1529809814205554
-        ],
-        "nativeLeftEye": [
-          -0.0027834249194711447,
-          1.6119999885559082,
-          -0.031376782804727554
-        ]
-      },
-      "projection": [
-        1.4967490434646606,
-        0,
-        0,
-        0,
-        0,
-        1.4281480312347412,
-        0,
-        0,
-        0,
-        0,
-        -1.0001250505447388,
-        -1,
-        0,
-        0,
-        -0.10000625252723694,
-        0
-      ],
-      "captureEyes": [
-        {
-          "eye": "left",
-          "viewport": [
-            0,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            -0.0027834249194711447,
-            1.6119999885559082,
-            -0.031376782804727554
-          ],
-          "projection": [
-            1.4967490434646606,
-            0,
-            0,
-            0,
-            0,
-            1.4281480312347412,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        },
-        {
-          "eye": "right",
-          "viewport": [
-            1832,
-            0,
-            1832,
-            1920
-          ],
-          "position": [
-            0.0027834249194711447,
-            1.6119999885559082,
-            0.031376782804727554
-          ],
-          "projection": [
-            1.4967490434646606,
-            0,
-            0,
-            0,
-            0,
-            1.4281480312347412,
-            0,
-            0,
-            0,
-            0,
-            -1.0001250505447388,
-            -1,
-            0,
-            0,
-            -0.10000625252723694,
-            0
-          ]
-        }
-      ],
-      "timeSeconds": 114,
-      "actualTrainTimeSeconds": 114,
-      "worldAnimationClockFrozen": false,
-      "fovDegrees": 70,
-      "viewType": "actual athlete-distance native70deg; FULL LEFT eye; train114, global animation clock NOT frozen; not telephoto or independent crop/zoom",
-      "captureScope": "actual athlete-distance native70deg; FULL LEFT eye; train114, global animation clock NOT frozen; not telephoto or independent crop/zoom"
-    },
     "sky-context": {
       "captureSet": "assets",
       "sourceFrame": "rear-wind-context",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-wind-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-wind-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -642,18 +143,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "cliff-whole": {
       "captureSet": "assets",
       "sourceFrame": "rock-standing-context",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rock-standing-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rock-standing-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rock-standing-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rock-standing-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -763,18 +265,20 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "cliff-material": {
       "captureSet": "assets",
       "sourceFrame": "rock-side",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rock-side.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rock-side.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rock-side.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rock-side.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -884,18 +388,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "fall-crest": {
       "captureSet": "assets",
       "sourceFrame": "fall-crest-wide50",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/fall-crest-wide50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/fall-crest-wide50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/fall-crest-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/fall-crest-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1005,18 +510,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "fall-impact": {
       "captureSet": "assets",
       "sourceFrame": "fall-pool-spray-wide50",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/fall-pool-spray-wide50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/fall-pool-spray-wide50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/fall-pool-spray-wide50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/fall-pool-spray-wide50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1126,18 +632,18 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "tower-curved-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-families-standing30",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 30,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1247,18 +753,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 30,
-      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "tower-planted-783-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-families-standing30",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 30,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1368,18 +875,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 30,
-      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "tower-planted-810-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-families-standing30",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 30,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1489,18 +997,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 30,
-      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "tower-masted-855-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-families-standing30",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 30,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1610,18 +1119,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 30,
-      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "tower-masted-887-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-families-standing30",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 30,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-families-standing30.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-families-standing30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1731,18 +1241,20 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 30,
-      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native30deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "city-hall-whole": {
       "captureSet": "assets",
       "sourceFrame": "city-dock-time0",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-dock-time0.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-dock-time0.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-dock-time0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-dock-time0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1852,18 +1364,18 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "city-hall-standing": {
       "captureSet": "assets",
       "sourceFrame": "city-footings-standing",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 14,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-footings-standing.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/city-footings-standing.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-footings-standing.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/city-footings-standing.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -1973,18 +1485,20 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 14,
-      "viewType": "valid standing position; native14deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native14deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native14deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native14deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "east-hall-whole": {
       "captureSet": "assets",
       "sourceFrame": "east-dock-time75",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/east-dock-time75.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/east-dock-time75.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/east-dock-time75.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/east-dock-time75.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2094,18 +1608,18 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "blue-companion-whole": {
       "captureSet": "assets",
       "sourceFrame": "balloon-pattern2-standing70",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-pattern2-standing70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-pattern2-standing70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-pattern2-standing70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-pattern2-standing70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2215,18 +1729,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "rail-heads": {
       "captureSet": "assets",
       "sourceFrame": "contact2-detail20",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 20,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/contact2-detail20.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/contact2-detail20.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/contact2-detail20.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/contact2-detail20.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2336,18 +1851,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 20,
-      "viewType": "valid standing position; native20deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native20deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native20deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native20deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "rail-contacts": {
       "captureSet": "assets",
       "sourceFrame": "contact2-normal70",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/contact2-normal70.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/contact2-normal70.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/contact2-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/contact2-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2457,18 +1973,20 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "train-whole": {
       "captureSet": "assets",
       "sourceFrame": "train-side-time37_5",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-side-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-side-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2578,18 +2096,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "train-body": {
       "captureSet": "assets",
       "sourceFrame": "train-side-time37_5",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-side-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-side-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-side-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-side-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2699,18 +2218,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "train-plus-cab": {
       "captureSet": "assets",
       "sourceFrame": "train-3q-plus-time37_5",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-3q-plus-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-3q-plus-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-3q-plus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-3q-plus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2820,18 +2340,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "train-minus-cab": {
       "captureSet": "assets",
       "sourceFrame": "train-3q-minus-time37_5",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-3q-minus-time37_5.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/train-3q-minus-time37_5.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-3q-minus-time37_5.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/train-3q-minus-time37_5.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -2941,18 +2462,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "turbine-whole": {
       "captureSet": "assets",
       "sourceFrame": "rear-oblique-normal50",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-oblique-normal50.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-oblique-normal50.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-oblique-normal50.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-oblique-normal50.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -3062,18 +2584,18 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "rear-wind-context": {
       "captureSet": "assets",
       "sourceFrame": "rear-wind-context",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 70,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-wind-context.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/rear-wind-context.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-wind-context.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/rear-wind-context.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -3183,18 +2705,20 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 70,
-      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back proof"
+      "viewType": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "captureScope": "valid standing position; native70deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "balloon-gold-whole": {
       "captureSet": "assets",
       "sourceFrame": "balloon-asset-front-pattern0",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-front-pattern0.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-front-pattern0.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-front-pattern0.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-front-pattern0.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -3304,18 +2828,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "balloon-cyan-whole": {
       "captureSet": "assets",
       "sourceFrame": "balloon-asset-side-pattern1",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-side-pattern1.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-side-pattern1.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-side-pattern1.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-side-pattern1.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -3425,18 +2950,19 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
     },
     "balloon-pink-whole": {
       "captureSet": "assets",
       "sourceFrame": "balloon-asset-back-pattern2",
-      "variant": "grove",
+      "variant": "petal",
       "mode": "normal",
       "requestedFovDegrees": 50,
-      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-back-pattern2.png",
-      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/balloon-asset-back-pattern2.png",
-      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-back-pattern2.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/balloon-asset-back-pattern2.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
       "sourceMode": "normal",
       "leftEye": [
         0,
@@ -3546,41 +3072,258 @@
       "actualTrainTimeSeconds": null,
       "worldAnimationClockFrozen": false,
       "fovDegrees": 50,
-      "viewType": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof",
-      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back proof"
+      "captureScope": "outside-standing diagnostic; native50deg; static-pruning/occlusion limits, not closed-back or walkable-top proof"
+    },
+    "petal-whole": {
+      "captureSet": "supplements",
+      "sourceFrame": "petal-athlete-detail30",
+      "variant": "petal",
+      "mode": "normal",
+      "requestedFovDegrees": 30,
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "viewType": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/supplements/petal-athlete-detail30.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/supplements/petal-athlete-detail30.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/supplements/report.json",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        3.9113197326660156,
+        0,
+        0,
+        0,
+        0,
+        3.732050895690918,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            3.9113197326660156,
+            0,
+            0,
+            0,
+            0,
+            3.732050895690918,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8342000007629393,
+      "actualTrainTimeSeconds": 114,
+      "worldAnimationClockFrozen": false,
+      "fovDegrees": 30,
+      "captureScope": "same valid actual athlete position; MAGNIFIED native30deg detail, FULL LEFT eye; NOT native70 readability or closed-back proof"
+    },
+    "petal-athlete": {
+      "captureSet": "destinations",
+      "sourceFrame": "petal-athlete-normal70",
+      "variant": "petal",
+      "mode": "normal",
+      "requestedFovDegrees": 70,
+      "recipeState": "BOUND TO CURRENT DELIVERED REPORT",
+      "supplemental": true,
+      "viewType": "actual athlete-distance native70deg; FULL LEFT eye; train114 ONLY, global animation clock NOT frozen; not telephoto or independent crop/zoom",
+      "file": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/destinations/petal-athlete-normal70.png",
+      "nativeSource": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/destinations/petal-athlete-normal70.png",
+      "sourceReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/destinations/report.json",
+      "sourceMode": "normal",
+      "leftEye": [
+        0,
+        0,
+        1832,
+        1920
+      ],
+      "pose": {
+        "headPositionYawPitch": [
+          0,
+          1.6,
+          0,
+          -84.93057986738751,
+          2.1529809814205554
+        ],
+        "nativeLeftEye": [
+          -0.0027834249194711447,
+          1.6119999885559082,
+          -0.031376782804727554
+        ]
+      },
+      "projection": [
+        1.4967490434646606,
+        0,
+        0,
+        0,
+        0,
+        1.4281480312347412,
+        0,
+        0,
+        0,
+        0,
+        -1.0001250505447388,
+        -1,
+        0,
+        0,
+        -0.10000625252723694,
+        0
+      ],
+      "captureEyes": [
+        {
+          "eye": "left",
+          "viewport": [
+            0,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            -0.0027834249194711447,
+            1.6119999885559082,
+            -0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        },
+        {
+          "eye": "right",
+          "viewport": [
+            1832,
+            0,
+            1832,
+            1920
+          ],
+          "position": [
+            0.0027834249194711447,
+            1.6119999885559082,
+            0.031376782804727554
+          ],
+          "projection": [
+            1.4967490434646606,
+            0,
+            0,
+            0,
+            0,
+            1.4281480312347412,
+            0,
+            0,
+            0,
+            0,
+            -1.0001250505447388,
+            -1,
+            0,
+            0,
+            -0.10000625252723694,
+            0
+          ]
+        }
+      ],
+      "timeSeconds": 0.8082000005722046,
+      "actualTrainTimeSeconds": 114,
+      "worldAnimationClockFrozen": false,
+      "fovDegrees": 70,
+      "captureScope": "actual athlete-distance native70deg; FULL LEFT eye; train114 ONLY, global animation clock NOT frozen; not telephoto or independent crop/zoom"
     }
-  },
-  "nativeBindings": {
-    "sky-context": "rear-wind-context",
-    "cliff-whole": "rock-standing-context",
-    "cliff-material": "rock-side",
-    "fall-crest": "fall-crest-wide50",
-    "fall-impact": "fall-pool-spray-wide50",
-    "tower-curved-whole": "city-families-standing30",
-    "tower-planted-783-whole": "city-families-standing30",
-    "tower-planted-810-whole": "city-families-standing30",
-    "tower-masted-855-whole": "city-families-standing30",
-    "tower-masted-887-whole": "city-families-standing30",
-    "city-hall-whole": "city-dock-time0",
-    "city-hall-standing": "city-footings-standing",
-    "east-hall-whole": "east-dock-time75",
-    "blue-companion-whole": "balloon-pattern2-standing70",
-    "rail-heads": "contact2-detail20",
-    "rail-contacts": "contact2-normal70",
-    "train-whole": "train-side-time37_5",
-    "train-body": "train-side-time37_5",
-    "train-plus-cab": "train-3q-plus-time37_5",
-    "train-minus-cab": "train-3q-minus-time37_5",
-    "turbine-whole": "rear-oblique-normal50",
-    "rear-wind-context": "rear-wind-context",
-    "balloon-gold-whole": "balloon-asset-front-pattern0",
-    "balloon-cyan-whole": "balloon-asset-side-pattern1",
-    "balloon-pink-whole": "balloon-asset-back-pattern2"
   },
   "panels": [
     {
       "key": "S1",
-      "title": "Whole official photographic sky and normal context",
+      "title": "Whole official photographic sky and intended normal context",
       "photo": "S1",
       "frame": "sky-context",
       "crop": [
@@ -3591,9 +3334,9 @@
       ],
       "traits": "Whole official author-tonemapped JPEG, not RAW/HDR. Source resolution does not establish runtime or headset quality.",
       "need": "Intended normal sky/horizon context; whole photo fit/letterboxed.",
-      "panelId": "I4R3-S1",
-      "pairPath": "pairs/I4R3-S1.png",
-      "nativeCropPath": "renders/I4R3-S1.png",
+      "panelId": "I5R1-S1",
+      "pairPath": "pairs/I5R1-S1.png",
+      "nativeCropPath": "renders/I5R1-S1.png",
       "photoPath": "photos/S1.jpg"
     },
     {
@@ -3609,9 +3352,9 @@
       ],
       "traits": "Grey limestone layering, ledges and light; not an exact silhouette or brown material reference.",
       "need": "Whole cliff, green top, base, outlet, banks and receiving pool.",
-      "panelId": "I4R3-CL1",
-      "pairPath": "pairs/I4R3-CL1.png",
-      "nativeCropPath": "renders/I4R3-CL1.png",
+      "panelId": "I5R1-CL1",
+      "pairPath": "pairs/I5R1-CL1.png",
+      "nativeCropPath": "renders/I5R1-CL1.png",
       "photoPath": "photos/N4.jpg"
     },
     {
@@ -3626,10 +3369,10 @@
         1920
       ],
       "traits": "Brown/tan CC0 photographic surface scan; material reference, not whole-cliff shape.",
-      "need": "Exposed rock and vegetation transition; outside-standing diagnostic.",
-      "panelId": "I4R3-CL2",
-      "pairPath": "pairs/I4R3-CL2.png",
-      "nativeCropPath": "renders/I4R3-CL2.png",
+      "need": "Exposed rock and vegetation transition; outside-standing view.",
+      "panelId": "I5R1-CL2",
+      "pairPath": "pairs/I5R1-CL2.png",
+      "nativeCropPath": "renders/I5R1-CL2.png",
       "photoPath": "photos/R1.jpg"
     },
     {
@@ -3645,9 +3388,9 @@
       ],
       "traits": "Green banks, crest, falling sheet, pool and spray. N5 historical authorized crop retained; notch and split-flow are adaptations.",
       "need": "Outlet, upper branches, lower rejoin, pool contact and mist footprint.",
-      "panelId": "I4R3-WF1",
-      "pairPath": "pairs/I4R3-WF1.png",
-      "nativeCropPath": "renders/I4R3-WF1.png",
+      "panelId": "I5R1-WF1",
+      "pairPath": "pairs/I5R1-WF1.png",
+      "nativeCropPath": "renders/I5R1-WF1.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3662,10 +3405,10 @@
         1920
       ],
       "traits": "Crest/sheet continuity; split-flow is an adaptation, not exact landmark reproduction. No further N5 crop.",
-      "need": "Both banks, notch, outlet, upper streams and rejoining location; outside-standing diagnostic.",
-      "panelId": "I4R3-WF2",
-      "pairPath": "pairs/I4R3-WF2.png",
-      "nativeCropPath": "renders/I4R3-WF2.png",
+      "need": "Both banks, notch, outlet, upper streams and rejoining location; outside-standing site50.",
+      "panelId": "I5R1-WF2",
+      "pairPath": "pairs/I5R1-WF2.png",
+      "nativeCropPath": "renders/I5R1-WF2.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3680,10 +3423,10 @@
         1920
       ],
       "traits": "Pool contact and lateral spray; photo colour grade is not the target.",
-      "need": "Lower curtain, spray footprint, banks and pool contact; outside-standing diagnostic.",
-      "panelId": "I4R3-WF3",
-      "pairPath": "pairs/I4R3-WF3.png",
-      "nativeCropPath": "renders/I4R3-WF3.png",
+      "need": "Lower curtain, spray footprint, banks and pool contact; outside-standing site50.",
+      "panelId": "I5R1-WF3",
+      "pairPath": "pairs/I5R1-WF3.png",
+      "nativeCropPath": "renders/I5R1-WF3.png",
       "photoPath": "photos/N5.jpg"
     },
     {
@@ -3699,9 +3442,9 @@
       ],
       "traits": "Curved glass, mullions, crown and base; generic unbranded architecture.",
       "need": "Whole body, crown and visible ground contact; MAGNIFIED standing30, not70 readability.",
-      "panelId": "I4R3-TW1",
-      "pairPath": "pairs/I4R3-TW1.png",
-      "nativeCropPath": "renders/I4R3-TW1.png",
+      "panelId": "I5R1-TW1",
+      "pairPath": "pairs/I5R1-TW1.png",
+      "nativeCropPath": "renders/I5R1-TW1.png",
       "photoPath": "photos/A01.jpg"
     },
     {
@@ -3717,9 +3460,9 @@
       ],
       "traits": "Supported planting ledges and vegetated architectural articulation; no source-plan copy.",
       "need": "Body, terraces, crown and visible feet; MAGNIFIED standing30.",
-      "panelId": "I4R3-TW2",
-      "pairPath": "pairs/I4R3-TW2.png",
-      "nativeCropPath": "renders/I4R3-TW2.png",
+      "panelId": "I5R1-TW2",
+      "pairPath": "pairs/I5R1-TW2.png",
+      "nativeCropPath": "renders/I5R1-TW2.png",
       "photoPath": "photos/A02.jpg"
     },
     {
@@ -3735,9 +3478,9 @@
       ],
       "traits": "Supported planting ledges and vegetated architectural articulation.",
       "need": "Second planted instance, body, crown and ground contact; MAGNIFIED standing30.",
-      "panelId": "I4R3-TW3",
-      "pairPath": "pairs/I4R3-TW3.png",
-      "nativeCropPath": "renders/I4R3-TW3.png",
+      "panelId": "I5R1-TW3",
+      "pairPath": "pairs/I5R1-TW3.png",
+      "nativeCropPath": "renders/I5R1-TW3.png",
       "photoPath": "photos/A02.jpg"
     },
     {
@@ -3753,9 +3496,9 @@
       ],
       "traits": "Roof-supported service mast integrated with its host building.",
       "need": "Body, crown attachment, mast tip and visible feet; MAGNIFIED standing30.",
-      "panelId": "I4R3-TW4",
-      "pairPath": "pairs/I4R3-TW4.png",
-      "nativeCropPath": "renders/I4R3-TW4.png",
+      "panelId": "I5R1-TW4",
+      "pairPath": "pairs/I5R1-TW4.png",
+      "nativeCropPath": "renders/I5R1-TW4.png",
       "photoPath": "photos/A03.jpg"
     },
     {
@@ -3771,9 +3514,9 @@
       ],
       "traits": "Slender roof/service mast and host-building proportions; generic adaptation.",
       "need": "Second instance, tip, body, roof attachment and ground contact; MAGNIFIED standing30.",
-      "panelId": "I4R3-TW5",
-      "pairPath": "pairs/I4R3-TW5.png",
-      "nativeCropPath": "renders/I4R3-TW5.png",
+      "panelId": "I5R1-TW5",
+      "pairPath": "pairs/I5R1-TW5.png",
+      "nativeCropPath": "renders/I5R1-TW5.png",
       "photoPath": "photos/A03.jpg"
     },
     {
@@ -3788,10 +3531,10 @@
         1920
       ],
       "traits": "Ribbed glazing and vault construction; generic station architecture.",
-      "need": "Whole hall, roof, eaves and base; outside-standing diagnostic, not final-terminus proof.",
-      "panelId": "I4R3-EN1",
-      "pairPath": "pairs/I4R3-EN1.png",
-      "nativeCropPath": "renders/I4R3-EN1.png",
+      "need": "Whole hall, roof, eaves and base; outside-standing, not final-terminus proof.",
+      "panelId": "I5R1-EN1",
+      "pairPath": "pairs/I5R1-EN1.png",
+      "nativeCropPath": "renders/I5R1-EN1.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3807,9 +3550,9 @@
       ],
       "traits": "Structural bays, ribs and grounded entrance construction.",
       "need": "Visible arch, roof, entry and feet from standing position; MAGNIFIED native14.",
-      "panelId": "I4R3-EN2",
-      "pairPath": "pairs/I4R3-EN2.png",
-      "nativeCropPath": "renders/I4R3-EN2.png",
+      "panelId": "I5R1-EN2",
+      "pairPath": "pairs/I5R1-EN2.png",
+      "nativeCropPath": "renders/I5R1-EN2.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3824,10 +3567,10 @@
         1920
       ],
       "traits": "Ribbed glazing, vault and grounded bays; generic adaptation.",
-      "need": "Hall, roof, eaves, terrain contact, passage and beam join; outside-standing diagnostic.",
-      "panelId": "I4R3-EN3",
-      "pairPath": "pairs/I4R3-EN3.png",
-      "nativeCropPath": "renders/I4R3-EN3.png",
+      "need": "Hall, roof, eaves, terrain contact, passage and beam join; outside-standing, not source-coordinate contact proof.",
+      "panelId": "I5R1-EN3",
+      "pairPath": "pairs/I5R1-EN3.png",
+      "nativeCropPath": "renders/I5R1-EN3.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3843,9 +3586,9 @@
       ],
       "traits": "Low grounded enclosure shape. Eden uses ETFE, not glass; cobalt colour is an adaptation.",
       "need": "Crown, ground contacts and context between city and cliff.",
-      "panelId": "I4R3-EN4",
-      "pairPath": "pairs/I4R3-EN4.png",
-      "nativeCropPath": "renders/I4R3-EN4.png",
+      "panelId": "I5R1-EN4",
+      "pairPath": "pairs/I5R1-EN4.png",
+      "nativeCropPath": "renders/I5R1-EN4.png",
       "photoPath": "photos/A04.jpg"
     },
     {
@@ -3861,9 +3604,9 @@
       ],
       "traits": "Glass and structural rib construction; cobalt colour is an adaptation.",
       "need": "Same full-eye context as EN4, retaining crown and visible contacts.",
-      "panelId": "I4R3-EN5",
-      "pairPath": "pairs/I4R3-EN5.png",
-      "nativeCropPath": "renders/I4R3-EN5.png",
+      "panelId": "I5R1-EN5",
+      "pairPath": "pairs/I5R1-EN5.png",
+      "nativeCropPath": "renders/I5R1-EN5.png",
       "photoPath": "photos/A05.jpg"
     },
     {
@@ -3879,9 +3622,9 @@
       ],
       "traits": "Deep narrow beam, bearing/cap and shaft relationships; generic guideway.",
       "need": "Visible structural junctions; MAGNIFIED standing20, not unseen end-cap proof.",
-      "panelId": "I4R3-RL1",
-      "pairPath": "pairs/I4R3-RL1.png",
-      "nativeCropPath": "renders/I4R3-RL1.png",
+      "panelId": "I5R1-RL1",
+      "pairPath": "pairs/I5R1-RL1.png",
+      "nativeCropPath": "renders/I5R1-RL1.png",
       "photoPath": "photos/T02.jpg"
     },
     {
@@ -3897,9 +3640,9 @@
       ],
       "traits": "Shafts meeting visible surfaces; photo does not specify underwater engineering.",
       "need": "Heads, shafts, visible surface contacts and approach. Off-frame cap, clearance and walkability are not picture proof.",
-      "panelId": "I4R3-RL2",
-      "pairPath": "pairs/I4R3-RL2.png",
-      "nativeCropPath": "renders/I4R3-RL2.png",
+      "panelId": "I5R1-RL2",
+      "pairPath": "pairs/I5R1-RL2.png",
+      "nativeCropPath": "renders/I5R1-RL2.png",
       "photoPath": "photos/T03.jpg"
     },
     {
@@ -3914,10 +3657,10 @@
         1920
       ],
       "traits": "Framed windows/doors, rigid cars and dark joints. Photo has four cars; intended game consist has three.",
-      "need": "Consist, outward ends and beam relationship; outside-standing mid-route diagnostic, not final-clearance proof.",
-      "panelId": "I4R3-TR1",
-      "pairPath": "pairs/I4R3-TR1.png",
-      "nativeCropPath": "renders/I4R3-TR1.png",
+      "need": "Consist, outward ends and beam relationship; outside-standing mid-route site50, not final-clearance proof.",
+      "panelId": "I5R1-TR1",
+      "pairPath": "pairs/I5R1-TR1.png",
+      "nativeCropPath": "renders/I5R1-TR1.png",
       "photoPath": "photos/T01.jpg"
     },
     {
@@ -3932,10 +3675,10 @@
         1920
       ],
       "traits": "Body/window/door rhythm and inter-car separation; middle car has no outward cab.",
-      "need": "Middle car, adjoining joints, skirt and beam; outside-standing diagnostic.",
-      "panelId": "I4R3-TR2",
-      "pairPath": "pairs/I4R3-TR2.png",
-      "nativeCropPath": "renders/I4R3-TR2.png",
+      "need": "Middle car, adjoining joints, skirt and beam; outside-standing site50.",
+      "panelId": "I5R1-TR2",
+      "pairPath": "pairs/I5R1-TR2.png",
+      "nativeCropPath": "renders/I5R1-TR2.png",
       "photoPath": "photos/T01.jpg"
     },
     {
@@ -3950,10 +3693,10 @@
         1920
       ],
       "traits": "Blunt dark framed windscreen, pale body and beam skirt; no branding.",
-      "need": "Plus-cab three-quarter view, body and beam contact; outside-standing diagnostic.",
-      "panelId": "I4R3-TR3",
-      "pairPath": "pairs/I4R3-TR3.png",
-      "nativeCropPath": "renders/I4R3-TR3.png",
+      "need": "Plus-cab three-quarter view, body and beam contact; outside-standing site50.",
+      "panelId": "I5R1-TR3",
+      "pairPath": "pairs/I5R1-TR3.png",
+      "nativeCropPath": "renders/I5R1-TR3.png",
       "photoPath": "photos/CAB.jpg"
     },
     {
@@ -3968,10 +3711,10 @@
         1920
       ],
       "traits": "Opposite outward cab language; no operator logos or colour replication.",
-      "need": "Minus-cab three-quarter view, body and beam relationship; outside-standing diagnostic.",
-      "panelId": "I4R3-TR4",
-      "pairPath": "pairs/I4R3-TR4.png",
-      "nativeCropPath": "renders/I4R3-TR4.png",
+      "need": "Minus-cab three-quarter view, body and beam relationship; outside-standing site50.",
+      "panelId": "I5R1-TR4",
+      "pairPath": "pairs/I5R1-TR4.png",
+      "nativeCropPath": "renders/I5R1-TR4.png",
       "photoPath": "photos/CAB.jpg"
     },
     {
@@ -3986,10 +3729,10 @@
         1920
       ],
       "traits": "Rounded hub/nacelle, tapered three-blade rotor and neck; still imagery is not continuous-motion proof.",
-      "need": "Blade tips, nacelle, tower and terrain foot; outside-standing diagnostic.",
-      "panelId": "I4R3-WI1",
-      "pairPath": "pairs/I4R3-WI1.png",
-      "nativeCropPath": "renders/I4R3-WI1.png",
+      "need": "Blade tips, nacelle, tower and terrain foot; outside-standing site50.",
+      "panelId": "I5R1-WI1",
+      "pairPath": "pairs/I5R1-WI1.png",
+      "nativeCropPath": "renders/I5R1-WI1.png",
       "photoPath": "photos/N2.jpg"
     },
     {
@@ -4005,9 +3748,9 @@
       ],
       "traits": "Turbine spacing and varied green ridges; no exact site or evening-light replication. N1 is PD-self, not CC0.",
       "need": "Standing rear view, slopes, shaded faces and turbine feet.",
-      "panelId": "I4R3-WI2",
-      "pairPath": "pairs/I4R3-WI2.png",
-      "nativeCropPath": "renders/I4R3-WI2.png",
+      "panelId": "I5R1-WI2",
+      "pairPath": "pairs/I5R1-WI2.png",
+      "nativeCropPath": "renders/I5R1-WI2.png",
       "photoPath": "photos/N1.jpg"
     },
     {
@@ -4023,9 +3766,9 @@
       ],
       "traits": "Connected saddles, ridges and terrain contacts; obscured footings are not engineering evidence.",
       "need": "Connected slopes, saddles and turbine feet in shared full-eye context.",
-      "panelId": "I4R3-HI1",
-      "pairPath": "pairs/I4R3-HI1.png",
-      "nativeCropPath": "renders/I4R3-HI1.png",
+      "panelId": "I5R1-HI1",
+      "pairPath": "pairs/I5R1-HI1.png",
+      "nativeCropPath": "renders/I5R1-HI1.png",
       "photoPath": "photos/N3.jpg"
     },
     {
@@ -4040,10 +3783,10 @@
         1920
       ],
       "traits": "Rounded envelope, narrowing skirt, fabric gores, basket and suspension; palette adaptation.",
-      "need": "Whole balloon, throat, basket and suspension; outside-standing diagnostic.",
-      "panelId": "I4R3-B1-GOLD",
-      "pairPath": "pairs/I4R3-B1-GOLD.png",
-      "nativeCropPath": "renders/I4R3-B1-GOLD.png",
+      "need": "Whole balloon, throat, basket and suspension; outside-standing site50.",
+      "panelId": "I5R1-B1-GOLD",
+      "pairPath": "pairs/I5R1-B1-GOLD.png",
+      "nativeCropPath": "renders/I5R1-B1-GOLD.png",
       "photoPath": "photos/B1.jpg"
     },
     {
@@ -4058,10 +3801,10 @@
         1920
       ],
       "traits": "Same whole construction photo; cyan/white is palette adaptation, not another source photo.",
-      "need": "Second balloon, throat, basket and suspension; outside-standing diagnostic.",
-      "panelId": "I4R3-B1-CYAN",
-      "pairPath": "pairs/I4R3-B1-CYAN.png",
-      "nativeCropPath": "renders/I4R3-B1-CYAN.png",
+      "need": "Second balloon, throat, basket and suspension; outside-standing site50.",
+      "panelId": "I5R1-B1-CYAN",
+      "pairPath": "pairs/I5R1-B1-CYAN.png",
+      "nativeCropPath": "renders/I5R1-B1-CYAN.png",
       "photoPath": "photos/B1.jpg"
     },
     {
@@ -4076,15 +3819,15 @@
         1920
       ],
       "traits": "Same whole construction photo; pink/orange is palette adaptation.",
-      "need": "Third balloon, throat, basket and supports; outside-standing diagnostic.",
-      "panelId": "I4R3-B1-PINK",
-      "pairPath": "pairs/I4R3-B1-PINK.png",
-      "nativeCropPath": "renders/I4R3-B1-PINK.png",
+      "need": "Third balloon, throat, basket and supports; outside-standing site50.",
+      "panelId": "I5R1-B1-PINK",
+      "pairPath": "pairs/I5R1-B1-PINK.png",
+      "nativeCropPath": "renders/I5R1-B1-PINK.png",
       "photoPath": "photos/B1.jpg"
     },
     {
       "key": "D1",
-      "title": "Petal Pavilion: MAGNIFIED standing30 shells and base",
+      "title": "Petal Pavilion: MAGNIFIED native30 shells and base",
       "photo": "D1",
       "frame": "petal-whole",
       "crop": [
@@ -4093,52 +3836,16 @@
         1832,
         1920
       ],
-      "traits": "Whole D1 broad pointed curved nested shells. Declared27 petals/3ninefold rings/12radial terraces/9SCHEMATIC pools are source facts, not whole-D1 measurements; unseen plan is not exact. Generic unbranded, not religious replica; dusk/people not required.",
-      "need": "Full model, base/site and visible arrival at requested standing position; MAGNIFIED native30, not native70 readability. Station/beam requirements follow terminusCaption; unseen geometry is not proved.",
-      "panelId": "I4R3-D1",
-      "pairPath": "pairs/I4R3-D1.png",
-      "nativeCropPath": "renders/I4R3-D1.png",
+      "traits": "Whole D1 broad pointed curved nested shells. 27 petals/3 ninefold rings/12 radial terraces/9 SCHEMATIC pools are source facts, not photo counts or exact unseen plan. Generic unbranded, not religious replica; dusk/people not required.",
+      "need": "Intended full model, base/site and visible arrival; MAGNIFIED native30, not true70 readability. Station EAST parallel pavilion north frontage; long SOUTH platform side direct8m entry; finite capped end moves with station. Requirements, not visible-contact proof.",
+      "panelId": "I5R1-D1",
+      "pairPath": "pairs/I5R1-D1.png",
+      "nativeCropPath": "renders/I5R1-D1.png",
       "photoPath": "photos/D1.jpg"
-    },
-    {
-      "key": "D3",
-      "title": "Solar Grove: MAGNIFIED standing30 canopy and base",
-      "photo": "D3",
-      "frame": "grove-whole",
-      "crop": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "traits": "Flared canopy/branch and planted-landscape vocabulary; collector caps are interpretation, not photographed solar panels or exact counts.",
-      "need": "Full canopies, branches, trunks, planted base and visible arrival; requested standing MAGNIFIED native30, not native70 readability. Preserve foliage occlusion; BOTH retained, no winner.",
-      "panelId": "I4R3-D3",
-      "pairPath": "pairs/I4R3-D3.png",
-      "nativeCropPath": "renders/I4R3-D3.png",
-      "photoPath": "photos/D3.jpg"
-    },
-    {
-      "key": "D3-FOREST",
-      "title": "Solar Grove: forest at athlete distance",
-      "photo": "D3",
-      "frame": "grove-athlete",
-      "crop": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "traits": "Integrated planted landscape; not exact tropical species, landmark lattice or photo-measured counts.",
-      "need": "Requested native70 full forest, ground contacts and visible arrival. Match pose/projection/FOV/train114 to petal-athlete normal70, not frozen global animation. No detail30 substitution.",
-      "panelId": "I4R3-D3-FOREST",
-      "pairPath": "pairs/I4R3-D3-FOREST.png",
-      "nativeCropPath": "renders/I4R3-D3-FOREST.png",
-      "photoPath": "photos/D3.jpg"
     },
     {
       "key": "P1",
-      "title": "Petal Pavilion: MAGNIFIED standing30 whole-model arrival",
+      "title": "Petal Pavilion: MAGNIFIED native30 whole-model arrival",
       "photo": "D1",
       "frame": "petal-whole",
       "crop": [
@@ -4147,30 +3854,12 @@
         1832,
         1920
       ],
-      "traits": "Whole D1 broad pointed curved nested shells. Source declares27 petals/3ninefold rings/12radial terraces/9SCHEMATIC pools; not whole-photo counts or exact unseen plan. Generic, unbranded, not a religious replica.",
-      "need": "Requested standing native30 MAGNIFIED; full model/base/visible arrival. Native70 role retained separately; train114 does not freeze global animation. Terminus relationships are requirements, not off-frame picture proof.",
-      "panelId": "I4R3-P1",
-      "pairPath": "pairs/I4R3-P1.png",
-      "nativeCropPath": "renders/I4R3-P1.png",
+      "traits": "Whole D1 broad pointed curved nested shells. Source declares27 petals/3 ninefold rings/12 radial terraces/9 SCHEMATIC pools; not photo counts or exact unseen plan. Generic, unbranded, not a religious replica.",
+      "need": "Intended standing MAGNIFIED native30; full model/base/visible arrival. Supplemental petal-athlete true70 retained separately. Train114 only, not global clock. Terminus relationships are requirements, not off-frame or source-coordinate proof.",
+      "panelId": "I5R1-P1",
+      "pairPath": "pairs/I5R1-P1.png",
+      "nativeCropPath": "renders/I5R1-P1.png",
       "photoPath": "photos/D1.jpg"
-    },
-    {
-      "key": "P3",
-      "title": "Solar Grove: athlete-distance arrival",
-      "photo": "D3",
-      "frame": "grove-athlete",
-      "crop": [
-        0,
-        0,
-        1832,
-        1920
-      ],
-      "traits": "Whole canopy/landscape photo; collector caps are interpretation. Preserve forest and BOTH destinations, no winner.",
-      "need": "Requested athlete native70, shared with FOREST, not P1 MAGNIFIED30. Full destination, forest and visible arrival. Match native70 pose/projection/FOV/train114; not frozen global animation. Off-frame terminus relationships are not picture proof.",
-      "panelId": "I4R3-P3",
-      "pairPath": "pairs/I4R3-P3.png",
-      "nativeCropPath": "renders/I4R3-P3.png",
-      "photoPath": "photos/D3.jpg"
     }
   ],
   "references": {
@@ -4447,20 +4136,6 @@
       ],
       "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
     },
-    "D3": {
-      "path": "/home/derrick/.dsh/projects/aerobeat/aerobeat-theme-frutiger-aero/docs/iteration-3-reference/destination/03-solar-grove.jpg",
-      "author": "Shiny Things",
-      "license": "CC BY 2.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
-      "directURL": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "File:Supertree Grove, Gardens by the Bay, Singapore - 20120712-02.jpg",
-      "dimensions": [
-        5760,
-        3840
-      ],
-      "note": "Whole supplied photograph; fit/letterbox only, no new photo crop."
-    },
     "S1": {
       "id": "S1",
       "title": "Kloofendal 48d Partly Cloudy (Pure Sky) — official whole tonemapped photograph",
@@ -4484,21 +4159,12 @@
       "actualMD5": "3f2b19fa9c14943b34e5d4f480ba13ba",
       "actualSHA256": "2bdd7abe32f1d2f7a626e0a6e45bb808313f29bd41d758eacbdba91560e93f04",
       "note": "Whole official8192x4096 tonemapped JPEG downloaded unchanged. No local photo crop, resizing, tone adjustment, retouch or reencoding. Pair display fit/letterbox only. Author-tonemapped photographic panorama, not untouched RAW or HDR.",
-      "currentSourcePin": "5fcf623d31c567e01217d6acc9b95b0ecbb1021b",
-      "renderState": "Delivered I4R3-S1 current normal sky context.",
+      "currentSourcePin": "fd992839b86b86c64178c43e0ca4165df6f11b95",
+      "renderState": "Delivered I5R1-S1 current normal sky context.",
       "path": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-3/photo-render-panels/sky-source/kloofendal_48d_partly_cloudy_puresky-tonemapped-whole.jpg"
     }
   },
-  "nativeReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/assets/report.json",
-  "referenceGap": "",
-  "supplementalPetalNative70": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-4/corrective-fifth/destinations/petal-athlete-normal70.png",
-  "publicationConsensus": {
-    "completed": true,
-    "Q": "GO",
-    "R": "GO WITH FOLLOWUPS",
-    "filesPerCritic": 39,
-    "sourceOwnerConfirmed": true,
-    "notHumanWinner": true,
-    "publicQA": "Source Native.32 pending; not inferred from source qualification"
-  }
+  "nativeReport": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/assets/report.json",
+  "supplementalPetalNative70": "/home/derrick/.dsh/projects/aerobeat/.review/aero-iteration-5/first-integrated/destinations/petal-athlete-normal70.png",
+  "publicationConsensus": "Derrick selected Petal. Source consensus COMPLETED: fresh T and U each opened ALL30 literal pairs plus6 current supplements and gave GO WITH FOLLOWUPS. Source owner read each full99-line report. S retired without verdict and is not counted. Selection and source consensus are not final human visual, physical-headset or frame-rate approval. Actual public Native.47 QA remains source-owned and pending."
 }

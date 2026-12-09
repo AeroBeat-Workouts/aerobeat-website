@@ -225,10 +225,26 @@ function route(E) {
   const c=raw.at(-1),d=point(east,-44),g=frame(original,original.len-70);
   bezier(c,c.map((v,k)=>v+g.t[k]*8),d.map((v,k)=>v-east.forward[k]*8),d);
   appendStraight(east,-44,44);
-  // Continue past the ORIGINAL east stop/tangent, then turn south onto a full
-  // straight destination throat. Common anchors stay fixed for both variants.
-  const a3=raw.at(-1),d3=point(destination,-44);
-  bezier(a3,a3.map((v,k)=>v+east.forward[k]*110),d3.map((v,k)=>v-destination.forward[k]*120),d3,600);
+  // Retain the original east tangent, then use two broad opposing turns to
+  // reach the beside-Petal throat. A single cubic here pinches a rigid car's
+  // beam slot: its old south-facing controls do not fit the new eastward stop.
+  const a3=raw.at(-1),d3=point(destination,-44),heading=Math.atan2(east.forward[2],east.forward[0]);
+  const bend=2*Math.PI/3,ux=2*Math.sin(bend)-Math.sin(heading),uz=Math.cos(heading)+1-2*Math.cos(bend);
+  const dx=d3[0]-a3[0],dz=d3[2]-a3[2],det=ux*Math.sin(bend)-uz*Math.cos(bend);
+  const radius=(dx*Math.sin(bend)-dz*Math.cos(bend))/det,straight=(ux*dz-uz*dx)/det;
+  const turn=(from,to)=>{
+    const n=Math.ceil(Math.abs(to-from)/(Math.PI/4)),step=(to-from)/n,sign=Math.sign(step);
+    for(let i=0;i<n;i++){
+      const a=from+step*i,b=a+step,p=raw.at(-1);
+      const end=[p[0]+sign*radius*(Math.sin(b)-Math.sin(a)),p[1],p[2]+sign*radius*(Math.cos(a)-Math.cos(b))];
+      const h=4/3*Math.tan(Math.abs(step)/4)*radius;
+      bezier(p,[p[0]+h*Math.cos(a),p[1],p[2]+h*Math.sin(a)],
+        [end[0]-h*Math.cos(b),end[1],end[2]-h*Math.sin(b)],end,40);
+    }
+  };
+  turn(heading,bend);
+  const mid=raw.at(-1);raw.push([mid[0]+straight*Math.cos(bend),mid[1],mid[2]+straight*Math.sin(bend)]);
+  turn(bend,0);
   // Finite terminus:32m past the train-centre stop, NOT through/beyond
   // the destination. The48m train fits with8m cab-to-end clearance.
   appendStraight(destination,-44,destination.guidewayEndOffset);
@@ -295,24 +311,24 @@ export function monorailGeometry(E={x:0,y:1.6,z:0},{prune=true}={}) {
     support(s);
   }
   for(const q of stations)for(const offset of [-25,0,25])support(q.s+offset,q.id);
-  // Shared open-air reception for BOTH review landmarks. No third barrel hall,
-  // textures or render instances: slabs/concourse/piers use the bridge batch.
+  // Open-air reception beside Petal. Existing slabs/piers share the bridge
+  // batch: no third barrel hall, new canopy, texture or render instance.
   const layout=destinationLayout(E),q=stations[2],[cx,,cz]=q.centre,top=q.platformY;
-  const arrivalFirst=bridge.idx.length,platforms=[];
+  const arrivalFirst=bridge.idx.length,platforms=[],right=[q.forward[2],0,-q.forward[0]];
+  const yaw=Math.atan2(q.forward[0],q.forward[2]);
   const pier=(x,z)=>box(bridge,x,(top-1-WATER_BELOW)/2,z,1.8,top-1+WATER_BELOW,1.8);
   for(const sign of [-1,1]){
-    const x=cx+sign*8;
-    box(bridge,x,top-.5,cz,12,1,76);
-    for(const offset of [-25,0,25])pier(x,cz+offset);
-    platforms.push({centre:[x,top,cz],halfWidth:6,halfLength:38});
+    const x=cx+right[0]*sign*8,z=cz+right[2]*sign*8;
+    box(bridge,x,top-.5,z,12,1,76,yaw);
+    for(const offset of [-25,0,25])pier(x+q.forward[0]*offset,z+q.forward[2]*offset);
+    platforms.push({centre:[x,top,z],forward:q.forward.slice(),halfWidth:6,halfLength:38});
   }
-  // The existing destination deck starts at landing and runs south. Its10m
-  // wide edge now directly touches the east platform's12m wide end, at the
-  // SAME height. The last4m of platform IS the boarding path; do not overlay
-  // duplicate coplanar connector/landing slabs or extend them into either model.
+  // The SOUTH platform's long side meets the whole fixed8m Petal entrance.
+  // Its last4m across the platform IS the boarding path. Keep the actual slabs
+  // edge-to-edge: no coplanar overlay and no beam driven through the podium.
   const end=[...layout.landing],start=[end[0],top,end[2]-4];
-  const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:6,integrated:true},landing:end,
-    boardingJoin:{centre:end,width:10,platformEdgeZ:cz+q.halfLength,gap:0},
+  const arrival={id:q.id,platformY:top,platforms,concourse:{start,end,width:8,integrated:true},landing:end,
+    boardingJoin:{centre:end,width:8,platformEdgeZ:cz+14,gap:0},
     firstIndex:arrivalFirst,indexCount:bridge.idx.length-arrivalFirst};
   // T01: broad rounded-rectangle cabs, only at outward ends; full-size intermediate car.
   // The concave lower section wraps a 2.4m bogie/beam slot, clearing the beam on bends.
