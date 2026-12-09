@@ -1,5 +1,15 @@
 # Label the older knee-strike playable as historical
 
+## Delivery complete08:27 — exact requested copy only
+
+Plan checkpoint5da6aff pushed before intake/code; coherent sourceb53780dea5afcc12019395ba12a68201af185cc8 pushed before ONLY twoHTMLPUTs. Original public1600B body/SHA1aaadb42… is preserved byte-for-byte at evidence/knee-strike-historical-label/original-index.html. No historical C19 plan payload was copied.
+
+Exact approved phrase now appears in the existing page title/open-details summary and target review-card span: HISTORICAL: older prototype; not proof of the current game. Page1617B/SHA0169344e2d7f9a610985c8226b93b29a042d85f8871ceb2e630bd24590c141d9; index29cards/4566B/SHA8680ef9209f3d36554894689de60fec02b9d1c82bcf262305b9bdf0f6c3fc9fa. Direct entries and directory aliases return200/source-exact HTMLUTF8/no-cache/original CSP. The entire other page body and all index foreign-card/order/style/link/restbytes are exact. No runtime import/style/handler/ID/other text or dependency changed.
+
+Early live label/URLs/hashes sent08:25report942f72dd BEFORE purge paperwork. CF IUMHVSROZH5TVUDLDEWQ7VGVE completed ONLY play/index entries and their directory aliases. CurrentHome46/gallery/I5main/viewer exact before/after. No browser/build/runtime/import/retiredvalidator/flow repairs, root/default/game/release/privateAPI or unrelated publication. This is historical labeling only, not functionality/current-game acceptance.
+
+Receipts: evidence/knee-strike-historical-label/{intake,early-live,invalidation,public-results}.json plus exact original-index.html. Jobs30/32/36 collected; no owned scratch/browser resource created. Foreign.tmp and all WIP/cited/private/history preserved. Final proof/plan push follows, then STOP/Git lane FREE; parent owns79yee closure/archive, child ledgerREADONLY. P3/morning/closedI5Home not touched.
+
 Owner6364; Bead79yee IP, delegated publisher ledger READONLY. C4 approved COPY ONLY08:18: card and page must say exactly `HISTORICAL: older prototype; not proof of the current game.` No current-game acceptance or runtime repair is authorized.
 
 ## Observed source and minimal change

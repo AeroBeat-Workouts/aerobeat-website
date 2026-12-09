@@ -1,0 +1,17 @@
+{
+    "Id": "IUMHVSROZH5TVUDLDEWQ7VGVE",
+    "Status": "Completed",
+    "CreateTime": "2026-12-09T13:27:41.196000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 4,
+            "Items": [
+                "/review/knee-strike-play/index.html",
+                "/review/index.html",
+                "/review/knee-strike-play/",
+                "/review/"
+            ]
+        },
+        "CallerReference": "cli-1796822860-601969"
+    }
+}
