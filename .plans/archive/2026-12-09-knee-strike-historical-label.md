@@ -1,6 +1,8 @@
 # Label the older knee-strike playable as historical
 
-## Delivery complete08:27 — exact requested copy only
+## Complete08:30 — exact requested historical label delivered
+
+Parent read the actual21line changed page and HTTP result. Exact requested text is visible in the existing open summary and card; all other bytes/runtime remain unchanged. No browser/runtime acceptance is claimed or needed for this copy-only instruction. Publisher proof8a43db4 is pushed/upstream aligned; all jobs30/32/36/40 are collected and the Git lane is free. Normally close79yee and archive this plan; no further edits or tests.
 
 Plan checkpoint5da6aff pushed before intake/code; coherent sourceb53780dea5afcc12019395ba12a68201af185cc8 pushed before ONLY twoHTMLPUTs. Original public1600B body/SHA1aaadb42… is preserved byte-for-byte at evidence/knee-strike-historical-label/original-index.html. No historical C19 plan payload was copied.
 
