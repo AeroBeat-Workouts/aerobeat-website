@@ -1,5 +1,11 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Approved measured two-page extension18:24 — checkpoint before edit
+
+Read actual published-41366ac/debug-mobile-overflow.md37lines, failed report752–753 and diagnostic/report.json: original41366 main401, refs/dest397 at375. DOMRange measures pin+punctuation384.78125px (mainx16→400.78125; refs/destx12→396.78125), overflow-wrap normal; VR375clean. These are original41366 captures, not a failed currentc04main fix. Preserve originalreports/failedlogs; mainwrapped4658B/03fadefc remains unchanged.
+
+C4 correction ownership extends SAMEexactcodewrapper to ONLYrefs/index.html anddestinations/index.html rawpin text. Everyword/rearlabel/imageDOM/otherbyte/CSS/font/guard/runtime/history unchanged. Extend existing preflight COMMAND to all3affected templates beforePUT, originaltwo unwrappedcounterexamples fail/currentall3pass. No new framework/browser/native/64gate/full566redo. Coherent2HTMLsourcepush BEFOREonly2PUT/NOPURGE. EARLYnewexpectedwebsitepin/tree/ALL3currentHTMLfullSHAbytesactual200aliases to parent immediately. Public73actual375rechecks sourceowned/PENDING; INTERIM2Home71545JS04cee25b143249 protected, no oldHomebaseline. Proofpush/jobsSTOP/GitFREE; childzkyemledgerREADONLY.
+
 ## Pin-wrap delivered18:20 — source public73 actual rerun pending
 
 Checkpoint415ccf5 pushed before edit; coherent websitec04d14e556d3851c0bd82c0e57e80551993938e6 pushed before ONLYmainHTMLPUT. Exact existing runtime pin enclosed in code style overflow-wrap:anywhere. Every word, rear limitation and all other main bytes unchanged; no globalCSS/runtime/otherpages/status/navigation/pixels change. Main+directindexactual200/4658B/SHA03fadefc5aa86d0df201b599e91303cc1e69bd2f8cea877c44a24b05d85227a8/HTMLUTF8/no-cache/originalCSP. ExplicitNOPURGE/no stale response. Earlynewexpectedsource/tree/fullSHA sent18:20report61c77a06 to parent for f68C4/public73 before final docs.
