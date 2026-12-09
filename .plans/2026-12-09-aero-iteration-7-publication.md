@@ -1,5 +1,11 @@
 # Publish I7 — station shifted left, stairs removed
 
+## Approved observed mobile prose fix13:50 — checkpoint before code
+
+Read full source published-9662e35/debug-mobile-overflow.md54lines and current main/status. Actual public63job417 failed375px viewport/394px document; diagnostic421 directly measured final unbreakable token headset/FPS/walking/fullback/top/defaultgame-release at378.078125px in343px paragraph. Actual4102B/7cc6790… matches42de17c, not cache. Images/controls/viewport alternatives contradicted by range measurements; no prior fix. Desktop four pages/index passed; remaining mobile/runtime/XR phases NOT reached and NOT PASS. Preserve417/421failure/diagnostic unchanged.
+
+C4 approved smallest FINAL PARAGRAPH ONLY text break opportunities, preserving every limitation. Replace slash-joined final phrase with normal words/spaces; no CSS/style/DOM/viewport/guard/otherparagraph/status/index/Home/runtime64/I7images/CSP change. Checkpoint push BEFOREedit; coherent main-only source push BEFORE singleHTMLPUT. Explicit NO PURGE. Verify live no-cache body exact; if stale, report actual rather than infer a pass. Immediately send corrected expected website commit/tree/main fullSHA/bytes to parent for source sameNative54/public63 original assertions. No publisher browser/native/artcritic/64gate/rebuild. Source actual375/remaining flow still pending; ktmpp closes only after actual accepted rerun. Evidence under aero-iteration7-publication/mobile-copy-correction; finalproofpush/collect/STOP/GitFREE.
+
 ## Publication handoff13:24 — actual public63 source-owned
 
 Checkpoint97f1ce6 pushed before copy/code. Read exact native result40lines/currentI7R1README/map/split and actual five media paths. Coherent website42de17c89cee2f3518f1ddf02461decee797de2e pushed BEFORE85minimaldeltaPUT/assetsbeforeentries. Early actual four ready URLs/commit/runtime/module/header-cache pins and exact website tree+manifest sent13:24reportf53979c5 BEFORECF/fullproof/docs for f68/C4/public63. No publisher browser or status-copy reupload afterQA.
