@@ -1,5 +1,13 @@
 # Publish I8 — Petal C material and front-only gap seating
 
+## Exact final handoff17:49 — execute publication
+
+Runtimeaf1303f1506dab7cf9bfc773597a9f45b074aa4b. Authorized STATIC READ COPY only from existing SparkD /tmp/aero-cliff-dec7-1240/.review/aero-iteration-8/af1303f/built/vr into own local incoming directory. Qualified64/core8,110,792/full13,619,322B INCLUDING engine AND frozen9e051label; actualindex1790B includes rear limitation, preserve it ASIS. Source32597b1/parent86bebf9 are DOCS ONLY, not payload. No local built tree exists; normal SCP only/no remote Node/browser/build/server/claim/productwrite.
+
+Read local native70-handoff, crop-source-rects/result36lines/criticsA60/B57. Current frontpack has3actual3664x1920BOTHeye originals/6full-eye extracts/12pixel-exact crops and metadata. Primaryframe/crop paths are authoritative; no resize/recolor/render/crop. Native70/source69 closedPASS; fresh71/72 both GO after all3BOTHeyes+12crops, no unintended FRONTjoins, intentionalarches/northdoor/opencrown. Critics were IMAGE ONLY: supplied slash-main checkout shorthand broke README/plan/source checks, no source/Git inspection claim; parent separately verified correct source/scope/native. Not physicalQuest/FPS/walking/finalhuman approval.
+
+Source54ecafef-cc28-4e05-bf8e-8fdd95043d87/f68 owns actualpublic73 AFTER earlyURLs; no publisher browser/transfer. OriginalCSP/decoder/EnterXR-originalDOMExit/actual200body+304prior200 independentbundle proof guards retained. Current pages must show exact rear limitation, currentfrontpack versus I7literal30/materialpreviewHISTORY, completed bounded image reviews versus public73pending. Stillsctx20/app0/exposure1/requested114/actualtraingetterABSENT versus separate live advancing NORMAL meter remain truthful. No new64gate/statusuploadloop/indexPUTPURGE. Checkpoint this finalhandoff BEFOREstaticreadcopy/code; sourcepush BEFOREminimalassetsentries→EARLY4URLs/pin/tree/runtimeheaders→CFfullproof→STOP/GitFREE.
+
 ## Preparation complete17:46 — exact source handoff pending, no public changes
 
 Checkpoint a4ffbb2 committed/pushed before code/copy. Read website README/status/active plan and actual local af1303f FRONT-pack index. Runtime full pin is visible in the pack. Exact qualified viewer count/identity/read-only copy location and source public-QA owner handoff are still parent-requested; do not infer an old bundle or build. Authorized incoming read-copy may follow only the source confirmation. No remote product write/claim/server.
