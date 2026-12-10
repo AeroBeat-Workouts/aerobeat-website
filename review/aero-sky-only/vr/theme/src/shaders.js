@@ -109,6 +109,7 @@ export function makeShaders({ SUNDIR }) {
   const FS_FLOOR = COMMON + `
   uniform sampler2D uNoise;
   uniform vec2 uAeroFallImpact;
+  uniform float uAeroMusicSparkle;
   varying vec3 vWorld;
   const vec3 GRASS = vec3(0.42, 0.62, 0.18); const vec3 GRASSD = vec3(0.30, 0.52, 0.13); const vec3 GRASSL = vec3(0.52, 0.66, 0.16);
   const vec3 WATERN = vec3(0.15, 0.70, 0.67); const vec3 WATERF = vec3(0.48, 0.81, 0.86);
@@ -169,7 +170,7 @@ export function makeShaders({ SUNDIR }) {
       w = mix(body, skyCol(normalize(reflect(d, N))), fr);
       float sp = smoothstep(0.45, 0.85, n2.a) * smoothstep(0.15, 0.6, n1.b + n1.a * 0.5);
       float tw = fract(uTime * 0.9 + n2.b * 3.0);                       // glints twinkle (a ramp, not a sin per pixel)
-      w += vec3(1.0) * sp * (1.0 - tw) * 1.6 * (0.45 + 0.55 * fade);
+      w += vec3(1.0) * sp * (1.0 - tw) * 1.6 * (0.45 + 0.55 * fade) * (1.0 + uAeroMusicSparkle);
       w = mix(w, vec3(1.0), exp(-sq((wet - 0.32) / 0.07)) * 0.45 * near);    // a lapping foam line
       // Local aeration, using the same moving noise and the actual waterfall foot.
       // Soft irregular patches, not a new floating disc or repeated ring texture.

@@ -17,13 +17,15 @@ function checkOrigin(origin) {
   if (!Array.isArray(origin)||origin.length!==3||!origin.every(Number.isFinite)) throw new TypeError('balloon origin must be three finite numbers');
 }
 /** Exact CPU counterpart to GPU translation; origin is fixed design eye, NOT live head. */
-export function balloonPivot(id,time=0,amb=1,origin=[0,1.6,0]) {
+export function balloonPivot(id,time=0,amb=1,origin=[0,1.6,0],beat=0) {
   const [bearing,elev,dist,,phase]=BALLOONS[id];
-  return ray(bearing+Math.sin(time*.02+phase)*3*amb,elev+Math.sin(time*.31+phase)*.4*amb)
+  const drift=Math.sin(time*.02+phase)*3;
+  // Use the remaining drift envelope: beat sway never enlarges the swept bounds.
+  return ray(bearing+(drift+beat*(1-Math.abs(drift)/3))*amb,elev+Math.sin(time*.31+phase)*.4*amb)
     .map((v,k)=>origin[k]+v*dist);
 }
-export function balloonPoint(point,id,time=0,amb=1,origin=[0,1.6,0]) {
-  const rest=balloonPivot(id,0,0,origin),p=balloonPivot(id,time,amb,origin);
+export function balloonPoint(point,id,time=0,amb=1,origin=[0,1.6,0],beat=0) {
+  const rest=balloonPivot(id,0,0,origin),p=balloonPivot(id,time,amb,origin,beat);
   return point.map((v,k)=>v+p[k]-rest[k]);
 }
 function vertex(g,p,id,tag) {
@@ -123,15 +125,19 @@ export const VS_BALLOONS = `
 precision highp float;
 attribute vec3 aPosition; attribute vec3 aNormal; attribute vec2 aUv0;
 uniform mat4 matrix_model; uniform mat4 matrix_viewProjection; uniform mat3 matrix_normal;
-uniform float uBalloonTime; uniform float uBalloonAmb; uniform vec3 uBalloonOrigin;
+uniform float uBalloonTime; uniform float uBalloonAmb; uniform float uBalloonBeat; uniform vec3 uBalloonOrigin;
+uniform vec3 uBalloonScale;
 varying vec3 vNormal; varying vec3 vLocal; varying vec2 vPart;
 vec3 ray(float b,float e){return vec3(sin(b)*cos(e),sin(e),-cos(b)*cos(e));}
 void main(){
   vec4 spec = aUv0.x<.5 ? vec4(34.,13.,170.,15.) : (aUv0.x<1.5 ? vec4(118.,9.,210.,13.) : vec4(-58.,19.,190.,11.));
   float phase=aUv0.x*2.; vec2 base=spec.xy*0.0174532925199433;
-  vec2 drift=vec2(sin(uBalloonTime*.02+phase)*3.,sin(uBalloonTime*.31+phase)*.4)*uBalloonAmb*0.0174532925199433;
+  vec2 drift=vec2(sin(uBalloonTime*.02+phase)*3.,sin(uBalloonTime*.31+phase)*.4);
+  drift.x+=uBalloonBeat*(1.-abs(drift.x)/3.);
+  drift*=uBalloonAmb*0.0174532925199433;
   vec3 pivot=uBalloonOrigin+ray(base.x,base.y)*spec.z;
-  vec3 p=aPosition+(ray(base.x+drift.x,base.y+drift.y)-ray(base.x,base.y))*spec.z;
+  float scale=aUv0.x<.5?uBalloonScale.x:(aUv0.x<1.5?uBalloonScale.y:uBalloonScale.z);
+  vec3 p=mix(pivot,aPosition,scale)+(ray(base.x+drift.x,base.y+drift.y)-ray(base.x,base.y))*spec.z;
   vLocal=(aPosition-pivot)/spec.w;vNormal=normalize(matrix_normal*aNormal);vPart=aUv0;
   gl_Position=matrix_viewProjection*matrix_model*vec4(p,1.);
 }`;
@@ -170,22 +176,66 @@ void main(){
  * {entity,mesh,material,instance,geometry,materials:[material],update(time,amb)}.
  * Exactly ONE mesh/material/MI, zero textures. Keep entity transform identity.
  * update(ctx.time, ctx.reduced||probe.frozen?0:1); amb=0 parks at base bearing/elev.
- * Frozen/reduced mode is independent of phase/time. No head input or shared uniforms.
- * Parent uses its normal ctx teardown and destroys the owned material as usual.
+ * Reads optional ctx.musicSignal each update for <=.12 degree beat sway inside the
+ * existing drift bounds. Frozen/reduced mode suppresses all motion; no head input.
+ * Optional existing pop helper registers three nonrender proxies at the CPU pivots.
+ * A real pop collapses only that ID; it returns smoothly during seconds 4..5, then
+ * rearms silently. Reduced motion uses hide/restore without scale animation.
+ * Proxy destroy removes its registration. Parent uses normal ctx teardown and
+ * destroys the owned material as usual.
  */
 export function buildBalloons(ctx,{origin=[0,1.6,0],order=3}={}) {
   const geometry=balloonGeometry({origin}),pc=ctx.pc;
   const material=new pc.ShaderMaterial({uniqueName:'fa-solid-balloons',vertexGLSL:VS_BALLOONS,fragmentGLSL:FS_BALLOONS,
     attributes:{aPosition:pc.SEMANTIC_POSITION,aNormal:pc.SEMANTIC_NORMAL,aUv0:pc.SEMANTIC_TEXCOORD0}});
   material.blendType=pc.BLEND_NONE;material.depthTest=true;material.depthWrite=true;material.cull=pc.CULLFACE_BACK;
-  material.setParameter('uBalloonOrigin',[...origin]);material.setParameter('uBalloonTime',0);material.setParameter('uBalloonAmb',0);material.update();
+  material.setParameter('uBalloonOrigin',[...origin]);material.setParameter('uBalloonTime',0);material.setParameter('uBalloonAmb',0);material.setParameter('uBalloonBeat',0);material.update();
   const mesh=ctx.mesh(geometry.p,geometry.n,geometry.uv,geometry.idx),entity=ctx.entity('solid-balloons');
   const {min,max}=geometry.bounds;
   mesh.aabb=new pc.BoundingBox(new pc.Vec3(...min.map((v,k)=>(v+max[k])/2)),new pc.Vec3(...min.map((v,k)=>(max[k]-v)/2)));
   const instance=ctx.addRender(entity,mesh,material,order);
+  const scales=new Float32Array([1,1,1]),poppedAt=[null,null,null];
+  material.setParameter('uBalloonScale',scales);
+  let lastTime=0;
+  const register=typeof ctx.addPoppable==='function'?ctx.addPoppable:ctx.verbs?.pop;
+  const poppables=typeof register==='function'?BALLOONS.map((spec,id)=>{
+    const proxy=ctx.entity('balloon-pop-'+id);
+    proxy.setPosition(...balloonPivot(id,0,0,origin));
+    let removed=false;
+    const handle=register.call(typeof ctx.addPoppable==='function'?ctx:ctx.verbs,proxy,{
+      radius:spec[3]*.5,
+      onPop:({point})=>{
+        if(removed||poppedAt[id]!==null)return;
+        poppedAt[id]=lastTime;scales[id]=0;handle.enabled=false;
+        material.setParameter('uBalloonScale',scales);
+        ctx.playThemePop?.(); // Only this real host input callback may make sound.
+      },
+    });
+    const entry={proxy,handle,removed:false};
+    proxy.on('destroy',()=>{removed=true;entry.removed=true;handle.remove();});
+    return entry;
+  }):[];
   const update=(time,amb=1)=>{
     if(!Number.isFinite(time)||!Number.isFinite(amb)||amb<0||amb>1)throw new TypeError('balloons require finite time and ambient strength 0..1');
-    material.setParameter('uBalloonTime',time);material.setParameter('uBalloonAmb',amb);
+    const signal=ctx.musicSignal;
+    const active=signal?.enabled===true&&(signal.playing===true||signal.idle===true);
+    const phase=signal?.beatPhase,pulse=signal?.beatPulse;
+    const beat=active&&Number.isFinite(phase)&&phase>=0&&phase<1&&Number.isFinite(pulse)&&pulse>=0&&pulse<=1
+      ? .12*Math.sin(phase*TAU)*pulse : 0;
+    material.setParameter('uBalloonTime',time);material.setParameter('uBalloonAmb',ctx.reduced?0:amb);
+    material.setParameter('uBalloonBeat',amb&&!ctx.reduced?beat:0);
+    for(let id=0;id<poppables.length;id++) {
+      const {proxy,handle,removed}=poppables[id];if(removed)continue;
+      if(time<lastTime)poppedAt[id]=null;
+      const age=poppedAt[id]===null?5:Math.max(0,time-poppedAt[id]);
+      if(age>=5)poppedAt[id]=null;
+      const fade=Math.max(0,Math.min(1,age-4));
+      scales[id]=ctx.reduced?(age>=5?1:0):fade*fade*(3-2*fade);
+      handle.enabled=poppedAt[id]===null;
+      proxy.setPosition(...balloonPivot(id,time,ctx.reduced?0:amb,origin,beat));
+    }
+    lastTime=time;
+    material.setParameter('uBalloonScale',scales);
   };
   return {entity,mesh,material,instance,geometry,materials:[material],update};
 }

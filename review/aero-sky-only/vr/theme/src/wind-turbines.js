@@ -271,7 +271,9 @@ export function hillFragment(floorFragment) {
  * identity. Parent maintains the existing global uniforms on all returned materials,
  * especially the hills' borrowed uNoise/uAeroSky/uMask/uEye0/uPool/uPanoYaw/uPanoTilt.
  * update(time) only changes one scalar uniform: pass the existing frozen/reduced-motion
- * scene time (0 parks rotors), not wall-clock time. No buffers/entities per update.
+ * scene time (0 parks rotors), not wall-clock time. Optional ctx.musicSignal energy
+ * eases speed over 2 seconds, up to 1.65x baseline. Integrate speed, never speed*time.
+ * A backwards scene-time reset restores the baseline pose. No buffers/entities per update.
  * Parent owns normal ctx teardown + explicit rotor material destruction, as with its
  * other materials. This function does not mutate index/global shader helpers.
  * Static topography is open-bottom and buried around perimeter; moving meshes retain
@@ -303,6 +305,24 @@ export function buildWindTurbines(ctx,{material,floorFragment,order=1,sun=[.62,.
     const instance=ctx.addRender(entity,mesh,mat,order);
     result[kind]={entity,mesh,material:mat,instance};result.materials.push(mat);
   }
-  result.update=(time)=>{if(!Number.isFinite(time))throw new TypeError('windfarm time must be finite');rotorMaterial.setParameter('uWindTime',time);};
+  let previousTime=0,rotorTime=0,energy=0;
+  result.update=(time)=>{
+    if(!Number.isFinite(time))throw new TypeError('windfarm time must be finite');
+    if(ctx.reduced)time=0;
+    const signal=ctx.musicSignal;
+    const active=signal?.enabled===true&&(signal.playing===true||signal.idle===true);
+    const value=signal?.sectionEnergy;
+    const target=active&&Number.isFinite(value)&&value>=0&&value<=1?value:0;
+    if(time<previousTime) {
+      rotorTime=time;energy=0; // Existing frozen/reduced/scene-reset parking contract.
+    }else {
+      const dt=time-previousTime,decay=Math.exp(-dt/2);
+      // Exact integral of the eased energy; repeated/paused frames advance nothing.
+      rotorTime+=dt+.65*(target*dt+(energy-target)*2*(1-decay));
+      energy=target+(energy-target)*decay;
+    }
+    previousTime=time;
+    rotorMaterial.setParameter('uWindTime',rotorTime);
+  };
   return result;
 }

@@ -4,6 +4,51 @@
 // Scale the former4096-at600m sampling density to preserve the1.5cm bank error.
 export const SHORELINE = Object.freeze({ radius: 800, segments: 5462 });
 
+// Private source-module FX core, not a ctx field or package export. Reuses the
+// water draw and legacy ripple's expanding Gaussian ring; never adds a quad/MI.
+const noteRipples = new WeakMap(), RIPPLE_LIFE = 1.2;
+function initNoteRipples(material) {
+  const state = { ages: [RIPPLE_LIFE, RIPPLE_LIFE], values: new Float32Array(4), next: 0, cooldown: 0 };
+  noteRipples.set(material, state);
+  material.setParameter('uAeroNoteRipples', state.values);
+}
+
+/** Internal trigger for the eventual real successful-note adapter. No judgement
+ * inference, subscription, score payload or new public host contract lives here.
+ */
+export function triggerNoteRipple(material, reduced = false) {
+  const state = noteRipples.get(material);
+  if (!state || reduced || state.cooldown > 0) return false;
+  const i = state.next;
+  state.next = (i + 1) % 2;
+  state.ages[i] = 0;
+  state.values[i * 2] = 0.25;
+  state.values[i * 2 + 1] = 0;
+  state.cooldown = 0.12;
+  material.setParameter('uAeroNoteRipples', state.values);
+  return true;
+}
+
+/** Advance only from the existing environment frame dt. Two live rings maximum;
+ * reduced motion clears them, long gaps expire them, bad/negative dt cannot age.
+ */
+export function updateNoteRipples(material, dt, reduced = false) {
+  const state = noteRipples.get(material);
+  if (!state) return;
+  const step = Number.isFinite(dt) ? Math.max(0, dt) : 0;
+  state.cooldown = reduced ? 0 : Math.max(0, state.cooldown - step);
+  let changed = false;
+  for (let i = 0; i < 2; i++) {
+    if (state.ages[i] >= RIPPLE_LIFE) continue;
+    changed = true;
+    state.ages[i] = reduced ? RIPPLE_LIFE : Math.min(RIPPLE_LIFE, state.ages[i] + step);
+    const k = state.ages[i] / RIPPLE_LIFE;
+    state.values[i * 2] = k >= 1 ? 0 : 0.25 + 1.55 * (1 - (1 - k) ** 2);
+    state.values[i * 2 + 1] = k >= 1 ? 0 : 0.12 * Math.sin(Math.min(1, k * 6) * Math.PI / 2) * (1 - k);
+  }
+  if (changed) material.setParameter('uAeroNoteRipples', state.values);
+}
+
 /** Smooth authored north bank, with a west inlet enclosing POOL [-29,8,5,6]. */
 export function shoreZ(x) {
   return -4.4 - 0.008 * x * x + 30 * Math.exp(-(((x + 29) / 12) ** 2));
@@ -84,6 +129,18 @@ export function shorelineShaders(floorFragment) {
       // Both sides meet the same muted wet-bank color at a distant shared edge.
       col = mix(col, vec3(0.39, 0.63, 0.48), bank * distantBank);
     `);
+    if (water) {
+      out = replace(out, 'uniform float uAeroMusicSparkle;', 'uniform float uAeroMusicSparkle; uniform vec4 uAeroNoteRipples;');
+      out = replace(out, 'w = mix(w, vec3(0.88, 0.94, 0.94), impactFoam * 0.9);', `
+        w = mix(w, vec3(0.88, 0.94, 0.94), impactFoam * 0.9);
+        // Same Gaussian ring recipe as FS_RIPPLE, on the existing water surface.
+        // Centre/radius stay entirely in the north lagoon; zero is a true no-op.
+        if (uAeroNoteRipples.y > 0.0)
+          w += vec3(0.9) * exp(-sq((length(p - vec2(0.0, -7.0)) - uAeroNoteRipples.x) / 0.07)) * uAeroNoteRipples.y;
+        if (uAeroNoteRipples.w > 0.0)
+          w += vec3(0.9) * exp(-sq((length(p - vec2(0.0, -7.0)) - uAeroNoteRipples.z) / 0.07)) * uAeroNoteRipples.w;
+      `);
+    }
     return out;
   };
   return { land: surface(false), water: surface(true) };
@@ -128,5 +185,31 @@ export function buildShoreline(ctx, { material, floorFragment, order = 1, ...geo
     const instance = ctx.addRender(entity, mesh, mat, order);
     result[kind] = { entity, mesh, material: mat, instance };
   }
+  // The parent floor shader multiplies ONLY its existing glints by (1 + this).
+  // Zero is the exact ordinary appearance, including startup without a signal.
+  result.water.material.setParameter('uAeroMusicSparkle', 0);
+  initNoteRipples(result.water.material);
+  result.musicSparkle = 0;
   return result;
+}
+
+/** Existing frame dt supplies smoothing; no analyser, section labels or new clock.
+ * sectionId is opaque: only availability matters. Energy is relative RMS, NOT
+ * a chorus classifier. Missing section/energy (even with valid beats) stays calm.
+ */
+export function updateShorelineMusic(shoreline, ctx, dt) {
+  updateNoteRipples(shoreline.water.material, dt, ctx.reduced);
+  const signal = ctx.musicSignal;
+  const known = !ctx.reduced && signal?.enabled && signal.playing && !signal.idle
+    && signal.sectionId != null && Number.isFinite(signal.sectionEnergy);
+  if (known) {
+    const energy = Math.max(0, Math.min(1, signal.sectionEnergy));
+    const target = 0.18 * energy * energy;
+    const step = Number.isFinite(dt) ? Math.max(0, dt) : 0;
+    shoreline.musicSparkle += (target - shoreline.musicSparkle) * (1 - Math.exp(-step / 0.6));
+  } else {
+    // OFF, pause, unknown and reduced motion restore the baseline immediately.
+    shoreline.musicSparkle = 0;
+  }
+  shoreline.water.material.setParameter('uAeroMusicSparkle', shoreline.musicSparkle);
 }

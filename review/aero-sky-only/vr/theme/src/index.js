@@ -14,7 +14,7 @@ import { C } from './palette.js';
 import { parts } from './kit-parts.js';
 import { makeShaders, NB } from './shaders.js';
 import { quadXZ, makeNoiseTexture } from './geometry.js';
-import { buildShoreline } from './shoreline.js';
+import { buildShoreline, updateShorelineMusic } from './shoreline.js';
 import { buildRockCliff, loadRockTextures } from './cliff.js';
 import { buildDistantCity } from './distant-city.js';
 import { buildMeadow } from './meadow.js';
@@ -25,7 +25,8 @@ import { loadSky, photoYawFor } from './sky.js';
 import { makeSkyEnvironment } from './environment-map.js';
 import { makeCanvas, infoCanvas, recCanvas, songCanvas, labelCanvas, actionCanvas, PANEL, probeOn } from './art.js';
 import { reseed, rnd } from './scenery.js';
-import { buildMonorail, updateMonorail, trainAt, describeMonorail, TRAVEL } from './monorail.js';
+import { buildMonorail, updateMonorail, updateMonorailMusic, trainAt, describeMonorail, TRAVEL } from './monorail.js';
+const FROZEN_MUSIC = Object.freeze({ reduced: true });
 import { platformMesh, PLATFORM } from './platform.js';
 
 const asset = (path) => new URL('../' + path, import.meta.url).href;
@@ -657,6 +658,9 @@ function buildEnvironment(ctx) {
 /** Ambient life: the train crosses, balloons drift, mist puffs; the ambient bubbles (updateBubbles). */
 function updateEnvironment(ctx, dt) {
   const amb = ctx.reduced || S.probe?.frozen ? 0 : 1, time = S.probe?.frozen ? 0 : ctx.time, d = S.decor;
+  const musicCtx = S.probe?.frozen ? FROZEN_MUSIC : ctx;
+  if (S.train) updateMonorailMusic(S.train, musicCtx);
+  if (S.shoreline) updateShorelineMusic(S.shoreline, musicCtx, dt);
   S.wind?.update(amb ? time : 0);
   // the train: with reduced motion it stands at the station; a frozen probe frame has it mid-bridge
   if (S.train) {

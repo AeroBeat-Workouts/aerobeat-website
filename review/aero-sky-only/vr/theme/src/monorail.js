@@ -116,6 +116,7 @@ const PHOTO_YAW=photoYawFor({x:Math.sin(2*Math.PI/3)*Math.cos(45.9703*Math.PI/18
 export const FS_MONORAIL = `
   precision highp float;
   uniform vec3 view_position; uniform float uTrain; uniform float uPanoYaw;
+  uniform float uTrainLightPulse;
   uniform sampler2D uAeroSky; uniform sampler2D uNoise;
   varying vec2 vUv; varying vec3 vNormal; varying vec3 vWorld;
   float band(float x,float lo,float hi){float a=max(fwidth(x),0.0002);return smoothstep(lo-a,lo+a,x)*(1.0-smoothstep(hi-a,hi+a,x));}
@@ -128,7 +129,9 @@ export const FS_MONORAIL = `
     vec3 n=normalize(vNormal),v=normalize(view_position-vWorld),sun=normalize(vec3(.602,.719,.347));
     float ndl=max(dot(n,sun),0.0),light=.53+.47*ndl;
     float grain=texture2D(uNoise,vWorld.xz*.035+vWorld.y*.011).r-.5;
-    vec3 c=vec3(.64,.66,.63)*(light+grain*.045);
+    // Approved lighter mineral concrete for rail/pillars, with restrained upward fill.
+    // Tagged paths and the moving train reset c below and retain their materials.
+    vec3 c=vec3(.86,.89,.87)*(.46+.54*ndl+grain*.025); c+=vec3(.025,.035,.040)*max(n.y,0.0);
     // Only the flat path and buffer use these bridge surface tags. The
     // moved lake hall retains its ORIGINAL city glass/white-frame material.
     if(uTrain<.5&&vUv.x<-.5)
@@ -147,7 +150,8 @@ export const FS_MONORAIL = `
         c=mix(c,vec3(.22,.25,.25)*light,seam*band(y,.29,.87)*side);
         float hatches=band(fract(x*9.0),.04,.07)*band(y,.035,.27)*side;
         c=mix(c,c*.63,hatches);
-        c=mix(c,vec3(.34,.47,.48)*light,band(y,.37,.385)*side);
+        // Lift only the existing narrow cyan strip, never the whole train.
+        c=mix(c,vec3(.34,.47,.48)*light+vec3(.04,.06,.065)*uTrainLightPulse,band(y,.37,.385)*side);
       }else{
         float z=fract(x);
         if(x<3.5){
@@ -386,12 +390,23 @@ export function buildMonorail(ctx,{material,order,prune=true}) {
   const bridgeMesh=ctx.mesh(g.bridge.p,g.bridge.n,g.bridge.uv,g.bridge.idx);
   ctx.addRender(bridgeE,bridgeMesh,material(ctx,'monorail-bridge',FS_MONORAIL,{...options,params:{uTrain:0}}),order-1);
   const mesh=ctx.mesh(g.train.p,g.train.n,g.train.uv,g.train.idx);
-  const mi=ctx.addRender(e,mesh,material(ctx,'monorail-train',FS_MONORAIL,{...options,params:{uTrain:1}}),order);
+  const mat=material(ctx,'monorail-train',FS_MONORAIL,{...options,params:{uTrain:1,uTrainLightPulse:0}});
+  const mi=ctx.addRender(e,mesh,mat,order);
   mi.cull=false; // Dynamic world-space vertices: never use the initial mesh's stale AABB.
-  const tr={...g,e,bridgeE,mesh,pos:new Float32Array(g.train.p.length),normals:new Float32Array(g.train.n.length),h:TRAIN_HEIGHT,s:g.s0,
+  const tr={...g,e,bridgeE,mesh,material:mat,pos:new Float32Array(g.train.p.length),normals:new Float32Array(g.train.n.length),h:TRAIN_HEIGHT,s:g.s0,
     cost:{draws:2,bridgeTriangles:g.bridge.idx.length/3,trainTriangles:g.train.idx.length/3,textureBytes:0}};
   updateMonorail(tr,tr.s);
   return tr;
+}
+
+/** Call from the existing environment update, independently of train position/probes.
+ * C19 owns phase/decay. No idle/pause/reduced-motion pulse or local beat clock.
+ */
+export function updateMonorailMusic(tr, ctx) {
+  const signal=ctx.musicSignal;
+  const pulse=!ctx.reduced && signal?.enabled && signal.playing && !signal.idle && Number.isFinite(signal.beatPulse)
+    ? Math.max(0,Math.min(1,signal.beatPulse)) : 0;
+  tr.material.setParameter('uTrainLightPulse',pulse);
 }
 
 /** Actual city -> east -> destination -> east -> city service, with every dwell. */
