@@ -2,6 +2,14 @@
 
 Owner6364 / Bead qho7p in progress. C4-approved owner813 handoff02:21 authorizes the existing Home folder refresh, not game/root release or fixes to source defects. Existing Home publisherde168; website Git lane free at start except protected foreign.tmp.
 
+## Current delivery
+
+COMPLETE at actual public HTTP delivery boundary. LIVE02:26:32ET. Early actualqueryHome/gallery200 URLs and servedNEWBFzAiBXB fullSHA/3,079,182bytes sent02:26 before CF/fullproof. Checkpointa624f22 pushed/remoteverified BEFOREcopy/public writes. ExactGitarchive stage;254uploads/46,975,461bytes,14sourceexactfiles/707,792bytes retained (README+13support). Assets first/entries last; all old/unrequested objects retained, no deletes.
+
+All268files/47,683,253bytes and both entryaliases actualHTTP200/exactGitSHA/bytes/MIME/no-cache;144states251JPGrefs/fonts/README/runtime closure exact/noINTERIMbanner. ONE /review/home-v2/* CF I21EQS0SUWZ9MC4V6WN467PM1I/E3OZ36G08CUEF8 waiter/readbackCompleted.107freshprotectedpaths unchangedstatus/bytesSHA/MIME/cache/CSP incl CURRENTI8cff7ab/current64/alllinkedHTML/4rearlabels/reviewjs/CSSec7/index29-4566-8680/rootlegal/R7/board; current protected source checked againstcff7abGit, not stale413baseline. No outsidewrite/indexPUTPURGE. Prior566history/original6c retained without mutation.
+
+Safe proof only evidence/home-v2-clean-refresh/. All268blobs rechecked directly against frozenGit; own scratch removed; jobs bash-429/bash-432 collectedexit0. Scoped finalproof commit/push/upstreamverify in handoff; then STOP/GitFREE. Parent owns ledger/normalclosure/archive; child zero ledgerwrites. No browser/full exactruntime acceptance inferred; source9296/3kit566acc18 remains separate from runtime19da28f1 fitcaptures.
+
 ## Exact input and evidence boundary
 
 Use ONLY assembly Git tree f129bf4dc6bf85751a048ae2479ed4851995d9eb, branch menu-layouts, directory design/menu-layouts. Entry assets/index-BFzAiBXB.js SHA25647315fc4c9bbd1ad6b9ccc7933ee55088bf48fd10067bebe440d6d0ecd693150. Gallery144states251JPGrefs/all present/round6 captures; no INTERIM banner, plus README/fonts. Do not borrow working-tree changes or missing-file fallback. Owner's full Spark9296/3 used kit566acc18 on the same tree; published runtime kit19da28f1 differs only by Between VR fit, verified in captures. Attribute these separately; do not claim a new full browser test on the exact runtime or a publisher browser/golden PASS.
