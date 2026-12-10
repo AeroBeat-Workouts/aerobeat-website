@@ -2,6 +2,14 @@
 
 Owner6364 / Bead bd6ft in progress. Owner813 C4-approved handoff05:05. Existing Home publisherde168 owns the free website Git lane; preserve foreign.tmp. Same Home/gallery folder, no runtime implementation or broader release.
 
+## Current delivery
+
+COMPLETE at actual public HTTP delivery boundary. LIVE05:10:01ET. Early actualqueryHome/gallery200 URLs + NEWservedC4bEzVYX fullSHA/3,079,134bytes sent05:10 before CF/fullproof. Checkpointdec9d93 pushed/remoteverified BEFOREcode/sharedcopy/public writes. Gitarchiveonly; minimal5uploads/3,397,998bytes (index/JS/gallery/291flatVR),265sourceexactfiles/44,587,750bytes retained. Assets first/entries last; historical/unrequested objects retained/no deletes.
+
+All270files/47,985,748bytes and both entryaliases actualHTTP200/exactGitSHA/bytes/MIME/no-cache;145states253JPGrefs/fonts/README/runtime/noINTERIM exact. ONE /review/home-v2/* CF I8R8OZOKD3RCE0M04LKUAMIK0M/E3OZ36G08CUEF8 waiter/readbackCompleted.107freshprotectedpaths retain exact status/bytesSHA/MIME/cache/CSP incl CURRENTI8cff7ab/current64/alllinkedHTML/4rearlabels/reviewjs/CSSec7/index29-4566-8680/rootlegal/R7/board. Baseline source matchedcff7abGit; no outside/indexPUTPURGE. Original6c/history inherited prior566delivery unchanged/no mutations.
+
+Safe proof only evidence/home-v2-lane-fix-refresh/. All270sourceblobs rechecked directly against immutableGit; own scratch removed; jobs bash-521/bash-522 collectedexit0. Scoped finalproof commit/push/upstreamverify in handoff, then STOP/GitFREE. Parent owns ledger/normalclosure/archive; child zeroledgerwrites. Sourceactualsamebundle9296/3knownVRheaderbookmark and focusedlane13/13 remain separately attributed, no publisherbrowser/native/goldenPASS/newtestgate.
+
 ## Input and acceptance boundary
 
 ONLY immutable assembly Git6c02f52100716f6d4522aeb87a7e3290d055798c, branchmenu-layouts/design/menu-layouts. Entry assets/index-C4bEzVYX.js SHA123616c2aab32d586b8f29d3cb713532a2c84de8616d821bee937dcef8934d36, kitd06489f4. Gallery145states253JPGrefs/all present/adds291between-ready flat+VR/no INTERIM banner. Owner's actual same-bundle Spark r10 9296PASS/3 known VRheader-bookmark adjacency and focused lane13/13 are attributed; publisher verifies public HTTP delivery, not a new browser/golden PASS. No new test gate or source fix.
