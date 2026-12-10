@@ -1,6 +1,8 @@
 # Review hub — two latest links and clearly archived history
 
-## Published08:05 — hub only, two latest and27archive
+## Complete08:10 — hub only, two latest and27archive
+
+Parent read actual new hub/source-check receipt; exact two requested latest titles/absolute targets lead, all27old cards retain byte-exact card HTML/order/hrefs under archive. Exact moved list sentC4 with earlyliveURL08:05. Source parser and actual HTTP/aliases/header/cache/CSP checks pass; actual desktop/mobile browser layout is NOTRUN(package unavailable), source-only responsive bounds are not installed visual acceptance. No new dependency/hardware/browser gate was added. Stable/public/root/destination/Home/I8/themeCSS all unchanged. Finalproofb4e69ba7e659177b3c555432338228547f77f828 pushed/upstreamaligned; all596598599600601jobs collected/helperremoved/foreign.tmp protected/GitFREE. Normally close36qy4/archive/pushdocs only; no more public writes or tests. Future0.1.5 target replacement is documented manual convention, not automation. No new owned follow-up.
 
 Checkpoint0a204e9 pushed before code; coherent sourcec2e6fff9df4818f7992bce476f50169f1dd4b945 pushed BEFOREONEreview/index.htmlPUT. Actualhub/directalias200/5035B/SHA78b4ab595ea0419741027317a5168c400a3e3ca35967756795bad4dd709f8236/HTMLUTF8/no-cache/originalCSP. EARLYURL/sourcepin/exact27movedtitles sent08:05report1c23161a toparentforC4 BEFORECF/paperwork.
 
