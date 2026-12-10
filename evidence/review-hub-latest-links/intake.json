@@ -1,0 +1,314 @@
+{
+  "checkpoint": "0a204e9/pushedbeforecode",
+  "originalCards": [
+    {
+      "title": "0.1.4 Quest review — common UI",
+      "href": "https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html",
+      "originalHTML": "<a class=\"card\" href=\"https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html\"><span>0.1.4 Quest review — common UI</span><small>Internal review candidate; public URL, not access-controlled. Guest Flow, calibration, Pause/Resume and Results. Physical Quest review pending.</small></a>"
+    },
+    {
+      "title": "0.1.3 Quest check (build 40)",
+      "href": "https://www.aerobeat-workouts.com/review/integration/integration.html",
+      "originalHTML": "<a class=\"card\" href=\"https://www.aerobeat-workouts.com/review/integration/integration.html\"><span>0.1.3 Quest check (build 40)</span><small>Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home.</small></a>"
+    },
+    {
+      "title": "Ghost R5 evaluation",
+      "href": "/review/ghosts-r5/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r5/\"><span>Ghost R5 evaluation</span><small>Evaluation only — new body candidate, not the playable.</small></a>"
+    },
+    {
+      "title": "Ghost R6 evaluation (T-pose rig)",
+      "href": "/review/ghosts-r6/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r6/\"><span>Ghost R6 evaluation (T-pose rig)</span><small>Evaluation only — T-pose rig candidate, not the playable.</small></a>"
+    },
+    {
+      "title": "Ghost R7 reference (starting point approved)",
+      "href": "/review/ghosts-r7-reference/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r7-reference/\"><span>Ghost R7 reference (starting point approved)</span><small>Edit012 approved as starting point — hands will be fixed in the 3D model.</small></a>"
+    },
+    {
+      "title": "Boxing comparison",
+      "href": "/review/boxing-comparison/",
+      "originalHTML": "<a class=\"card\" href=\"/review/boxing-comparison/\"><span>Boxing comparison</span></a>"
+    },
+    {
+      "title": "Home v2 round 3",
+      "href": "/review/home-v2/?review=home-v2",
+      "originalHTML": "<a class=\"card\" href=\"/review/home-v2/?review=home-v2\"><span>Home v2 round 3</span></a>"
+    },
+    {
+      "title": "Home v2 round 3 gallery",
+      "href": "/review/home-v2/gallery.html",
+      "originalHTML": "<a class=\"card\" href=\"/review/home-v2/gallery.html\"><span>Home v2 round 3 gallery</span></a>"
+    },
+    {
+      "title": "Theme panel styles",
+      "href": "/review/theme-panels/",
+      "originalHTML": "<a class=\"card\" href=\"/review/theme-panels/\"><span>Theme panel styles</span></a>"
+    },
+    {
+      "title": "Next-release screens",
+      "href": "/review/home-round5/shots/",
+      "originalHTML": "<a class=\"card\" href=\"/review/home-round5/shots/\"><span>Next-release screens</span></a>"
+    },
+    {
+      "title": "Transition cue v6",
+      "href": "/review/transition-cue/",
+      "originalHTML": "<a class=\"card\" href=\"/review/transition-cue/\"><span>Transition cue v6</span></a>"
+    },
+    {
+      "title": "Play transition signs in-game",
+      "href": "/review/transition-engine/",
+      "originalHTML": "<a class=\"card\" href=\"/review/transition-engine/\"><span>Play transition signs in-game</span><small>Private real-engine / Quest-playable internal review; public link, not access-controlled.</small></a>"
+    },
+    {
+      "title": "Ghosts design",
+      "href": "/review/ghosts/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts/\"><span>Ghosts design</span></a>"
+    },
+    {
+      "title": "Ghost athlete concepts",
+      "href": "/review/ghosts-concepts/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-concepts/\"><span>Ghost athlete concepts</span></a>"
+    },
+    {
+      "title": "Ghost style comparison (particles vs shader)",
+      "href": "/review/ghosts-model/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-model/\"><span>Ghost style comparison (particles vs shader)</span></a>"
+    },
+    {
+      "title": "Play in-game ghost review",
+      "href": "/review/ghosts-ingame/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-ingame/\"><span>Play in-game ghost review</span></a>"
+    },
+    {
+      "title": "Webcam gestures",
+      "href": "/review/webcam-gestures/",
+      "originalHTML": "<a class=\"card\" href=\"/review/webcam-gestures/\"><span>Webcam gestures</span></a>"
+    },
+    {
+      "title": "Webcam capture",
+      "href": "/review/webcam-capture/",
+      "originalHTML": "<a class=\"card\" href=\"/review/webcam-capture/\"><span>Webcam capture</span></a>"
+    },
+    {
+      "title": "View knee-strike design concepts",
+      "href": "/review/knee-strike-design/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-design/\"><span>View knee-strike design concepts</span></a>"
+    },
+    {
+      "title": "Birthday screens",
+      "href": "/review/birthday-screens/",
+      "originalHTML": "<a class=\"card\" href=\"/review/birthday-screens/\"><span>Birthday screens</span></a>"
+    },
+    {
+      "title": "View knee-strike model review",
+      "href": "/review/knee-strike-models/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-models/\"><span>View knee-strike model review</span></a>"
+    },
+    {
+      "title": "HISTORICAL: older prototype; not proof of the current game.",
+      "href": "/review/knee-strike-play/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-play/\"><span>HISTORICAL: older prototype; not proof of the current game.</span></a>"
+    },
+    {
+      "title": "Play lane-change prototype",
+      "href": "/review/lane-change-prototype/",
+      "originalHTML": "<a class=\"card\" href=\"/review/lane-change-prototype/\"><span>Play lane-change prototype</span></a>"
+    },
+    {
+      "title": "Ghost body fit (83%)",
+      "href": "/review/ghosts-fit/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-fit/\"><span>Ghost body fit (83%)</span></a>"
+    },
+    {
+      "title": "Aero sky-only theme (before/after)",
+      "href": "/review/aero-sky-only/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/\"><span>Aero sky-only theme (before/after)</span></a>"
+    },
+    {
+      "title": "Aero sky-only — VR viewer",
+      "href": "/review/aero-sky-only/vr/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/vr/\"><span>Aero sky-only — VR viewer</span></a>"
+    },
+    {
+      "title": "Aero iteration 2 — reference board (approve)",
+      "href": "/review/aero-iteration-2-board/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-iteration-2-board/\"><span>Aero iteration 2 — reference board (approve)</span></a>"
+    },
+    {
+      "title": "AeroBeat — photo references vs current assets",
+      "href": "/review/aero-sky-only/references/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/references/\"><img src=\"/review/aero-sky-only/references/pairs/WF-01.png\" alt=\"WF-01: reference photo left, current waterfall render right; credits on page\" style=\"display:block;width:100%;max-width:100%;height:auto\"><span>AeroBeat — photo references vs current assets</span><small>WF-01 · Photo/render credits and full-size originals on page.</small></a>"
+    },
+    {
+      "title": "AeroBeat — selected Petal",
+      "href": "/review/aero-sky-only/destinations/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/destinations/\"><span>AeroBeat — selected Petal</span></a>"
+    }
+  ],
+  "latest": [
+    {
+      "title": "Latest release candidate",
+      "href": "https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html",
+      "formerTitle": "0.1.4 Quest review — common UI"
+    },
+    {
+      "title": "Latest UI review",
+      "href": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2",
+      "formerTitle": "Home v2 round 3"
+    }
+  ],
+  "archivedCards": [
+    {
+      "title": "0.1.3 Quest check (build 40)",
+      "href": "https://www.aerobeat-workouts.com/review/integration/integration.html",
+      "originalHTML": "<a class=\"card\" href=\"https://www.aerobeat-workouts.com/review/integration/integration.html\"><span>0.1.3 Quest check (build 40)</span><small>Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home.</small></a>"
+    },
+    {
+      "title": "Ghost R5 evaluation",
+      "href": "/review/ghosts-r5/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r5/\"><span>Ghost R5 evaluation</span><small>Evaluation only — new body candidate, not the playable.</small></a>"
+    },
+    {
+      "title": "Ghost R6 evaluation (T-pose rig)",
+      "href": "/review/ghosts-r6/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r6/\"><span>Ghost R6 evaluation (T-pose rig)</span><small>Evaluation only — T-pose rig candidate, not the playable.</small></a>"
+    },
+    {
+      "title": "Ghost R7 reference (starting point approved)",
+      "href": "/review/ghosts-r7-reference/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-r7-reference/\"><span>Ghost R7 reference (starting point approved)</span><small>Edit012 approved as starting point — hands will be fixed in the 3D model.</small></a>"
+    },
+    {
+      "title": "Boxing comparison",
+      "href": "/review/boxing-comparison/",
+      "originalHTML": "<a class=\"card\" href=\"/review/boxing-comparison/\"><span>Boxing comparison</span></a>"
+    },
+    {
+      "title": "Home v2 round 3 gallery",
+      "href": "/review/home-v2/gallery.html",
+      "originalHTML": "<a class=\"card\" href=\"/review/home-v2/gallery.html\"><span>Home v2 round 3 gallery</span></a>"
+    },
+    {
+      "title": "Theme panel styles",
+      "href": "/review/theme-panels/",
+      "originalHTML": "<a class=\"card\" href=\"/review/theme-panels/\"><span>Theme panel styles</span></a>"
+    },
+    {
+      "title": "Next-release screens",
+      "href": "/review/home-round5/shots/",
+      "originalHTML": "<a class=\"card\" href=\"/review/home-round5/shots/\"><span>Next-release screens</span></a>"
+    },
+    {
+      "title": "Transition cue v6",
+      "href": "/review/transition-cue/",
+      "originalHTML": "<a class=\"card\" href=\"/review/transition-cue/\"><span>Transition cue v6</span></a>"
+    },
+    {
+      "title": "Play transition signs in-game",
+      "href": "/review/transition-engine/",
+      "originalHTML": "<a class=\"card\" href=\"/review/transition-engine/\"><span>Play transition signs in-game</span><small>Private real-engine / Quest-playable internal review; public link, not access-controlled.</small></a>"
+    },
+    {
+      "title": "Ghosts design",
+      "href": "/review/ghosts/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts/\"><span>Ghosts design</span></a>"
+    },
+    {
+      "title": "Ghost athlete concepts",
+      "href": "/review/ghosts-concepts/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-concepts/\"><span>Ghost athlete concepts</span></a>"
+    },
+    {
+      "title": "Ghost style comparison (particles vs shader)",
+      "href": "/review/ghosts-model/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-model/\"><span>Ghost style comparison (particles vs shader)</span></a>"
+    },
+    {
+      "title": "Play in-game ghost review",
+      "href": "/review/ghosts-ingame/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-ingame/\"><span>Play in-game ghost review</span></a>"
+    },
+    {
+      "title": "Webcam gestures",
+      "href": "/review/webcam-gestures/",
+      "originalHTML": "<a class=\"card\" href=\"/review/webcam-gestures/\"><span>Webcam gestures</span></a>"
+    },
+    {
+      "title": "Webcam capture",
+      "href": "/review/webcam-capture/",
+      "originalHTML": "<a class=\"card\" href=\"/review/webcam-capture/\"><span>Webcam capture</span></a>"
+    },
+    {
+      "title": "View knee-strike design concepts",
+      "href": "/review/knee-strike-design/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-design/\"><span>View knee-strike design concepts</span></a>"
+    },
+    {
+      "title": "Birthday screens",
+      "href": "/review/birthday-screens/",
+      "originalHTML": "<a class=\"card\" href=\"/review/birthday-screens/\"><span>Birthday screens</span></a>"
+    },
+    {
+      "title": "View knee-strike model review",
+      "href": "/review/knee-strike-models/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-models/\"><span>View knee-strike model review</span></a>"
+    },
+    {
+      "title": "HISTORICAL: older prototype; not proof of the current game.",
+      "href": "/review/knee-strike-play/",
+      "originalHTML": "<a class=\"card\" href=\"/review/knee-strike-play/\"><span>HISTORICAL: older prototype; not proof of the current game.</span></a>"
+    },
+    {
+      "title": "Play lane-change prototype",
+      "href": "/review/lane-change-prototype/",
+      "originalHTML": "<a class=\"card\" href=\"/review/lane-change-prototype/\"><span>Play lane-change prototype</span></a>"
+    },
+    {
+      "title": "Ghost body fit (83%)",
+      "href": "/review/ghosts-fit/",
+      "originalHTML": "<a class=\"card\" href=\"/review/ghosts-fit/\"><span>Ghost body fit (83%)</span></a>"
+    },
+    {
+      "title": "Aero sky-only theme (before/after)",
+      "href": "/review/aero-sky-only/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/\"><span>Aero sky-only theme (before/after)</span></a>"
+    },
+    {
+      "title": "Aero sky-only — VR viewer",
+      "href": "/review/aero-sky-only/vr/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/vr/\"><span>Aero sky-only — VR viewer</span></a>"
+    },
+    {
+      "title": "Aero iteration 2 — reference board (approve)",
+      "href": "/review/aero-iteration-2-board/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-iteration-2-board/\"><span>Aero iteration 2 — reference board (approve)</span></a>"
+    },
+    {
+      "title": "AeroBeat — photo references vs current assets",
+      "href": "/review/aero-sky-only/references/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/references/\"><img src=\"/review/aero-sky-only/references/pairs/WF-01.png\" alt=\"WF-01: reference photo left, current waterfall render right; credits on page\" style=\"display:block;width:100%;max-width:100%;height:auto\"><span>AeroBeat — photo references vs current assets</span><small>WF-01 · Photo/render credits and full-size originals on page.</small></a>"
+    },
+    {
+      "title": "AeroBeat — selected Petal",
+      "href": "/review/aero-sky-only/destinations/",
+      "originalHTML": "<a class=\"card\" href=\"/review/aero-sky-only/destinations/\"><span>AeroBeat — selected Petal</span></a>"
+    }
+  ],
+  "archiveCount": 27,
+  "totalCount": 29,
+  "noDuplicateOrDroppedCards": true,
+  "allArchiveCardHTMLByteExact": true,
+  "releaseDisclaimerPreserved": true,
+  "manualConvention": "Future candidate e.g.0.1.5 replaces only top release target; UI iterations keep stable Home review target. No redirect/discovery service.",
+  "responsiveSourceBasis": "Hub-only globalborderbox; mobile16pxpadding =>343pxcontentat375; cardwidth340/max100% includes40pxpadding; min44pxtarget; overflowwrapanywhere. No protectedthemeCSS change.",
+  "before": {
+    "bytes": 4566,
+    "sha256": "8680ef9209f3d36554894689de60fec02b9d1c82bcf262305b9bdf0f6c3fc9fa"
+  },
+  "after": {
+    "bytes": 5035,
+    "sha256": "78b4ab595ea0419741027317a5168c400a3e3ca35967756795bad4dd709f8236"
+  }
+}

@@ -1,19 +1,34 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AeroBeat review</title>
-<style>body{font-family:system-ui,sans-serif;background:#eaf4fb;color:#0b3550;margin:0;padding:32px;text-align:center}
-h1{margin:0 0 8px}p{margin:0 0 28px}.grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
-.card{background:#fff;border-radius:24px;padding:20px;width:300px;text-decoration:none;color:#0b3550;box-shadow:0 4px 18px #0002}
-.qr svg{width:260px;height:260px;display:block;margin:auto}.card span{display:block;font-size:30px;font-weight:700;margin-top:12px}
-.more{margin-top:32px;font-size:20px}</style>
-<h1>AeroBeat review</h1><p>Tap a big button on the Quest, or scan a code with your phone.</p>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#eaf4fb;color:#0b3550;margin:0;padding:32px;text-align:center}
+h1{margin:0 0 8px}h2{margin:32px 0 20px}p{margin:0 0 28px}.grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.card{display:block;background:#fff;border-radius:24px;padding:20px;width:340px;max-width:100%;min-height:44px;text-decoration:none;color:#0b3550;box-shadow:0 4px 18px #0002;overflow-wrap:anywhere}
+.card span{display:block;font-size:30px;font-weight:700;margin-top:12px}.card:focus-visible{outline:3px solid #0b3550;outline-offset:4px}
+.more{margin-top:32px;font-size:20px}@media(max-width:700px){body{padding:16px}}
+</style>
+</head>
+<body>
+<h1>AeroBeat review</h1><p>Tap a big button to open a review.</p>
+<main>
+<section aria-labelledby="latest-heading">
+<h2 id="latest-heading">Latest reviews</h2>
 <div class="grid">
-<a class="card" href="https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html"><span>0.1.4 Quest review — common UI</span><small>Internal review candidate; public URL, not access-controlled. Guest Flow, calibration, Pause/Resume and Results. Physical Quest review pending.</small></a>
+<a class="card" href="https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html"><span>Latest release candidate</span><small>Internal review candidate; public URL, not access-controlled. Guest Flow, calibration, Pause/Resume and Results. Physical Quest review pending.</small></a>
+<a class="card" href="https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2"><span>Latest UI review</span></a>
+</div>
+</section>
+<section aria-labelledby="archive-heading">
+<h2 id="archive-heading">Older / archived reviews</h2>
+<div class="grid">
 <a class="card" href="https://www.aerobeat-workouts.com/review/integration/integration.html"><span>0.1.3 Quest check (build 40)</span><small>Calibrate → Flow song + pause/resume → between songs → Boxing song → Results → Home.</small></a>
 <a class="card" href="/review/ghosts-r5/"><span>Ghost R5 evaluation</span><small>Evaluation only — new body candidate, not the playable.</small></a>
 <a class="card" href="/review/ghosts-r6/"><span>Ghost R6 evaluation (T-pose rig)</span><small>Evaluation only — T-pose rig candidate, not the playable.</small></a>
 <a class="card" href="/review/ghosts-r7-reference/"><span>Ghost R7 reference (starting point approved)</span><small>Edit012 approved as starting point — hands will be fixed in the 3D model.</small></a>
 <a class="card" href="/review/boxing-comparison/"><span>Boxing comparison</span></a>
-<a class="card" href="/review/home-v2/?review=home-v2"><span>Home v2 round 3</span></a>
 <a class="card" href="/review/home-v2/gallery.html"><span>Home v2 round 3 gallery</span></a>
 <a class="card" href="/review/theme-panels/"><span>Theme panel styles</span></a>
 <a class="card" href="/review/home-round5/shots/"><span>Next-release screens</span></a>
@@ -37,4 +52,8 @@ h1{margin:0 0 8px}p{margin:0 0 28px}.grid{display:flex;flex-wrap:wrap;gap:28px;j
 <a class="card" href="/review/aero-sky-only/references/"><img src="/review/aero-sky-only/references/pairs/WF-01.png" alt="WF-01: reference photo left, current waterfall render right; credits on page" style="display:block;width:100%;max-width:100%;height:auto"><span>AeroBeat — photo references vs current assets</span><small>WF-01 · Photo/render credits and full-size originals on page.</small></a>
 <a class="card" href="/review/aero-sky-only/destinations/"><span>AeroBeat — selected Petal</span></a>
 </div>
+</section>
+</main>
 <p class="more"><a href="REVIEW.md">All review links (REVIEW.md)</a></p>
+</body>
+</html>

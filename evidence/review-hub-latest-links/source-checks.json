@@ -1,0 +1,8 @@
+{
+  "sourceDOMParser": "PASS exact2latest+27archive/order/titles/hrefs/no duplicates/dropped",
+  "archiveCardHTMLByteExact": true,
+  "releaseDisclosureAndPhysicalPendingPreserved": true,
+  "footerAfterArchive": true,
+  "hubOnlyResponsiveSourceBounds375": "375-2*16=343content; cardborderbox340<=343/max100%; target>=44. SOURCE calculation, not browser measurement.",
+  "browserCheck": "NOTRUN/no workspace Playwright available; no new dependency/server/hardware/team. Actual browser375/desktop layout unverified, HTTP/source checks only."
+}
