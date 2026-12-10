@@ -1,0 +1,19 @@
+{
+    "Id": "IF4HZYJVV6AD4YROKCP3HXWMVP",
+    "Status": "Completed",
+    "CreateTime": "2026-12-10T17:41:08.563000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 6,
+            "Items": [
+                "/review/aero-sky-only/vr/theme/src/shoreline.js",
+                "/review/aero-sky-only/vr/theme/src/index.js",
+                "/review/aero-sky-only/vr/theme/src/monorail.js",
+                "/review/aero-sky-only/vr/theme/src/wind-turbines.js",
+                "/review/aero-sky-only/vr/theme/src/balloons.js",
+                "/review/aero-sky-only/vr/theme/src/shaders.js"
+            ]
+        },
+        "CallerReference": "cli-1796924468-997388"
+    }
+}

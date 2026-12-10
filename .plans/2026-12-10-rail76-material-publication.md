@@ -1,6 +1,20 @@
 # Publish qualified Rail76 material only
 
-Owner6364 / Beadffjmv in progress. C4 relays Derrick10:53 approval for a separate material-only republish, no grass wait. Sourcef68 target/label handoff requested; prepare exact frozen input while confirming the existing target. No stable/private0.1.4/game/default release mutation or new rendering.
+## Delivered12:39 — exact64 viewer HTTP, sourcef68 owns final identity/closure
+
+Checkpointf0ae8eb pushed BEFOREstaticSCP/archivecopy/code. ExistingSparkDarchiveSHAexactb019bede872b0584d6445e2fe1c414486570d5be5fe0f8f30bd6e1ce190db9a4; no remoteNode/build/browser/claim or newgrass. Initialdirectlist comparison differed only listsortorder; exactpath→bytes/SHA mapping matched sourcef68manifestall64. No productfix/gate expansion. Coherentwebsiteff583e075ed28cf3008316c9b8d4ed8ad03b002b pushed BEFORE6minimalASISmodulePUTs (balloons,index,monorail,shaders,shoreline,wind-turbines) needed to match exactqualified baseline+overlay; no newsourceedits/rebuild. Artifact5b28307363ed2013511cfae3ac5bed3f2eaf3ebc+approvedmonorailoverlay, owningTHEMEbddfa46c413e40ad08af78680584401b4ebdf3e5 not falselyartifactsource.
+
+Actual https://www.aerobeat-workouts.com/review/aero-sky-only/vr/ . EARLYURL/websitepin/EXACTPUBLICtree/64fingerprint/monorailfullSHAbytes sent12:39reportd65ad448 toparentforC4+f68 BEFORECF/fullproof. Expectedtree: /home/derrick/.dsh/projects/aerobeat/aerobeat-website/.wt-website-policy-publish/review/aero-sky-only/vr . Actual64HTTP200/sourcebytesfullSHA/normalMIME/no-cache/CSP exact13,628,291B/core8,110,792B; filemanifestfingerprint2d079afa6b66aada6b4846a19afc5e5b14f0aba5c119f4ad8aba42dbdfeab5ab. Monorail27979B/SHA16e23a85879d830ec9e718fd479975ef2f1628e7f7fa039615c606061dd290a0.
+
+Compiledindex1790B/a0c59202016bd8a562c6134e58847f7711d722acbc9ca8b62b3b7478f39a1962/frozenlabel/rearlimitation/decoder/handler/engine ASIS, noHTMLPUT/noadditionalwrappercaptionmutation. ExistingI8nativefrontpackimages/originalpins-captions/I7historymain untouched/notrelabeledrail76. Currentmaterialmeaning recorded without alteringqualifiedHTML: I8 world + approved lighter rail/pillar concrete (rail76). Water, grass, sky and Petal unchanged. No grass-depth prototype.
+
+CF IF4HZYJVV6AD4YROKCP3HXWMVP Completed ONLY6affectedVRmodulepaths, noall-aeroskywildcard/index/root/latest/hub/private014purge. Freshbeforeafter exactprivate014R10entry2197/761cf5bd+mainCJokgF5b/eaafbf88+worker3f237168/root/latest/two-buttonhub1472/3c0eddc2/Home6c02fJS123616145253/themeCSSec7375-44/original6cBEFOREAFTERreviewjs/I8mainrefsfrontpackdest/I7history/legal/CSP. No otherprefix/customerdata/WIP/historymodification or delete.
+
+PublisherHTTPidentityonly. Sourcef68owns finalpublic64byteidentity-labelcheck and76closure; existinglocalbuiltNORMAL8037.8ms60samples/80894tri77canonical99050676GPU/raw108separate/nativeExit/upperROI0.00030864%PASS retainedNOTnewpublicFPS/physicalQuest/game65/75. No rerender/native/artcritic/meter/resourcecostsuite/newheavyclaim; foreign77Sparkbrowser untouched.
+
+Receipts evidence/rail76-material-publication/{intake,protected-before,early-live,invalidation,public-results}.json. Jobs13/14/16/17/18collected; ownincoming/helpercleanup/finalproofpush thenSTOP/GitFREE. ChildffjmvledgerREADONLY/parentnormalclosearchiveafterreceipt/f68identityifneeded. AMDec10PASS09:10skip/P3separate/allforeign.tmp/privatefailedcitedhistory preserved.
+
+Owner6364 / Beadffjmv in progress. C4 relays Derrick10:53 approval for a separate material-only republish, no grass wait. Sourcef68 FINAL target confirmed: existing /review/aero-sky-only/vr/ only, not private0.1.4/gameplay/root. Preserve qualified compiled label/index ASIS. No stable/private0.1.4/game/default release mutation or new rendering.
 
 ## Frozen artifact and evidence
 
