@@ -1,5 +1,17 @@
 # Keep only the two latest review buttons
 
+## Delivery complete08:24 — exactly two anchors, hub only
+
+Checkpoint71d9356 pushed before code. Coherent source8aaa31a02dadd7a5770b6b24f7fd8835401cc86b pushed BEFOREONEhubHTMLPUT. Actualhub/directalias200/1472B/SHA3c0eddc2d787c12592d39b5015509edce01d9eb2e130e3d8fd24749d28d36364/HTMLUTF8/no-cache/originalCSP. EARLYliveURL/source/fullSHA sent08:23report90932194 toparentforC4 BEFORECF/paperwork.
+
+DeletedONLYcompletearchiveSECTION+Allreviewlinksfooter+unused.moreCSSrule. ExacttwoexistingcardHTML/disclaimer/order/absoluteURLs/headings/responsiveCSS preserved. SourceHTMLparser asserts EXACT2anchors: Latest release candidate→https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html then Latest UI review→https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 . No archive/footer/backdoor or additional UI feature. Allold destinations STAY untouched, only unlinked.
+
+Manualconvention: gameplay/themes/UI reviewed through release candidate; UI also its stablebutton;3Dassets stayDSH. Documentation only, no newUIlink/redirect/discoveryservice. No newbrowser/deps/hardware/nativeartframework/gate; sourceparser+actualHTTPboundary only, not browser layoutPASS. Existingresponsive340max100/borderbox/mobile16/min44 rules unchanged.
+
+CF I2381YMNBIYUR5ZPEN6U0A0G5F Completed ONLY /review/ and /review/index.html, NOwildcard. Reusedboundedfreshoutsidebaselines root/stablerelease/Home6c02fJS123616/gallery/I8cff7af64viewer+Petalmodule/themeCSSec7/original6cPNG/knee/legal/CSP exact beforeafter. ScopedGitdiff+onePUT confirms no destination/otherprefix/privateAPI/rootdefaultgame-release/sourceWIP edits or deletion. Prior36qy4 remains superseded completed history/notreopened.
+
+Evidence: evidence/review-hub-two-buttons-only/{original-index.html,intake,protected-before,early-live,invalidation,public-results}.json (original-index is HTML). Jobs612/613/614/615 collected/no ownedhelper or browserresource created. Foreign.tmp/privatefailedcitedhistory protected;6hd3hchildledgerREADONLY/parentnormalclosearchive. AMDec10notdue08:20notrun/P3separate. Finalproofpush then STOP/GitFREE.
+
 Owner6364 / Bead6hd3h in progress. Derrick08:17 via C4 supersedes the archived-section hub. Only review/index.html changes; old destination pages and stable/public pages remain untouched.
 
 Remove the complete Older / archived reviews section and the All review links footer so the hub has ONLY two anchors/buttons: Latest release candidate → existing absolute0.1.4integration URL; Latest UI review → existing absoluteHomev2query URL. Preserve their exact card HTML/disclaimer, current responsive CSS and headings. Remove unused archive/footer-only CSS if trivial. No destination deletion or changes, no new redirects/services. Going forward gameplay/themes/UI are reviewed through the release candidate, UI additionally through its stable button, 3D assets in DSH; document this convention, not extra public navigation.
