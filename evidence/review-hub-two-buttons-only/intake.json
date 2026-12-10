@@ -1,0 +1,18 @@
+{
+  "checkpoint": "71d9356/pushedbeforecode",
+  "sourceParser": "PASS EXACT2anchors/titles/order/absoluteURLs/noarchive/nofooter",
+  "twoCardsHTMLByteExact": true,
+  "responsiveCSSAndHeadingsUnchangedExceptUnusedFooterRule": true,
+  "onlyDeletedArchiveSectionFooterUnusedMoreCSS": true,
+  "destinationPagesUntouched": true,
+  "before": {
+    "bytes": 5035,
+    "sha256": "78b4ab595ea0419741027317a5168c400a3e3ca35967756795bad4dd709f8236"
+  },
+  "after": {
+    "bytes": 1472,
+    "sha256": "3c0eddc2d787c12592d39b5015509edce01d9eb2e130e3d8fd24749d28d36364"
+  },
+  "manualConvention": "Gameplay/themes/UI through release candidate; UI also stable button; 3D assets stay DSH. Documentation only, no additional links/service.",
+  "browserScope": "No newbrowser/deps/hardware; sourceparser+HTTPchecks only/notbrowserPASS"
+}
