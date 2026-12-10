@@ -1,0 +1,14 @@
+{
+    "Id": "IEP58TFDZTTYZMP5W9F67K1R0O",
+    "Status": "Completed",
+    "CreateTime": "2026-12-10T14:18:11.819000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/release/0.1.4/*"
+            ]
+        },
+        "CallerReference": "cli-1796912291-633273"
+    }
+}

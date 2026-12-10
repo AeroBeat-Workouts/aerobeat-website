@@ -1,5 +1,15 @@
 # Republish frozen R10 to private 0.1.4 only
 
+## Delivered09:16 — HTTP correspondence, not performance approval
+
+Pushed websitecheckpoint0344e5cce70c62046510485e04786eba98d70575 BEFOREprivatecloudwrites; source80372e57f864353ad04d93871d8d3cca26600714/build549/frozen dist used ASIS without rebuild/labeloverlay/hashedJSedit/newerWIP. SevenminimalPUTs: fivechangedJSassets first, integration.html last plus normal S1index.html alias mapping. Oldassets/fonts retained/no deletes/rootdeploy/broad sync/Gitbinarycopy. Published frozen92files/68,216,249B exact actualHTTP200/fullSHA/normalMIME/no-cache/originalprivateCSP, plusindex/directoryaliasexactintegration. Entry2197B/761cf5bd101a83432f1549e9275fade7dc47f21b4b06554b61e09ecfbab44d55, main4406140B/eaafbf884db922c8b4364c21a17e7f176e63c9cc83bdaf4c7ae3b8c0a66b5a3a, worker95705B/3f237168111b00f494974960249c0e78b648705f17ce1cf0b4834cf7cf930cfa.
+
+Playable https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html . EARLYURL+all3fullSHA/bytes/source sent09:16report360f6fff for467+C4 BEFORECF/fullproof. CF IEP58TFDZTTYZMP5W9F67K1R0O Completed ONLY /review/release/0.1.4/*; no root/latest/hub invalidation. Root/reviewlatest/two-buttonhub1472B3c0eddc2/Home6c02f/gallery/I8cff7viewer/CSSec7/original6cPNG/legal/CSP exactfreshbeforeafter. No stablepromotion/privateAPI/customerdata/auth/mute/testactors/devicechanges.
+
+Historical0.0.153proofmeta preserved in measuredHTML; privateproduct0.1.4 envelope/prefix unchanged. Faster firstsong preparation/decodeinPreview and validatedinmemoryactivation still sourcepairedQ2strict3.142s/Q3strict2.540s/action2.598s1.984s: BOTHFAIL50msincludingPreview, knownstuttersremain. AvailabilityapprovalNOTperformancewaiver. No new publicbrowser/native/golden/hardware/testactor gate or HTTPasfunctional/performancePASS; source467 owns measurement/pairedQuest/sourcecleanup12actorsanddeviceclaims.
+
+Evidence/private-014-r10-republish/{manifest,protected-before,early-live,invalidation,public-results}.json records actual92fileclosure/minimaldelta/uploadorder/sourcepins/privateindexmapping and outsidepreservation. Jobs656/659/661 collected; ownhelpercleanup/finalproofpush then STOP/GitFREE. Parentd0w25ledgerREADONLY/normalclosearchiveafterdelivery. StandingAMreadseparateparent/P3separate/allforeign.tmp/WIP/privatefailedcitedhistory preserved.
+
 Owner6364 / Bead d0w25 in progress. Derrick08:57 through C4 authorizes the same private candidate publication path as S1, not stable release/promotion. 6364 is sole publisher. Sourceowner467 provided the already paired-real-Quest-tested frozen artifact and exact hashes. No rebuild, restaging into a new build, newer SDK039/Renderer8f, customer/test actor or device work.
 
 ## Exact frozen input
