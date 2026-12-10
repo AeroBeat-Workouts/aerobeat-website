@@ -1,6 +1,8 @@
 # Keep only the two latest review buttons
 
-## Delivery complete08:24 — exactly two anchors, hub only
+## Complete08:26 — exactly two anchors, hub only
+
+Parent read actual26line hub: exact two titles/order/absolute URLs/disclaimer, no archive/footer/otheranchor. All old destinations remain in place. Source/actualHTTPaliases-CSP checks pass; no actual browser layout run or claim. Finalprooff0ed043a27c36cecca5b46c4eefb9c56e2b66235 pushed/upstreamaligned; all612613614615616jobs collected/no scratch/browserresources/GitFREE/foreign.tmp protected. Normally close6hd3h/archive/pushdocs only; no further product/public writes, test gate or follow-up.
 
 Checkpoint71d9356 pushed before code. Coherent source8aaa31a02dadd7a5770b6b24f7fd8835401cc86b pushed BEFOREONEhubHTMLPUT. Actualhub/directalias200/1472B/SHA3c0eddc2d787c12592d39b5015509edce01d9eb2e130e3d8fd24749d28d36364/HTMLUTF8/no-cache/originalCSP. EARLYliveURL/source/fullSHA sent08:23report90932194 toparentforC4 BEFORECF/paperwork.
 
