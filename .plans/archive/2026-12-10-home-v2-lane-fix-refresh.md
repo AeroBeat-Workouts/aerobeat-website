@@ -1,6 +1,6 @@
 # Publish Home disabled-lane flash and Premium fix
 
-Owner6364 / Bead bd6ft in progress. Owner813 C4-approved handoff05:05. Existing Home publisherde168 owns the free website Git lane; preserve foreign.tmp. Same Home/gallery folder, no runtime implementation or broader release.
+Owner6364 / Bead bd6ft — delivery complete, normal closure05:13. Parent read current plan and full16line closure; finalproofffce4c3d47093a04bf8301e29f990e2036c35381 pushed/upstreamaligned. Archive and push docs only; no additional public writes, runtime fixes or tests. Owner same-bundle9296/3known+focused13/13 remains attributed, not publisher browser acceptance. Owner813 C4-approved handoff05:05. Existing Home publisherde168 owns the free website Git lane; preserve foreign.tmp. Same Home/gallery folder, no runtime implementation or broader release.
 
 ## Current delivery
 
