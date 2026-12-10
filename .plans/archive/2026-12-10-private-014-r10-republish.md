@@ -1,6 +1,10 @@
 # Republish frozen R10 to private 0.1.4 only
 
-## Delivered09:16 — HTTP correspondence, not performance approval
+## Complete09:21 — HTTP correspondence, not performance approval
+
+Parent read current plan and actual entry/main readback receipt. All92fileclosure/threefullhashes/privatealiasmapping/CDN/outside preservation checks complete; finalproof48dcf38ec7879ef8bd3c591f26c82a9c20928a34 pushed/upstreamaligned. All656659661665jobs collected/helperremoved/frozenartifact preserved/GitFREE. Normally close d0w25/archive/pushDOCSONLY; no further public writes or browser/native/performance test. Stable/latest/hub/customerdata remain unchanged. Known50ms failures/stutters still source-owned and explicitly unwaived; no new owned follow-up.
+
+Separate standing morning maintenance Dec10 completed09:10: natural07:30:50.713/128inspected86ready42excluded/zero failures-pending-submitted-queued/cursor360remaining3975bounded; actualDec10/11metadataANDpackages8songsPASS/654exit0collected. Checkeddate2026-12-10 persisted; no writingnightly/retry/email/settings changes or repeat today.
 
 Pushed websitecheckpoint0344e5cce70c62046510485e04786eba98d70575 BEFOREprivatecloudwrites; source80372e57f864353ad04d93871d8d3cca26600714/build549/frozen dist used ASIS without rebuild/labeloverlay/hashedJSedit/newerWIP. SevenminimalPUTs: fivechangedJSassets first, integration.html last plus normal S1index.html alias mapping. Oldassets/fonts retained/no deletes/rootdeploy/broad sync/Gitbinarycopy. Published frozen92files/68,216,249B exact actualHTTP200/fullSHA/normalMIME/no-cache/originalprivateCSP, plusindex/directoryaliasexactintegration. Entry2197B/761cf5bd101a83432f1549e9275fade7dc47f21b4b06554b61e09ecfbab44d55, main4406140B/eaafbf884db922c8b4364c21a17e7f176e63c9cc83bdaf4c7ae3b8c0a66b5a3a, worker95705B/3f237168111b00f494974960249c0e78b648705f17ce1cf0b4834cf7cf930cfa.
 
