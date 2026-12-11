@@ -1,6 +1,14 @@
 # Home WIP VR repair publication
 
-Status: Hold explicitly released by C4; waiting for exact replacement artifact handoff. Owner6364. Bead aerobeat-web-assembly-rz4ev.
+Status: Replacement handoff received; executing approved Home-only WIP delivery. Owner6364. Bead aerobeat-web-assembly-rz4ev.
+
+## Exact replacement intake — December11,18:37
+
+872 supplies a frozen read-only copy of the actual deployed verified pair on pico: `/home/derrick/.cache/aerobeat-latest/frozen/mock-5630767d-ui8b874ede-1835/`. Tuple menu-layouts5630767df530bdfbc4e1d475bc76d730b9d74351 + UI8b874eded45fb1620ef3938fa7410a46b63cfa0e. Source index SHA8c235e11f8c42f04ea519856e3a6c401635bec95f22f35b804eb8471ae50757d; mainassets/index-BN9rXTVq.js SHA25fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86/3,193,742B, identical to actual deployed bodies.
+
+The source copy contains pipeline-only additions. Per872 handoff, EXCLUDE loader.js, xr-emulator.js, latest.json and status.json from Home publication, remove ONLY the pipeline loader script tag and #aerobeat-latest-banner element from the published entry, then apply the existing WIP title metadata. Do not mutate the frozen input or compiled assets; record the transformed entry hash honestly. These are minimal host-envelope removals, not a new build or product UI. Preserve the existing Home review README WIP status and truthful known limits. Do not import rolling-pipeline autoload/emulator/status into the pinned Home review.
+
+Parent read default-home-review.md in full: deployed latest-ui focused27/0 + reviewer39b33 GO for default-entry P0, not physical Quest/global release. Its localCx/a868 addendum is a DIFFERENT build and not the chosen artifact. No held737/b303 or localCx substitution. Continue source checkpoint/push before minimal normal assets/entries, Home-only CDN refresh, immediate actual URL/mainhash813+C4, then scoped correspondence/outside preservation and normal close/archive/push. The earlier release request below is historical; this exact handoff resolves it.
 
 ## Current decision — December11,18:29
 

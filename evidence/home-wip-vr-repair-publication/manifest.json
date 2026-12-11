@@ -1,0 +1,121 @@
+{
+  "sourceDirectory": "/home/derrick/.cache/aerobeat-latest/frozen/mock-5630767d-ui8b874ede-1835",
+  "sourceConsumer": "5630767df530bdfbc4e1d475bc76d730b9d74351",
+  "sourceUI": "8b874eded45fb1620ef3938fa7410a46b63cfa0e",
+  "manifest": [
+    {
+      "path": "assets/01-wrist-trace-8gZ4HERs.svg",
+      "bytes": 556,
+      "sha256": "835af0fa63696f8e729c36a72e64849438099cd73afe2d979aca60c2061358d8"
+    },
+    {
+      "path": "assets/Barlow-Light-_Y4DMglb.ttf",
+      "bytes": 103136,
+      "sha256": "20b1375c0c6606701867bf34c7cc97f44087850567a36587d25abb9510b183cc"
+    },
+    {
+      "path": "assets/Exo2-Italic_wght_-CVPz_sQ-.ttf",
+      "bytes": 302556,
+      "sha256": "bad568cea9ed23d6ae4aea41ad3f7747752952aabdd85d7f01474af392a21b32"
+    },
+    {
+      "path": "assets/Michroma-Regular-1RB_5SuF.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87"
+    },
+    {
+      "path": "assets/beatsaver-D52GFjGn.png",
+      "bytes": 1721,
+      "sha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d"
+    },
+    {
+      "path": "assets/index-BN9rXTVq.js",
+      "bytes": 3193742,
+      "sha256": "25fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86"
+    },
+    {
+      "path": "assets/provider-wrist-trace-BpisMAGG.svg",
+      "bytes": 510,
+      "sha256": "3fc0005e76bb85eb9db41eb05636dc64ccf68a220e8ec4b537673a1a8d7cf75f"
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f"
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "bytes": 1417,
+      "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433"
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "bytes": 135204,
+      "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60"
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "bytes": 133600,
+      "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2220,
+      "sha256": "8c235e11f8c42f04ea519856e3a6c401635bec95f22f35b804eb8471ae50757d"
+    },
+    {
+      "path": "previews/frutiger-aero.jpg",
+      "bytes": 35668,
+      "sha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012"
+    },
+    {
+      "path": "previews/frutiger-aqua.jpg",
+      "bytes": 27164,
+      "sha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4"
+    },
+    {
+      "path": "previews/new-years.jpg",
+      "bytes": 22372,
+      "sha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3"
+    },
+    {
+      "path": "previews/winter-holidays.jpg",
+      "bytes": 32344,
+      "sha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609"
+    }
+  ],
+  "count": 16,
+  "bytes": 4290949,
+  "main": {
+    "path": "assets/index-BN9rXTVq.js",
+    "bytes": 3193742,
+    "sha256": "25fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86"
+  },
+  "sourceEntry": {
+    "bytes": 2220,
+    "sha256": "8c235e11f8c42f04ea519856e3a6c401635bec95f22f35b804eb8471ae50757d"
+  },
+  "servedEntry": {
+    "bytes": 1773,
+    "sha256": "a78828ac06b63e673affd392cc8939933dea7e973d3e0756129afa16f107a6b6"
+  },
+  "servedREADME": {
+    "bytes": 70261,
+    "sha256": "e08dd28e12ece65fe1a665dea9ca513d37e360af3e71febca7ea20a6a43d498f"
+  },
+  "priorREADMEsha": "a9f665709738abec2fc5ff4d666af057c8c5473641d35cdde7a9c2dc1c6057c8",
+  "approvedEnvelopeChanges": [
+    "RemoveexactloaderTAG",
+    "RemoveexactlatestbannerELEMENT",
+    "SameexistingWIPtitlemetadata"
+  ],
+  "excludedPipelineFiles": [
+    "loader.js",
+    "xr-emulator.js",
+    "latest.json",
+    "status.json"
+  ],
+  "normalClosure": "SameHomeWIPentry/assets/fonts/previews; existinggallery/docs/report/historyleftunchanged, no newimages or proofrelabel",
+  "knownLimits": "**Status: WORK IN PROGRESS \u2014 default Home v2 VR-repair review.** Verified pair menu-layouts5630767df530bdfbc4e1d475bc76d730b9d74351 + UI8b874eded45fb1620ef3938fa7410a46b63cfa0e. Main index-BN9rXTVq.js SHA25625fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86. Source reports deployed default Home v2 without debug axes, focused27/0 and reviewer39b33 GO for default-entry P0 only. These are source-attributed, not global release, physical Quest, formal golden or performance acceptance. Earlier26/localCx-a868/held737-b303 are different historical builds, not this pair. Existing global gaps remain unwaived; gallery/history/captures below are unchanged and not current-pair proof. Home entry excludes rolling loader/banner and uses the existing WIP title metadata; compiled assets are unchanged. Future publishing requires a new handoff.",
+  "hold": "ExplicitC4releasedONLYnew5630767d/UI8b874ede; held737/b303neverpublished/localCxnotused"
+}
