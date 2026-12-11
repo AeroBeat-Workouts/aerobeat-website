@@ -1,6 +1,8 @@
 # Stage native-original RC2 separately
 
-## Staged10:43 — unlinked URL, no playability acceptance
+## Complete10:47 — separate unlinked staging, no playability acceptance
+
+Parent read the actual200 entry/hash/CDN receipt and checked upstream-aligned website status. All97 frozen files and normal aliases match; existing0.1.4 and other protected pages remain untouched. C4 and467 received the urgent URL/hash at10:44 before final paperwork. Proof91c11a20ad2162785fafa5e7a7b66393b46a5981 is pushed. Jobs431/432/434/435 are collected, own helpers removed, immutable input and unrelated work preserved, Git lane free. Close only this staging task normally and archive the plan; no further uploads, QA loops, promotion, codec removal or source work is assigned. Unlinked does not mean access-controlled.
 
 Frozen ASIS97files/69,007,574B from exactlocal dist-dec11-native-original-rc2. Root eecf622c2469563f930752e62c367517c3e0fb01; sourceNative731c4203/UIA2a74055030bf4c06b40db4a5d54098c3c5579007f/audio042439-authoring54/gameplay44bcfcdP0obstacle746 supplied. Checkpointb6aaeac3a84aaaba1578dde8cd03470b450daaad+fullfrozenmanifest pushed BEFOREcloudwrites. No source467worktree/Git/hashedasset/frozendisk edits or rebuild.
 
