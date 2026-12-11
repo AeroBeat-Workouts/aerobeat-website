@@ -1,0 +1,14 @@
+{
+    "Id": "I4509AKX4BRMHQ42O26NHKK0QX",
+    "Status": "Completed",
+    "CreateTime": "2026-12-11T15:43:12.378000+00:00",
+    "InvalidationBatch": {
+        "Paths": {
+            "Quantity": 1,
+            "Items": [
+                "/review/release/0.1.4-rc2/*"
+            ]
+        },
+        "CallerReference": "cli-1797003792-770749"
+    }
+}
