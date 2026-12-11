@@ -1,6 +1,8 @@
 # Publish A2 as a labelled work-in-progress UI review
 
-## Delivered11:55 — one-off WIP only
+## Complete12:00 — one-off labelled WIP delivery only
+
+Parent read the actual entry/WIP receipt and current plan, and checked upstream alignment. Main compiled hash is exact; the existing title/README metadata clearly marks WIP. The15 normal files plus README/aliases match the documented expected bodies, including the honest title-only overlay. C4 and813 received early URL/hash at11:55, and813 may unfreeze app assets. Home-only CDN refresh completed. Proof7e8a1252f25e7184bda42154b08f1c062f8d93ad is pushed. Jobs502/505/509/510 collected, own helper/readback scratch removed, foreign WIP/history preserved, Git lane free. Close only cvj4u normally/archive/push; no additional uploads or QA loop. Known issues remain and no clean/RC/release acceptance is claimed. Future issue92 republish needs another source handoff. New latest-pipeline872 owns separate latest prefixes; any hub patch is a separate serialized assignment, not this publication.
 
 WebsiteSOURCEcheckpoint9beb770e2819024a51558fd163f4178b6aaaf995+frozen15normalfilemanifest/metadataoverlay pushed BEFOREpublicwrites. Exactcompiled mainindex-CJYYTk9u.js3218492B/SHAada4b23a4a8febebbc6822b532379750940b65a24b1166c53d0f584c3738dbce ASIS. SDK a74055030bf4c06b40db4a5d54098c3c5579007f/tree37324583. No rebuild/sourceGitmutation/hashededit or wait for sourcecheckpoint/testtool/92fix. 15normalfiles4,314,821sourcebytes; all14normalassets sourceexact, servedindex differs ONLYexistingtitlemetadata by18UTF8bytes (normalserved4,314,839B).
 
