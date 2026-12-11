@@ -1,0 +1,48 @@
+{
+  "checkpoint": "2b2ddcd/pushedbeforeHTMLedit",
+  "sourceParser": "PASS EXACT4anchors/order/labels/URLs/class/warnings/WIP/disclaimer/noarchivefooter",
+  "fourLinks": [
+    {
+      "title": "Latest game (untested)",
+      "href": "https://www.aerobeat-workouts.com/review/latest-game/integration.html"
+    },
+    {
+      "title": "Latest UI review (untested)",
+      "href": "https://www.aerobeat-workouts.com/review/latest-ui/"
+    },
+    {
+      "title": "Latest release candidate",
+      "href": "https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html"
+    },
+    {
+      "title": "Latest UI review (checked/WIP)",
+      "href": "https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2"
+    }
+  ],
+  "noCSSLayoutHeadingFeatureChange": true,
+  "existingRCCardHTMLByteExact": true,
+  "fourthOnlyTitleWIPDistinction": true,
+  "rollingDestinationsReadOnceActual200": [
+    {
+      "path": "/review/latest-game/integration.html",
+      "bytes": 2524,
+      "sha256": "3830f3328fc2100ae089ce44f3e34288477f7970ae3dabe3bd354d686a0502e3"
+    },
+    {
+      "path": "/review/latest-ui/",
+      "bytes": 2179,
+      "sha256": "acd81e2c22489b44e50a9dd0eb7b53eb39dc2b9a83ce7d411c0e7fbac4698004"
+    }
+  ],
+  "rollingHashesReadinessOnlyNotPermanentBodyPins": true,
+  "pipelineOwner": "872/NOTpublisherwritesbuildsorAPIwork",
+  "before": {
+    "bytes": 1472,
+    "sha256": "3c0eddc2d787c12592d39b5015509edce01d9eb2e130e3d8fd24749d28d36364"
+  },
+  "after": {
+    "bytes": 1950,
+    "sha256": "638f4d3765af9968355ac7385059123eb103bc146be4dac5a06f1aac5f94c8ab"
+  },
+  "scope": "navigation+HTTPonly/notbrowsernativefunctionalacceptance"
+}
