@@ -1,5 +1,17 @@
 # Publish A2 as a labelled work-in-progress UI review
 
+## Delivered11:55 — one-off WIP only
+
+WebsiteSOURCEcheckpoint9beb770e2819024a51558fd163f4178b6aaaf995+frozen15normalfilemanifest/metadataoverlay pushed BEFOREpublicwrites. Exactcompiled mainindex-CJYYTk9u.js3218492B/SHAada4b23a4a8febebbc6822b532379750940b65a24b1166c53d0f584c3738dbce ASIS. SDK a74055030bf4c06b40db4a5d54098c3c5579007f/tree37324583. No rebuild/sourceGitmutation/hashededit or wait for sourcecheckpoint/testtool/92fix. 15normalfiles4,314,821sourcebytes; all14normalassets sourceexact, servedindex differs ONLYexistingtitlemetadata by18UTF8bytes (normalserved4,314,839B).
+
+Actual https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 entry1870B/SHA42ec78435304ef6ef6b28231280a1b60aad000583a5e6c4304f92f5e502b664c/directalias200/HTMLUTF8/no-cache/originalCSP. Sourceentry1852B/22c5bf34380fb1dca8e0482f681f127bb33dd78db07be68604d4fd91c48b4545 remainsuntouched. ExistingHTMLtitle metadata now AeroBeat — WIP UI review; existingreviewREADMEstatus metadata now WORK IN PROGRESS — A2 UI review, knownissues/historicalgallery-notA2proof at top. README70020B/SHA7a34030eb54921d9ffc5b6e46f962ffd4a808ed7611b8de135ea1a914d588770. No newbanner/layout/UIfeature or hashedJSmutation; labeloverlaydistinctfromfrozenbody explicitlyrecorded.
+
+Minimal7PUT=5normalassets(main+3brandfonts+wristSVG) first, READMEstatus+index last. Existinggallery/history/images/captures ASIS, no rerender/recapture/restampedgoldens. EarlyactualURL/mainfullSHA/WIPstatus sent11:55report7354908c toparentfor813+C4 BEFOREfullproof/docs; source813mayunfreezeappassets, remainingverificationusedpinnedmanifestHTTPnotmutableWIP. CF IBQ0IKZZLKW1ZDJA12C58P1SVS Completed ONLY /review/home-v2/*; no root/latest/hub/014RC1/unlinkedRC2/Rail76purge. Actual15normalHTTPbodies+README/aliases fullSHAbytes/MIMEcacheCSP exactexpected.
+
+Freshoutsidebeforeafter exact014RC1entry8111/mainBXy54f4/workerBZQ6aba, unlinkedRC2entrya246/mainAApy7dba, hubtwoanchors1472B3c0eddc2/root/latest/Rail76/CSSec7/original6c/legal/gallery/CSP. No otherprefix/customerdata/APIauthmute/actors/devices/sourceWIP changes/no deletes/broad sync/rootdeploy. Not cleanUI/RC/release/functionality/performanceacceptance; sourceknownlimits below remain OPEN/attributed, no publisherbrowsernativegoldenhardwareperfgate. Later92republishREQUIRESnewhandoff/no automaticadoption.
+
+Evidence/home-v2-a2-wip-publication/{manifest,delta,protected-before,early-live,invalidation,public-results}.json plus index-wip.html/README-wip.md records exactlabeloverlay. Jobs502/505/509collected; ownscratchcleanup/finalproofpush thenSTOPGitFREE. Childcvj4uledgerREADONLY/parentnormalclosearchiveafterWIPdelivery. Foreign.tmp/WIP/privatefailedcitedhistoryretained; Dec11AMalreadydone/pibkdforeign.
+
 Status: In progress. Owner6364. Bead aerobeat-web-assembly-cvj4u.
 
 ## Authorized exception
