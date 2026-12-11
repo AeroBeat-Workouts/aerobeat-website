@@ -1,0 +1,106 @@
+{
+  "sourceDirectory": "/home/derrick/.dsh/projects/aerobeat/aerobeat-web-assembly-menu-layouts/design/menu-layouts",
+  "sourceConsumer": "bb163272/PUSHED",
+  "sourceUI": "b47a5ab6127b9f2ca0369015f0560d960b4e42c8/tree13b13cac",
+  "manifest": [
+    {
+      "path": "assets/01-wrist-trace-8gZ4HERs.svg",
+      "bytes": 556,
+      "sha256": "835af0fa63696f8e729c36a72e64849438099cd73afe2d979aca60c2061358d8"
+    },
+    {
+      "path": "assets/Barlow-Light-_Y4DMglb.ttf",
+      "bytes": 103136,
+      "sha256": "20b1375c0c6606701867bf34c7cc97f44087850567a36587d25abb9510b183cc"
+    },
+    {
+      "path": "assets/Exo2-Italic_wght_-CVPz_sQ-.ttf",
+      "bytes": 302556,
+      "sha256": "bad568cea9ed23d6ae4aea41ad3f7747752952aabdd85d7f01474af392a21b32"
+    },
+    {
+      "path": "assets/Michroma-Regular-1RB_5SuF.ttf",
+      "bytes": 64344,
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87"
+    },
+    {
+      "path": "assets/beatsaver-D52GFjGn.png",
+      "bytes": 1721,
+      "sha256": "72f941e5e4d374e74cebefccf107c55d44d753fe392de183bfbb79ecc7bb646d"
+    },
+    {
+      "path": "assets/index-CzrWg-Pb.js",
+      "bytes": 3219463,
+      "sha256": "a4611577e7a47c440e195d732c6ed004b3852e701f3e74a6c14f054d2373f64c"
+    },
+    {
+      "path": "assets/sky-kloofendal48-upper.jpg",
+      "bytes": 234395,
+      "sha256": "611faeae3baf0d832743d8b12ca6bb7494234e27ce36eacdb69e100253023b7f"
+    },
+    {
+      "path": "fonts/GUST-FONT-LICENSE.txt",
+      "bytes": 1417,
+      "sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433"
+    },
+    {
+      "path": "fonts/aqua-sans-bold.otf",
+      "bytes": 135204,
+      "sha256": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60"
+    },
+    {
+      "path": "fonts/aqua-sans-regular.otf",
+      "bytes": 133600,
+      "sha256": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1852,
+      "sha256": "78db5d3ac9a52d0b9fb455e64f545a274e6360923ef63ca51befede03c44f569"
+    },
+    {
+      "path": "previews/frutiger-aero.jpg",
+      "bytes": 35668,
+      "sha256": "b29183b40ed81df948b31b6242359f27cdfb9dc32dfa4cb58fe7db6c6772e012"
+    },
+    {
+      "path": "previews/frutiger-aqua.jpg",
+      "bytes": 27164,
+      "sha256": "798be7bb09f78347031723071b2c655e9ddcfe9e06c88d2ac717b1f59a5d6ad4"
+    },
+    {
+      "path": "previews/new-years.jpg",
+      "bytes": 22372,
+      "sha256": "caecbcb112c01bf606dfbf06a1b113c3e7842705ee3b93e263c838ad3cbc41a3"
+    },
+    {
+      "path": "previews/winter-holidays.jpg",
+      "bytes": 32344,
+      "sha256": "3f74543f1f4894fa26e12304b623dcfb9588dbef586b83597bc55c6fc2c00609"
+    }
+  ],
+  "count": 15,
+  "bytes": 4315792,
+  "main": {
+    "path": "assets/index-CzrWg-Pb.js",
+    "bytes": 3219463,
+    "sha256": "a4611577e7a47c440e195d732c6ed004b3852e701f3e74a6c14f054d2373f64c"
+  },
+  "WIPMechanism": "SameA2 existingHTMLtitlemetadata+reviewREADMEstatus; no banner/layout/hashededit",
+  "sourceEntry": {
+    "path": "index.html",
+    "bytes": 1852,
+    "sha256": "78db5d3ac9a52d0b9fb455e64f545a274e6360923ef63ca51befede03c44f569"
+  },
+  "servedEntry": {
+    "bytes": 1870,
+    "sha256": "747219800ad7a71dca27f0737227fc16d75f3aa131db0ba5b4fae1539ece4b45"
+  },
+  "servedREADME": {
+    "bytes": 70207,
+    "sha256": "a9f665709738abec2fc5ff4d666af057c8c5473641d35cdde7a9c2dc1c6057c8"
+  },
+  "priorREADMEsha": "7a34030eb54921d9ffc5b6e46f962ffd4a808ed7611b8de135ea1a914d588770",
+  "knownLimits": "**Status: WORK IN PROGRESS \u2014 reviewed A3 UI candidate.** Consumer bb163272; UI b47a5ab6127b9f2ca0369015f0560d960b4e42c8/tree13b13cac. Main index-CzrWg-Pb.js SHA256 a4611577e7a47c440e195d732c6ed004b3852e701f3e74a6c14f054d2373f64c. Source reports 525 correct-route eight states/13 captures pass; 526222 pass/one late-driver-inconclusive interruption; fresh review 2ff88889 of13 JPG+12 PNG found no further visible in-scope changes. These are attributed qualitative source results, not formal pixel fidelity, physical Quest or global RC acceptance. Root XR Info logical/physical hover remains open. Interruption is unverified, not an SDK defect; no delivered WebGL video. Existing gallery/history/captures below are unchanged and are not A3 proof. Further republishing requires a new source handoff.",
+  "normalClosure": "Normalcompiledassets/fonts/previews only; galleryhistoryshotsnotupdated"
+}
