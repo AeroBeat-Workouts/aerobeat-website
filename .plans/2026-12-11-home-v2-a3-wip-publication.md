@@ -1,5 +1,17 @@
 # Republish reviewed A3 as WIP
 
+## Delivered12:39 — reviewed A3 WIP only
+
+Sourcewebsitecheckpoint426bd3c4e92c9f5243b51f26ace95fed3cd41855+frozen15normalfilemanifest/WIPmetadata overlay pushed BEFOREpublicwrites. Consumerbb163272PUSHED/UIb47a5ab6127b9f2ca0369015f0560d960b4e42c8/tree13b13cac. Mainindex-CzrWg-Pb.js3219463B/SHAa4611577e7a47c440e195d732c6ed004b3852e701f3e74a6c14f054d2373f64c frozenASIS/no rebuild/sourceGitmutation/hashededit. Minimal3PUT=onecompiledmainasset BEFOREexistingREADMEstatusA3/index. Alloldassets retained/no delete.
+
+Actual https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 entry1870B/SHA747219800ad7a71dca27f0737227fc16d75f3aa131db0ba5b4fae1539ece4b45/directqueryaliases200/HTMLUTF8/no-cache/originalCSP. SameexistingtitleWIPmetadata only: source1852B/78db5d3ac9a52d0b9fb455e64f545a274e6360923ef63ca51befede03c44f569→served+18UTF8bytes; no banner/layoutfeature. README70207B/SHAa9f665709738abec2fc5ff4d666af057c8c5473641d35cdde7a9c2dc1c6057c8 topstatusWORK IN PROGRESS — reviewed A3 UI candidate; historicalcontent preserved/notA3proof. Gallery/history/images unchanged/no newcaptures/rerender/restampedgoldens.
+
+EARLYactualURL/mainfullSHA/WIP/unfreeze receipt12:39report4bdeeab0 toparentfor813+C4 BEFOREfullproof/docs. 813canunfreezeappassets; allsubsequentverificationusedpinnedmanifestHTTP/no mutableWIPread. Actual15normalHTTPfiles source4,315,792B/served4,315,810B(titleoverlay) allfullSHAbytes/MIMEcacheCSP exactexpected plusREADMEmetadata/aliases. CF I8WWKW8HWACTO3M05SYJNGYNFB Completed ONLY /review/home-v2/*.
+
+Freshoutsidebeforeafter exactRC1entry/main/worker,separateRC2entry/main,hub1472twoanchors/root/latest/Rail76viewer+monorail/CSSec7/original6c/legal/gallery/CSP. Pendingpq442hubplan awaits872both200/newhandoff—notedited orpublished; no latestgame/latestUIpipelinewrites. No otherprefix/customerdata/APIauthmute/device/actor changes. Source5258states13capturespass/526222pass1late-driver-inconclusive/2ff88889all13JPG12PNGno further visibleinscopechanges ATTRIBUTED qualitativeonly/notformalpixel/physicalQuest/globalRC. RootXRInfohoveropen/interruptionunverifiednotSDKdefect/noWebGLvideo/newpublisherbrowsernativegate. Futurepublishrequiresnewhandoff.
+
+Evidence/home-v2-a3-wip-publication/{manifest,delta,protected-before,early-live,invalidation,public-results}.json plusindex-wip.html/README-wip.md. Jobs572/578/579collected; ownhelpercleanup/finalproofpush thenSTOPGitFREE. Parentio5w4ledgerchildREADONLY/normalclosearchiveafterdelivery. Allforeign.tmp/sourceWIP/privatefailedcitedhistoryretained/Dec11AMalreadydone/pibkdforeign.
+
 Status: In progress. Owner6364. Bead aerobeat-web-assembly-io5w4.
 
 C4 preapproved at11:59: take A3, recapture, fresh review, then publish immediately on existing Home review with same WIP label/known issues. Source813 confirms prerequisites complete. Parent read review-a3-r1.md lines1–65: qualitative notes review, not pixel fidelity/global acceptance.
