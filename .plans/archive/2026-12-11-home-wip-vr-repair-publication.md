@@ -1,6 +1,8 @@
 # Home WIP VR repair publication
 
-## Delivered18:50 — exact released default-Home pair, WIP only
+## Complete18:55 — exact released default-Home pair, WIP delivery only
+
+Parent read actual entry/WIP readback and this plan, and verified upstream-aligned status. All16 normal expected bodies plus README/aliases match the documented source/envelope transformation; Home-only CDN refresh complete. C4 and813 received early URL/full hashes18:51 before closeout. Proofb48976a51f24f5e82bfffa8eb041676fa4bd7090 pushed. Jobs87/89/94/96 collected, own helper removed, frozen input and foreign WIP/history protected, Git lane free. Close rz4ev normally/archive/push; no further upload or acceptance loop. Historical737 hold was obeyed before any upload and explicitly released only for this corrected pair. No global Quest/pixel/release/performance acceptance is added by delivery.
 
 WebsiteSOURCEcheckpointed912549c8207fca98932ca74171da95f2a18925+16normalfilemanifest/approvedenvelope overlay pushed BEFOREpublicwrites. Used ONLYread-onlyfrozenmock-5630767d-ui8b874ede-1835, menu-layouts5630767df530bdfbc4e1d475bc76d730b9d74351/UI8b874eded45fb1620ef3938fa7410a46b63cfa0e. Held737/b303 and localCx/a868 NEVERused/rebuilt/substituted. Mainindex-BN9rXTVq.js3193742B/SHA25fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86 ASIS.
 
