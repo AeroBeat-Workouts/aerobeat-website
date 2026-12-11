@@ -2,6 +2,16 @@
 
 Status: In progress. Owner: 6364. Bead: aerobeat-web-assembly-3f6vm.
 
+## Delivered07:07 — RC1 UI feedback only
+
+Exact frozen98files/69,434,957B verified beforecloudwrites and fullysource-exactactualHTTP200 afterprivate014publication. WebsiteSOURCEcheckpoint31091f75f0ac50d6b93babce0c982126c3965866 and fullfrozenmanifest pushed BEFOREcloudwrites. Minimal13PUTs=11changedassets first, integration2197B+normalASISindexalias last. Oldassets retained/no delete/rebuild/hashededit/sourceworktreeGitmutation/Gitbinarycopies. Historicalproofmeta preserved, same existingR10privateindexmapping.
+
+Playable https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html . CF I3ACBSNSWEIM84V2F60PU8YCSG Completed ONLY /review/release/0.1.4/* before requiredEARLYhandoff07:07reportb817d0a6 toparentforC4, BEFOREfulloutsideproof/finaldocs. Actual ENTRY2197B/SHA8111bd2a5085bc94008981a89d708aa98d1ec22a178d7d8a2b0d872a1704005f; MAINintegration-BXyB3ftc.js4379486B/SHA54f4e26dd3f6e54b2e42ec52c62a369e4cbd30576278010fe3d31cdffc1684c8; WORKERpackage-import-worker-BZQHjPBc.js107430B/SHA6aba1c0f5eb3925bc179c10464c25d36a994184a83d100a2952898c2c2dfc5ad. NormalHTMLtext/html+JSapplication/javascript/no-cache/originalCSP; all98fileMIMEcacheCSPhashbytes+indexdirectoryaliasesverified.
+
+Freshroot/latest/two-buttonhub1472B3c0eddc2/Home/gallery/Rail76viewer+monorail/themeCSSec7/original6chistory/legal/CSP exactbeforeafter. Onlyprivate014PUT/CF, no outsideproduct/customerdata-authmute/actor/devicewrites. Source96/96IWERspacekey+VRSearchrow0PASS attributed; HTTPdoesNOTnewpublicfunctionalphysicalgoldenperformancePASS. RC2OptionABeatSaverOggVorbisdecodefix NOTincluded/source467stillinprogress—notgate/notwaitedfor.
+
+Evidence/private-014-rc1-ui-publication/{manifest,delta,protected-before,uploaded,invalidation,early-cf-complete,public-results}.json. Jobs236/237/238 collected; ownhelpercleanup/finalproofpush thenSTOPGitFREE. Parent3f6vmledgerREADONLY/normalclosearchiveafterdelivery. Foreign.tmp/WIP/privatefailedcitedhistory untouched. Dec11AMnotdue07:04/notrun/notourtask.
+
 ## Decision and next check
 
 C4 relays Derrick's request to publish immediately. Use the frozen RC1 build without rebuilding or changing its files. Follow the existing R10 private-candidate mechanism documented in `.plans/archive/2026-12-10-private-014-r10-republish.md`. Next: verify the supplied entry hash, record main/worker hashes and the full local file set, then publish only the private candidate.
