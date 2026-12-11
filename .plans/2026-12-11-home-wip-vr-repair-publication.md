@@ -1,6 +1,12 @@
-# Home WIP VR repair publication — explicit HOLD
+# Home WIP VR repair publication
 
-Status: HOLD, waiting for a corrected source handoff. Owner6364. Bead aerobeat-web-assembly-rz4ev.
+Status: Hold explicitly released by C4; waiting for exact replacement artifact handoff. Owner6364. Bead aerobeat-web-assembly-rz4ev.
+
+## Current decision — December11,18:29
+
+C4 explicitly RELEASED the hold and directs Home-only WIP publication of NEW menu-layouts5630767d/UI8b874ede. Legacy menu removed/default route goes to Home v2; source reports genuine XR27/0 and fresh reviewer39b33 GO. Parent requested813's exact immutable path, entry/main hashes and bytes. Do not infer the moving consumer directory or publish the older737/b303 artifact. Once the replacement handoff arrives, record its identity and execute the existing Home-only WIP scope below. Early actual served URL/hash toC4+813 before closeout. No rebuild/source Git changes or RC/hub/latest-pipeline publication.
+
+## Earlier hold — preserved history
 
 C4 and813 relayed Derrick's hold at17:24 before publication started. Do NOT publish menu-layouts737f90dac088988ef9064d52a19bbaf02344c33a / index-BcQeqNSD.js / SHA b3030659904d53d0112a528c1a72624e7a3ddf6105e79884507d60b620a50b80. The reviewed native journey passed26/26 locally, but the default entry still reaches the legacy menu and debug axes. That evidence does not resolve the newly reported default-route defect.
 
