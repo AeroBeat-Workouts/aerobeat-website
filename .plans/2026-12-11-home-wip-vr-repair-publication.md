@@ -1,5 +1,19 @@
 # Home WIP VR repair publication
 
+## Delivered18:50 — exact released default-Home pair, WIP only
+
+WebsiteSOURCEcheckpointed912549c8207fca98932ca74171da95f2a18925+16normalfilemanifest/approvedenvelope overlay pushed BEFOREpublicwrites. Used ONLYread-onlyfrozenmock-5630767d-ui8b874ede-1835, menu-layouts5630767df530bdfbc4e1d475bc76d730b9d74351/UI8b874eded45fb1620ef3938fa7410a46b63cfa0e. Held737/b303 and localCx/a868 NEVERused/rebuilt/substituted. Mainindex-BN9rXTVq.js3193742B/SHA25fc9cc34e897a138cd5e10e003be9fa85f3ec920667fd90381eca8c98f70d86 ASIS.
+
+Actual https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 entry1773B/SHAa78828ac06b63e673affd392cc8939933dea7e973d3e0756129afa16f107a6b6 direct+queryaliases200/HTMLUTF8/no-cache/originalCSP. Originalsourceentry2220B/SHA8c235e11f8c42f04ea519856e3a6c401635bec95f22f35b804eb8471ae50757d untouched. ONLYthreeapprovedenvelopechanges: removeexactloaderTAG, removeexactlatestbannerELEMENT, sameexistingWIPtitlemetadata. Excludedloader.js/xr-emulator.js/latest.json/status.json fromnewuploads; no Home autoloader/emulator/statuspipelineimport. No hashedJSedit/newbanner/layout/rebuild/sourceGitmutation/deletion.
+
+Minimal4PUT=2normalassets(main+providerwristsvg) FIRST, READMEWIPstatus+index LAST. READMEnowdefaultHomeV2verifiedpairwithsourceproof/knownlimits;70261B/SHAe08dd28e12ece65fe1a665dea9ca513d37e360af3e71febca7ea20a6a43d498f. SameHomeWIPnormalentry/assets/fonts/previews16files/source4,290,949B/served4,290,502B(enveloperemovals), allactualHTTP200/expectedfullSHAbytes/normalMIMEcacheCSP. Existinggallery/docs/report/history/images preserved/notcurrentpairproof/no capturesrerenderorrestamp.
+
+EARLYactualURL/fullmainSHAbytes/servedentrySHA/WIP receipt18:50reportf65d4fcd toparentfor813+C4 BEFOREfullproof/docs. CF I72YUMXJ57NM0BGW9CSQ4Y82WX Completed ONLY /review/home-v2/*; no rollinglatest-game/latest-ui/private014RC1/separateRC2/hub/rootlatest/Rail76purge. Freshfourcardhub1950B638f4d37/rootlatest/RC1RC2/Rail76/CSSec7/original6c/gallery/report/copyright/legal/CSP exactbeforeafter. No otherprefix/customerdata/authmute/WIP/failedhistory changes.
+
+Sourcefocuseddeployed27/0+39b33GO/defaultHomeV2noaxesATTRIBUTEDnotpublisherbrowser/physicalQuest/globalformalpixelgolden/release/performanceacceptance. Earlier26+localCxhistoricnotthispair; globalgapsunwaived. No newnativebrowserdevicegate. Source813ownsfunctionalfix/872rollingbuilds; publisherdeliveredpinnedcopyonly.
+
+Evidence/home-wip-vr-repair-publication/{manifest,delta,protected-before,early-live,invalidation,public-results}.json plusindex-wip.html/README-wip.md. Jobs87/89/94collected; ownscratchcleanup/finalproofpush thenSTOPGitFREE. Childrz4evledgerREADONLY/parentnormalclosearchive. Allforeign.tmp/sourceWIP/privatefailedcitedhistoryretained/Dec11dailyalreadydone/pibkdforeign.
+
 Status: Replacement handoff received; executing approved Home-only WIP delivery. Owner6364. Bead aerobeat-web-assembly-rz4ev.
 
 ## Exact replacement intake — December11,18:37
