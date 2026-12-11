@@ -1,6 +1,8 @@
 # Publish RC1 for UI feedback
 
-Status: In progress. Owner: 6364. Bead: aerobeat-web-assembly-3f6vm.
+Status: Complete. Owner: 6364. Bead: aerobeat-web-assembly-3f6vm.
+
+Parent verified the actual entry/main/worker HTTP readback and completed private-only CDN receipt. All98 frozen files and normal entry aliases match; protected outside pages remain unchanged. C4 received the required early link and full hashes at07:07, before paperwork. Final proof40994e8b877eaa4d6f8c706cdefe43258ae043a6 is pushed and upstream-aligned. Jobs236/237/238/239 are collected; own helpers removed and Git lane free. Source worktree, frozen input and unrelated `.tmp` are untouched. Close this publication task normally and archive the plan; no further upload or test loop is needed. RC2 audio work remains separately owned by467 and is not included.
 
 ## Delivered07:07 — RC1 UI feedback only
 
