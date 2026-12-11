@@ -1,6 +1,8 @@
 # Add the approved latest-build review buttons
 
-Status: Waiting for destination-ready handoff, not blocked. Owner6364. Bead aerobeat-web-assembly-pq442.
+Status: Executing after872's ready handoff. Owner6364. Bead aerobeat-web-assembly-pq442.
+
+872 confirms both destinations actualHTTP200 at13:20 handoff: latest-game integration entry3830f332…0502e3 (gameca903ee2/UIa2ceca28); latest-ui entryacd81e2c…98004 (mock9b8ebd20/UIa2ceca28). Hashes change automatically; URLs are fixed. Both pages carry latest/untested commit labels. The publisher will read each once before hub mutation, not pin their changing bodies as permanent hub requirements. Use concise first labels 'Latest game (untested)' and 'Latest UI review (untested)', with supplied auto-build warning descriptions. Retain RC disclaimer; fourth 'Latest UI review (checked/WIP)' identifies the existing pinned WIP review, not clean acceptance. Website lane free/current194d8b2 after A3 completion.
 
 ## Current decision
 
