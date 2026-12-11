@@ -1,5 +1,21 @@
 # Add the approved latest-build review buttons
 
+## Delivered13:26 — exactly four cards, navigation only
+
+Read bothrollingURLs ONCEactual200 beforecheckpoint: latest-game2524B/3830f3328fc2100ae089ce44f3e34288477f7970ae3dabe3bd354d686a0502e3, latest-ui2179B/acd81e2c22489b44e50a9dd0eb7b53eb39dc2b9a83ce7d411c0e7fbac4698004. Readinessonly/notpermanentbodypins/notrereadlater. 872ownsautomaticbuilds/uploads/latestprefixes exclusively; publisherdidno pipeline/API/build/sourcework.
+
+Checkpoint2b2ddcd pushed BEFOREHTMLedit; coherentwebsiteSOURCE753c6373b2e8f8317ea34581e8b6c3ef56f14d66 pushed BEFOREONEhubHTMLPUT. Actualhub/directindex200/1950B/SHA638f4d3765af9968355ac7385059123eb103bc146be4dac5a06f1aac5f94c8ab/HTMLUTF8/no-cache/originalCSP. EARLYhubURL/source/bytesSHA/exact4linkresult sent13:26report055d9210 toparentforC4+872 BEFORECF/fullproof.
+
+Final exactorder/labels/absolutehrefs:
+1. Latest game (untested) → https://www.aerobeat-workouts.com/review/latest-game/integration.html . Small: Rebuilt automatically from the newest pushes. May be broken; tests run after each update.
+2. Latest UI review (untested) → https://www.aerobeat-workouts.com/review/latest-ui/ . Small: Rebuilt automatically from the newest UI pushes. May be broken; tests run after each update.
+3. Latest release candidate → https://www.aerobeat-workouts.com/review/release/0.1.4/integration.html . ExistingcardHTML/disclaimer byteexact.
+4. Latest UI review (checked/WIP) → https://www.aerobeat-workouts.com/review/home-v2/?review=home-v2 . Onlytitle changed, notcleanacceptance.
+
+ParserPASS EXACT4anchors/order/labels/URLs/existingcardclass/warnings/WIP/disclaimer/noarchivefooter. CSS/layout/headingsbyteunchanged/no otherfeature. CF I1M4T3Q5NYX6LIAJG081G6A9E1 Completed ONLY /review/ and /review/index.html, NOwildcard. Freshoutsidebeforeafter exactroot/stable/latest/RC1/separateRC2/HomeA3entry+index-CzrWg-Pb.js/Rail76viewer+monorail/CSSec7/gallery/original6c/legal/CSP. No destination/history/otherprefix/customerdatawrites or purge. Sourceparser+actualHTTPnavigationboundaryONLY/no inventedbrowsernativehardwaregate or functionalacceptance.
+
+Evidence/review-hub-four-latest-cards/{source-checks,protected-before,early-live,invalidation,public-results}.json. Jobs649/652/653/655collected/no ownscratchcreated. Finalproofpush thenSTOPGitFREE; parentpq442ledgerchildREADONLY/normalclosearchiveafterdelivery. ForeignWIP.tmp/privatefailedcitedhistoryretained/Dec11dailyalreadydone/pibkdforeign.
+
 Status: Executing after872's ready handoff. Owner6364. Bead aerobeat-web-assembly-pq442.
 
 872 confirms both destinations actualHTTP200 at13:20 handoff: latest-game integration entry3830f332…0502e3 (gameca903ee2/UIa2ceca28); latest-ui entryacd81e2c…98004 (mock9b8ebd20/UIa2ceca28). Hashes change automatically; URLs are fixed. Both pages carry latest/untested commit labels. The publisher will read each once before hub mutation, not pin their changing bodies as permanent hub requirements. Use concise first labels 'Latest game (untested)' and 'Latest UI review (untested)', with supplied auto-build warning descriptions. Retain RC disclaimer; fourth 'Latest UI review (checked/WIP)' identifies the existing pinned WIP review, not clean acceptance. Website lane free/current194d8b2 after A3 completion.
