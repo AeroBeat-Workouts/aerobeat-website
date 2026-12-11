@@ -1,6 +1,8 @@
 # Add the approved latest-build review buttons
 
-## Delivered13:26 — exactly four cards, navigation only
+## Complete13:30 — exactly four approved cards, navigation only
+
+Parent read actual hub lines15–28: four exact links/order, untested warnings, unchanged RC disclaimer and checked/WIP distinction. Source parser and actual HTTP aliases pass; CF completed only hub directory/index aliases. Finalproof684098550222c9a9f70b99e70276054038492f06 pushed/upstream-aligned. All649/652/653/655/656jobs collected/no own scratch/Git lane free/foreign work protected. C4 and872 received early live URL/result13:27. Normally close pq442/archive/push only; no additional public writes or test loops. Automatic latest builds remain872-owned, and no test PASS or clean acceptance is implied by the cards.
 
 Read bothrollingURLs ONCEactual200 beforecheckpoint: latest-game2524B/3830f3328fc2100ae089ce44f3e34288477f7970ae3dabe3bd354d686a0502e3, latest-ui2179B/acd81e2c22489b44e50a9dd0eb7b53eb39dc2b9a83ce7d411c0e7fbac4698004. Readinessonly/notpermanentbodypins/notrereadlater. 872ownsautomaticbuilds/uploads/latestprefixes exclusively; publisherdidno pipeline/API/build/sourcework.
 
