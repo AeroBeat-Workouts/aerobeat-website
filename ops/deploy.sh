@@ -31,6 +31,8 @@ $AWS s3api put-public-access-block --bucket "$BUCKET" --public-access-block-conf
 say "upload"
 STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 cp -a "$BUILD/." "$STAGE/"
+# The current brand icons win over the build, so promoting an older release cannot bring the old logo back.
+cp favicon.ico icon-512.png "$STAGE/"
 mkdir -p "$STAGE/legal" "$STAGE/link" "$STAGE/help" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && cp -a help/. "$STAGE/help/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
