@@ -1,0 +1,8 @@
+# Review hub cleanup
+Complete • aerobeat-web-assembly-d0dan • pico/session-1916e207-b959-47b5-9d19-a0b68fb43901 • Maximum safe integer
+
+Derrick asked to hide the logo, subtitle comparison, XR recorder and five theme previews without deleting their destinations. The recorder may be useful for future avatar recordings. Keep knee tuning.
+
+1. Published only review/index.html from 964844b on review/hub-d0dan. The older website branch lacked three live cards, so we compared against the live 13 links. All five retained links match exactly, including the checked/WIP UI pending a separate decision. Recommendations sent to bb75. No game deployment. Glove rotation is separate if requested.
+2. Both hub routes served the committed HTML. Knee, three tools and five images returned HTTP 200 with expected titles or types (../hub1916-http.log). Live Chromium on Chip showed five readable cards without sideways scrolling at 390×844 (touch emulation) and 1440×900. Tap and click opened the knee tester with the expected title and HTTP 200. Slot 2 returned to 4e22. See ../proof1916/phone.png, desktop.png and browser.log. Tracker keys: hub-phone, hub-desktop, hub-direct.
+3. Independent QA 63625cb0-5161-465a-8745-a0be98dec584 verified running. Assignment: compare the live hub against the original and committed HTML, check both captures and direct-link and navigation results, and report any changes needed. Passed: exact live match, only eight requested links removed, both layouts legible, navigation logs confirmed. No fixes requested. The reviewer inspected evidence rather than repeating the browser run.
