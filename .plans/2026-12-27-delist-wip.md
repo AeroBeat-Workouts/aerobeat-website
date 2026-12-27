@@ -1,0 +1,7 @@
+# Delist the checked/WIP review
+
+Approved by Derrick via the AeroBeat Coordinator. Owner: session-1916e207-b959-47b5-9d19-a0b68fb43901, aerobeat-web-assembly-le0v7.
+
+1. Remove only the Home v2 card in review/index.html. Live and origin match 77e5f02. Publish that object conditionally; no game release.
+2. Check both hub URLs against source over HTTP, retain the other four links and verify Home v2 directly. No browser requested.
+3. Notify the board steward, independently review the published result and document it here. No README change needed for the link list.
