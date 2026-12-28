@@ -44,8 +44,9 @@ export function requestOutcome(status, body) {
   return { kind: "error", text: "That didn't work. Try again in a moment." };
 }
 
-/** Body for PUT /v1/me/age, or null when the choice is incomplete. @param {string} month @param {string} year */
-export function agePayload(month, year) {
+/** Body for PUT /v1/me/age, or null when the choice is incomplete or out of the server's range.
+ * @param {string} month @param {string} year @param {number} [thisYear] */
+export function agePayload(month, year, thisYear = new Date().getFullYear()) {
   const m = Number(month), y = Number(year);
-  return Number.isInteger(m) && m >= 1 && m <= 12 && Number.isInteger(y) && y > 1900 ? { month: m, year: y } : null;
+  return Number.isInteger(m) && m >= 1 && m <= 12 && Number.isInteger(y) && y >= thisYear - 120 && y <= thisYear ? { month: m, year: y } : null;
 }

@@ -130,16 +130,19 @@ if [ "$DIST" = None ]; then
     "{\"DistributionConfig\":$(cat "$STAGE/dist.json"),\"Tags\":{\"Items\":[{\"Key\":\"project\",\"Value\":\"aerobeat\"}]}}" --query Distribution.Id --output text)"
 else
   # Existing distribution: point every behavior at the current viewer function when it changed.
-  $AWS cloudfront get-distribution-config --id "$DIST" > "$STAGE/live.json"
-  if python3 -c '
+  $AWS cloudfront get-distribution-config --id "$DIST" --output json > "$STAGE/live.json"
+  # Exit 0: behaviors changed (write the new config); 3: already current; anything else fails the deploy.
+  RC=0; python3 -c '
 import json,sys
 live=json.load(open(sys.argv[1])); cfg=live["DistributionConfig"]
 fa={"Quantity":1,"Items":[{"EventType":"viewer-request","FunctionARN":sys.argv[2]}]}
 behs=[cfg["DefaultCacheBehavior"]]+cfg.get("CacheBehaviors",{}).get("Items",[])
-if all(b.get("FunctionAssociations")==fa for b in behs): sys.exit(1)
+if all(b.get("FunctionAssociations")==fa for b in behs): sys.exit(3)
 for b in behs: b["FunctionAssociations"]=fa
 json.dump(cfg,open(sys.argv[3],"w")); open(sys.argv[4],"w").write(live["ETag"])
-' "$STAGE/live.json" "$FN_ARN" "$STAGE/dist-new.json" "$STAGE/etag"; then
+' "$STAGE/live.json" "$FN_ARN" "$STAGE/dist-new.json" "$STAGE/etag" || RC=$?
+  [ "$RC" = 0 ] || [ "$RC" = 3 ] || { echo "could not read the distribution config (exit $RC)" >&2; exit 1; }
+  if [ "$RC" = 0 ]; then
     $AWS cloudfront update-distribution --id "$DIST" --if-match "$(cat "$STAGE/etag")" --distribution-config "file://$STAGE/dist-new.json" >/dev/null
     echo "viewer function -> $FN"
   fi

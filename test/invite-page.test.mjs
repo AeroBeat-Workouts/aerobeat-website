@@ -34,8 +34,9 @@ test("request outcomes: expired or used up, own invite, Friends off, age step, s
 });
 
 test("age payload needs a month and a plausible year; never a day", () => {
-  assert.deepEqual(agePayload("3", "1990"), { month: 3, year: 1990 });
-  for (const [m, y] of [["", "1990"], ["13", "1990"], ["3", ""], ["3", "19x0"]]) assert.equal(agePayload(m, y), null);
+  assert.deepEqual(agePayload("3", "1990", 2026), { month: 3, year: 1990 });
+  assert.deepEqual(agePayload("3", "1906", 2026), { month: 3, year: 1906 });
+  for (const [m, y] of [["", "1990"], ["13", "1990"], ["3", ""], ["3", "19x0"], ["3", "1905"], ["3", "2027"]]) assert.equal(agePayload(m, y, 2026), null);
 });
 
 // The viewer-request function is shipped from ops/deploy.sh; run the exact code it publishes.

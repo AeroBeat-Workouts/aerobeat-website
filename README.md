@@ -83,7 +83,7 @@ must not be repeated without current clearance and operator cleanup readiness.
 ## Friend invite links (`/f/<token>`)
 
 In the game, Account → Invite friends makes a link like `https://www.aerobeat-workouts.com/f/<token>`
-(`POST /v1/friends/invites`: valid 7 days, 10 uses). `f/` is the page that link opens.
+(`POST /v1/friends/invites`: valid 7 days, 10 uses). `f/` is the page that link opens. Publish it together with or after the API change that answers `expired_token` for dead links (bsgen `feat/bfbg32-invite-errors`); the game keeps link sharing off (`INVITE_LINKS_LIVE`) until then.
 "Join and add friend" signs in or signs up through the same Cognito hosted UI as `link/`.
 It uses the shared `/auth/callback` forwarder, which returns to `/f/<token>`, and keeps the token in
 sessionStorage across the round trip. A brand-new account first answers the birth month and year step

@@ -11,10 +11,11 @@ const auth = createCognitoSignIn({ ...AEROBEAT_COGNITO, redirectUri: `${location
 const $ = (id) => document.getElementById(id);
 const status = (m, bad = false) => { $("status").textContent = m; $("status").className = bad ? "bad" : "good"; };
 
-// Keep the token across the sign-in round trip (the forwarder returns to this same path).
+// Keep the token across the sign-in round trip. The forwarder returns to /f/<token>; the saved copy
+// is used only for a bare /f/ while a sign-in started here is still pending.
 const fromPath = tokenFromPath(location.pathname);
 if (fromPath) sessionStorage.setItem(KEY, fromPath);
-const invite = fromPath || sessionStorage.getItem(KEY) || "";
+const invite = fromPath || (sessionStorage.getItem(PENDING) ? sessionStorage.getItem(KEY) : "") || "";
 const here = invite ? `/f/${invite}` : "/f/";
 
 const api = async (path, method, token, body) => {
@@ -43,8 +44,10 @@ async function join() {
   } else if (o.kind === "age") {
     $("join").hidden = true; $("age").hidden = false; status(o.text);
   } else if (o.kind === "signin") {
+    // The API refused this session: forget it, and let the athlete tap again (no automatic loop).
+    localStorage.removeItem("aerobeat.auth.cognito");
+    $("who").textContent = "";
     $("join").disabled = false; status(o.text, true);
-    await signIn();
   } else {
     $("join").disabled = false; status(o.text, true);
   }
@@ -56,6 +59,7 @@ if (!invite) {
   const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   for (const [i, m] of months.entries()) $("month").append(new Option(m, String(i + 1)));
   $("year").max = String(new Date().getFullYear());
+  $("year").min = String(new Date().getFullYear() - 120);
   $("join").hidden = false;
   $("join").onclick = join;
   $("age").onsubmit = async (ev) => {
