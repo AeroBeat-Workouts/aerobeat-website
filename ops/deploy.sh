@@ -33,7 +33,7 @@ STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 cp -a "$BUILD/." "$STAGE/"
 # The current brand icons win over the build, so promoting an older release cannot bring the old logo back.
 cp favicon.ico icon-512.png "$STAGE/"
-mkdir -p "$STAGE/legal" "$STAGE/link" "$STAGE/help" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && cp -a help/. "$STAGE/help/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
+mkdir -p "$STAGE/legal" "$STAGE/link" "$STAGE/help" "$STAGE/f" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && cp -a help/. "$STAGE/help/" && cp -a f/. "$STAGE/f/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
 $AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --exclude "review/*" --exclude "releases/*" --exclude "email/v1/*" --cache-control "no-cache" --only-show-errors
@@ -89,16 +89,22 @@ H_ASSET="$(mk_headers aerobeat-site-assets "$ASSET_CSP")"
 H_LEGAL="$(mk_headers aerobeat-site-legal "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")"
 CACHE_OPT=658327ea-f89d-4fab-a63d-7e88639e58f6   # AWS managed CachingOptimized
 
-# Bare domain -> www, as a CloudFront Function on the same distribution.
-FN=aerobeat-site-www-redirect
-FN_CODE='function handler(e){var r=e.request;var h=r.headers.host&&r.headers.host.value;if(h==="aerobeat-workouts.com"){return{statusCode:301,statusDescription:"Moved",headers:{location:{value:"https://www.aerobeat-workouts.com"+r.uri}}}}if(r.uri.endsWith("/")){r.uri+="index.html"}return r}'
+# Viewer-request CloudFront Function on every behavior: bare domain -> www; folder URLs serve
+# their index.html; friend-invite links /f/<token> (last segment has no ".") serve /f/index.html.
+# Functions cannot carry tags, so the agent policy cannot update one after creation. The name
+# therefore carries a hash of the code: changed code creates and publishes a new function, and
+# the existing distribution is pointed at it below. Superseded functions stay behind, unused.
+FN_CODE='function handler(e){var r=e.request;var h=r.headers.host&&r.headers.host.value;if(h==="aerobeat-workouts.com"){return{statusCode:301,statusDescription:"Moved",headers:{location:{value:"https://www.aerobeat-workouts.com"+r.uri}}}}var u=r.uri;if(u==="/f"||(u.indexOf("/f/")===0&&u.slice(u.lastIndexOf("/")+1).indexOf(".")<0)){r.uri="/f/index.html";return r}if(u.endsWith("/")){r.uri+="index.html"}return r}'
+FN="aerobeat-site-viewer-$(printf '%s' "$FN_CODE" | sha256sum | cut -c1-12)"
 printf '%s' "$FN_CODE" > "$STAGE/fn.js"
-if ! $AWS cloudfront describe-function --name $FN >/dev/null 2>&1; then
-  $AWS cloudfront create-function --name $FN --function-config Comment=aerobeat,Runtime=cloudfront-js-2.0 --function-code "fileb://$STAGE/fn.js" >/dev/null
-  E="$($AWS cloudfront describe-function --name $FN --query ETag --output text)"
-  $AWS cloudfront publish-function --name $FN --if-match "$E" >/dev/null
+if ! $AWS cloudfront describe-function --name "$FN" >/dev/null 2>&1; then
+  $AWS cloudfront create-function --name "$FN" --function-config Comment=aerobeat,Runtime=cloudfront-js-2.0 --function-code "fileb://$STAGE/fn.js" >/dev/null
 fi
-FN_ARN="$($AWS cloudfront describe-function --name $FN --stage LIVE --query FunctionSummary.FunctionMetadata.FunctionARN --output text)"
+if ! $AWS cloudfront describe-function --name "$FN" --stage LIVE >/dev/null 2>&1; then
+  E="$($AWS cloudfront describe-function --name "$FN" --query ETag --output text)"
+  $AWS cloudfront publish-function --name "$FN" --if-match "$E" >/dev/null
+fi
+FN_ARN="$($AWS cloudfront describe-function --name "$FN" --stage LIVE --query FunctionSummary.FunctionMetadata.FunctionARN --output text)"
 
 DIST="$($AWS cloudfront list-distributions --query "DistributionList.Items[?Comment=='aerobeat-site'].Id | [0]" --output text)"
 python3 - "$STAGE/dist.json" << PY
@@ -123,7 +129,21 @@ if [ "$DIST" = None ]; then
   DIST="$($AWS cloudfront create-distribution-with-tags --distribution-config-with-tags \
     "{\"DistributionConfig\":$(cat "$STAGE/dist.json"),\"Tags\":{\"Items\":[{\"Key\":\"project\",\"Value\":\"aerobeat\"}]}}" --query Distribution.Id --output text)"
 else
-  # Existing distribution: content is in S3, so a new build only needs the cache cleared.
+  # Existing distribution: point every behavior at the current viewer function when it changed.
+  $AWS cloudfront get-distribution-config --id "$DIST" > "$STAGE/live.json"
+  if python3 -c '
+import json,sys
+live=json.load(open(sys.argv[1])); cfg=live["DistributionConfig"]
+fa={"Quantity":1,"Items":[{"EventType":"viewer-request","FunctionARN":sys.argv[2]}]}
+behs=[cfg["DefaultCacheBehavior"]]+cfg.get("CacheBehaviors",{}).get("Items",[])
+if all(b.get("FunctionAssociations")==fa for b in behs): sys.exit(1)
+for b in behs: b["FunctionAssociations"]=fa
+json.dump(cfg,open(sys.argv[3],"w")); open(sys.argv[4],"w").write(live["ETag"])
+' "$STAGE/live.json" "$FN_ARN" "$STAGE/dist-new.json" "$STAGE/etag"; then
+    $AWS cloudfront update-distribution --id "$DIST" --if-match "$(cat "$STAGE/etag")" --distribution-config "file://$STAGE/dist-new.json" >/dev/null
+    echo "viewer function -> $FN"
+  fi
+  # Content is in S3, so a new build only needs the cache cleared.
   $AWS cloudfront create-invalidation --distribution-id "$DIST" --paths "/*" >/dev/null
 fi
 CF_DOMAIN="$($AWS cloudfront get-distribution --id "$DIST" --query Distribution.DomainName --output text)"

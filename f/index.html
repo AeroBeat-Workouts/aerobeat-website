@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're invited — AeroBeat</title>
+<meta property="og:title" content="You're invited to AeroBeat">
+<meta property="og:description" content="Join your friend on AeroBeat. Your first month of Pro is free.">
+<meta property="og:image" content="https://www.aerobeat-workouts.com/icon-512.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/link/link.css">
+<link rel="stylesheet" href="/f/f.css">
+</head><body>
+<main>
+<p class="brand"><a href="/">AeroBeat</a></p>
+<h1>You're invited</h1>
+<p id="intro">A friend invited you to AeroBeat — your first month of Pro is free.</p>
+<button id="join" hidden>Join and add friend</button>
+<form id="age" hidden>
+  <p>One quick step: when were you born? AeroBeat keeps only your age group.</p>
+  <div class="row">
+    <select id="month" aria-label="Birth month" required><option value="">Month</option></select>
+    <input id="year" type="number" inputmode="numeric" min="1900" placeholder="Year" aria-label="Birth year" required>
+  </div>
+  <button id="save" type="submit">Continue</button>
+</form>
+<p id="who" class="muted"></p>
+<p id="status" role="status"></p>
+<p id="play" hidden><a href="https://www.aerobeat-workouts.com/">Open AeroBeat</a></p>
+</main>
+<script type="module" src="/f/invite.js"></script>
+</body></html>

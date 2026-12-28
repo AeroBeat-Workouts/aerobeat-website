@@ -80,6 +80,25 @@ was performed. Repeat instructions and actual screenshots/results are in
 [`evidence/public-dmca/README.md`](evidence/public-dmca/README.md). Public submission
 must not be repeated without current clearance and operator cleanup readiness.
 
+## Friend invite links (`/f/<token>`)
+
+In the game, Account → Invite friends makes a link like `https://www.aerobeat-workouts.com/f/<token>`
+(`POST /v1/friends/invites`: valid 7 days, 10 uses). `f/` is the page that link opens.
+"Join and add friend" signs in or signs up through the same Cognito hosted UI as `link/`.
+It uses the shared `/auth/callback` forwarder, which returns to `/f/<token>`, and keeps the token in
+sessionStorage across the round trip. A brand-new account first answers the birth month and year step
+(`PUT /v1/me/age`, the same one the game asks). The page then sends `POST /v1/friends/requests {invite}`.
+For a new account the server also records the referral: the friend's first month of Pro is free,
+and the inviter gets a credit. The page shows the result or a plain error: expired or used up,
+your own link, or Friends turned off.
+
+S3 has no object at `/f/<token>`, so the viewer-request CloudFront Function in `ops/deploy.sh` rewrites
+`/f`, `/f/` and `/f/<anything without a dot>` to `/f/index.html`. Real files such as `/f/invite.js` pass through.
+That function's name carries a hash of its code, and deploy points the distribution at the current one.
+This is needed because the agent AWS policy cannot update an untagged function.
+
+    node --test test/invite-page.test.mjs   # outcomes, token parsing and the exact viewer-function code
+
 ## License
 
 The code is [MIT](LICENSE), Copyright (c) 2026 Gambit Games LLC.
