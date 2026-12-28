@@ -2,3 +2,5 @@
 .row{display:flex;gap:10px}
 .row select,.row input{flex:1;min-width:0;font:600 18px system-ui;letter-spacing:0;text-transform:none;padding:12px;border:2px solid #9cc4de;border-radius:12px;background:#fff;color:#14232e;text-align:left}
 #play a{display:block;text-align:center;font:600 18px system-ui;padding:14px;border-radius:12px;background:#1f7fc0;color:#fff;text-decoration:none}
+/* 497g: a long "Signed in as <email>" must wrap on a 390px phone, not run off the edge. */
+#who,#status{overflow-wrap:anywhere}

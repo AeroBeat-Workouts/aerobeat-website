@@ -67,3 +67,8 @@ test("page wiring: main button, success link, shared sign-in, no inline script",
   assert.match(js, /"\/v1\/friends\/requests", "POST", token, \{ invite \}/);
   assert.match(js, /sessionStorage\.setItem\(KEY/);
 });
+
+test("497g: the signed-in line wraps instead of running off a phone screen", async () => {
+  const css = await readFile(new URL("../f/f.css", import.meta.url), "utf8");
+  assert.match(css, /#who[^{]*\{[^}]*overflow-wrap:\s*anywhere/);
+});
