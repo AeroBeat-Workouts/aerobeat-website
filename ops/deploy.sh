@@ -33,7 +33,7 @@ STAGE="$(mktemp -d)"; trap 'rm -rf "$STAGE"' EXIT
 cp -a "$BUILD/." "$STAGE/"
 # The current brand icons win over the build, so promoting an older release cannot bring the old logo back.
 cp favicon.ico icon-512.png "$STAGE/"
-mkdir -p "$STAGE/legal" "$STAGE/link" "$STAGE/help" "$STAGE/f" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && cp -a help/. "$STAGE/help/" && cp -a f/. "$STAGE/f/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
+mkdir -p "$STAGE/legal" "$STAGE/link" "$STAGE/help" "$STAGE/f" && cp -a legal/. "$STAGE/legal/" && cp -a link/. "$STAGE/link/" && cp -a help/. "$STAGE/help/" && cp -a f/. "$STAGE/f/" && mkdir -p "$STAGE/auth" && cp auth/cognito.js auth/callback.js auth/report-profile.js "$STAGE/auth/" && cp auth/callback.html "$STAGE/auth/callback"
 # Hashed assets never change; everything else is revalidated.
 $AWS s3 sync "$STAGE/assets" "s3://$BUCKET/assets" --delete --cache-control "public,max-age=31536000,immutable" --only-show-errors
 $AWS s3 sync "$STAGE" "s3://$BUCKET" --delete --exclude "assets/*" --exclude "review/*" --exclude "releases/*" --exclude "email/v1/*" --cache-control "no-cache" --only-show-errors
